@@ -1,3 +1,4 @@
+import { tr, useLanguage } from './i18n/language';
 import { useEffect, useState } from 'react';
 import { trackEvent } from './analytics/events';
 import { EpisodeRecap } from './features/shell/EpisodeRecap';
@@ -127,7 +128,7 @@ function StoryFrame(props: StoryFrameProps) {
         onRefreshOwnership={props.onRefreshOwnership}
       />
       {props.status === 'error' && props.onRetry ? (
-        <aside className="lumi-save-error" role="alert">Не удалось сохранить. <button type="button" onClick={() => void props.onRetry?.().catch(() => undefined)}>Повторить</button></aside>
+        <aside className="lumi-save-error" role="alert">{tr("Не удалось сохранить.")}<button type="button" onClick={() => void props.onRetry?.().catch(() => undefined)}>{tr("Повторить")}</button></aside>
       ) : null}
     </>
   );
@@ -151,8 +152,8 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     setSelectionRevision(revision => revision + 1);
   }
 
-  if (progress.status === 'error' && !progress.state) return <main className="lumi-shell lumi-shell--error"><p role="alert">Не удалось загрузить историю.</p><button className="lumi-primary" type="button" onClick={() => void progress.retry().catch(() => undefined)}>Повторить</button></main>;
-  if (!progress.state) return <main className="lumi-shell"><p>Загружаем историю…</p></main>;
+  if (progress.status === 'error' && !progress.state) return <main className="lumi-shell lumi-shell--error"><p role="alert">{tr("Не удалось загрузить историю.")}</p><button className="lumi-primary" type="button" onClick={() => void progress.retry().catch(() => undefined)}>{tr("Повторить")}</button></main>;
+  if (!progress.state) return <main className="lumi-shell"><p>{tr("Загружаем историю…")}</p></main>;
   return <StoryFrame
     key={`${storyId}:${selectionRevision}`}
     storyId={storyId}
@@ -192,7 +193,7 @@ function LocalStoryPrototype({ storyId, initialScreen, onOpenStory }: { storyId:
     season1Owned
     season1PriceStars={story.free ? 0 : story.id === 'house-of-black-roses' ? 249 : 149}
     episodeRewindPriceStars={49}
-    userDisplayName="Игрок LUMI"
+    userDisplayName={tr("Игрок LUMI")}
     onOpenStory={onOpenStory}
     onChoose={async id => { setProgress(await machine.choose(id)); }}
     onAdvance={async () => { setProgress(await machine.advance()); }}
@@ -213,6 +214,8 @@ function LocalPrototype() {
 }
 
 export function App({ production = isProductionBuild() }: { production?: boolean } = {}) {
+  const language = useLanguage();
+  useEffect(()=>{document.documentElement.lang=language;},[language]);
   let context: TelegramContext | null = null;
   try {
     context = getTelegramContext({ production });
@@ -221,7 +224,7 @@ export function App({ production = isProductionBuild() }: { production?: boolean
       return <LocalPrototype />;
     }
     if (error instanceof TelegramContextError && error.code === 'TELEGRAM_CONTEXT_REQUIRED') {
-      return <main className="lumi-shell lumi-shell--error" aria-label="LUMI"><h1>LUMI</h1><p>Откройте LUMI из Telegram</p></main>;
+      return <main className="lumi-shell lumi-shell--error" aria-label="LUMI"><h1>LUMI</h1><p>{tr("Откройте LUMI из Telegram")}</p></main>;
     }
     throw error;
   }

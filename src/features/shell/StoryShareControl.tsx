@@ -1,3 +1,4 @@
+import {tr} from '../../i18n/language';
 import { useId, useRef, useState } from 'react';
 import { publicAsset } from '../../publicAsset';
 import { canShareToStory, openStoryEditor, storyShareDetails } from '../../telegram/sharing';
@@ -35,10 +36,10 @@ export function StoryShareControl({ storyId, compact = false }: { storyId: strin
 
   function shareStory() {
     if (openStoryEditor(details, window.Telegram?.WebApp)) {
-      setNotice('Редактор сторис открыт. Публикацию подтвердите в Telegram.');
+      setNotice("Редактор сторис открыт. Публикацию подтвердите в Telegram.");
     } else {
       setStorySupported(false);
-      setNotice('Редактор сторис недоступен. Можно открыть обложку или скопировать ссылку.');
+      setNotice("Редактор сторис недоступен. Можно открыть обложку или скопировать ссылку.");
     }
   }
 
@@ -46,39 +47,39 @@ export function StoryShareControl({ storyId, compact = false }: { storyId: strin
     try {
       if (!navigator.clipboard?.writeText) throw new Error('Unsupported clipboard');
       await navigator.clipboard.writeText(details.link);
-      setNotice('Ссылка скопирована.');
+      setNotice("Ссылка скопирована.");
     } catch {
       linkField.current?.focus();
       linkField.current?.select();
-      setNotice('Выделена ссылка. Скопируйте её вручную.');
+      setNotice("Выделена ссылка. Скопируйте её вручную.");
     }
   }
 
   return <>
-    <button ref={trigger} className={compact ? 'lumi-icon-button lumi-share__trigger' : 'lumi-share__trigger lumi-share__trigger--full'} type="button" aria-label="Поделиться историей" aria-haspopup="dialog" onClick={open}>
-      <ShareIcon />{!compact && 'Поделиться историей'}
+    <button ref={trigger} className={compact ? 'lumi-icon-button lumi-share__trigger' : 'lumi-share__trigger lumi-share__trigger--full'} type="button" aria-label={tr("Поделиться историей")} aria-haspopup="dialog" onClick={open}>
+      <ShareIcon />{!compact && tr("Поделиться историей")}
     </button>
     <dialog ref={dialog} className="lumi-share" aria-labelledby={titleId} onCancel={() => { setOpened(false); trigger.current?.focus(); }} onClose={() => setOpened(false)}>
       <div className="lumi-share__heading">
-        <h2 id={titleId}>Поделиться</h2>
-        <button className="lumi-icon-button" type="button" onClick={close} aria-label="Закрыть">×</button>
+        <h2 id={titleId}>{tr("Поделиться")}</h2>
+        <button className="lumi-icon-button" type="button" onClick={close} aria-label={tr("Закрыть")}>×</button>
       </div>
       <div className="lumi-share__preview">
-        {opened && details.mediaUrl && <img alt="" src={publicAsset(`assets/share/${storyId}.jpg`)} />}
-        <div><strong>{details.title}</strong><p>Интерактивная история в LUMI. Без спойлеров.</p></div>
+        {opened && details.mediaUrl && <img alt="" src={publicAsset(details.mediaAsset!)} />}
+        <div><strong>{details.title}</strong><p>{tr("Интерактивная история в LUMI. Без спойлеров.")}</p></div>
       </div>
       <a className="lumi-share__action lumi-share__action--primary" href={details.messageUrl} target="_blank" rel="noopener noreferrer" onClick={event => {
         const sdk = window.Telegram?.WebApp;
         if (!sdk?.openTelegramLink) return;
         try { sdk.openTelegramLink(details.messageUrl); event.preventDefault(); }
         catch { /* Let the safe href provide the browser fallback. */ }
-      }}>Отправить другу <span aria-hidden="true">↗</span></a>
-      {storySupported ? <button className="lumi-share__action" type="button" onClick={shareStory}>Добавить в сторис <span aria-hidden="true">↗</span></button> :
-        <p className="lumi-share__hint">Редактор сторис доступен в поддерживаемых версиях Telegram. {details.mediaUrl && <a href={publicAsset(`assets/share/${storyId}.jpg`)} target="_blank" rel="noopener noreferrer">Открыть обложку</a>}</p>}
-      <button className="lumi-share__action" type="button" onClick={() => void copyLink()}>Скопировать ссылку <span aria-hidden="true">⎘</span></button>
-      <input ref={linkField} className="lumi-share__link" aria-label="Ссылка на историю" value={details.link} readOnly onFocus={event => event.currentTarget.select()} />
-      <p className="lumi-share__hint">В ссылке только название истории: получатель откроет собственный прогресс.</p>
-      <p role="status" className="lumi-share__notice">{notice}</p>
+      }}>{tr("Отправить другу")}<span aria-hidden="true">↗</span></a>
+      {storySupported ? <button className="lumi-share__action" type="button" onClick={shareStory}>{tr("Добавить в сторис")}<span aria-hidden="true">↗</span></button> :
+        <p className="lumi-share__hint">{tr("Редактор сторис доступен в поддерживаемых версиях Telegram.")} {details.mediaUrl && <a href={publicAsset(details.mediaAsset!)} target="_blank" rel="noopener noreferrer">{tr("Открыть обложку")}</a>}</p>}
+      <button className="lumi-share__action" type="button" onClick={() => void copyLink()}>{tr("Скопировать ссылку")}<span aria-hidden="true">⎘</span></button>
+      <input ref={linkField} className="lumi-share__link" aria-label={tr("Ссылка на историю")} value={details.link} readOnly onFocus={event => event.currentTarget.select()} />
+      <p className="lumi-share__hint">{tr("В ссылке только название истории: получатель откроет собственный прогресс.")}</p>
+      <p role="status" className="lumi-share__notice">{notice && tr(notice)}</p>
     </dialog>
   </>;
 }

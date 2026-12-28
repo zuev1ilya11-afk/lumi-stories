@@ -1,6 +1,7 @@
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { expect, it, vi } from 'vitest';
 import { EpisodeRecap } from './EpisodeRecap';
+import {setLanguage,tr,type Language} from '../../i18n/language';
 
 const mocks = vi.hoisted(() => ({ invoice: vi.fn(), status: vi.fn(), open: vi.fn() }));
 vi.mock('../../api/client', () => ({ createEpisodeRewindInvoice: mocks.invoice, getEpisodeRewindStatus: mocks.status }));
@@ -53,4 +54,29 @@ it('replays a completed Black Roses episode through the same Stars flow', async 
   await waitFor(() => expect(onRewindComplete).toHaveBeenCalledWith('house-of-black-roses-s1-e1'));
   expect(mocks.invoice).toHaveBeenCalledWith('signed', 'house-of-black-roses-s1-e1');
   expect(mocks.open).toHaveBeenCalledWith('https://t.me/$rewind');
+});
+
+it.each(['ru','en','ko','de'] as Language[])('keeps a paid but unconfirmed rewind pending in %s without creating a second invoice',async(lang)=>{
+  vi.useFakeTimers();
+  setLanguage(lang);
+  mocks.invoice.mockClear();mocks.open.mockClear();mocks.status.mockClear();
+  mocks.invoice.mockResolvedValue({episodeId:'last-online-s1-e1',priceStars:49,invoiceUrl:'https://t.me/$rewind'});
+  mocks.open.mockResolvedValue('paid');
+  mocks.status.mockResolvedValue({episodeId:'last-online-s1-e1',priceStars:49,applied:false});
+  const done=vi.fn();
+  const view=render(<EpisodeRecap episodeId="last-online-s1-e1" rewindPriceStars={49} onRewindComplete={done} onBack={vi.fn()} />);
+  try {
+    fireEvent.click(screen.getByRole('button',{name:tr('Изменить события — {0} ⭐',49)}));
+    fireEvent.click(screen.getByRole('button',{name:tr('Подтвердить за {0} ⭐',49)}));
+    await act(async()=>{await vi.advanceTimersByTimeAsync(3000);});
+    expect(mocks.invoice).toHaveBeenCalledTimes(1);
+    expect(screen.getByRole('button',{name:tr('Подтвердить за {0} ⭐',49)})).toBeDisabled();
+    expect(screen.getByRole('button',{name:tr('Отмена')})).toBeDisabled();
+    const check=screen.getByRole('button',{name:tr('Проверить')});
+    expect(check).toBeEnabled();
+    mocks.status.mockResolvedValue({episodeId:'last-online-s1-e1',priceStars:49,applied:true});
+    await act(async()=>{fireEvent.click(check);await vi.advanceTimersByTimeAsync(100);});
+    expect(done).toHaveBeenCalledWith('last-online-s1-e1');
+    expect(mocks.invoice).toHaveBeenCalledTimes(1);
+  } finally {view.unmount();setLanguage('ru');vi.useRealTimers();}
 });

@@ -1,0 +1,265 @@
+[gothic_ep3_reflection]
+The writing vanishes as Evelyn touches the glass. Her palm remains dry, though the mirror was clouded with mist.
+DON'T TRUST HIM. Three words now echoing inside her head. She tries to remember the last time she looked at her own face without fear.
+A key lies on the bedside table. Not the little key to the west wing she left in her bag. This one is heavy, with a rose on its bow.
+Evelyn lays the two keys side by side. They cannot be one and the same. Footsteps sound beyond the door.
+Evelyn? I heard you wake up.
+And how long have you been standing outside my door?
+She looks at the clock. Past midnight. The first rule no longer seems absurd.
+
+[gothic_ep3_door_choice]
+I won't come in without your permission. Just tell me you're all right.
+What should she leave between herself and Adrian: a closed door or another secret?
+?Tell him about the writing
+?Ask about the new key
+?Ask him to leave
+
+[gothic_ep3_door_show]
+Evelyn opens the door only partway. She tells him which words she saw on the glass.
+I wish that warning could mean just one thing.
+So you know who left it?
+I know the voice. But I can't promise it's still the same person.
+He doesn't ask her to hand over the key. For the first time, his silence looks like fear rather than a prohibition.
+
+[gothic_ep3_door_key]
+Why has another key appeared on my table?
+Silence falls on the other side of the door. Evelyn hears only her own breathing.
+If there's a rose on the bow, don't try it in any locks. It's an old thing. The house sometimes brings back things it thought were lost.
+And you call that normal?
+No. That's exactly why I'm asking you not to rush.
+
+[gothic_ep3_door_space]
+I want to be alone. Please.
+All right. I'll be in the hall if you need me.
+The footsteps recede. Evelyn checks the lock and slips the new key into a separate pocket.
+Not everything that calls her by name has the right to come in. Nor does every act of care give someone the right to decide what she tells them.
+
+[gothic_ep3_dawn]
+The rain really does stop in the morning. Her diary lies on the table by the window, the two keys beside it. During the night she noted the exact time the writing appeared.
+Evelyn speaks three ordinary facts aloud: her name, her age, and the city where she studied. She dislikes having to persuade herself of things she has always known.
+Adrian has left tea and a note: “Don't go to the rose garden alone.” She folds the note without replying.
+The air in the east garden smells of wet soil. But beside the western wall, the path is dry, as though the rain had gone around it.
+
+[gothic_ep3_rose]
+Among the bare bushes a single rose has bloomed. Black, so deep a black that light itself seems to end upon its petals.
+On a stone slab beneath the bush is a familiar sign: a circle crossed by three thorns. The same design was in Isabelle's archive.
+Evelyn hears very faint music, though there are no speakers or people in the garden. She steps closer. The flower turns towards her, against the wind.
+Adrian appears beneath the arch and stops abruptly.
+Don't touch it. Please.
+You forbade me before I'd even seen the garden. You knew it would appear.
+
+[gothic_ep3_rose_choice]
+If the plant is dangerous, she needs to know why. If it's a clue, she ought to preserve the evidence. What should she do?
+?Call Adrian closer
+?Examine the flower alone
+?Start recording on her phone
+
+[gothic_ep3_rose_call]
+Come here. I need a witness, not another prohibition.
+Adrian steps out from the arch but stays a pace away. He looks at the flower as though recognizing the voice of an old acquaintance.
+I'm here. Tell me if you hear music.
+Evelyn reaches for the stem, wanting to understand where that strange warmth comes from.
+
+[gothic_ep3_rose_study]
+She bends down to study the velvety veins. Beneath them pulses the dim reflection of a candle, though there isn't one nearby.
+Her phone has no signal, but the camera shows an ordinary bush. Her own eyes see something quite different.
+Evelyn decides she'd rather test it now than let the house choose the time for her.
+
+[gothic_ep3_rose_record]
+She sets her phone on a stone ledge and begins recording. The frame holds the bush, a damp wall, and her sleeve.
+Morning. West wing. The flower appeared after last night's writing.
+If anyone tells her later that it was all a dream, at least her own voice will remain. Evelyn reaches for the stem.
+
+[gothic_ep3_touch]
+The stem breaks almost without a sound. No prick, no pain, only a sudden sensation of falling, as though the ground had ceased to be ground.
+The music swells. Light pours through her lashes.
+When Evelyn opens her eyes, the rose is no longer in her hand.
+
+[gothic_ep3_ball]
+Ravenhall is full of voices. Hundreds of candles burn in the hall, violins lead a waltz, and long gowns rustle on the staircase.
+There are no electrical cables or telephone on the table by the door. A guest passes so close that his shoulder should brush hers, yet he doesn't notice her.
+She tries asking what year it is. No one answers. The open programme for the evening reads: October 1901.
+Evelyn realizes that she is watching neither a dream nor a performance. The house is showing her an evening that should not exist.
+At the window stands a woman with the very same face, but with her hair piled high and dark velvet on her gown.
+She laughs at someone's joke. Yet after every laugh her gaze returns to the door concealing the stairs.
+
+[gothic_ep3_promise]
+Adrian approaches the woman. As young as he is now. His voice has not changed in one hundred and twenty-five years.
+I'm tired of waiting. Whenever something concerns me, someone else decides how much longer I must wait.
+We agreed you wouldn't do anything until morning.
+In the morning they'll say again that I want too much. And you'll say again that you're afraid for me.
+She offers him a black rose. He doesn't take it. The waltz continues, yet around them there seems to be no music.
+Just then the door by the western staircase opens a crack. Someone bearing the thorn sign flashes past in the corridor.
+
+[gothic_ep3_memory_choice]
+The memory is already trembling. She has only moments to learn something real.
+Whom should she follow?
+?The first Evelyn
+?Adrian
+?The guests bearing the thorn sign
+
+[gothic_ep3_memory_evelyn]
+The first Evelyn walks to the little table where empty envelopes lie. She pulls a folded page from her sleeve and writes another line.
+“If I can no longer hear myself, do not bring me back in someone else's voice.”
+She hides the letter beneath the ball programme. Evelyn tries to read the signature, but the letters blur.
+What remains is not an explanation, but a request made by the first Evelyn herself.
+
+[gothic_ep3_memory_adrian]
+Adrian leaves the hall behind a guest dressed in dark clothes. They speak softly beside the stairs.
+I did not consent on her behalf. Nor will I allow you to do so.
+The guest gives an inaudible reply. Only Adrian remains distinct in the memory, as though someone had deliberately cut the other man's words away.
+If the house holds people here, that doesn't mean it has a right to them.
+
+[gothic_ep3_memory_order]
+The same sign recurs on several guests' gloves and pins. A circle and three thorns.
+They stand by a closed door, arguing over what must not be allowed beyond the gates.
+Evelyn catches one name: Morrow. She wants to draw nearer, but the candles stretch into long streaks of light.
+Ravenhall's walls seem to close around her. The music breaks off.
+
+[gothic_ep3_return_garden]
+Evelyn returns with a sharp breath. There is wet stone beneath her knee and a dried petal on her palm.
+For several minutes, she cannot name the year. Then she sees her phone and the name she wrote that morning. The present returns in fragments.
+The flower on the bush is gone. The memory has left a trace she can hold.
+
+[gothic_ep3_return_call]
+Adrian is beside her, down on one knee, but he doesn't touch her until she lifts her head herself.
+Music?
+Yes. I saw a ball. And you.
+He closes his eyes for a fraction of a second. Evelyn never expected to see so much weariness in his face.
+
+[gothic_ep3_return_record]
+The phone has saved the recording. The video shows nothing but the bush and Evelyn standing motionless, yet in the middle a few bars of violin replace the rustle of leaves.
+She saves a copy without trying to explain exactly what she heard. Adrian comes along the path.
+You saw it?
+You. You were there.
+
+[gothic_ep3_return_alone]
+No one is with her. Evelyn sits on a low wall and repeats her own name. Only then does she see Adrian at the end of the path.
+What did you see?
+You. You were there.
+He doesn't deny it. There is no surprise in his face, only pain.
+
+[gothic_ep3_adrian_truth]
+Not every memory can be lived through twice.
+She picked the rose too. You told her to wait until morning.
+Yes. I remember that evening. Every year I try to forget, but Ravenhall has no habit of letting go.
+It is his first direct admission. The man in the photographs doesn't merely look like Adrian. He is Adrian.
+What happened to her?
+I can't give you an honest answer while you're seeing nothing but pieces of the past. But I won't deny I was there any longer.
+
+[gothic_ep3_adrian_choice]
+Evelyn feels she can press for more. Or keep her distance until she has the whole picture.
+How should she answer Adrian?
+?Demand the truth
+?Show him the petal and ask for help
+?Keep details of the memory to herself
+
+[gothic_ep3_adrian_demand]
+You keep talking about the truth like it's something to be handed out in pieces. I'm not her.
+I know. Sometimes the house makes us forget the difference. I'm not afraid of you learning the truth. I'm afraid it'll make you accept it as your own memory.
+He admits his immortality, but promises to show her its cause inside the house when she is ready to see it without the rose.
+Evelyn writes: immortality confirmed; cause unproven.
+
+[gothic_ep3_adrian_help]
+She opens her palm. Adrian looks at the petal without trying to take it.
+I need help. Not protection in place of the truth.
+Then I'll be your witness, not the one who decides for you.
+They stand in the garden, in no hurry to close the distance. This time his offer sounds like a promise she can put to the test.
+
+[gothic_ep3_adrian_hide]
+Evelyn closes her hand. She speaks only of the music and the ball.
+I have no right to demand that you tell me everything. But if you hear the voice again, don't stay alone with it.
+She nods, without promising trust. In her notebook she adds another entry: he remembers 1901.
+The petal remains with her.
+
+[gothic_ep3_archive]
+The archive smells of warm paper and coffee. Isabelle spots her at the door, but the first thing she does is close the book she's been reading.
+I saw 1901. There was a sign with thorns.
+Isabelle doesn't laugh. She studies Evelyn for a long time, then takes a closed folder from the bottom drawer.
+On its cover are the familiar circle and three thorns. Beneath it is the old family name Moreau.
+The Order of Thorns. My family has watched Ravenhall for generations. I didn't tell you everything yesterday.
+Watched or guarded?
+Sometimes they're the same thing. But I'm not here to decide whom the house has the right to keep.
+
+[gothic_ep3_order_choice]
+Isabelle offers to examine the petal. Evelyn remembers that trust need not mean surrendering her only piece of evidence.
+What should she do?
+?Entrust Isabelle with the petal
+?Keep the petal herself
+?Demand the Order's documents
+
+[gothic_ep3_order_trust]
+Evelyn lays the petal on a clean sheet of paper. Isabelle photographs it and places it in a paper envelope, labelling it with the owner's name.
+I'll give it back. But first I'd like to check it against the archive. A researcher named Crow had a similar specimen.
+She returns the envelope to Evelyn after the examination. The evidence stays safe, and Isabelle has permission to investigate it.
+No more hidden folders from now on.
+
+[gothic_ep3_order_keep]
+I'll show it to you, but it stays with me.
+That's reasonable. I won't insist.
+Isabelle compares the design with a photograph of heraldic arms and notes the folder number. The indistinct emblem turns out to be identical.
+Evelyn hides the petal away. For the first time, someone respects her refusal without bargaining.
+
+[gothic_ep3_order_docs]
+Isabelle lays out three inventory cards. Each dates to a different decade; the same sign appears on them all.
+These papers confirm the Order's observations, but they don't give the whole picture. We don't know what inside the house is thinking or what it wants.
+Evelyn makes copies with Isabelle's permission and notes that some of the documents have been removed from the archive.
+She now has a source that can be checked independently of Adrian's account.
+
+[gothic_ep3_order_rule]
+One thing matters more than the documents. If you see something happen and suddenly feel that it happened to you, write down what you definitely remember about your own life.
+Why?
+The house has a memory. We're not sure it knows the difference between a person and the image it's remembered.
+Isabelle shows her a card bearing the name Crow. Years ago, the researcher sought the same sign. After his visit, he vanished.
+Evelyn remembers the chapel and Lucian. So his arrival there wasn't a coincidence.
+
+[gothic_ep3_chapel]
+In the chapel, Lucian is sorting scraps of paper into a battered leather folder. He sees Evelyn and slips his letter opener into his pocket.
+You broke the last rule.
+How do you know?
+There's black dust on your sleeve. I've seen it in my father's notebook.
+He opens the folder. Among the notes lie a sketch of a rose and the name Raven. The last entry breaks off at the word “staircase.”
+Adrian isn't protecting you from this house. He's protecting this house from you.
+And you, of course, have no agenda of your own?
+I do. I just don't want to pretend anymore that we both came here for a stroll.
+
+[gothic_ep3_lucian_choice]
+Lucian suggests searching for the missing page together. Evelyn sees a choice, but doesn't want to become a tool in someone else's investigation.
+What will she say?
+?Help Lucian search
+?Offer to exchange information
+?Return to Adrian
+
+[gothic_ep3_lucian_help]
+We can look together. But I don't want you deciding for me.
+Fair enough. My father wanted to prove he had it all under control too. I won't repeat his mistake.
+He offers her a copy of the chapel plan. Not his hand, not a promise, but something with which he can actually help her now.
+Evelyn notices that the walls feel a little less close beside him.
+
+[gothic_ep3_lucian_trade]
+I tell you about the rose; you show me every note about my house. No convenient omissions.
+Agreed. And if something can't be verified, we'll write that down too.
+They compare the dates on two sheets. Evelyn notices Crow vanished during the nights when old candles began burning in the house again.
+It isn't an answer yet, but it is a good question for their next meeting.
+
+[gothic_ep3_lucian_adrian]
+I want to hear Adrian first. It doesn't hurt to know your version, but I won't take it as a verdict.
+All right. If you remember the page number, come back.
+He doesn't try to keep her there and leaves a copy of the plan at the edge of the lectern.
+Her choice doesn't close off the way back. Evelyn takes the sheet.
+
+[gothic_ep3_evening]
+Late that evening, Evelyn catches her reflection in the window. She raises her hand, but the reflection lags a fraction of a second behind.
+She closes the curtains and writes: this happened without touching the rose. Then she finds the envelope containing the petal and slips it into her diary.
+In the bedroom, she covers the mirror with fabric. In the silence, she hears a voice like her own.
+What do you want from me?
+The fabric stirs slightly, though the window is shut. The mirror stays silent until she finally takes off the cover.
+
+[gothic_ep3_apparition]
+The first Evelyn stands in the reflection. Not a ghostly shadow, but a face familiar to an agonizing degree of precision.
+She has cold green eyes. Evelyn herself holds the cover in her hand, but the woman in the mirror has already lowered both arms.
+She opens her mouth, and the silence becomes something like another person's breath.
+
+[gothic_ep3_end]
+He will do it again.
+The mirror becomes ordinary. Evelyn opens her diary. The dried petal she put away moments ago lies on the page, slowly unfolding.

@@ -1,0 +1,391 @@
+[gothic_ep2_after_portrait]
+~"I hoped we'd have more time." Adrian's voice fades, but the words hang between them.  Evelyn looks again at the date: 1901. Then at the man beside her. The same crease between his brows. The same gaze that, a minute ago, had seemed merely cold.  You're going to explain what I'm looking at. And please don't tell me it's a family resemblance.  He slowly lowers his hand. Evelyn notices that Adrian had been gripping the edge of the frame so tightly his knuckles had turned white.
+"I hoped we'd have more time." Adrian's voice fades, but the words hang between them.
+Evelyn looks again at the date: 1901. Then at the man beside her. The same crease between his brows. The same gaze that, a minute ago, had seemed merely cold.
+You're going to explain what I'm looking at. And please don't tell me it's a family resemblance.
+He slowly lowers his hand. Evelyn notices that Adrian had been gripping the edge of the frame so tightly his knuckles had turned white.
+
+[gothic_ep2_after_called_adrian]
+~Evelyn remembers calling Adrian herself a few minutes ago. He came too quickly, as though he'd already been standing outside the door.  You knew I'd find this portrait.  I knew that one day the house would show it to you. I hoped it wouldn't be today.
+Evelyn remembers calling Adrian herself a few minutes ago. He came too quickly, as though he'd already been standing outside the door.
+You knew I'd find this portrait.
+I knew that one day the house would show it to you. I hoped it wouldn't be today.
+
+[gothic_ep2_after_entered_alone]
+~She came here without permission, and now the evidence hangs before her. Adrian's prohibitions no longer sound like concern.  You tried to keep me out. Because you knew I'd see you.  Because I knew that afterwards you'd stop believing a word I said.
+She came here without permission, and now the evidence hangs before her. Adrian's prohibitions no longer sound like concern.
+You tried to keep me out. Because you knew I'd see you.
+Because I knew that afterwards you'd stop believing a word I said.
+
+[gothic_ep2_adrian_choice]
+~Adrian doesn't come any closer. For the first time since her arrival, he looks less like the master of the house than a man driven into a corner.  What should she ask first?
+Adrian doesn't come any closer. For the first time since her arrival, he looks less like the master of the house than a man driven into a corner.
+What should she ask first?
+?"Who are you, really?"
+?"You lied to me from the very beginning."
+?"Who's the woman beside you?"
+
+[gothic_ep2_adrian_truth]
+~The faintest shadow of a smile vanishes from his face before it has time to form.  If I answer now, you'll think I'm mad. If I don't, you'll think I'm dangerous.  That isn't an answer.  No. But it's the truth.
+The faintest shadow of a smile vanishes from his face before it has time to form.
+If I answer now, you'll think I'm mad. If I don't, you'll think I'm dangerous.
+That isn't an answer.
+No. But it's the truth.
+
+[gothic_ep2_adrian_accuse]
+~Adrian accepts the accusation without argument. It makes her angrier than an excuse would have.  I didn't lie about the rules. And I didn't lie when I said you needed them to survive these thirty days.  How reassuring.  I'm not trying to reassure you.
+Adrian accepts the accusation without argument. It makes her angrier than an excuse would have.
+I didn't lie about the rules. And I didn't lie when I said you needed them to survive these thirty days.
+How reassuring.
+I'm not trying to reassure you.
+
+[gothic_ep2_adrian_woman]
+~Adrian looks not at Evelyn, but at the face of the woman in the painting. Something far too personal enters his expression.  Her name was Evelyn Raven.  Just like me.  Yes. She also thought she could make this house reveal all its secrets at once.
+Adrian looks not at Evelyn, but at the face of the woman in the painting. Something far too personal enters his expression.
+Her name was Evelyn Raven.
+Just like me.
+Yes. She also thought she could make this house reveal all its secrets at once.
+
+[gothic_ep2_first_evelyn_name]
+~Her name was Evelyn Raven. Not the artist's namesake. Not a mistake on the plaque.  Twenty-two years old. Died in 1901, if the plaque is telling the truth. In old portraits, Evelyn usually found only a passing resemblance to her relatives.  Here, even the faint curve of the upper lip is familiar. As if someone had dressed her in another woman's gown and left her to live in the past.  Was she a relative of mine?  She was part of this house. And I made her a promise.  What promise?  Adrian looks at the painted hand. He no longer looks at the living Evelyn. She receives no answer.
+Her name was Evelyn Raven. Not the artist's namesake. Not a mistake on the plaque.
+Twenty-two years old. Died in 1901, if the plaque is telling the truth. In old portraits, Evelyn usually found only a passing resemblance to her relatives.
+Here, even the faint curve of the upper lip is familiar. As if someone had dressed her in another woman's gown and left her to live in the past.
+Was she a relative of mine?
+She was part of this house. And I made her a promise.
+What promise?
+Adrian looks at the painted hand. He no longer looks at the living Evelyn. She receives no answer.
+
+[gothic_ep2_adrian_warning]
+~Adrian closes the shutter, and for a second the dark glass reflects them side by side, almost as in the portrait.  There's another place you mustn't go. The west wing.  That was already one of your rules.  Now it's not a rule. It's a request.
+Adrian closes the shutter, and for a second the dark glass reflects them side by side, almost as in the portrait.
+There's another place you mustn't go. The west wing.
+That was already one of your rules.
+Now it's not a rule. It's a request.
+
+[gothic_ep2_midnight_open_memory]
+Evelyn remembers the cold door handle and the empty corridor. The voice said her name as if it had a right to it.
+She had decided the danger was outside. Now, for the first time, she wonders: what if the voice wanted her out of the room for another reason?
+She refuses to seek an answer tonight. Exhaustion makes every theory too convincing.
+
+[gothic_ep2_midnight_closed_memory]
+She remembers holding the door shut until glass shattered on the other side. Then the black petals appeared.
+Not opening the door hadn't kept her safe. The house had led her to the portrait all the same.
+
+[gothic_ep2_morning]
+Morning comes without sunlight. White mist hangs outside the windows, as though Ravenhall had been cut off from the rest of the world overnight.
+Evelyn barely slept. Three pages of questions fill her notebook, and not one answer she trusts.
+The front door slams downstairs. Seconds later, she hears an unfamiliar woman's voice.
+
+[gothic_ep2_isabel_arrival]
+~The young woman by the staircase carries a folder under her arm and an old leather bag. Her reddish hair is loosely tied back, her gaze too attentive for a casual visitor.  Isabelle Moreau. Archivist. The notary asked me to sort through the family papers while the house officially passes to you.  She says "house" as though she were referring not to a building, but to someone who might overhear.  Beside her, Adrian visibly tenses. So they know each other.  Evelyn offers her hand. Isabelle has a thin paper cut on her index finger and a fresh ink stain on her cuff.  At last, someone who leaves ordinary human traces.
+The young woman by the staircase carries a folder under her arm and an old leather bag. Her reddish hair is loosely tied back, her gaze too attentive for a casual visitor.
+Isabelle Moreau. Archivist. The notary asked me to sort through the family papers while the house officially passes to you.
+She says "house" as though she were referring not to a building, but to someone who might overhear.
+Beside her, Adrian visibly tenses. So they know each other.
+Evelyn offers her hand. Isabelle has a thin paper cut on her index finger and a fresh ink stain on her cuff.
+At last, someone who leaves ordinary human traces.
+
+[gothic_ep2_archive_room]
+~Isabelle chooses a small room next to the library. An hour later, the desk has vanished beneath boxes, envelopes and dated index cards.  Adrian leaves, saying he'll be in the conservatory. Isabelle waits until his footsteps fade.  Only then does she draw a flat grey packet from her bag.  I found this before you arrived. But I didn't want to show you with him there.  Each envelope bears an archive collection number and a short note in her tidy handwriting. Isabelle doesn't tell a ghost story. She lays out evidence.  Don't touch the image itself. There's still emulsion at the edges.
+Isabelle chooses a small room next to the library. An hour later, the desk has vanished beneath boxes, envelopes and dated index cards.
+Adrian leaves, saying he'll be in the conservatory. Isabelle waits until his footsteps fade.
+Only then does she draw a flat grey packet from her bag.
+I found this before you arrived. But I didn't want to show you with him there.
+Each envelope bears an archive collection number and a short note in her tidy handwriting. Isabelle doesn't tell a ghost story. She lays out evidence.
+Don't touch the image itself. There's still emulsion at the edges.
+
+[gothic_ep2_photos_reveal]
+~Four photographs of Ravenhall lie on the desk. Different cameras, different paper, different decades.  1931. 1957. 1986. 2019.  One man stands in each photograph. The gates change, the cars change, the colour of the paper changes. His face and age do not.  Adrian Vale.  Isabelle nods. She had clearly expected Evelyn to recognise him without prompting.  In the 1957 picture, snow rests on his shoulders. In 2019, a garden blooms behind him. A whole lifetime passed between those days.  Does he know you found these?  You know now. That's enough to begin with.
+Four photographs of Ravenhall lie on the desk. Different cameras, different paper, different decades.
+1931. 1957. 1986. 2019.
+One man stands in each photograph. The gates change, the cars change, the colour of the paper changes. His face and age do not.
+Adrian Vale.
+Isabelle nods. She had clearly expected Evelyn to recognise him without prompting.
+In the 1957 picture, snow rests on his shoulders. In 2019, a garden blooms behind him. A whole lifetime passed between those days.
+Does he know you found these?
+You know now. That's enough to begin with.
+
+[gothic_ep2_isabel_choice]
+~Isabelle folds her hands on the desk. She's still friendly, but now there's caution in her manner.  What should Evelyn tell her?
+Isabelle folds her hands on the desk. She's still friendly, but now there's caution in her manner.
+What should Evelyn tell her?
+?Tell her about the voice, the petals and the portrait
+?Ask only about the photographs
+?"Who do you really work for?"
+
+[gothic_ep2_isabel_confide]
+~Isabelle doesn't interrupt once. When Evelyn mentions the woman with her face, Isabelle's fingers freeze at the edge of the photograph.  So he's already shown you the first Evelyn.  Not him. The house.  That's worse.
+Isabelle doesn't interrupt once. When Evelyn mentions the woman with her face, Isabelle's fingers freeze at the edge of the photograph.
+So he's already shown you the first Evelyn.
+Not him. The house.
+That's worse.
+
+[gothic_ep2_isabel_photos]
+~Evelyn doesn't mention the voice or the black petals. It's too early to decide whom she can trust here.  Are the photographs genuine?  The paper, emulsion and archive markings all match the dates. If they're forgeries, someone began preparing them almost a hundred years ago.
+Evelyn doesn't mention the voice or the black petals. It's too early to decide whom she can trust here.
+Are the photographs genuine?
+The paper, emulsion and archive markings all match the dates. If they're forgeries, someone began preparing them almost a hundred years ago.
+
+[gothic_ep2_isabel_probe]
+~Isabelle's smile grows smaller, but doesn't disappear.  Smart question. Most people ask it later.  So there is an answer.  There is. But first you need to see why I came at all.
+Isabelle's smile grows smaller, but doesn't disappear.
+Smart question. Most people ask it later.
+So there is an answer.
+There is. But first you need to see why I came at all.
+
+[gothic_ep2_isabel_hint]
+~Isabelle turns over the last photograph. A symbol is drawn on the back in pencil: a circle crossed by three thorns.  That sign appears in the Raven family papers, most often alongside references to the west wing.  Adrian forbade me to go there.  Then the question isn't what's there. It's why he's so sure you'll find it dangerous.  In the inventory beside the symbol, Evelyn notices an envelope labelled "West wing. 1901." Inside are a small brass key and a blank card.  The envelope was empty yesterday. I catalogued it myself.  Isabelle doesn't offer her the key. Neither does she close the folder. Evelyn remembers that silence.
+Isabelle turns over the last photograph. A symbol is drawn on the back in pencil: a circle crossed by three thorns.
+That sign appears in the Raven family papers, most often alongside references to the west wing.
+Adrian forbade me to go there.
+Then the question isn't what's there. It's why he's so sure you'll find it dangerous.
+In the inventory beside the symbol, Evelyn notices an envelope labelled "West wing. 1901." Inside are a small brass key and a blank card.
+The envelope was empty yesterday. I catalogued it myself.
+Isabelle doesn't offer her the key. Neither does she close the folder. Evelyn remembers that silence.
+
+[gothic_ep2_west_door]
+Behind the drawn-back curtain stand old double oak doors. The carved roses have blackened; a fragment of a wax seal lies on the floor beneath the lock.
+The brass lock is colder than the wood. Evelyn has the absurd feeling that the door has been waiting not for a key, but for her palm.
+From the archive, Evelyn has brought the small key from the envelope dated "1901." It fits on the first attempt.
+The click sounds far too loud.
+
+[gothic_ep2_enter_choice]
+~There are still several hours until sunset. Adrian is in another part of the house. Isabelle is gathering the archive boxes.  How should Evelyn enter?
+There are still several hours until sunset. Adrian is in another part of the house. Isabelle is gathering the archive boxes.
+How should Evelyn enter?
+?Go in alone before anyone stops her
+?Call Isabelle
+?Leave Adrian a note and go in anyway
+
+[gothic_ep2_west_alone]
+Evelyn slips the key into her pocket and opens the door herself. She doesn't want another person deciding how much truth she can bear.
+Beyond the door, the air smells of dried roses and cold stone.
+
+[gothic_ep2_west_isabel]
+~Isabelle arrives a minute later and, at the sight of the unlocked door, looks truly frightened for the first time.  I thought the door was sealed.  It was. Until the house left a key in the archive.  Then stay close. And don't touch anything that looks as though it was waiting specifically for you.
+Isabelle arrives a minute later and, at the sight of the unlocked door, looks truly frightened for the first time.
+I thought the door was sealed.
+It was. Until the house left a key in the archive.
+Then stay close. And don't touch anything that looks as though it was waiting specifically for you.
+
+[gothic_ep2_west_note]
+Evelyn leaves a short note on the desk: "I'm going there. If you want to stop me, explain why."
+It's neither permission nor a request. Just a chance for Adrian to stop pretending her safety requires silence.
+Back at the curtain, Evelyn presses down the handle. The door gives way without a creak, too easily for an abandoned part of the house.
+
+[gothic_ep2_west_corridor]
+The air beyond the door is a few degrees colder. The floor is covered in an untouched layer of dust, except for one narrow trail of prints.
+Bare footprints lead deeper into the corridor. They're almost exactly Evelyn's size.
+There are no portraits on the walls. Only empty rectangles where frames once hung.
+At the very end of the corridor, a single door stands open.
+Evelyn places her foot beside a print without touching it. The dust around it is dry. Moisture darkens the inside of the impression.
+
+[gothic_ep2_first_evelyn_room]
+The room has been preserved as if its owner had stepped out this morning and were due to return for dinner. The bedspread is smooth; bottles stand on the dressing table.
+Dresses from the turn of the last century hang in the wardrobe. Two initials are embroidered on one collar: E. R.
+A thick layer of dust coats the armchair, but the mirror is clean. Someone polishes it, or dust cannot cling to this particular glass.
+Candles burn on the dressing table. There's fresh wax at the base. Someone has been here quite recently.
+Evelyn feels an unfamiliar presence not behind her, but within the room itself, as though it recognises her.
+On the table are black roses and a small photograph of a young woman at a window. Neither the flowers nor the photograph seems to have been left there by chance.
+Evelyn opens the wardrobe. There's an unmended tear in a dress's silk lining. Its owner clearly meant to return and finish the repair.
+
+[gothic_ep2_letters]
+~In the bottom drawer of the desk lie letters tied with a darkened ribbon. Most are signed with a single letter: A.  "Don't go to the rose garden after sunset." "Don't answer if you hear your name from an empty room."  The same rules. Only they were written a hundred and twenty-five years ago.  "Don't open the west staircase, even if you see light." The signature reads "Adrian." The pressure of his pen nearly cut through the paper.  The final letter is shorter than the others: "I promised I'd find a way. Do nothing until I return. — Adrian."
+In the bottom drawer of the desk lie letters tied with a darkened ribbon. Most are signed with a single letter: A.
+"Don't go to the rose garden after sunset." "Don't answer if you hear your name from an empty room."
+The same rules. Only they were written a hundred and twenty-five years ago.
+"Don't open the west staircase, even if you see light." The signature reads "Adrian." The pressure of his pen nearly cut through the paper.
+The final letter is shorter than the others: "I promised I'd find a way. Do nothing until I return. — Adrian."
+
+[gothic_ep2_diary]
+Beneath the letters is a slim diary bound in black leather. Its clasp broke long ago, but the pages are almost perfectly preserved.
+The handwriting changes from composed to jagged as the dates approach autumn 1901.
+The same drawing recurs in the margins: a rose with three long thorns.
+
+[gothic_ep2_diary_choice]
+~Somewhere beyond the wall, a clock marks the time. Evelyn can't stay here until dark. She decides where to begin.  What should she look for first?
+Somewhere beyond the wall, a clock marks the time. Evelyn can't stay here until dark. She decides where to begin.
+What should she look for first?
+?Read from the first entry
+?Skip to the final days of 1901
+?Search for mentions of Adrian
+
+[gothic_ep2_diary_beginning]
+The first entries are almost ordinary: walks, guests, boredom, an argument with her father about the inheritance.
+Then a sentence appears: "The house called me by my name again. Adrian says it means Ravenhall remembers me."
+A week later: "Today I saw a room in the mirror that I'd never been in."
+In the early entries, there is no fear of Adrian. He brought her books and debated whether houses could have memories. The fear came later.
+
+[gothic_ep2_diary_final_days]
+The final pages are more densely written. Some words have been pressed right through the paper.
+"They want to complete the ritual before the new moon. I'm no longer sure the house protects our family."
+Below, in different ink: "If I leave, he will follow. If I stay, perhaps only he will remain."
+Nearby, the word "consent" is crossed out so fiercely that it left an impression on the next sheet. Evelyn is no longer sure who was trying to keep whom here.
+
+[gothic_ep2_diary_adrian_entries]
+Adrian's name appears more often than any other. Sometimes there's a rose beside it. Sometimes only a dark slash.
+"He hasn't changed again. I asked if he fears time. He said he fears only repetition."
+Evelyn reads the line twice. Even then, the first Evelyn knew that something about him was impossible.
+"Today he asked me not to call him my saviour. I laughed. He didn't." Evelyn can't help remembering how Adrian looked away from the portrait.
+
+[gothic_ep2_diary_core]
+Evelyn reaches a page dated 17 October 1901. A blot of ink has spread at the bottom, as though the pen had fallen mid-sentence.
+The handwriting trembles here.
+"I made a mistake. Adrian promises to put everything right."
+The next page has been torn out close to the binding.
+
+[gothic_ep2_torn_page]
+Caught between the remaining sheets are a dry black petal and a small drawing of a chapel on the northern side of the estate.
+Beneath the drawing is a single word: "Crow."
+A floorboard creaks in the corridor. Evelyn closes the diary. Its small black binding fits into her bag along with the petal and drawing.
+
+[gothic_ep2_chapel_path]
+Less than an hour remains until sunset. Beyond the garden's north wall, Evelyn finds a narrow path. The diary in her bag knocks against her hip with every step.
+It leads to a small stone chapel. The door is open, although the hinges are covered in rust.
+A draught stirs the flames by the stone lectern.
+And beside it someone is turning the pages of an old book.
+Evelyn stops on the threshold. There's still time to turn back. The man by the candle closes his book without looking up.
+
+[gothic_ep2_lucian_meet]
+~The man lifts his head before Evelyn can step back. He looks too modern for this chapel, and too composed for an uninvited guest.  Evelyn Raven.  She hasn't introduced herself.  You're looking for the chapel in that drawing. You're not doing a very convincing job of hiding it.  He steps away from the lectern, leaving the exit clear. A small gesture, after which Evelyn finally steps inside.  Usually people begin introductions with their own name.  Usually people meet in places where names aren't erased from parish registers.
+The man lifts his head before Evelyn can step back. He looks too modern for this chapel, and too composed for an uninvited guest.
+Evelyn Raven.
+She hasn't introduced herself.
+You're looking for the chapel in that drawing. You're not doing a very convincing job of hiding it.
+He steps away from the lectern, leaving the exit clear. A small gesture, after which Evelyn finally steps inside.
+Usually people begin introductions with their own name.
+Usually people meet in places where names aren't erased from parish registers.
+
+[gothic_ep2_lucian_choice]
+~There's no threat in his voice. Somehow that makes the situation feel even less safe.  What should she ask?
+There's no threat in his voice. Somehow that makes the situation feel even less safe.
+What should she ask?
+?"Who are you?"
+?"Have you been following me?"
+?"What do you know about Adrian?"
+
+[gothic_ep2_lucian_identity]
+~Lucian Crow. A researcher. Sometimes the man families hire when they'd rather not explain what exactly needs to be found.  Crow. That was the name beneath the chapel drawing.  Then the first Evelyn left you more than I'd expected.  He says the surname without a theatrical pause, but watches her expression change. Evelyn decides not to give him the satisfaction of a second question.
+Lucian Crow. A researcher. Sometimes the man families hire when they'd rather not explain what exactly needs to be found.
+Crow. That was the name beneath the chapel drawing.
+Then the first Evelyn left you more than I'd expected.
+He says the surname without a theatrical pause, but watches her expression change. Evelyn decides not to give him the satisfaction of a second question.
+
+[gothic_ep2_lucian_followed]
+~Not you. The house. You came along later.  Is that supposed to sound better?  No. But I prefer an ugly truth to a pretty lie.  Lucian puts the book on the lectern and takes another step back. There's enough room between him and the door now for Evelyn to leave.
+Not you. The house. You came along later.
+Is that supposed to sound better?
+No. But I prefer an ugly truth to a pretty lie.
+Lucian puts the book on the lectern and takes another step back. There's enough room between him and the door now for Evelyn to leave.
+
+[gothic_ep2_lucian_adrian]
+~Lucian looks towards the open chapel door as if checking that no one is standing outside.  Enough to know not to ask him, "How old are you?" Ask instead how many times he's already seen an heiress with your face.  A chill runs down Evelyn's spine.
+Lucian looks towards the open chapel door as if checking that no one is standing outside.
+Enough to know not to ask him, "How old are you?" Ask instead how many times he's already seen an heiress with your face.
+A chill runs down Evelyn's spine.
+
+[gothic_ep2_lucian_reveal]
+~Lucian puts an archival photograph on the stone lectern and opens a book beside it to the negative's reference number. Adrian by the gates. Evelyn knows the face by heart now.  The photographs are genuine. These negatives were kept outside Ravenhall. I've verified the accession dates. He's lived here for decades and barely changed.  And Isabelle?  Isabelle knows more than she says. But that doesn't mean she's your enemy.  He looks at the edge of the diary in her open bag. "Is the ending missing? The inventory mentions a separate sheet. I haven't found it yet. And I won't promise I will."
+Lucian puts an archival photograph on the stone lectern and opens a book beside it to the negative's reference number. Adrian by the gates. Evelyn knows the face by heart now.
+The photographs are genuine. These negatives were kept outside Ravenhall. I've verified the accession dates. He's lived here for decades and barely changed.
+And Isabelle?
+Isabelle knows more than she says. But that doesn't mean she's your enemy.
+He looks at the edge of the diary in her open bag. "Is the ending missing? The inventory mentions a separate sheet. I haven't found it yet. And I won't promise I will."
+
+[gothic_ep2_return]
+~When Evelyn returns, every candle in the hall is burning. Adrian is waiting on the staircase.  Adrian looks at the white dust on her sleeve. Then at her bag. Evelyn adjusts the strap, in no hurry to hide the evidence.  You opened the west wing.  And found out why you were so afraid I'd do it.
+When Evelyn returns, every candle in the hall is burning. Adrian is waiting on the staircase.
+Adrian looks at the white dust on her sleeve. Then at her bag. Evelyn adjusts the strap, in no hurry to hide the evidence.
+You opened the west wing.
+And found out why you were so afraid I'd do it.
+
+[gothic_ep2_confront_choice]
+~The diary feels heavier than it did a few minutes ago.  What should she do?
+The diary feels heavier than it did a few minutes ago.
+What should she do?
+?Hide the diary and show him nothing
+?Show him the last intact page
+
+[gothic_ep2_hide_from_adrian]
+~Nothing you need to see.  Adrian looks at her for several long seconds. Then he retreats up one step.  All right. But if you find the missing page, don't read it alone.  He knows about the torn-out page. Evelyn hasn't told him.  If he guessed, let him say how. Evelyn isn't going to help him work out how much truth she has now.
+Nothing you need to see.
+Adrian looks at her for several long seconds. Then he retreats up one step.
+All right. But if you find the missing page, don't read it alone.
+He knows about the torn-out page. Evelyn hasn't told him.
+If he guessed, let him say how. Evelyn isn't going to help him work out how much truth she has now.
+
+[gothic_ep2_show_adrian]
+~Evelyn sets the open diary on the narrow table beside the staircase, covering the other entries with the empty envelope. Adrian leans down to read one line.  "I made a mistake. Adrian promises to put everything right."  Every defence falls from his face. Only an old, all too familiar pain remains.  I couldn't save her.  He says it without his usual caution. Immediately he closes his eyes, as if he'd let it slip not in front of her, but in front of the other Evelyn.  You promised to put everything right.  I know. I remember every word.  She takes back the diary. He doesn't try to stop her, and that frightens her more than his prohibitions.
+Evelyn sets the open diary on the narrow table beside the staircase, covering the other entries with the empty envelope. Adrian leans down to read one line.
+"I made a mistake. Adrian promises to put everything right."
+Every defence falls from his face. Only an old, all too familiar pain remains.
+I couldn't save her.
+He says it without his usual caution. Immediately he closes his eyes, as if he'd let it slip not in front of her, but in front of the other Evelyn.
+You promised to put everything right.
+I know. I remember every word.
+She takes back the diary. He doesn't try to stop her, and that frightens her more than his prohibitions.
+
+[gothic_ep2_adrian_close]
+~Adrian steps closer but doesn't touch her. Only half a step and an entire century of questions stand between them.  I already decided for her once how much truth she could bear. And here I am doing exactly the same thing.  What exactly was her mistake?  Adrian looks towards the west wing. "Believing the house had only one way to take a person."  He leaves without further explanation.
+Adrian steps closer but doesn't touch her. Only half a step and an entire century of questions stand between them.
+I already decided for her once how much truth she could bear. And here I am doing exactly the same thing.
+What exactly was her mistake?
+Adrian looks towards the west wing. "Believing the house had only one way to take a person."
+He leaves without further explanation.
+
+[gothic_ep2_mirror]
+After midnight, Evelyn shuts the door. The diary lies on the desk. The black petal rests beside it. The mirror reflects only an empty part of the bedroom.
+The glass clouds from the edges towards the centre. The room is cold. Evelyn stands too far away for her breath to have left this mist.
+Deep in the reflection, a woman in a lace dress appears. The same face. Her hair is pinned up as in the portrait. Her lips move without a sound.
+Evelyn whirls around. No one. When she looks back into the mirror, the woman is gone.
+A fine stroke appears on the misted glass. Then another. Someone is writing from the other side.
+
+[gothic_ep2_end]
+Evelyn doesn't move closer to the glass. The strokes slowly form words.
+DON'T BELIEVE HIM.
+
+[gothic_ep2_isabel_support]
+~You told me about the voice. Now it's my turn.  Isabelle crosses the threshold first and freezes. For a second, her confidence disappears.  This room isn't in the inventory. Someone crossed it out along with its owner's name. I noticed the erasure marks, but said nothing.  Why?  I was afraid you wouldn't listen to an archivist who believes in crossed-out lines.
+You told me about the voice. Now it's my turn.
+Isabelle crosses the threshold first and freezes. For a second, her confidence disappears.
+This room isn't in the inventory. Someone crossed it out along with its owner's name. I noticed the erasure marks, but said nothing.
+Why?
+I was afraid you wouldn't listen to an archivist who believes in crossed-out lines.
+
+[gothic_ep2_isabel_reserve]
+~Isabelle stops on the threshold. They aren't allies yet, however much they're heading in the same direction.  I'll help you check the documents. But don't ask me to explain how I know the way just yet.  It's your first time here, isn't it?  Isabelle doesn't answer. Instead, she points to the dust: someone has already passed this way.
+Isabelle stops on the threshold. They aren't allies yet, however much they're heading in the same direction.
+I'll help you check the documents. But don't ask me to explain how I know the way just yet.
+It's your first time here, isn't it?
+Isabelle doesn't answer. Instead, she points to the dust: someone has already passed this way.
+
+[gothic_ep2_isabel_departure]
+~Isabelle lingers by the door. Her gaze moves from the diary to the clean mirror, and for the first time she backs away from it.  I'll go back to the archive. I need to check the inventory: if the page was officially removed, there should be a reference number.  And if it wasn't official?  Then at least we'll know where the paper trail ends. Don't disappear without telling me.  At the main staircase, they part ways. Isabelle takes the reference numbers of the letters, Evelyn the chapel drawing. Now each has a piece of the same secret.
+Isabelle lingers by the door. Her gaze moves from the diary to the clean mirror, and for the first time she backs away from it.
+I'll go back to the archive. I need to check the inventory: if the page was officially removed, there should be a reference number.
+And if it wasn't official?
+Then at least we'll know where the paper trail ends. Don't disappear without telling me.
+At the main staircase, they part ways. Isabelle takes the reference numbers of the letters, Evelyn the chapel drawing. Now each has a piece of the same secret.
+
+[gothic_ep2_lucian_offer]
+~If you find the page, bring it here. I'll help compare the handwriting. You'll decide for yourself whom to trust.  Is that an invitation or a bargain?  An invitation for now. You've too little reason to trust me to make a bargain.  He smiles for the first time, quickly and unexpectedly warmly. Evelyn is annoyed with herself for noticing it before his latest omission.
+If you find the page, bring it here. I'll help compare the handwriting. You'll decide for yourself whom to trust.
+Is that an invitation or a bargain?
+An invitation for now. You've too little reason to trust me to make a bargain.
+He smiles for the first time, quickly and unexpectedly warmly. Evelyn is annoyed with herself for noticing it before his latest omission.
+
+[gothic_ep2_lucian_distance]
+~You're right about one thing: I don't have to believe you.  Then start with the negative number. Paper is less likely to take offence at being checked.  He turns the book towards her and takes his hands away. Evelyn copies the reference into her notebook without accepting any promises.  She looks back from the doorway. Lucian has already put out the candle. In the grey light, his face no longer seems mocking.
+You're right about one thing: I don't have to believe you.
+Then start with the negative number. Paper is less likely to take offence at being checked.
+He turns the book towards her and takes his hands away. Evelyn copies the reference into her notebook without accepting any promises.
+She looks back from the doorway. Lucian has already put out the candle. In the grey light, his face no longer seems mocking.
+
+[gothic_ep2_return_warned]
+~Adrian lays her note on the banister. The paper has been crumpled, then carefully smoothed flat.  I came to the door. You weren't there any more.  I warned you. You could have answered.  Yes. I could have.  The simple admission knocks the ground from beneath her anger for a second. Only a second.
+Adrian lays her note on the banister. The paper has been crumpled, then carefully smoothed flat.
+I came to the door. You weren't there any more.
+I warned you. You could have answered.
+Yes. I could have.
+The simple admission knocks the ground from beneath her anger for a second. Only a second.

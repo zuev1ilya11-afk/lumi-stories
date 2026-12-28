@@ -1,3 +1,4 @@
+import {tr} from '../../i18n/language';
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 export function AttachmentViewer({ src, onClose }: { src: string; onClose(): void }) {
@@ -21,8 +22,8 @@ export function AttachmentViewer({ src, onClose }: { src: string; onClose(): voi
     }} onClick={event => { if (event.target === event.currentTarget) onClose(); }}
     onTouchStart={event => { startY.current = event.touches[0]?.clientY; }}
     onTouchEnd={event => { if (!zoom && startY.current !== undefined && event.changedTouches[0]?.clientY - startY.current > 90) onClose(); startY.current = undefined; }}>
-    <header><div><strong>IMG_0317_old.jpg</strong><small>За четыре дня до исчезновения</small></div><button ref={close} type="button" aria-label="Закрыть фотографию" onClick={onClose}>×</button></header>
-    <div className="lumi-photo-viewer__image" data-zoom={zoom} onDoubleClick={() => setZoom(v => !v)}><img src={src} alt="Соа со звездой на шее и Джунхо у окна квартиры. Он держит её за запястье." /></div>
-    <footer><span>Три года назад</span><button type="button" aria-label={zoom ? 'Уменьшить фотографию' : 'Увеличить фотографию'} onClick={() => setZoom(v => !v)}>{zoom ? '−' : '+'}</button></footer>
+    <header><div><strong>IMG_0317_old.jpg</strong><small>{tr("За четыре дня до исчезновения")}</small></div><button ref={close} type="button" aria-label={tr("Закрыть фотографию")} onClick={onClose}>×</button></header>
+    <div className="lumi-photo-viewer__image" data-zoom={zoom} onDoubleClick={() => setZoom(v => !v)}><img src={src} alt={tr("Соа со звездой на шее и Джунхо у окна квартиры. Он держит её за запястье.")} /></div>
+    <footer><span>{tr("Три года назад")}</span><button type="button" aria-label={zoom ? tr("Уменьшить фотографию") : tr("Увеличить фотографию")} onClick={() => setZoom(v => !v)}>{zoom ? '−' : '+'}</button></footer>
   </div>, document.body);
 }

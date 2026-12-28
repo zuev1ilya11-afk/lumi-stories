@@ -1,0 +1,145 @@
+[gothic_ep4_anniversary]
+Evelyn had not slept since hearing her reflection speak. The dried petal had been lying in the diary, but by morning it was beneath her pillow again.
+She finds the date on the calendar: October 17. The very date on the last intact page from 1901.
+She calls Isabelle. From the archive, Isabelle tells her that the old journals of the Order marked that very day with a red line.
+Don't move evidence in the mirrors. If anything changes, stay close to someone of your own choosing.
+Evelyn closes the diary and slips it into her bag. The first Evelyn's words no longer sound like a chance warning.
+[gothic_ep4_power]
+Outside, the light slowly fades. Her bedside lamp flickers and goes out. At that very instant, the candles on the mantelpiece flare to life on their own.
+Her phone shows a full battery, but the display is frozen at 23:57. The clocks in the hall are silent.
+Evelyn opens the door before midnight. The modern carpet has vanished. In its place lies an old one patterned with black roses.
+A waltz drifts from deep within the house. This time it doesn't sound like a distant recording: someone is really playing downstairs.
+[gothic_ep4_hall]
+Hundreds of candles glow in the hall. A footman with a tray stands beneath the stained glass; on the stairs is a woman in a dress with a lace collar.
+Evelyn recognizes faces from the portraits. A man with a book, a girl with a ribbon, an elderly woman dressed in black. All of them died long before she was born.
+Not a single phone. Not one modern object. Only the house as it was in 1901.
+A guest passes her and says, “Miss Raven, they're expecting you.” She is speaking to Evelyn herself.
+Adrian and Lucian stand on the bottom step. Both can see her. Isabelle appears at the front door with the Order's folder.
+[gothic_ep4_company_choice]
+If you come with me, I'll show you where it all ended. I won't hide anything this time.
+And if he tries to decide anything for you, we'll leave. The exit by the chapel is still open.
+I'll stay by the stairs. If you find any documents, bring them here.
+Ravenhall opens three paths at once. With whom will Evelyn pass through this night?
+?Go with Adrian
+?Go with Lucian
+?Go alone
+[gothic_ep4_with_adrian]
+Adrian walks beside her without touching her hand. He knows every turn, but now he asks Evelyn which way she wants to go.
+For far too long I thought I could preserve her image, at least here. It was unfair to her and to you.
+I was not even eight when I first saw this corridor in a dream. I want to understand why you knew me before we met.
+Because the house knew you. Not because you're obliged to be her.
+He opens a side gallery. Behind the glass door people dance as though the past will never end.
+[gothic_ep4_with_lucian]
+Lucian checks that the chapel exit is clear. Then he puts a small lantern into his bag and hands Evelyn a copy of his father's plan.
+I want to find my father. But first we'll get you out if it becomes dangerous. Never again do I want to choose evidence over a person.
+I like the word “together” better than “I'll save you.”
+For the first time, Lucian laughs almost without his usual irony. They follow the wall, keeping the staircase clear for their return.
+A date appears on the gallery door that wasn't there a minute ago.
+[gothic_ep4_with_self]
+Evelyn takes her notebook and picks a passage, marking each turn. She will not let either man lead her blindly through the house.
+She promises Isabelle she'll return to the stairs if the house tries to rearrange the corridors.
+Beyond the first turn she sees the familiar stained-glass window from her childhood dream. She records it without taking it as evidence of another identity.
+Then she walks toward the light of the ball. She has the right to know what happened, even if nobody comes to her aid.
+[gothic_ep4_ball_floor]
+The ball is almost over. Someone raises a glass, the musicians prepare for the final waltz. Through the noise, Evelyn hears the familiar voice of the first Evelyn.
+The mantel clock reads 23:57. The same three minutes in which her phone is trapped.
+The first Evelyn, dressed in dark velvet, stands at the window. She is not smiling. Her gaze is fixed on the doors to the west staircase.
+Adrian from that time stands beside her, but his face is the same. He offers her a letter she refuses to take.
+They say I'll die young. I refuse to let someone else's fear become my destiny.
+Wanting to live does not give the house the right to take your life in another way.
+Their words are audible in full, without breaks. Evelyn understands that this is no longer the fragment the rose had shown her.
+[gothic_ep4_ball_choice]
+Nearby the guests and a man bearing the thorn insignia go their separate ways. A letter lies on the table. Another passage can be seen by the west door.
+Which part of that last night should she investigate first?
+?Read the first Evelyn's letter
+?Overhear the Order's conversation
+?Follow Adrian
+[gothic_ep4_ball_letter]
+Evelyn bends over the letter. It is addressed to Adrian. “I don't want to die. I want to survive what my mother didn't.”
+Below is a harsher line: “But if I cease to be myself, don't bring me back in someone else's body.”
+It echoes the previous memory: the first Evelyn already understood the price the house might demand.
+[gothic_ep4_ball_order]
+Two guests bearing the thorn insignia discuss the lock by the west staircase. One demands that the doors be sealed before dawn.
+“We're not keeping the girl in. We're keeping in the thing that already answers from the mirror.”
+Evelyn remembers the words. The Order was divided, but it knew about a presence that could not be allowed through the gates.
+[gothic_ep4_ball_adrian]
+Adrian follows the first Evelyn without trying to grab her. He begs her to leave the west wing before the ball ends.
+We can stop. Even if you're afraid, we'll find another way.
+You have no answer to my death. The house does.
+Evelyn hears Adrian call for help. There is neither triumph nor command in his voice.
+[gothic_ep4_order_truth]
+At the end of the gallery Isabelle opens her folder. Some pages suddenly sharpen, as if the house is allowing them to be read on this night.
+The Order of Thorns was not meant to kill the first Evelyn. They were trying to contain the entity that answered her from the mirror.
+So they allowed her to make her decision, then concealed the consequences?
+Not all of them. Some recorded their dissent. Others said preserving the house mattered more than a human life.
+She shows Evelyn the minutes: the first Evelyn began the ritual willingly, and some testimony was removed. Adrian's name appears in the margin.
+My father used to say the Order must protect people from the house, not the house from people. I've been silent too long.
+[gothic_ep4_evidence_choice]
+Isabelle can only make copies before midnight. The folder has two important sections: a way to break the bond, and the Crow records.
+What should they spend their remaining time on?
+?Check the record of the guardian's release
+?Examine the Crow file
+?Ask Isabelle to verify both pages
+[gothic_ep4_proof_release]
+The first copy concerns the guardian. The house's bond had not depended on blood, but on a promise to protect Evelyn — an agreement the house twisted.
+The document contains an important condition: whoever sustains the bond must renounce it of their own accord; the heiress cannot free the guardian by force.
+If Adrian decides to act, we have evidence he isn't obliged to remain. But the promise must be his own.
+Evelyn hides the copy beside the diary.
+[gothic_ep4_proof_crow]
+The second card is the file of the researcher Crow. His notes were found after he vanished near the entrance to the memory room. No body was ever recovered.
+A separate sheet marks an exit through the chapel that does not appear on the familiar plan.
+Your friend should see this. It's no proof of death, but it's a route his father tried to take out.
+Evelyn photographs both sides of the sheet, making a copy for Lucian.
+[gothic_ep4_proof_both]
+Isabelle compares the seals while Evelyn copies the key lines. The first concerns the guardian's voluntary release; the second, the missing Crow.
+There is not enough time to copy the sheets in full, but the numbers and signatures have been verified. Both pieces of evidence can be presented.
+Neither gives us absolute certainty. But now you have a choice based on documents rather than on someone else's promise.
+Evelyn puts her notebook away. The music beyond the wall stops.
+[gothic_ep4_crow_seen]
+Lucian stands near the arch. The house shows him a man carrying his father's folder, disappearing through a stone doorway. He looks alive, but it is only a memory.
+That's him. The coat, the watch — I remember every seam.
+We don't know what happened to him after this. Seeing a memory is not the same as finding a person.
+I know. I won't let the house force me to repeat his last step.
+A sheet falls from the edge of the memory. In his father's hand, it marks a way out. Lucian grips the paper and promises not to mistake the vision for evidence of death.
+[gothic_ep4_west_1901]
+Deep in the west wing, a stone room opens. At its center stands an old mirror patterned with roses. Petals are scattered over the floor.
+The first Evelyn stands before the mirror. She holds a sheet on which the word “consent” has been crossed out.
+I've found a way to stay. I won't let my name end with that portrait.
+That's no way to live. It's the house echoing your voice. Stop.
+She looks him straight in the face. She is afraid, and that fear is precisely what lends her voice its resolve.
+I've decided for myself. If that's the price, I'll take the risk.
+Evelyn sees Adrian trying to interrupt what is unfolding. He does not lead her to the mirror or hold her there. He is trying to break the promise that the house can already hear.
+[gothic_ep4_stop_1901]
+The candles go out one by one. Behind the mirror, the silhouette of the first Evelyn appears, while she herself is still standing on the floor.
+Look at me. You're here. Don't give your name to that voice!
+The first Evelyn turns. For a moment she could have stopped, but once more she chooses the mirror and seals her own promise.
+No blow, no murder. The house answers as if it has heard a long-awaited password. The woman vanishes, and her face remains in the mirror.
+Adrian tries to bring her back. Ravenhall keeps him close, twisting his promise to protect her into a chain.
+At last Evelyn knows: Adrian did not kill the first Evelyn. She completed the ritual herself, and the house exploited her fear of death.
+[gothic_ep4_truth_choice]
+The memory crumbles. The present-day Adrian stands by the door, and Evelyn realizes she sees him not as part of a picture, but as a person.
+What will she say to him now?
+?“You didn't kill her. But you hid the truth.”
+?“Now we'll find a way out.”
+?“I don't have to repeat her choice.”
+[gothic_ep4_truth_adrian]
+I let the house convince me that love means staying beside someone at any cost. That was my mistake.
+You can't make it right by turning me into her.
+He nods and leaves the door open. This is their first conversation in which the past does not dictate their future.
+[gothic_ep4_truth_lucian]
+Let's find a way out first. I'm not leaving you in this house for the sake of one more record.
+And let's not destroy what we don't understand.
+He agrees. The documents now matter more than revenge. They mark the path to the chapel and decide what to check in the morning.
+[gothic_ep4_truth_self]
+I want my own life. I can know everything about her and still remain myself.
+Evelyn places the copies before her. Neither love nor someone else's promise gives the house any right to decide for her.
+Adrian does not argue. Lucian clears the passage. Isabelle gathers the papers.
+[gothic_ep4_break]
+The clock finally strikes midnight. The dancers turn all at once. Every face looks toward Evelyn, and in the silence she makes out her own name.
+The candlelight dies, and electricity returns. On the stairs is the modern carpet once more; on the phone, the current time.
+A torn page falls from the diary. Evelyn catches it with the edge of her notebook, without touching the mirror.
+On the page is a single sentence written in the first Evelyn's hand: “If you bear my name, the house will call you my life.”
+[gothic_ep4_end]
+Evelyn raises her eyes. Her reflection looks back at her with an utterly unfamiliar expression.
+I've waited for you for a hundred and twenty-five years.
+This time the voice does not come from the mirror. It sounds inside her head.

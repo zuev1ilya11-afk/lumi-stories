@@ -1,0 +1,240 @@
+# Literary translation for visible beats. Scene headers followed by one line per beat, choice lines marked ? and chat context marked !.
+[ep1_arrival]
+A new address. A new life. Lera had no idea that her apartment would soon become a piece of evidence.
+Hansu shimmered in the rain. Cafés, posters for music shows and unfamiliar faces flashed past the bus window.
+Two suitcases, university, and a chance to leave her mistakes behind. The navigation app announced, “You have arrived.”
+[ep1_building]
+After the bustle outside, the lobby seemed almost too quiet: warm lights, an old elevator, a tired face in the mirror.
+The key was waiting in a lockbox. A message from the landlord read: “The neighbors are quiet. If you need anything, try the apartment across the hall.” Meeting anyone was the last thing she felt like doing.
+Eighth floor. The elevator doors opened and a suitcase wheel caught on the metal threshold.
+[ep1_first_meet]
+A hand caught the suitcase just before it fell.
+A young man in a black jacket set it beside her door. Lera noticed a fine scar near his eyebrow and a silver earring.
+Just moved in?
+His voice sounded oddly familiar. Lera nodded.
+He looked at her apartment number. Then he looked at her for a little longer than politeness required.
+[ep1_choice_first_impression]
+How should she respond to her unfamiliar neighbor?
+?Smile and thank him
+?Ask why he is staring
+?Take the suitcase and end the conversation
+[ep1_first_impression_warm]
+Thank you. I'm Lera.
+For a moment, his expression softened.
+Junho.
+He seemed about to say something else, but only pointed at the door opposite hers.
+If you hear music at night, I'll try to keep it down.
+If it's good, don't bother.
+This time he almost really smiled.
+[ep1_first_impression_guarded]
+Why are you staring at me?
+He was the first to look away.
+I thought I'd seen you somewhere before.
+This is my first day in Hansu.
+He gave a brief nod, as though her answer had only raised more questions.
+Must have been mistaken. Junho.
+The door across the hall closed behind him before Lera could ask anything else.
+[ep1_first_impression_cold]
+I've got it.
+Lera took the suitcase handle. The stranger didn't argue; he simply stepped back.
+Suit yourself.
+He had already opened his door when he stopped.
+Don't leave your things in the hallway. Strangers sometimes come through here.
+An odd thing to say to someone he'd just met. Lera watched him go and decided she didn't much like her new neighbor.
+[ep1_move_in]
+The apartment was small, but just like the photos: a big window, a pale sofa, and the city stretching to the horizon.
+While unpacking, Lera found an envelope from a mobile carrier. Her university program had ordered a local SIM card in advance.
+The new number looked like a random string of digits, another detail of her new life that no one knew yet.
+She put the SIM card in her phone and texted her mother that she'd arrived safely.
+[ep1_first_night]
+Around midnight, music drifted through the wall. Not loud: a few piano chords, then a man's voice. Professional.
+Far too polished for someone simply singing at home. Lera approached the wall and found herself listening.
+A minute later the music stopped, as if her neighbor had sensed someone listening. A notification flashed on her phone: “Number activated.”
+Nothing else. Lera went to sleep, unaware that someone had owned this number before her.
+[ep1_university_gate]
+In the morning, Hansu University was the opposite of her quiet home: crowds of students, music spilling from clubroom windows, and internship noticeboards.
+Lera checked the campus map several times before finding her department.
+A short-haired girl caught her eye at the entrance and laughed: “Lost too? Perfect. We'll be lost together.”
+That's how Lera met Mina.
+[ep1_meet_mina]
+Mina spoke fast, knew half the campus and told Lera more in twenty minutes than the university website had in a month.
+Where to get cheap coffee. Which professor graded attendance. Where celebrities showed up when agencies rented classrooms for filming.
+Do you listen to K-pop at all?
+Lera shrugged.
+Sometimes.
+Mina looked at her as though she'd just confessed to a crime.
+[ep1_campus_cafe]
+At the café, Mina scrolled through her phone, pointing out groups that were “impossible not to know.”
+Lera was about to change the subject when a familiar face flashed across the screen. The same scar near his eyebrow. The same dark eyes.
+Only in the photo he was smiling under stage lights, with thousands of comments around his name.
+Wait. Who's that?
+Mina froze.
+Are you serious?
+[ep1_reveal_junho]
+Three years ago, Kang Junho was a member of ECLIPSE, a group that had become the face of VANTA Entertainment in just one year.
+Then a trainee named Yoon Soa disappeared. Among the last people seen with her in the agency building were several employees and Junho.
+The police never charged him, but the internet did it for them. ECLIPSE's contracts were frozen.
+A month later, Junho vanished from public life.
+“Nobody knows what really happened,” Mina said quietly. “But fans are still arguing about it.”
+[ep1_choice_search_scandal]
+What should Lera do after hearing Mina's story?
+?Read everything she can find about the scandal
+?Stick to the official facts
+?Close the articles. It's none of her business
+[ep1_search_deep]
+Lera fell down a rabbit hole of old archives: fan posts, deleted photographs, accounts from anonymous employees.
+The more she read, the less the story made sense. Some claimed Junho was jealous of Soa.
+Others said he had tried to get her out of the building through a service entrance.
+In one old comment, someone had written: “Don't look for who was beside her. Look for who stood to gain from her disappearance.”
+A minute later, the page with the comment stopped loading.
+[ep1_search_basic]
+The official material was brief and almost useless: VANTA's statement that Soa had left her internship without permission; a police missing-person notice;
+and ECLIPSE's announcement of a hiatus for “personal reasons.” Junho's name never appeared beside the word guilty. Headlines and comments had made that connection.
+Lera closed the browser with a sinking feeling: everyone knew a version of the story, but almost nobody knew the facts.
+[ep1_search_close]
+Lera handed Mina back her phone. “If the police never proved anything, I don't want to judge someone by rumors.”
+Mina raised her eyebrows, then smiled. “Fair enough. Just be careful.
+Stories about idols rarely end where the articles do.” Lera decided that sounded a little too dramatic. Until evening.
+[ep1_scandal_aftertaste]
+During her last class, Lera barely heard the lecturer. Every movement her neighbor had made the night before now seemed different.
+The pause when he'd seen her apartment number. His warning about strangers in the hallway. The music through the wall.
+She told herself several times that it was all coincidence, then caught herself opening the ECLIPSE photo again.
+Onstage, Junho looked like someone with nothing to hide.
+[ep1_return_home]
+By evening the rain had returned. Lera climbed to the eighth floor on foot; the elevator was stuck somewhere above her again.
+In the hallway by Junho's apartment sat a paper bag with a music shop logo. Strings and a music notebook poked out.
+So he was still playing.
+Lera was opening her door when her neighbor stepped out of the elevator carrying a cup of coffee and stopped, noticing her looking at the bag.
+[ep1_hallway_second_meet]
+Survived your first day?
+Lera nodded. Now she couldn't help seeing the man from the old photographs in him. He noticed almost immediately.
+Someone's already told you.
+It wasn't a question. Before Lera could answer, Junho picked up the bag.
+People in Hansu love old stories more than new ones. Don't believe everything you read.
+He shut his door. Lera stood in the hallway, feeling as though their conversation had begun long before she'd arrived.
+[ep1_room_settle]
+Lera put the kettle on and tried to organize her schedule. Her phone lay face down. At 23:46, it buzzed briefly.
+An unfamiliar notification from a messaging app. The sender: SOA.
+There was no profile photo, just a gray silhouette and the status “last seen a long time ago.”
+Lera assumed it was a spam bot, but the name made her turn the phone over again.
+[ep1_soa_ping]
+~New message from SOA. The account was created many years ago. The chat history is empty. There are no mutual contacts on the profile.
+New chat · no mutual contacts
+!The account was created many years ago. The chat history is empty.
+[ep1_soa_first_message]
+~Do you live across the hall from him? A second message arrives a few seconds later: Don’t tell Junho I messaged you.
+Do you live across the hall from him?
+Don't tell Junho I messaged you.
+[ep1_choice_soa_message]
+~What should Lera do about SOA’s message?
+Do you live across the hall from him?
+Don't tell Junho I messaged you.
+?Tell Junho immediately
+?Keep the message to yourself
+?Reply: “Who are you?”
+[ep1_soa_tell]
+Lera had already got off the sofa to knock on Junho's door, but stopped at her own.
+The messages had vanished from her notifications, though the chat remained. She took a screenshot. If it was a prank, it would be over soon.
+If not, her neighbor needed to know. Just then she heard the elevator doors close in the hallway.
+[ep1_soa_hide]
+Lera locked her screen and set the phone down as if that could make the messages any less real. She wouldn't tell Junho. Not yet.
+First she had to find out who was writing. Maybe a fan had found out where she lived. But how did they know she lived right across from him?
+Footsteps sounded outside her door.
+[ep1_soa_reply]
+~Lera typed, “Who are you?” The message instantly showed as read. SOA was typing for a few seconds, then stopped. There was no reply. Instead, the screen briefly went dark and there was a short thud in the hallway, as though someone had dropped something.
+Do you live across the hall from him?
+Don't tell Junho I messaged you.
+Who are you?
+!There was no reply. The screen went dark, and a brief thud sounded in the hallway.
+[ep1_after_soa_choice]
+Lera went to the peephole. The hallway was empty.
+Only the bag from the music shop lay by Junho's door, now torn down the side.
+Something small and metallic gleamed on the floor: a silver star pendant. Lera opened the door just far enough to pick it up.
+The letter S was engraved on the back.
+[ep1_noise_hall]
+The elevator chimed. Junho stepped into the hallway and immediately saw the pendant in Lera's hand. He stopped as abruptly as if he'd seen a weapon.
+“Where did you get that?” Lera pointed at the floor. For the first time, his face showed neither irritation nor exhaustion. It showed fear.
+He took the star, closed his fist around it, and looked toward the stairwell.
+[ep1_junho_door]
+Have you told anyone where you live?
+Only my family and the university.
+Did anyone ask you about me today?
+Lera thought of Mina, the articles and the SOA account. Junho noticed her pause.
+Lera.
+For the first time, he said her name without keeping his distance.
+If anyone contacts you about VANTA, ECLIPSE or Soa, don't reply.
+[ep1_junho_warning]
+Why?
+Junho looked at the silver star.
+Because three years ago, things like this started with messages too.
+He took a step towards his door, then added:
+And because the person this pendant belonged to disappeared.
+There was no doubt left. He was talking about Soa.
+[ep1_choice_junho_confrontation]
+How should Lera answer Junho?
+?Say: “All right. I believe you.”
+?Avoid the question: “No one has contacted me.”
+[ep1_confront_trust]
+All right. I believe you.
+Junho looked into her eyes for a long time, as if making sure this was really her decision.
+Don't take my word for it. Just be careful.
+He put the pendant away and briefly brushed his fingers against Lera's hand.
+If you get scared, knock. Even at night.
+[ep1_confront_evade]
+No one has contacted me.
+Lera spoke too quickly. Junho narrowed his eyes slightly.
+He didn't believe her. She knew it immediately. But he didn't argue.
+Good, then.
+His voice was cold again.
+Let's keep it that way.
+His apartment door closed, leaving Lera alone with her lie and the phone in her pocket.
+[ep1_after_confrontation]
+Back in her room, Lera reopened the old articles. This time she wasn't interested in the accusations against Junho, but in the symbol.
+In one photograph from a closed VANTA rehearsal, a silver star hung around Soa's neck. The same shape.
+The same letter on the back, visible in the enlarged image. The pendant really had belonged to her.
+But how had it ended up at Junho's door today?
+[ep1_old_article_detail]
+Lera found another detail.
+In comments below an archival photo, someone had claimed that Soa often visited a building near the university, the home of someone she knew from ECLIPSE.
+The address had long since been removed, but a tower and a bridge could be seen through the window behind the girl. Lera looked up at her own window. The same tower.
+The same bridge. Almost exactly the same angle.
+[ep1_soa_second_ping]
+~The phone vibrates again. SOA: You found the star. Lera stops breathing for a second. She hasn’t told anyone about the pendant. Not even Mina.
+You found the star.
+!Lera hadn't told anyone about the pendant. Not even Mina.
+[ep1_soa_photo_intro]
+~SOA: Then take a look at where you live. An attachment appears beneath the message: IMG_0317_old.jpg. The metadata is dated three years ago, four days before Soa disappeared.
+You found the star.
+Then take a look at where you live.
+IMG_0317_old.jpg · 3 years ago
+!The metadata is dated four days before Soa disappeared.
+[ep1_old_photo]
+The photograph showed this very room. Different curtains and furniture, but there was no mistaking the window or the view of Hansu at night.
+Soa stood by the glass, alive and smiling, wearing that very star pendant. Beside her stood Junho.
+He was holding her wrist as though he were trying to stop her or hold her back.
+The photo had been taken from the bedroom doorway by someone inside Lera's apartment. A date was visible at the bottom.
+Four days later, Soa disappeared.
+[ep1_choice_photo_response]
+~What should Lera do after seeing the photo?
+Then take a look at where you live.
+?Call Junho right now
+?Save the photo and show no one
+?Reply to SOA: “You were here?”
+[ep1_photo_call_junho]
+Lera's thumb was already tapping Junho's name. At the same instant, music started beyond the wall: one short chord, then silence.
+Before the call could connect, a new SOA notification appeared: “Don't ask him about the photo if you want to know what happened to me.”
+[ep1_photo_save]
+Lera saved the photograph to a separate folder and turned off the screen. A second later, the phone buzzed again. SOA: “Good.
+Don't show it to anyone for now.” Beyond the wall, Junho began playing the same melody Lera had heard the night before.
+Now she noticed a sheet of music on the piano in the old photo. Its title matched the writing on today's bag.
+[ep1_photo_reply]
+~Lera writes, “You were here?” The answer comes instantly: SOA: Yes. SOA: And he knows why. Lera types another question, but the account status changes to “last seen a long time ago.” The message won’t send.
+You were here?
+Yes.
+And he knows why.
+SOA was last seen a long time ago
+!The next question won't send. SOA is offline again.
+[ep1_end_paywall]
+END OF EPISODE 1 — “The Number That Shouldn't Answer”. Lera came to Hansu to start a new life.
+But her new number once belonged to a girl who vanished three years ago, and her apartment was part of an old secret.
+In Episode 2, Lee Taeyun, a current idol, will appear and recognize Soa's number at a glance.

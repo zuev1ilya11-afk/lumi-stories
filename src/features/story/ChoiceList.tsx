@@ -1,3 +1,4 @@
+import {tr} from '../../i18n/language';
 import type { Choice } from '../../story/schema';
 
 type ChoiceListProps = {
@@ -10,7 +11,7 @@ type ChoiceListProps = {
 export function ChoiceList({ choices, disabled, selected, onChoose }: ChoiceListProps) {
   if (choices.length === 0) return null;
   return (
-    <div className="lumi-choices" aria-label="Выбор">
+    <div className="lumi-choices" aria-label={tr("Выбор")}>
       {choices.map((choice) => (
         <button
           className="lumi-choice"

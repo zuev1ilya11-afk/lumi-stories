@@ -1,0 +1,169 @@
+[mem_ep1_city]
+In Astera, rain does not wash away the past. It can be preserved in a glass capsule, like the last shaft of sunlight in a room.
+Lia gives people back what they feared losing. Today, she does not yet know that she will be looking for her own memories.
+[mem_ep1_delivery]
+Seventh floor of the archive. The cooling unit hums softly under the desk. Lia receives a capsule with no owner's name. It bears a single warning: “Full restoration prohibited.”
+She holds the capsule to the scanner. For a second, an unfamiliar ring glimmers in the glass. On a hand she recognizes as her own.
+That's not me. That day never happened.
+[mem_ep1_wedding]
+Warm light. White flowers beneath a glass dome. Lia stands beside a man in a dark suit.
+Whatever happens, I'll remember for both of us.
+She hears her own laughter. Not a recording of her voice, but the feeling that, in that moment, she was happy. The memory cuts out.
+[mem_ep1_first]
+Three safe options appear on the screen. The recording is damaged; Lia chooses what to restore first.
+?Restore the emotional fragment
+?Check the metadata first
+?Isolate the recording and call Rey
+[mem_ep1_restore]
+Lia authorizes playback of only the section that leaves the rest of the memory untouched.
+In the frame, the stranger straightens the flower on his lapel. He looks at her as if they have spent years waiting for this day.
+What's your name?
+The memory gives no answer. It is not someone she can talk to, merely a trace of an event that happened or was recorded.
+For an instant, she hears a train, then catches the scent of jasmine. Lia notes these details separately: feelings can guide a search, but they prove nothing on their own.
+[mem_ep1_verify]
+She blanks the image and opens the recording's technical data. Two adjacent lines carry different dates, both signed by the same archive.
+One timestamp points to a date last year; the other to a new recording made three weeks ago. That should not happen in an ordinary family archive.
+Lia makes a verification copy of the entries. The image could have been fabricated, and the signature needs independent verification.
+The identifier K-17 appears at the bottom of the report. She writes it in her notebook without opening the private material.
+[mem_ep1_quarantine]
+Lia disconnects the station from the network. The indicator light dims. She can examine the capsule without transmitting its contents outside.
+She calls Rey to the lab, but does not send him the archive itself. Before he arrives, she takes a reference snapshot of the header.
+You usually call when the system's already smoking.
+No smoke yet. But today I want a witness.
+He stops smiling. For the first time in a long while, she notices how intently he looks at her.
+[mem_ep1_cooldown]
+Lia stops playback. The stranger's voice has faded, yet the warmth lingers on her skin. Behind the glass, trains thread through the city like long ribbons of light.
+She takes out her planner. Each week has a short entry: shifts, bills, messages from her mother. Not a mention of meeting the man in the capsule.
+One year feels strange to recall: like leafing through photographs from someone else's holiday. She knows the events, but cannot remember living them.
+She makes no attempt to frantically “get herself back.” If the recording is false, rushing will only make it more convincing. If it's genuine, there will be time to decide.
+The doorbell rings. Lia leaves the capsule in a cabinet. She has never before felt the urge to hide a work archive from her colleagues.
+[mem_ep1_rey_arrives]
+Rey takes off his jacket, sees the warning on the panel, and stops looking around for coffee.
+Where did you get an old-format container? They stopped accepting those for storage two years ago.
+It came to me without a name. I couldn't find an entry in the intake log.
+He leans over the dark terminal and recognizes the marking.
+K-17. That's not an archive department. It's a closed research facility by North Station.
+You just said a code I never showed you.
+Rey looks at the capsule as if an old possession has unexpectedly returned. For a few seconds, there is only the sound of rain.
+I worked there. Not for long. I left when I realized some recordings should never exist.
+This is the first Lia has heard about his former job. They have known each other for nearly two years, yet until now he always changed the subject.
+[mem_ep1_rey_choice]
+Rey suggests returning the container to storage and opening nothing else. Lia decides how to respond.
+?Ask Rey to examine the archive together
+?Keep an independent copy
+?Ask what he's hiding
+[mem_ep1_trust_rey]
+Don't send it back. Help me understand. But on my own terms.
+Fair enough. Header first, then we'll agree on exactly what to read.
+He separates the damaged section from the technical records and shows her the progress of the checks on another panel.
+It lists the station's address and a time window for today. Someone left a route, not random data.
+Lia realizes Rey really does know how to work with this system. But helpful as he is, his account is still incomplete.
+[mem_ep1_keep_copy]
+Lia keeps only verified technical information: no personal images, just the header, intake time and checksum.
+Don't you trust me?
+I don't trust the archive. If another version appears tomorrow, we'll still have today's.
+He nods and steps away from the panel. There is unexpectedly more respect in that simple gesture than in his initial suggestion to return everything.
+The independent record contains the address of North Station. Lia decides to check it in person.
+[mem_ep1_ask_rey]
+Why did you never tell me about K-17?
+Because I promised not to discuss the facility's work. There are people it still affects.
+And now it affects me. A promise to others can't outweigh my right to know.
+He doesn't argue. He takes out an old pass with a worn corner and puts it on the desk without trying to make her take it.
+Check North Station. If you find someone bearing the same mark, don't let them rush you.
+Lia writes down the address and returns the pass. For now, this is advice, not an answer.
+[mem_ep1_route]
+The archive is closed until evening. Lia calls for transport. The street smells of rain and wet stone, though half the pavements are made of heated composite.
+In the carriage, a passenger watches a saved video: a child on a beach waves through a thin pane of glass. Lia looks away out of habit. Someone else's memory is still theirs, even when you can see it.
+As the train rises above the streets, she recalls a detail from the wedding: beyond the flowers were the same gleaming rails. Perhaps the meeting will take place somewhere quite different from where she expects.
+The station appears ahead. Beyond a glass arch are trees that blossom year-round. Lia steps out, keeping an electronic record of her route for herself.
+It isn't the possibility that a stranger knows her past that troubles her. It's the possibility that someone has decided which past she is allowed to have.
+[mem_ep1_station]
+A man stands by the last exit, where passengers descend from the platform toward the old districts. The same shoulders, dark hair, quiet gaze. Not a photograph.
+He notices Lia and takes a step, but stops immediately.
+I'm Kael. I don't know exactly what you've seen so far.
+Did you send the capsule?
+I arranged for it to be delivered to you if the official archive refused again. Today it finally worked.
+He uses no pet name, says nothing about how they belong together. Lia is surprised by her gratitude for that.
+Don't believe my account just because it matches what you've seen. I have gaps of my own.
+An arriving train chimes. People pass between them, but Kael stays where he is, leaving her free to go.
+[mem_ep1_kael_detail]
+You always tapped the glass twice when you wanted me to stop getting distracted.
+Lia instinctively lowers the hand that just touched the railing. It really is her habit, though he could have learned of it in other ways.
+It's too personal to be a coincidence. And too simple to count as proof.
+He shows her a silver bracelet. He makes no attempt to bring it closer to her; inside is an old mark resembling the one on the container.
+They gave these bracelets to K-17 participants. Check the mark wherever the recording was processed. I can't enter that facility without leaving a trace.
+What do you think I should find out?
+Not should. Whatever you want to. My memory has no right to decide who you'll be.
+She wants to believe him, but that is precisely what she forbids herself to do right now.
+[mem_ep1_kael_choice]
+Lia can end the conversation without giving up on the truth. How will she answer Kael?
+?Hear his account
+?Check the marking and the clue
+?Leave and verify everything through Rey
+[mem_ep1_listen]
+Kael says they met at the archive. Together, they collected testimony from people who had lost part of their lives after the facility closed.
+He remembers a small garden under glass, preparations for the wedding, and how she once asked him not to look for her for a few days. After that, nothing.
+I don't know when the sequence broke. I only know that later you looked at me as a stranger.
+Even if that's true, I still can't promise I'll remember you the way you remember me.
+I know.
+There is no resentment in his gaze. Lia notes that not as evidence, but as a chance to continue this conversation another day.
+[mem_ep1_show_proof]
+She shows Kael only the code from the header. He compares it with the mark on his bracelet; the last three digits match.
+Kael promises to send a signed copy of his own recording separately so Lia can check it without him.
+Then we can compare the two versions without relying on what you say.
+Or on anyone else's words.
+She notes the mark in her notebook without adding any guesses about the wedding. This is the first connection she will be able to verify independently.
+[mem_ep1_leave]
+Lia asks for time and notes a safe way to contact Kael. He doesn't follow her.
+In the carriage, she sends Rey just the marking, no images or confessions.
+Rey replies: “Come back to the lab. I'll find an archive terminal where we can check it without leaving a new trace.”
+Lia feels relieved: she needn't make a decision in front of someone who remembers her better than she remembers herself. Returning to verifiable facts gives her something to hold on to.
+[mem_ep1_return_lab]
+On the way back, evening lights are already coming on across the city. A vast panel over the platform promises: “Bring back your happiest day.” Lia stops while the crowd flows around her.
+Once a recording becomes a commodity, it is easy to mistake it for truth simply because it is beautiful. For the first time, she understands how vulnerable the people who came to her for their past really were.
+She remembers her clients: a woman who had forgotten her mother's voice, a man trying to recover his son's first day. She would never advise either of them to exchange the present for somebody else's promise.
+So Lia decides to do for herself exactly what she did for them: establish the file's origin, separate evidence from emotion, and retain the right to stop.
+The laboratory lights are already on. Nobody has sent her a solution; she will have to find it herself.
+[mem_ep1_proof]
+Lia loads the header into a separate terminal that stores intake logs rather than memories themselves.
+The container's technical signature does not match the current sender record. Part of it, however, matches a marking from her old work clearance.
+She compares the numbers again. The second mark is a date she remembers as her first day at work here. In reality, it was her third admission to the system.
+No. If I'd lost my job twice, there would be documents.
+Three identical closed entries appear on the screen. Each has the same personal identifier: hers. Each records not a restoration, but an erasure.
+She makes a copy of the log alone; the emotional file remains sealed. The confirmation column contains no client signature that can be verified.
+Lia is no longer looking for proof of a wedding. Now she needs to understand who took control of her past, and why.
+[mem_ep1_proof_choice]
+She can open part of the private capsule or keep it sealed. Her decision will change what Lia knows in the next chapter.
+?Keep the private recording sealed
+?Entrust the examination to Rey
+?Ask Kael to confirm the recording
+[mem_ep1_save_private]
+Lia preserves the independent log but does not play back the emotions again. She can return to them later if she wishes.
+She adds a note: “Do not open without my consent.” That line feels more important to her than any technical marking.
+Let the past exist. Today she need not let it answer for her.
+[mem_ep1_share_rey]
+Lia invites Rey to the terminal and shows him the verified part of the log. The private fragment stays in the capsule.
+Rey looks at the three closed entries and admits that this template was never used for ordinary restoration.
+I can help you request the next piece of evidence. But I don't want any decision made without you.
+Lia notices that this time he does not suggest returning the container.
+[mem_ep1_share_kael]
+Lia sends Kael only the verification mark, without opening the private contents. His answer comes a few minutes later.
+It matches my copy. I remember how you asked me to save a verifiable version. Not the contents, the signature itself.
+Lia saves both confirmations in different places. If one record vanishes, the other will remain.
+She doesn't write to him about her feelings. Today, the two of them care more about being able to establish what happened.
+[mem_ep1_signature]
+The last layer of the log becomes accessible only after the checksum is restored.
+Lia sees four fields. The first is the container number. The second, the date of the last transfer. The third is hidden behind a warning.
+The fourth contains her own identifier, confirmed by the key she uses now. No similar name, no chance coincidence.
+This is my record.
+She doesn't understand why her signature was left in somebody else's capsule. But it is clear to her now: the memory of the stranger and the missing period are connected.
+At the very bottom, a line appears: “Autobiographical memory erasure No. 03. User: Lia. Status: completed.”
+Reflected in the glass is the face of a woman unlike the carefree bride. It is her, now. And she is the one Lia will fight for.
+[mem_ep1_warning]
+The capsule's final message is recovered. The wedding image trembles and fades, leaving only warm light on the glass.
+Lia, if you're seeing this, it means I've lost you again.
+A terminal notification appears over the recording. The sender is unknown. The message consists of just four words.
+DON'T RESTORE ARCHIVE FOUR.
+[mem_ep1_end]
+Lia shuts down the terminal but does not delete the copies. Rain is still falling over the city.
+Her past is no longer a blank space. It has become a question that she will let no one answer for her.

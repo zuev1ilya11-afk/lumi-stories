@@ -885,3 +885,9 @@ button { color: inherit; }
   .lumi-season .lumi-season__topbar,.lumi-season .lumi-season__hero,.lumi-season .lumi-episodes {padding-inline:12px;}
   .lumi-season .lumi-episode {gap:7px;padding:9px;}
 }
+
+.lumi-language {display:flex;flex-direction:column;gap:12px;padding:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.12);border-radius:16px;}
+.lumi-language__options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+.lumi-language__options button {min-width:0;padding:12px 6px;border:1px solid rgba(255,255,255,.18);background:rgba(12,9,24,.75);color:inherit;border-radius:12px;overflow-wrap:anywhere;}
+.lumi-language__options button[aria-pressed=true] {border-color:#d6b7ef;background:rgba(186,142,235,.16);}
+.lumi-start__nav button {min-width:0;overflow-wrap:anywhere;font-size:clamp(9px,2.7vw,12px);}

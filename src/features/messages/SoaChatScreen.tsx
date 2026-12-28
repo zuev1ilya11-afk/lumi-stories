@@ -1,3 +1,4 @@
+import {tr} from '../../i18n/language';
 import { useEffect, useRef, useState } from 'react';
 import type { ChatMessage, Choice, Scene } from '../../story/schema';
 import { sceneAsset } from '../story/presentation';
@@ -7,7 +8,7 @@ import { AttachmentViewer } from './AttachmentViewer';
 export type ChatTimelineEvent = { type: 'message'; message: ChatMessage } | { type: 'attachment'; src: string; label?: string };
 type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean; replay?: boolean };
 function messageKey(m: ChatMessage) { return `${m.from}:${m.text}`; }
-export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = 'Сегодня · 23:46', calm = false, replay = false }: Props) {
+export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = tr("Сегодня · 23:46"), calm = false, replay = false }: Props) {
   const systemReduced = useReducedMotion();
   const reduced = systemReduced || calm;
   const [timeline] = useState<ChatTimelineEvent[]>(() => {
@@ -57,35 +58,35 @@ export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, di
     try { await action(); } catch { setError(true); }
     finally { lock.current = false; setPending(false); }
   }
-  return <section className="lumi-soa" aria-label="Переписка с SOA" data-chat-complete={complete}>
+  return <section className="lumi-soa" aria-label={tr("Переписка с SOA")} data-chat-complete={complete}>
     <header className="lumi-soa__header">
-      <button className="lumi-soa__back" type="button" aria-label={replay ? "Выйти из перечитывания" : "Меню"} onClick={onMenu}>‹</button>
+      <button className="lumi-soa__back" type="button" aria-label={replay ? tr("Выйти из перечитывания") : tr("Меню")} onClick={onMenu}>‹</button>
       <div className="lumi-soa__avatar" aria-hidden="true">S</div>
-      <div className="lumi-soa__identity"><strong>SOA</strong><small>{replay ? 'Перечитывание' : typing ? 'печатает…' : scene.chat?.status ?? 'была в сети очень давно'}</small></div><span className="lumi-soa__secure" aria-hidden="true">⋮</span>
+      <div className="lumi-soa__identity"><strong>SOA</strong><small>{replay ? tr("Перечитывание") : typing ? tr("печатает…") : (scene.chat?.status ? tr(scene.chat.status) : tr("была в сети очень давно"))}</small></div><span className="lumi-soa__secure" aria-hidden="true">⋮</span>
     </header>
     <div className="lumi-soa__thread" ref={thread} role="log" aria-live="polite" aria-relevant="additions text">
-      <div className="lumi-soa__date">{dateLabel}</div>
+      <div className="lumi-soa__date">{tr(dateLabel)}</div>
       {timeline.slice(0, visible).map((event, i) => {
         if (event.type === 'attachment') return <div className="lumi-soa__message lumi-soa__message--soa" data-from="soa" key={`photo-${event.src}`}>
-          <button className="lumi-soa__photo-button" type="button" aria-label={`Открыть ${event.label ?? 'IMG_0317_old.jpg'}`} onClick={() => setViewer(event.src)}><img className="lumi-soa__attachment" src={event.src} alt="Вложение от SOA" /><span>{event.label ?? 'IMG_0317_old.jpg'} <small>Открыть фотографию ↗</small></span></button>
+          <button className="lumi-soa__photo-button" type="button" aria-label={tr("Открыть {0}",event.label ?? "IMG_0317_old.jpg")} onClick={() => setViewer(event.src)}><img className="lumi-soa__attachment" src={event.src} alt={tr("Вложение от SOA")} /><span>{event.label ?? 'IMG_0317_old.jpg'} <small>{tr("Открыть фотографию ↗")}</small></span></button>
         </div>;
         const message = event.message;
         return message.from === 'system'
           ? <p className="lumi-soa__system" data-from="system" key={`${i}-${message.text}`}>{message.text}</p>
-          : <div className={`lumi-soa__message lumi-soa__message--${message.from}`} data-from={message.from} data-signature-message={scene.id === 'ep5_last_message' && message.text === 'Спасибо.'} key={`${i}-${message.text}`}>
+          : <div className={`lumi-soa__message lumi-soa__message--${message.from}`} data-from={message.from} data-signature-message={scene.id === 'ep5_last_message' && message.from==='soa' && message.text===scene.chat?.messages[0]?.text} key={`${i}-${message.text}`}>
             <p className="lumi-soa__bubble">{message.text}</p>
-            {message.from === 'lera' ? <small className="lumi-soa__meta">{readUntil > i ? `✓✓ ${message.meta ?? 'прочитано'}` : '✓ отправлено'}</small> : null}
+            {message.from === 'lera' ? <small className="lumi-soa__meta">{readUntil > i ? `✓✓ ${tr(message.meta ?? "прочитано")}` : tr("✓ отправлено")}</small> : null}
           </div>;
       })}
-      {typing ? <div className="lumi-soa__typing" aria-label="SOA печатает"><span /><span /><span /></div> : null}
+      {typing ? <div className="lumi-soa__typing" aria-label={tr("SOA печатает")}><span /><span /><span /></div> : null}
       {complete && scene.chat?.context ? <p className="lumi-soa__context">{scene.chat.context}</p> : null}
     </div>
-    <div className="lumi-soa__replies" aria-label="Ответы SOA">
-      {!complete ? <button className="lumi-soa__skip" type="button" onClick={reveal}>Показать сообщения<span aria-hidden="true">›</span></button> : <>
+    <div className="lumi-soa__replies" aria-label={tr("Ответы SOA")}>
+      {!complete ? <button className="lumi-soa__skip" type="button" onClick={reveal}>{tr("Показать сообщения")}<span aria-hidden="true">›</span></button> : <>
         {availableChoices.map(choice => <button type="button" disabled={disabled || pending} data-selected={selected === choice.id} key={choice.id} onClick={event => { if (event.detail < 2) void act(() => onChoose(choice.id), choice.id); }}><span>{choice.text}</span><span aria-hidden="true">›</span></button>)}
-        {availableChoices.length === 0 && (scene.nextSceneId || scene.transitions?.length) ? <button type="button" className="lumi-soa__advance" disabled={disabled || pending} onClick={event => { if (event.detail < 2) void act(onAdvance); }}>Продолжить<span aria-hidden="true">›</span></button> : null}
+        {availableChoices.length === 0 && (scene.nextSceneId || scene.transitions?.length) ? <button type="button" className="lumi-soa__advance" disabled={disabled || pending} onClick={event => { if (event.detail < 2) void act(onAdvance); }}>{tr("Продолжить")}<span aria-hidden="true">›</span></button> : null}
       </>}
-      {error ? <p role="alert">Не удалось сохранить ответ. Попробуйте ещё раз.</p> : null}
+      {error ? <p role="alert">{tr("Не удалось сохранить ответ. Попробуйте ещё раз.")}</p> : null}
     </div>
     {viewer ? <AttachmentViewer src={viewer} onClose={() => setViewer(undefined)} /> : null}
   </section>;

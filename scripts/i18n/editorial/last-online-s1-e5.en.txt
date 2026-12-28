@@ -1,0 +1,309 @@
+[ep5_morning]
+The archive's reply arrives sooner than promised. They've found a line in the register that wasn't in yesterday's authorized extract.
+The second set of documents was received at 02:41 — fifteen minutes after the recording in the corridor.
+The recipient isn't the journalist. It's the coordinator: Han Sora.
+Lera reads the line twice. The person helping them investigate the archive was there at the final point of that night.
+
+[ep5_morning_proof]
+Yesterday Lera demanded a name from SOA. She got no answer, just the phrase "Ask who accepted it."
+Now there is a name in the register. The hint was accurate, but the source still hasn't proved anything about itself.
+
+[ep5_morning_limit]
+Lera promised to check the register herself. That's exactly what she did.
+The coincidence with SOA's hint is too precise to ignore. But today she'll ask her questions on her own terms.
+
+[ep5_morning_silent]
+Lera told SOA nothing about yesterday's discovery. In the morning, the archive led her to Han's name anyway.
+That means whoever sent the message knew the register, or was close to someone who did.
+
+[ep5_han_call]
+Lera calls Han before she has a chance to find a gentler way to phrase it.
+I saw the entry. 02:41. It was you who received the second set.
+For a long time, all she hears at the other end is breathing.
+Come to the archive at ten. Bring Mina. And no one else from VANTA.
+
+[ep5_partner_gate]
+Before the meeting, Lera sends one short message to the person she trusted with yesterday's next step.
+Not a request to save her. Just a place, a time, and one rule: nobody comes inside without her consent.
+
+[ep5_partner_junho]
+Junho replies almost immediately: "I'll be nearby. I'll only come inside if you call me."
+Lera saves the message. For the first time, his promise doesn't demand an immediate test.
+
+[ep5_partner_taeyun]
+Taeyun writes: "Understood. I'll stay outside. If Han wants me to give a statement, I will."
+Not a single question about what they found. Lera notices.
+
+[ep5_partner_none]
+Lera only texts Mina. The answer comes in one word: "Coming."
+Today, the person at her side will not demand the right to lead the investigation in her place.
+
+[ep5_archive_arrival]
+Han is waiting at the same desk. Beside her are two clear envelopes and an old phone with no SIM card.
+The custodian stays in the room. Mina sits beside Lera and opens her notebook to a blank page.
+I should have shown you this three years ago.
+Then start with 02:41.
+
+[ep5_registry]
+Han lays down a copy of the receipt log. The 02:41 entry bears her signature and an internal envelope number.
+Soa left through the loading corridor alone. At the service exit she handed me the folder.
+So after 02:26, she was alive.
+Yes. I saw her myself.
+
+[ep5_han_admission]
+Han doesn't ask Lera to take her word for it. She shows the envelope number in the register and the inventory signed that same morning.
+Soa said that if she didn't send a message by noon, I should forward the set to the journalist. Then she removed the SIM and gave me her phone.
+Why did you keep the phone?
+Because she was afraid they'd find her through it.
+
+[ep5_han_question]
+Three years of silence fit in the space between Han and the old phone.
+Lera can begin with Han's silence, with what happened to Soa, or with the account that's been messaging her all these days.
+?"Why did you stay silent for three years?"
+?"Where was Soa after that night?"
+?"Who was sending me messages from her account?"
+
+[ep5_ask_silence]
+Because I was afraid before anyone else. Then each day of silence made it harder to confess.
+You helped us search for the truth without telling us that you were the last person from VANTA to see her.
+Yes. I can't call it helping if I leave that part out.
+
+[ep5_ask_soa]
+I won't tell you where she is now. And not because I want to decide for her again.
+Han takes out the second envelope: confirmation from an independent lawyer, dated eleven days after the disappearance.
+The client's identity was verified against her documents. Her name is redacted in the open copy, but the case number matches.
+
+[ep5_ask_account]
+Han looks at the old phone.
+Me. I sent almost all the messages.
+Mina stops writing.
+First, proof that Soa survived. Then you'll explain every message.
+
+[ep5_survival_proof]
+Inside the envelope is the lawyer's letter and the verification phrase Han asked Soa to give after she escaped.
+The reply came eleven days later, along with a short video. In it, Soa states the date and the same phrase.
+The custodian confirms that the file was listed in the restricted inventory three years ago and hasn't been replaced since.
+It doesn't reveal where she is now. But it confirms the most important thing: she survived that night.
+
+[ep5_escape]
+The journalist helped Soa leave Hansu. After that, contact became infrequent and went only through the lawyer.
+Soa asked that nobody look for her or turn her new life into a continuation of the scandal.
+That's why you kept it secret.
+Yes. And kept a convenient excuse for myself at the same time.
+
+[ep5_device]
+Han slides the old phone toward Lera. The screen is scuffed, the SIM tray empty.
+Soa hadn't logged out of the account everywhere. An old session remained active on this device over Wi-Fi.
+When the old number appeared with a new owner, I saw Lera's name. Then I learned the address and realized who lived across the hall.
+And you decided to use me as bait.
+
+[ep5_sender_reveal]
+I decided that if Junho and Taeyun saw Soa's name again, they would stop hiding behind the fact that three years had passed.
+The photo, the times, B17, the second set — it was all on the phone or in my notes.
+Was the message "You've already chosen the wrong one" yours as well?
+Yes. I wanted to make you doubt both of them. I crossed a line.
+
+[ep5_han_response]
+The explanation makes things more understandable. It doesn't make her methods honest.
+Lera decides what to say to Han before they open the second set.
+?"You used me the way VANTA used fear"
+?"I understand your motive. But don't decide for me again"
+?"Evidence first. We'll talk about you afterward"
+
+[ep5_han_angry]
+You used my fear and other people's guilt to get the result you wanted.
+Yes. That's exactly what I hated about VANTA, and I used the same tactic.
+Then don't call it protecting Soa.
+
+[ep5_han_understand]
+I understand why you were afraid to expose Soa. But you don't get to control my decisions.
+I won't. The phone won't be leaving here with me today.
+Mina adds another note beside the timestamp: the device will be handed to an independent lawyer.
+
+[ep5_han_evidence]
+Lera accepts neither an apology nor an accusation. For now, she wants only things she can verify.
+Show us the second set. Then the device. Then the complete history of the messages you sent.
+Han nods and opens the clear envelope in front of the custodian.
+
+[ep5_second_copy]
+Inside are copies of internal directives, a list of night rehearsals, and a table of penalties. The reference numbers match the archive.
+The final page is Soa's statement. She writes that she plans to leave and take the evidence outside the agency.
+In the margin, Han has written the time of receipt: 02:41.
+Now the events of the night connect without a fabricated frame: B17, the corridor, the service exit, the second set.
+
+[ep5_statement]
+Han shows another document: a supplement to the case file prepared by the lawyer.
+Junho is willing to confirm that he accompanied Soa. Taeyun will correct his old statement. Han will admit receiving the documents.
+Words alone are still not enough. But now they can be checked against the log, the inventory and the documents.
+All that's left is deciding how to bring the truth into the open.
+
+[ep5_release_choice]
+Lera has three safe paths: go through a lawyer and the journalist, prepare a joint witness statement, or publish verified documents without personal details about Soa.
+Each path brings the truth out in a different way and carries different risks for the people still caught up in it.
+?Give the evidence to the lawyer and journalist
+?Prepare a joint witness statement
+?Publish only verified documents
+
+[ep5_release_lawyer]
+Lera chooses the route through an independent lawyer and the journalist Soa intended to share the material with.
+Publication will wait for verification of the signatures and reference numbers. Soa's whereabouts won't be part of the evidence.
+For the first time this morning, Han looks not relieved, but simply ready to stand behind her own name.
+
+[ep5_release_joint]
+Lera suggests not hiding the witnesses behind an anonymous packet: each person signs only what they saw themselves.
+No shared versions, no identical wording. Junho, Taeyun and Han answer for their own actions.
+Mina smiles faintly. "Finally, a document where no one speaks for anyone else."
+
+[ep5_release_public]
+Lera chooses the documents: directive numbers, inventory, timestamps and Soa's statement without details of her new life.
+Mina helps remove anything that could reveal her whereabouts or private contact information.
+The facts must come out. Soa doesn't have to step back into the old story to confirm them.
+
+[ep5_commit_gate]
+At the archive door, Lera meets the person she trusted with the next step yesterday. Or just Mina, if she chose to go without them.
+No one can change the past now. They can only decide what to put their name to today.
+
+[ep5_commit_junho]
+Junho reads only his part of the evidence.
+I'll sign off on the photo as it is: I held her by the wrist. And I'll sign that four days later I helped her get out.
+Don't ask one act to erase the other.
+I won't.
+
+[ep5_commit_taeyun]
+Taeyun brings confirmation: the supplement to his old statement has been registered by the lawyer.
+At 02:19 I was at the door, and I didn't go in. I won't call that "I noticed nothing unusual" anymore.
+Even if the agency tries to use it against you?
+Especially then.
+
+[ep5_commit_none]
+Mina walks beside Lera without taking the folder from her hands.
+If they sign, good. If not, we still have verifiable documents.
+Lera nods. Her story no longer depends on which of the men turns out to be braver today.
+
+[ep5_submission]
+By noon, the evidence is with the independent lawyer and the journalist. Two separate recipients confirm receipt.
+By evening VANTA receives a formal request about the documents and the old statements.
+No one declares victory. But now the story can't be erased with a single internal email.
+
+[ep5_aftermath]
+The first reports are published with care: without Soa's address or speculation about her life now.
+The biggest change is in how they tell the story. The disappearance is no longer described as a mystery that started with Junho.
+Instead, the focus is on VANTA's documents, falsified summaries and Soa's confirmed route to the service exit.
+Lera turns off her screen. One thing remains unresolved: Han's old phone.
+
+[ep5_device_handover]
+In front of Lera and Mina, Han hands the old phone to the lawyer. The device is put in an evidence bag and the time is recorded.
+I can't send messages from it anymore. And I won't log into the account from another device.
+Lera watches as the bag is sealed.
+A few seconds later, her own phone vibrates.
+
+[ep5_last_message]
+~SOA: Thank you.
+Thank you.
+!Now
+
+[ep5_last_reply_choice]
+Two words. No photo, hint or demand.
+Han looks at the sealed bag. Mina looks at Lera.
+Lera can reply, leave the message unanswered, or just save the screen.
+?"Take care of yourself"
+?Don't reply
+?Save the message as the last clue
+
+[ep5_last_reply_thanks]
+~Lera: Take care of yourself. Message not delivered.
+Take care of yourself.
+Message not delivered.
+!Now
+
+[ep5_last_reply_silent]
+Lera doesn't reply. This time silence is her choice, not someone else's judgment.
+She refreshes the chat. The status disappears.
+
+[ep5_last_reply_save]
+Lera saves the screen along with the time of receipt. Han is still standing opposite the sealed device.
+When Lera returns to the chat, the profile is unavailable.
+
+[ep5_account_gone]
+The SOA account no longer opens. No photo, status or profile history — just the saved conversation.
+Han couldn't have sent the final message from the phone in the bag. But Soa may have had another active session.
+Or perhaps it was scheduled in advance. Or the explanation is still to come.
+For the first time, Lera lets a question remain a question.
+
+[ep5_future_choice]
+A few weeks later, the VANTA investigation continues. Statements have been accepted, documents published, and Soa's name is no longer used as a promotional mystery.
+Lera closes the folder. Her next step is no longer about that night, but about her own life.
+?Go to Junho
+?Reply to Taeyun
+?Choose your own story
+
+[ep5_junho_epilogue]
+Junho's piano is open again. This time, the music stand holds not Soa's old melody but a blank page.
+The reports no longer call him the sole cause of the disappearance. But he doesn't ask for the photo and his actions to be erased.
+I've started writing again. Without the agency. For myself, for now.
+That already sounds like your own decision.
+
+[ep5_junho_music]
+He plays a few quiet bars and stops before the music turns into a performance.
+I used to think returning to music meant proving everyone wrong.
+And now?
+Now I want to find out what remains when I have nothing to prove to anyone.
+
+[ep5_junho_romance]
+Lera sits beside him, leaving the familiar space between them. Junho doesn't close the distance first.
+Can I invite you here someday for a reason other than Soa?
+You can. But no mysterious photos and two-in-the-morning confessions.
+He smiles. This time it feels like a beginning, not a return.
+
+[ep5_end_junho]
+The truth about VANTA has become public. Junho's name is no longer a convenient answer to someone else's disappearance.
+He returns to music on his own terms. Lera stays with him, not because she has to finish Soa's story.
+The SOA account is gone from her phone. Only the saved words remain: "Thank you."
+END OF SEASON 1 · LAST SEEN
+
+[ep5_taeyun_epilogue]
+Taeyun comes out after a private meeting with the group. The supplement to his statement is already public.
+The agency calls his words a personal position. For the first time, he doesn't try to find a safer way to put them.
+I'm almost as scared as I was then.
+The difference is, today you finally opened the door.
+
+[ep5_taeyun_statement]
+Taeyun admits in front of the camera: at 02:19 he heard Soa being threatened, and he stayed silent.
+He doesn't ask people to call his admission courage, and he doesn't use Lera as proof of his honesty.
+After recording, he turns off the stage light himself.
+For the first time, the silence around him doesn't look rehearsed.
+
+[ep5_taeyun_romance]
+At the campus exit, Taeyun holds two paper cups of coffee. He looks unusually ordinary.
+I still owe you a meeting where I don't talk about VANTA.
+Owing me is a bad way to start.
+Then: would you like to? Lera takes one cup. "I would."
+
+[ep5_end_taeyun]
+Taeyun risks his career and publicly corrects his own silence. The group's future will be decided later.
+Lera chooses to stay beside him not as a witness to an old night, but as a person with a life of her own.
+The SOA account is gone. Its last message remains unexplained: "Thank you."
+END OF SEASON 1 · LAST SEEN
+
+[ep5_self_epilogue]
+Lera and Mina spread out only the copies of material that can be published without putting Soa at risk.
+No guesses about her new life. No romantic versions of the old photo.
+Do you realize we just turned the biggest rumor on campus into a boring list of sources?
+That's exactly why I like it.
+
+[ep5_self_story]
+Lera finishes the article under her own name. Not as the girl who stands beside a former idol, and not as some random acquaintance of a star.
+She writes about how documents change a story once you stop asking people to choose a ready-made version for you.
+Junho and Taeyun remain part of the truth. But they don't become her future by default.
+
+[ep5_self_future]
+That evening Lera walks home alone and, for the first time, doesn't check whether the light is on at Junho's or whether there's a message from Taeyun.
+At the intersection, her phone stays quiet.
+She likes that.
+Only before bed does she reopen the saved screenshot: "Thank you."
+
+[ep5_end_self]
+The truth has become public without dragging Soa back into someone else's scandal. The VANTA investigation goes on without Lera as bait.
+Lera chooses her own story and the people beside her for one reason: because she wants to.
+The Last Seen mystery never received a final explanation.
+END OF SEASON 1 · LAST SEEN

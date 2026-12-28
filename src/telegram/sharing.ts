@@ -1,3 +1,4 @@
+import {tr,getLanguage} from '../i18n/language';
 import { STORY_CATALOG, getStoryCatalogEntry } from '../story/catalog';
 import type { TelegramWebAppLike } from './telegram';
 
@@ -13,19 +14,22 @@ export function resolveSharedStory(initData: string): string | undefined {
   return STORY_CATALOG.some(story => story.id === id && story.available) ? id : undefined;
 }
 
-export function storyShareDetails(storyId: string): { title: string; link: string; messageUrl: string; mediaUrl?: string; caption: string } {
+export function storyShareDetails(storyId: string): { title: string; link: string; messageUrl: string; mediaUrl?: string; mediaAsset?: string; caption: string } {
   const story = getStoryCatalogEntry(storyId);
   if (!story.available) throw new Error('Story not available');
   const link = `${BOT}?startapp=story_${encodeURIComponent(story.id)}`;
-  const message = `Читаю «${story.title}» в LUMI. Попробуй и ты ✨`;
+  const title=tr(story.title);
+  const lang=getLanguage();
+  const mediaFile=story.id+(lang==='ru'?'':'.'+lang)+'.jpg';
+  const message=tr("Читаю «{0}» в LUMI. Попробуй и ты ✨",title);
   const messageUrl = new URL('https://t.me/share/url');
   messageUrl.searchParams.set('url', link);
   messageUrl.searchParams.set('text', message);
   return {
-    title: story.title,
+    title,
     link,
     messageUrl: messageUrl.toString(),
-    ...(SHAREABLE.some(id => id === story.id) ? { mediaUrl: `${PUBLIC_MEDIA}${story.id}.jpg` } : {}),
+    ...(SHAREABLE.some(id => id === story.id) ? { mediaUrl: `${PUBLIC_MEDIA}${mediaFile}`,mediaAsset:`assets/share/${mediaFile}` } : {}),
     caption: `${message}\n${link}`,
   };
 }
@@ -42,7 +46,7 @@ export function openStoryEditor(details: ReturnType<typeof storyShareDetails>, w
     webApp!.shareToStory!(details.mediaUrl, {
       text: details.caption.slice(0, 200),
       // Telegram only supports a clickable link widget for Premium accounts.
-      ...(webApp?.initDataUnsafe?.user?.is_premium === true ? { widget_link: { url: details.link, name: 'Читать в LUMI' } } : {}),
+      ...(webApp?.initDataUnsafe?.user?.is_premium === true ? { widget_link: { url: details.link, name: tr('Читать в LUMI') } } : {}),
     });
     return true;
   } catch { return false; }

@@ -180,3 +180,6 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 
 /* Gothic story: respect the reader’s own reduced-motion preference. */
 .lumi-story[data-story-id="house-of-black-roses"][data-calm="true"] .lumi-ambient::after, .lumi-story[data-calm="true"] .lumi-rose-mirror-fog, .lumi-story[data-calm="true"] .lumi-rose-mirror-warning, .lumi-paywall[data-story-id="house-of-black-roses"][data-calm="true"] { animation: none !important; }
+
+.lumi-translation-preview {font-size:10px;line-height:1.3;text-align:center;padding:4px 8px;color:#ffe3a6;background:rgba(20,12,22,.80);border-radius:8px;align-self:center;max-width:95%;}
+.lumi-chat-stage > .lumi-translation-preview {position:absolute;z-index:5;top:7px;left:50%;transform:translateX(-50%);white-space:nowrap;pointer-events:none}

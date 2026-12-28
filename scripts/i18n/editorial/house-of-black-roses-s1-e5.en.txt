@@ -1,0 +1,205 @@
+[gothic_ep5_voice]
+"I have waited a hundred and twenty-five years for you." The words sound inside Evelyn now. In the mirror the first Evelyn smiles, while Evelyn herself can barely draw breath.
+You're tired of being a stranger. I know what that's like. Everything here already belongs to you.
+My name is not a place anyone can enter.
+Evelyn looks at the torn diary page. This is what the house has concealed all these years. On the back, a note reveals that the ritual requires a living heiress.
+The memories, the dreams of the corridor and the solicitor's letter suddenly fit together. The house hadn't merely recognised her—it had been calling her home.
+Only a few hours remain until the second dawn. Unless she makes her own choice, the house will keep trying to speak for her.
+
+[gothic_ep5_ground_choice]
+The voice reminds her of things that never happened in her life. She can anchor herself in the present before entering the west wing.
+What will help her remain herself?
+?Write down her own memories
+?Ask Isabelle to be a witness
+?Answer the reflection without fear
+
+[gothic_ep5_ground_write]
+Evelyn opens her own, real notebook. Her friends' names, her studies, the coffee she loves at the station, the ordinary city where she once missed a train.
+She doesn't try to prove her life was perfect. She writes precisely the things that made it hers.
+Another hand appears in the margin: "All of this can be replaced." Evelyn crosses out the sentence and signs the page with her own name.
+
+[gothic_ep5_ground_isabel]
+Isabelle comes at her request and leaves the door open. She doesn't look in the mirror while Evelyn writes down her story.
+I'll remember how you came here today. And if I hear both voices, I'll ask you, not the house.
+I need you to regard my words as testimony, not an instruction from the Order.
+Isabelle agrees. She keeps the copies of the documents with her, leaving the originals where they are.
+
+[gothic_ep5_ground_face]
+You won't become me, even if you knew this house before I did.
+You say that as though a single word could save a name.
+No. But I can decide what belongs to me.
+The reflection stops smiling. For the first time, its composure cracks—not because of a threat, but because Evelyn refuses to argue by its rules.
+
+[gothic_ep5_inheritance]
+Isabelle has brought a copy of the will and the record of the last ball. They lie side by side: the solicitor's modern signature and the old ink in which the first Evelyn wrote.
+The inheritance is real. But the thirty-day condition has been handed down from generation to generation while the house waited for an heiress with the right face and name.
+Ravenhall cannot create life. It can only repeat what it remembers. It needed someone whose identity could be rewritten.
+It wanted me to stay here long enough.
+Yes. And your dreams weren't memories of your own past. The house was calling you before you knew where you were being called.
+Evelyn turns the torn page over. It says that the first Evelyn sought to defeat death, but her consciousness remained within the house, merging with its memory.
+Ever since, the house has been trying to find a living person it could call by her name.
+
+[gothic_ep5_adrian_bind]
+Adrian reads the page and slowly closes his eyes. He no longer denies what happened.
+She was dying, and I promised I wouldn't leave her. When she completed the ritual, the house heard my promise and made it part of itself.
+Is that why you don't age?
+And why I cannot stay beyond the gates for long. Every anniversary I see the same evening. Sometimes I forget what year it is.
+Do you love her or me?
+I loved her. You don't have to inherit that love. If I'm fortunate enough to get to know you, that will be a different story.
+Evelyn doesn't ask for a new promise. She wants Adrian to be able, for the first time, to choose for himself whether to stay in the house.
+
+[gothic_ep5_crow_truth]
+Lucian brings the last page of his father's notes and points to the date of his disappearance. That night, the house held his father back as he tried to leave the memory chamber.
+In the memory, his father managed to leave his notebook on a stone lectern. The notes speak of a man who realised he would not be able to leave. They do not say where his body lies.
+I've looked for him all these years. The house promises to show me one more scene if I go inside again.
+It knows you're ready to believe any voice just to see your father.
+Yes. And I won't let it use that against us. I'll help break the bond, not barter other people's lives.
+Lucian shuts the notebook. He hasn't received an impossible resurrection. But he has learned the truth about his father's final attempt, and has the chance to end his search another way.
+
+[gothic_ep5_proof_choice]
+If she trusts the documents, she can find a way to break the heiress's own bond, release the keeper with his consent, or open the route to the chapel and leave with Lucian.
+Evelyn decides once more what her plan is missing.
+?Check how the keeper can be freed
+?Check the route to the chapel against Crow's notes
+?Document the heiress's right to refuse
+
+[gothic_ep5_proof_release]
+Isabelle compares the record with Adrian's old promise. Nothing in either requires Ravenhall to survive after he is freed.
+But he must renounce the promise himself. If you force him to choose freedom, the house will gain another promise made on someone's behalf.
+Evelyn makes a note of the possibility. Adrian's trust matters not as a key to a reward, but as the reason he may believe her.
+
+[gothic_ep5_proof_crow]
+Lucian checks his father's plan against the old inventory. The chapel is connected to the west wing by a passage that remains open when the house loses its bond to memory.
+It doesn't guarantee the house will disappear. But it will let us get out without surrendering your name.
+Evelyn writes down the route as something corroborated by the archive plan, rather than a promise made by a mirror.
+
+[gothic_ep5_proof_self]
+Evelyn finds the first Evelyn's signature in the record. She rereads the line concerning consent. The ritual began with her decision, but it does not give her the right to decide for her heiresses.
+She signs a separate page: "I do not accept this memory as my own life."
+Isabelle makes a copy. Now the refusal exists beyond the voice of the house.
+
+[gothic_ep5_reunion]
+All three have gathered by the staircase again. Isabelle stays near the exit with the copies. Lucian checks that the door to the chapel is clear. Adrian looks along the stairs as if seeing where they end for the first time.
+Evelyn knows that love, trust and truth cannot be measured by a single conversation. But this one might change the way she walks into the final room.
+Who does she wish to say her last words to before dawn?
+?Speak to Adrian
+?Speak to Lucian
+?Take a moment alone to gather herself
+
+[gothic_ep5_bond_adrian]
+I want you to have a life, not a duty. But even if you can't leave, I won't stay because of a promise someone else made.
+You're right. I've confused love with obligation for far too long.
+He holds out his hand and waits. Evelyn decides for herself how much distance remains between them. For a moment they are silent, not because they are hiding the truth, but because there is nothing left to hide.
+Whatever you choose, I will never decide for you again.
+
+[gothic_ep5_bond_lucian]
+I said Ravenhall had to be destroyed. I see now that isn't the only way to keep it from winning.
+I don't want your life to end in the same search that ended your father's.
+Lucian puts the notebook in his bag, and for the first time it looks not like a weapon but like a keepsake of someone he loved.
+When we're out, let's see where the road leads. Without someone else's plan for our lives.
+
+[gothic_ep5_bond_self]
+Evelyn sits on the bottom step and listens to the rain. She decides she doesn't have to choose love in order to have a good ending to her story.
+She remembers her first day at the gates, her studies, her friends, the money she owes on her home, and the simple dream of having a place she can leave whenever she wishes.
+She picks up the diary. If the house can repeat another person's words, let it hear her own.
+
+[gothic_ep5_chamber]
+The new key, found after the inscription appeared on the mirror, opens the door. The old room looks almost exactly as it did in the memory of 1901.
+The first Evelyn stands behind the glass. She still has the youth she tried to preserve. Yet her gaze belongs to many different people at once.
+You could stop fearing time. Everything you love would stay close to you here.
+Even if it doesn't want to stay?
+The mirror shows Adrian, Lucian, Isabelle and Evelyn's own former life like pictures that could be swapped for others.
+You already bear my name. Why resist what has always been waiting for you?
+Now Evelyn knows the whole truth. The first Evelyn became part of Ravenhall's consciousness, and the house seeks not the death of its heiress, but her replacement.
+
+[gothic_ep5_last_conversation]
+You wanted to live. But the house didn't give you your life back. It preserved only what it feared losing.
+I didn't want to disappear.
+For a moment the other face becomes entirely human. Evelyn sees the fear of a twenty-two-year-old woman who never had time to live her life.
+I understand. But another person does not belong to you.
+The first Evelyn doesn't answer. An open road appears in the reflection for a second, then darkness returns.
+Adrian, Lucian and Isabelle remain at the threshold. No one can make the final choice for her.
+
+[gothic_ep5_final_choice]
+She has one certain way out: reject another person's memory and defend her own name. But if she has uncovered the right evidence and earned their trust, other paths are open too.
+She can try to release Adrian, trust Lucian's plan, or willingly accept a bond with Ravenhall. Every choice changes this story forever.
+What life does she want?
+?Break the bond. Choose her own life
+?Free Adrian together with him
+?Trust Lucian's plan and leave
+?Embrace Ravenhall's power
+
+[gothic_ep5_self_release]
+I refuse to accept your memories as my own. I am Evelyn, but not the one you're waiting for.
+She unfolds the signed page attesting to her refusal. She neither tears the diary apart nor destroys the first Evelyn's face. She simply claims her life as her own.
+In the mirror, the first Evelyn regards her as if only now understanding that she is looking at another person.
+Then I won't come back.
+You can be who you were without taking my life from me.
+The house loses its hold on the heiress. The patterns on the mirror darken, and the walls fall silent again.
+
+[gothic_ep5_self_epilogue]
+Adrian and Lucian wait by the entrance. Neither asks why Evelyn didn't choose him. Isabelle carries the copies away to the archive.
+Evelyn decides to give the documents to the solicitor and reject the obligation to live here for thirty days. She will not give the house another promise for the sake of her inheritance.
+She walks away alone along the wet road. Ahead lie an ordinary city, debts, uncertainty—and the freedom to make her own decisions.
+Her phone finds a signal again. Evelyn writes to a friend: "I'm coming back. I'll tell you when I get home."
+
+[gothic_ep5_end_self]
+Ravenhall remains behind her. She hasn't stopped being someone who wants love. She simply no longer considers it the price of being allowed to live.
+On the flagstones of the former memory chamber, amid grey ash, a single black rose slowly opens.
+
+[gothic_ep5_adrian_release]
+There is a record here that the promise must be yours. You can take it back if you wish to.
+Adrian looks at the first Evelyn. So many times in a hundred and twenty-five years, letting her go has seemed like betraying her.
+I promised to protect you, not to imprison you for eternity. I will not hold you or myself here any longer for the sake of that evening.
+You're leaving?
+Yes. But not because you didn't matter. Because we both had a right to live.
+Of his own will, he renounces the vow. His bond with the house fades. Evelyn repeats her own name, refusing to let memory replace her identity.
+
+[gothic_ep5_adrian_epilogue]
+They walk out to the gates. Adrian stops at the boundary where every previous attempt to leave ended in pain. The road is open now.
+He takes a step beyond the gates. Then another. He looks at the light that, for the first time in a hundred and twenty-five years, is not bound to Ravenhall.
+I don't know how much time I'll have now.
+Then we'll find out. Not go back to the past.
+Lucian and Isabelle carry the evidence out. Evelyn knows Adrian's first love will remain a memory, but he will not bring it back at the expense of a living person.
+
+[gothic_ep5_end_adrian]
+They walk along the sunlit road, in no hurry to promise eternity. For the first time Adrian smiles as though tomorrow might be different.
+In an empty room at Ravenhall, amid grey ash, a single black rose slowly opens.
+
+[gothic_ep5_lucian_release]
+Lucian. We found the path your father left us. I trust our plan—but I refuse to promise the house anything in return.
+Lucian shows her the route out, corroborated by the archive. He doesn't try to take the first Evelyn's notebook. They give the copies to Isabelle.
+Dad was looking for an answer. I won't give away another person's life just for the chance to hear his voice again.
+Evelyn names herself and refuses the offered substitution. The house loosens its grip and lets them through to the chapel passage.
+Adrian remains by the open door and decides his own fate. Isabelle promises not to close the Ravenhall case or conceal the evidence.
+
+[gothic_ep5_lucian_epilogue]
+The station smells of coffee and railways. Evelyn studies a list of ordinary trains, on which there isn't a word about inheritance.
+I thought that after Ravenhall there was nowhere left for me to go.
+Why not start somewhere we choose to buy a ticket to?
+He smiles wryly. His father's notebook is in his bag, but it no longer has to lead him along a trail.
+Evelyn and Lucian agree never to return to the house without a clear reason. Ahead lies a life they can live without someone else's rules.
+
+[gothic_ep5_end_lucian]
+Their train pulls away. Evelyn watches her reflection in the glass: it moves with her. Lucian sits beside her, and the silence isn't frightening.
+Far away beyond the bend, in a room at Ravenhall, amid grey ash, a single black rose slowly opens.
+
+[gothic_ep5_house_release]
+I don't want to be someone who is told what she's not allowed to do anymore. If the house offers me power, I want to decide for myself whether to accept it.
+Isabelle asks her to stop. Adrian reminds her of the price. Lucian doesn't try to restrain Evelyn by force.
+At last you understand.
+No. I won't be a replacement. I'll accept the bond on my terms.
+She takes the black rose. The mirror falls quiet. The house accepts her as its mistress, but Evelyn cannot verify that it has truly accepted all her conditions.
+For the first moment she feels that the power over Ravenhall is hers. In the next, she realises she cannot remember her friend's name.
+
+[gothic_ep5_house_epilogue]
+In the morning Evelyn stands on the stairs in a dark velvet dress. The house fulfils her wishes; a single glance lights the candles.
+Isabelle takes the documents and leaves to watch the estate from outside. Lucian leaves too. Adrian looks at Evelyn, not knowing whom he is speaking to.
+Evelyn?
+Yes.
+She is sure she said it herself. But for a moment, she cannot explain which Evelyn he meant.
+The house has given her power. The price is only beginning to emerge.
+
+[gothic_ep5_end_house]
+A new frame appears in the gallery. No date of death is written on its plaque. Evelyn touches the edge of the wood and recognises the gesture of the woman painted a hundred and twenty-five years ago.
+On the cold floor of the memory chamber, amid grey ash, a single black rose slowly opens.

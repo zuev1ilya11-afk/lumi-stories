@@ -4,6 +4,7 @@ export type TelegramUserDisplay = {
   last_name?: string;
   username?: string;
   is_premium?: boolean;
+  language_code?: string;
 };
 
 export type TelegramInvoiceStatus = 'paid' | 'cancelled' | 'failed' | 'pending';

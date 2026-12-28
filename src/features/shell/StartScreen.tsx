@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { LANGUAGES, getLanguage, setLanguage, tr, useLanguage } from '../../i18n/language';
+import { localizedStory } from '../../i18n/catalog';
 import { useReducedMotion } from '../story/useReducedMotion';
 import { useInterfacePreference } from '../../interfacePreferences';
 import { publicAsset } from '../../publicAsset';
@@ -21,9 +23,9 @@ type StartScreenProps = {
 type StartTab = 'home' | 'stories' | 'profile' | 'settings';
 
 const FEATURES = [
-  'Погружайся в новые миры',
-  'Герои, которые трогают',
-  'Твой путь, твои решения',
+  "Погружайся в новые миры",
+  "Герои, которые трогают",
+  "Твой путь, твои решения",
 ] as const;
 
 function Icon({ name }: { name: 'home' | 'book' | 'heart' | 'spark' | 'people' | 'profile' | 'settings' | 'play' | 'arrow' }) {
@@ -42,27 +44,27 @@ function Icon({ name }: { name: 'home' | 'book' | 'heart' | 'spark' | 'people' |
 }
 
 function episodeLabel(id?: string): string {
-  return `Эпизод ${getEpisodeNumber(id)}`;
+  return tr("Эпизод {0}", getEpisodeNumber(id));
 }
 
 function Navigation({ tab, onTab }: { tab: StartTab; onTab(tab: StartTab): void }) {
   return (
-    <nav className="lumi-start__nav" aria-label="Навигация LUMI">
+    <nav className="lumi-start__nav" aria-label={tr("Навигация LUMI")}>
       <button type="button" className={tab === 'home' ? 'is-active' : ''} aria-current={tab === 'home' ? 'page' : undefined} onClick={() => onTab('home')}>
         <Icon name="home" />
-        Главная
+        {tr("Главная")}
       </button>
       <button type="button" className={tab === 'stories' ? 'is-active' : ''} aria-current={tab === 'stories' ? 'page' : undefined} onClick={() => onTab('stories')}>
         <Icon name="book" />
-        Истории
+        {tr("Истории")}
       </button>
       <button type="button" className={tab === 'profile' ? 'is-active' : ''} aria-current={tab === 'profile' ? 'page' : undefined} onClick={() => onTab('profile')}>
         <Icon name="profile" />
-        Профиль
+        {tr("Профиль")}
       </button>
       <button type="button" className={tab === 'settings' ? 'is-active' : ''} aria-current={tab === 'settings' ? 'page' : undefined} onClick={() => onTab('settings')}>
         <Icon name="settings" />
-        Настройки
+        {tr("Настройки")}
       </button>
     </nav>
   );
@@ -70,8 +72,8 @@ function Navigation({ tab, onTab }: { tab: StartTab; onTab(tab: StartTab): void 
 
 function countLabel(count: number, forms: [string, string, string]): string {
   const last = count % 10, lastTwo = count % 100;
-  const form = lastTwo >= 11 && lastTwo <= 14 ? forms[2] : last === 1 ? forms[0] : last >= 2 && last <= 4 ? forms[1] : forms[2];
-  return `${count} ${form}`;
+  const form = getLanguage() !== "ru" ? (count === 1 ? forms[0] : forms[2]) : lastTwo >= 11 && lastTwo <= 14 ? forms[2] : last === 1 ? forms[0] : last >= 2 && last <= 4 ? forms[1] : forms[2];
+  return tr(`{0} ${form}`, count);
 }
 
 function publishedCount(story: (typeof STORY_CATALOG)[number]): number {
@@ -86,7 +88,7 @@ export function StartScreen({
   onStart,
   initialTab = 'home',
   onOpenStory,
-  userDisplayName = 'Игрок LUMI',
+  userDisplayName = tr("Игрок LUMI"),
   hasProgress = false,
   currentStoryId = 'last-online',
   currentEpisodeId = 'last-online-s1-e1',
@@ -94,11 +96,12 @@ export function StartScreen({
   season1Owned = false,
   season1PriceStars = 149,
 }: StartScreenProps) {
+  const language = useLanguage();
   const [tab, setTab] = useState<StartTab>(initialTab);
   const [motionEnabled, toggleMotion] = useInterfacePreference('motion');
   const systemReduced = useReducedMotion();
   const [hapticsEnabled, toggleHaptics] = useInterfacePreference('haptics');
-  const currentStory = getStoryCatalogEntry(currentStoryId);
+  const currentStory = localizedStory(getStoryCatalogEntry(currentStoryId), language);
 
   function openStory(storyId: string) {
     if (!STORY_CATALOG.some(story => story.id === storyId && story.available)) return;
@@ -126,22 +129,22 @@ export function StartScreen({
 
       {tab === 'home' ? (
         <section className="lumi-start__minimal-content">
-          <div className="lumi-start__home-scroll" role="region" aria-label="Главный экран LUMI" tabIndex={0}>
+          <div className="lumi-start__home-scroll" role="region" aria-label={tr("Главный экран LUMI")} tabIndex={0}>
             <div className="lumi-start__brand-block">
               <h1 className="lumi-logo lumi-logo--minimal">LUMI</h1>
-              <p className="lumi-start__subtitle">Больше, чем истории</p>
+              <p className="lumi-start__subtitle">{tr("Больше, чем истории")}</p>
             </div>
 
             <div className="lumi-start__features" aria-hidden="true">
               {FEATURES.map(phrase => (
-                <p className="lumi-start__feature" key={phrase}>{phrase}</p>
+                <p className="lumi-start__feature" key={phrase}>{tr(phrase)}</p>
               ))}
             </div>
           </div>
 
-          <button className="lumi-start__cta" type="button" aria-label={hasProgress ? 'Продолжить историю' : 'Начать историю'} onClick={onStart}>
+          <button className="lumi-start__cta" type="button" aria-label={hasProgress ? tr("Продолжить историю") : tr("Начать историю")} onClick={onStart}>
             <span className="lumi-start__cta-play" aria-hidden="true"><Icon name="play" /></span>
-            <span className="lumi-start__cta-copy"><strong>{hasProgress ? 'Продолжить историю' : 'Начать историю'}</strong><small>{currentStory.title}</small></span>
+            <span className="lumi-start__cta-copy"><strong>{hasProgress ? tr("Продолжить историю") : tr("Начать историю")}</strong><small>{currentStory.title}</small></span>
             <Icon name="arrow" />
           </button>
         </section>
@@ -149,19 +152,20 @@ export function StartScreen({
 
       {tab !== 'home' ? (
         <header className="lumi-start__panel-header">
-          <button type="button" aria-label="На главный экран" onClick={() => setTab('home')}>‹</button>
+          <button type="button" aria-label={tr("На главный экран")} onClick={() => setTab('home')}>‹</button>
           <span>LUMI</span>
         </header>
       ) : null}
 
       {tab === 'stories' ? (
-        <section className="lumi-start__panel lumi-stories-library" aria-label="Истории">
+        <section className="lumi-start__panel lumi-stories-library" aria-label={tr("Истории")}>
           <div className="lumi-library__heading">
-            <h1>Библиотека</h1>
+            <h1>{tr("Библиотека")}</h1>
             <p>{countLabel(STORY_CATALOG.filter(story => story.available).length, ['история', 'истории', 'историй'])} · {episodeCount(STORY_CATALOG.filter(story => story.available).reduce((sum, story) => sum + publishedCount(story), 0))}</p>
           </div>
           <div className="lumi-story-catalog">
-            {STORY_CATALOG.map(story => {
+            {STORY_CATALOG.map(source => {
+              const story = localizedStory(source, language);
               const reading = story.available && story.id === currentStoryId && hasProgress;
               const count = publishedCount(story);
               return (
@@ -172,7 +176,7 @@ export function StartScreen({
                   data-reading={reading}
                   data-story-id={story.id}
                   disabled={!story.available}
-                  aria-label={story.available ? `Открыть историю «${story.title}»` : `История «${story.title}» скоро`}
+                  aria-label={story.available ? tr("Открыть историю «{0}»", story.title) : tr("История «{0}» скоро", story.title)}
                   onClick={() => openStory(story.id)}
                 >
                   <span className="lumi-story-card__cover" aria-hidden="true">
@@ -184,10 +188,10 @@ export function StartScreen({
                     <span className="lumi-story-card__description">{story.description}</span>
                     <span className="lumi-story-card__footer">
                       <span className="lumi-story-card__status">
-                        <span>{story.available ? episodeCount(count) : 'Скоро'}</span>
-                        {reading ? <span className="lumi-story-card__reading">{episodeLabel(currentEpisodeId)}{currentEpisodeCompleted ? ' завершён' : ''}</span> : story.available && count > 0 ? <span className="lumi-story-card__premiere">{story.pilot ? 'Премьера · бесплатно' : '1-й бесплатно'}</span> : null}
+                        <span>{story.available ? episodeCount(count) : tr("Скоро")}</span>
+                        {reading ? <span className="lumi-story-card__reading">{episodeLabel(currentEpisodeId)}{currentEpisodeCompleted ? " "+tr("завершён") : ""}</span> : story.available && count > 0 ? <span className="lumi-story-card__premiere">{story.pilot ? tr("Премьера · бесплатно") : tr("1-й бесплатно")}</span> : null}
                       </span>
-                      {story.available && <span className="lumi-story-card__open">{reading && !currentEpisodeCompleted ? 'Продолжить' : 'Открыть'} <Icon name="arrow" /></span>}
+                      {story.available && <span className="lumi-story-card__open">{reading && !currentEpisodeCompleted ? tr("Продолжить") : tr("Открыть")} <Icon name="arrow" /></span>}
                     </span>
                   </span>
                 </button>
@@ -198,50 +202,55 @@ export function StartScreen({
       ) : null}
 
       {tab === 'profile' ? (
-        <section className="lumi-start__panel" aria-label="Профиль">
-          <p className="lumi-eyebrow">Профиль</p>
+        <section className="lumi-start__panel" aria-label={tr("Профиль")}>
+          <p className="lumi-eyebrow">{tr("Профиль")}</p>
           <div className="lumi-profile__avatar" aria-hidden="true">{userDisplayName.slice(0, 1).toUpperCase()}</div>
           <h1>{userDisplayName}</h1>
-          <p className="lumi-start__panel-muted">Твои истории и прогресс LUMI</p>
+          <p className="lumi-start__panel-muted">{tr("Твои истории и прогресс LUMI")}</p>
 
           <div className="lumi-start__cards">
             <article className="lumi-start__card">
-              <small>Текущая история</small>
+              <small>{tr("Текущая история")}</small>
               <strong>{currentStory.title}</strong>
-              <span>{episodeLabel(currentEpisodeId)} · {currentEpisodeCompleted ? 'завершён' : hasProgress ? 'в процессе' : 'не начато'}</span>
+              <span>{episodeLabel(currentEpisodeId)} · {currentEpisodeCompleted ? tr("завершён") : hasProgress ? tr("в процессе") : tr("не начато")}</span>
             </article>
             <article className="lumi-start__card">
-              <small>Доступ к сезону</small>
-              <strong>{currentStory.pilot ? 'Первый эпизод бесплатно' : season1PriceStars === 0 ? 'Бесплатный доступ' : season1Owned ? 'Полный сезон открыт' : `${season1PriceStars} ⭐`}</strong>
-              <span>{currentStory.pilot ? 'Продолжение в разработке' : season1PriceStars === 0 ? (currentStoryId === 'last-online' ? 'Эпизоды 1–5 бесплатно' : 'Эпизоды сезона доступны бесплатно') : season1Owned ? 'Покупка подтверждена' : 'Эпизод 1 доступен бесплатно'}</span>
+              <small>{tr("Доступ к сезону")}</small>
+              <strong>{currentStory.pilot ? tr("Первый эпизод бесплатно") : season1PriceStars === 0 ? tr("Бесплатный доступ") : season1Owned ? tr("Полный сезон открыт") : `${season1PriceStars} ⭐`}</strong>
+              <span>{currentStory.pilot ? tr("Продолжение в разработке") : season1PriceStars === 0 ? (currentStoryId === 'last-online' ? tr("Эпизоды 1–5 бесплатно") : tr("Эпизоды сезона доступны бесплатно")) : season1Owned ? tr("Покупка подтверждена") : tr("Эпизод 1 доступен бесплатно")}</span>
             </article>
           </div>
 
           <button className="lumi-start__panel-action" type="button" onClick={onStart}>
-            {hasProgress ? 'Продолжить историю' : 'Начать историю'}
+            {hasProgress ? tr("Продолжить историю") : tr("Начать историю")}
           </button>
         </section>
       ) : null}
 
       {tab === 'settings' ? (
-        <section className="lumi-start__panel" aria-label="Настройки">
-          <p className="lumi-eyebrow">Настройки</p>
-          <h1>Настройки LUMI</h1>
-          <p className="lumi-start__panel-muted">Интерфейс и ощущения от истории</p>
+        <section className="lumi-start__panel" aria-label={tr("Настройки")}>
+          <p className="lumi-eyebrow">{tr("Настройки")}</p>
+          <h1>{tr("Настройки LUMI")}</h1>
+          <p className="lumi-start__panel-muted">{tr("Интерфейс и ощущения от истории")}</p>
 
           <div className="lumi-settings">
+            <section className="lumi-language" aria-label={tr("Язык интерфейса")}>
+              <strong>{tr("Язык")}</strong>
+              <div className="lumi-language__options">{LANGUAGES.map(item => <button key={item.code} type="button" lang={item.code} aria-pressed={language===item.code} onClick={()=>setLanguage(item.code)}>{item.label}</button>)}</div>
+            </section>
+            {language!=="ru" && <p className="lumi-settings__note" role="status">{tr("Переводы историй готовятся. Пока текст истории на русском.")}</p>}
             <button type="button" className="lumi-settings__row" aria-pressed={motionEnabled} onClick={toggleMotion}>
-              <span><strong>Анимации интерфейса</strong><small>Плавные переходы на главном экране</small></span>
-              <b>{motionEnabled ? 'Вкл' : 'Выкл'}</b>
+              <span><strong>{tr("Анимации интерфейса")}</strong><small>{tr("Плавные переходы на главном экране")}</small></span>
+              <b>{motionEnabled ? tr("Вкл") : tr("Выкл")}</b>
             </button>
             <button type="button" className="lumi-settings__row" aria-pressed={hapticsEnabled} onClick={toggleHaptics}>
-              <span><strong>Тактильная отдача</strong><small>Отклик при действиях в Telegram</small></span>
-              <b>{hapticsEnabled ? 'Вкл' : 'Выкл'}</b>
+              <span><strong>{tr("Тактильная отдача")}</strong><small>{tr("Отклик при действиях в Telegram")}</small></span>
+              <b>{hapticsEnabled ? tr("Вкл") : tr("Выкл")}</b>
             </button>
           </div>
 
-          {systemReduced && <p className="lumi-settings__note" role="status">Анимации приостановлены настройкой устройства.</p>}
-          <p className="lumi-settings__note">Настройки применяются в текущем сеансе LUMI.</p>
+          {systemReduced && <p className="lumi-settings__note" role="status">{tr("Анимации приостановлены настройкой устройства.")}</p>}
+          <p className="lumi-settings__note">{tr("Настройки применяются в текущем сеансе LUMI.")}</p>
         </section>
       ) : null}
 

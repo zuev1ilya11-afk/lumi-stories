@@ -1,3 +1,4 @@
+import {tr} from '../../i18n/language';
 import { useEffect, useState } from 'react';
 import { createSeasonInvoice, getPaymentStatus } from '../../api/client';
 import { trackEvent } from '../../analytics/events';
@@ -38,7 +39,7 @@ export function PrototypePaywall({
   episodeId = 'last-online-s1-e1',
   sceneId = 'ep1_end_paywall',
   episodeNumber = 1,
-  nextEpisodeTitle = 'Тот, кого все знают',
+  nextEpisodeTitle = tr("Тот, кого все знают"),
   imageSrc,
   priceStars = 149,
   onPurchased,
@@ -60,12 +61,12 @@ export function PrototypePaywall({
     try {
       const owned = await waitForServerOwnership(initData, storyId, seasonId);
       if (owned) {
-        setNotice('Покупка подтверждена. Продолжение открыто.');
+        setNotice("Покупка подтверждена. Продолжение открыто.");
         await onPurchased?.();
         setAwaitingConfirmation(false);
         return true;
       }
-      setNotice('Telegram принял оплату, но сервер ещё подтверждает её. Нажмите «Проверить оплату».');
+      setNotice("Telegram принял оплату, но сервер ещё подтверждает её. Нажмите «Проверить оплату».");
       return false;
     } finally {
       setChecking(false);
@@ -81,7 +82,7 @@ export function PrototypePaywall({
       const { initData } = getTelegramContext();
       const invoice = await createSeasonInvoice(initData, storyId, seasonId);
       if (invoice.season1Owned) {
-        setNotice('Сезон уже куплен. Продолжение открыто.');
+        setNotice("Сезон уже куплен. Продолжение открыто.");
         await onPurchased?.();
         return;
       }
@@ -89,21 +90,21 @@ export function PrototypePaywall({
 
       const invoiceStatus = await openTelegramInvoice(invoice.invoiceUrl);
       if (invoiceStatus === 'cancelled') {
-        setNotice('Оплата отменена. Доступ не изменён.');
+        setNotice("Оплата отменена. Доступ не изменён.");
         return;
       }
       if (invoiceStatus === 'failed') {
-        setNotice('Telegram не завершил оплату. Попробуйте ещё раз.');
+        setNotice("Telegram не завершил оплату. Попробуйте ещё раз.");
         return;
       }
       setAwaitingConfirmation(true);
       try {
         await confirmOwnership(initData);
       } catch {
-        setNotice('Не удалось проверить оплату. Нажмите «Проверить оплату».');
+        setNotice("Не удалось проверить оплату. Нажмите «Проверить оплату».");
       }
     } catch {
-      setNotice('Не удалось открыть оплату Telegram Stars. Попробуйте ещё раз.');
+      setNotice("Не удалось открыть оплату Telegram Stars. Попробуйте ещё раз.");
     } finally {
       setPending(false);
     }
@@ -115,30 +116,30 @@ export function PrototypePaywall({
       const { initData } = getTelegramContext();
       setNotice(undefined);
       const owned = await confirmOwnership(initData);
-      if (!owned) setNotice('Подтверждённой покупки пока нет.');
+      if (!owned) setNotice("Подтверждённой покупки пока нет.");
     } catch {
-      setNotice('Не удалось проверить оплату. Попробуйте ещё раз.');
+      setNotice("Не удалось проверить оплату. Попробуйте ещё раз.");
     }
   }
 
-  return <section className="lumi-paywall" aria-label="Покупка продолжения">
-    {imageSrc ? <img src={imageSrc} alt="Финал эпизода" /> : null}
+  return <section className="lumi-paywall" aria-label={tr("Покупка продолжения")}>
+    {imageSrc ? <img src={imageSrc} alt={tr("Финал эпизода")} /> : null}
     <div className="lumi-paywall__body">
-      <p className="lumi-eyebrow">Эпизод {episodeNumber} завершён</p>
-      <h2>Продолжить: {nextEpisodeTitle}</h2>
-      <p>Эпизод 1 — бесплатно. Купи сезон «{storyTitle}», чтобы открыть все опубликованные эпизоды после первого и будущие эпизоды этого сезона.</p>
-      <div className="lumi-paywall__offer"><strong>Полный сезон</strong><span>{priceStars} ⭐</span></div>
-      <small>Оплата проходит внутри Telegram через Telegram Stars. Доступ выдаётся только после подтверждения платежа Telegram.</small>
+      <p className="lumi-eyebrow">{tr("Эпизод {0} завершён",episodeNumber)}</p>
+      <h2>{tr("Продолжить: {0}",tr(nextEpisodeTitle))}</h2>
+      <p>{tr("Эпизод 1 — бесплатно. Купи сезон «{0}», чтобы открыть все опубликованные эпизоды после первого и будущие эпизоды этого сезона.",tr(storyTitle))}</p>
+      <div className="lumi-paywall__offer"><strong>{tr("Полный сезон")}</strong><span>{priceStars} ⭐</span></div>
+      <small>{tr("Оплата проходит внутри Telegram через Telegram Stars. Доступ выдаётся только после подтверждения платежа Telegram.")}</small>
       {!awaitingConfirmation && <button className="lumi-primary" type="button" disabled={pending || checking} onClick={() => void handlePurchase()}>
-        {pending ? 'Открываем оплату…' : `Купить за ${priceStars} ⭐`}
+        {pending ? tr("Открываем оплату…") : tr("Купить за {0} ⭐",priceStars)}
       </button>}
       {awaitingConfirmation ? (
         <button className="lumi-primary" type="button" disabled={pending || checking} onClick={() => void handleCheck()}>
-          {checking ? 'Проверяем…' : 'Проверить оплату'}
+          {checking ? tr("Проверяем…") : tr("Проверить оплату")}
         </button>
       ) : null}
-      {onMenu ? <button className="lumi-primary" type="button" disabled={pending || checking} onClick={onMenu}>К сезону</button> : null}
-      {notice ? <p className="lumi-paywall__notice" role="status">{notice}</p> : null}
+      {onMenu ? <button className="lumi-primary" type="button" disabled={pending || checking} onClick={onMenu}>{tr("К сезону")}</button> : null}
+      {notice ? <p className="lumi-paywall__notice" role="status">{notice && tr(notice)}</p> : null}
     </div>
   </section>;
 }
