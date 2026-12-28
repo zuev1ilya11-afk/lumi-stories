@@ -49,10 +49,17 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # Uploaded artifacts can take several seconds to become visible to Pages.
+      - name: Allow Pages artifact metadata to propagate
+        run: sleep 20
 
       - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Smoke deployed frontend and backend
         shell: bash
