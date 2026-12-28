@@ -183,3 +183,84 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 
 .lumi-translation-preview {font-size:10px;line-height:1.3;text-align:center;padding:4px 8px;color:#ffe3a6;background:rgba(20,12,22,.80);border-radius:8px;align-self:center;max-width:95%;}
 .lumi-chat-stage > .lumi-translation-preview {position:absolute;z-index:5;top:7px;left:50%;transform:translateX(-50%);white-space:nowrap;pointer-events:none}
+
+/* Depth-aware shots: the same camera transforms art, actors and furniture. */
+.lumi-actor-motion {position:absolute;inset:0;transform-origin:50% 100%}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-camera {container-type:size;}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-actor {top:14%;bottom:0;width:74%;left:13%;transform:none;transform-origin:50% 100%;z-index:2;animation:lumi-actor-enter .4s ease-out both}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-position="left"] {left:-2%}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-position="right"] {left:28%}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-framing="medium"],.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-framing="close-up"] {top:10%;width:86%;bottom:-10%;transform:none}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-framing="medium"][data-position="center"],.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-framing="close-up"][data-position="center"] {left:7%}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-framing="medium"][data-position="right"],.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-framing="close-up"][data-position="right"] {left:20%}
+/* Feet share a floor line at the current depth, rather than hanging from the top. */
+.lumi-stage-layers[data-depth-stage="true"][data-actor-count="2"] .lumi-actor {top:0;bottom:10%;width:78%}
+.lumi-stage-layers[data-depth-stage="true"][data-actor-count="2"] .lumi-actor[data-position="left"] {left:-14%}
+.lumi-stage-layers[data-depth-stage="true"][data-actor-count="2"] .lumi-actor[data-position="right"] {left:36%}
+.lumi-stage-layers[data-depth-stage="true"][data-actor-count="2"] .lumi-actor[data-position="center"] {left:11%}
+.lumi-stage-layers[data-depth-stage="true"][data-actor-count="3"] .lumi-actor {top:0;bottom:15%;width:66%;left:17%}
+.lumi-stage-layers[data-depth-stage="true"][data-actor-count="3"] .lumi-actor[data-position="left"] {left:-16%}
+.lumi-stage-layers[data-depth-stage="true"][data-actor-count="3"] .lumi-actor[data-position="right"] {left:50%}
+.lumi-stage-layers[data-depth-stage="true"][data-actor-count="2"] .lumi-actor .lumi-story__character,.lumi-stage-layers[data-depth-stage="true"][data-actor-count="3"] .lumi-actor .lumi-story__character {object-position:center bottom}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-depth="background"] {z-index:1;transform:scale(.88);opacity:1}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-actor-motion {filter:drop-shadow(2px 3px 4px #100c193c)}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-foreground {position:absolute;pointer-events:none;z-index:3;left:50%;top:25%;transform:translate(-50%,-25%);width:max(100cqw,66.6667cqh);height:max(150cqw,100cqh);max-width:none;object-fit:fill;display:block}
+/* Gentle breathing only, no lip or face deformation; anchored at the lower body. */
+.lumi-story[data-calm="false"] .lumi-actor-motion {animation:lumi-actor-breath 6.4s ease-in-out infinite}
+.lumi-story[data-calm="false"] .lumi-actor:nth-of-type(2n) .lumi-actor-motion {animation-delay:-2.1s}
+@keyframes lumi-actor-breath {0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.006)}}
+.lumi-story[data-calm="false"] .lumi-stage-layers[data-cg="true"] .lumi-camera[data-motion="none"] {animation:lumi-illustration-drift 12s ease-in-out both}
+@keyframes lumi-illustration-drift {from{transform:scale(1)}to{transform:scale(1.025)}}
+.lumi-story[data-calm="true"] .lumi-actor-motion {animation:none!important}
+@media (prefers-reduced-motion:reduce) {.lumi-actor-motion {animation:none!important}}
+/* Location-aware atmospheric light, softly animated behind the actors. */
+.lumi-stage-layers[data-scene-light] .lumi-ambient[data-ambient="none"] {opacity:.25;overflow:hidden}
+.lumi-stage-layers[data-scene-light] .lumi-ambient[data-ambient="none"]::after {content:"";position:absolute;inset:-12%;pointer-events:none;will-change:transform,opacity;animation:lumi-scene-air 12s ease-in-out infinite alternate}
+.lumi-stage-layers[data-scene-light="daylight"] .lumi-ambient::after {background:radial-gradient(ellipse at 68% 12%,#fff5cc38,transparent 58%),radial-gradient(circle,#fff6cb66 0 1px,transparent 2px);background-size:auto,139px 183px;mix-blend-mode:screen}
+.lumi-stage-layers[data-scene-light="night"] .lumi-ambient::after {background:radial-gradient(ellipse at 75% 20%,#b5cbff30,transparent 44%);mix-blend-mode:screen}
+.lumi-stage-layers[data-scene-light="indoor"] .lumi-ambient::after {background:radial-gradient(ellipse at 20% 5%,#f6cfaa38,transparent 48%);mix-blend-mode:screen}
+@keyframes lumi-scene-air {from{opacity:.42;transform:translate(-1%,1%)}to{opacity:.95;transform:translate(1%,-1%)}}
+.lumi-story[data-calm="true"] .lumi-stage-layers[data-scene-light] .lumi-ambient::after {animation:none!important;opacity:0}
+@media (prefers-reduced-motion:reduce) {.lumi-stage-layers[data-scene-light] .lumi-ambient::after {animation:none!important;opacity:0}}
+/* Campus left/right marks are inset so shoes land on the paving, not planters. */
+.lumi-stage-layers[data-depth-stage="true"][data-campus-ground="true"][data-actor-count="1"] .lumi-actor[data-position="left"] {left:8%}
+.lumi-stage-layers[data-depth-stage="true"][data-campus-ground="true"][data-actor-count="1"] .lumi-actor[data-position="right"] {left:18%}
+.lumi-stage-layers[data-depth-stage="true"][data-campus-ground="true"][data-actor-count="2"] .lumi-actor[data-position="left"] {left:-4%}
+.lumi-stage-layers[data-depth-stage="true"][data-campus-ground="true"][data-actor-count="2"] .lumi-actor[data-position="right"] {left:28%}
+/* Contact shadows pin standing poses to open floors and paving. The foreground
+   artwork already hides this zone on table shots, so those need no fake shadow. */
+.lumi-stage-layers[data-depth-stage="true"][data-foreground-object="false"] .lumi-actor {container-type:inline-size}
+.lumi-stage-layers[data-depth-stage="true"][data-foreground-object="false"] .lumi-actor::before {content:"";position:absolute;left:50%;top:min(100%,150cqw);width:45%;height:13px;transform:translate(-50%,-55%);background:radial-gradient(ellipse,#15101c75 0%,#15101c26 45%,transparent 73%);filter:blur(3px);pointer-events:none}
+.lumi-stage-layers[data-depth-stage="true"][data-foreground-object="false"][data-actor-count="2"] .lumi-actor::before,.lumi-stage-layers[data-depth-stage="true"][data-foreground-object="false"][data-actor-count="3"] .lumi-actor::before {top:100%}
+
+/* Visible, location-specific movement in the world. The effects sit behind
+   separate actors; CG effects stay in peripheral frame areas, away from faces. */
+.lumi-scene-particles {position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.lumi-scene-particles i {position:absolute;display:block;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:#ffe5a9;box-shadow:0 0 7px 2px #ffdba65f;opacity:0;animation:lumi-particle-drift var(--d) ease-in-out var(--delay) infinite;will-change:transform,opacity}
+.lumi-scene-particles i:nth-child(1){--x:9%;--y:20%;--s:3px;--d:7s;--delay:-2s;--dx:24px;--dy:-40px}
+.lumi-scene-particles i:nth-child(2){--x:18%;--y:45%;--s:2px;--d:9s;--delay:-6s;--dx:14px;--dy:-52px}
+.lumi-scene-particles i:nth-child(3){--x:31%;--y:12%;--s:3px;--d:8s;--delay:-4s;--dx:-19px;--dy:38px}
+.lumi-scene-particles i:nth-child(4){--x:77%;--y:15%;--s:4px;--d:7s;--delay:-1s;--dx:18px;--dy:45px}
+.lumi-scene-particles i:nth-child(5){--x:87%;--y:32%;--s:2px;--d:10s;--delay:-8s;--dx:-23px;--dy:-47px}
+.lumi-scene-particles i:nth-child(6){--x:92%;--y:51%;--s:3px;--d:8s;--delay:-7s;--dx:-15px;--dy:-52px}
+.lumi-scene-particles i:nth-child(7){--x:7%;--y:66%;--s:3px;--d:10s;--delay:-3s;--dx:28px;--dy:-48px}
+.lumi-scene-particles i:nth-child(8){--x:27%;--y:69%;--s:2px;--d:9s;--delay:-1s;--dx:12px;--dy:-30px}
+.lumi-scene-particles i:nth-child(9){--x:73%;--y:60%;--s:3px;--d:11s;--delay:-5s;--dx:-20px;--dy:-42px}
+.lumi-scene-particles i:nth-child(10){--x:57%;--y:7%;--s:2px;--d:8s;--delay:-6s;--dx:24px;--dy:32px}
+@keyframes lumi-particle-drift {0%,100%{opacity:0;transform:translate(0,0)}15%{opacity:.7}65%{opacity:.55}90%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+.lumi-scene-particles[data-atmosphere="dust"] i {background:#f8d3a2;box-shadow:0 0 5px 1px #e4a95c99}
+.lumi-scene-particles[data-atmosphere="city"] i {background:#f8d7a4;box-shadow:0 0 10px 3px #8ac7ff60;animation-name:lumi-city-glimmer;--s:2px}
+@keyframes lumi-city-glimmer {0%,100%{opacity:.12;transform:scale(.7)}30%{opacity:.65;transform:scale(1.3)}70%{opacity:.22;transform:scale(.85)}}
+.lumi-scene-particles[data-atmosphere="rain"] i {width:1px;height:26px;border-radius:1px;background:linear-gradient(transparent,#c7e4ffb5);box-shadow:none;animation:lumi-rain-drop calc(var(--d) / 5) linear var(--delay) infinite;opacity:.65}
+@keyframes lumi-rain-drop {from{transform:translate(20px,-35vh) rotate(13deg)}to{transform:translate(-65px,70vh) rotate(13deg)}}
+.lumi-story[data-calm="false"] .lumi-stage-layers[data-depth-stage="true"] .lumi-camera[data-motion="none"] {animation:lumi-illustration-drift 12s ease-out both}
+.lumi-story[data-calm="false"] .lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-position="left"] {animation:lumi-actor-arrive-left .65s ease-out both}
+.lumi-story[data-calm="false"] .lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-position="right"] {animation:lumi-actor-arrive-right .65s ease-out both}
+@keyframes lumi-actor-arrive-left {from{opacity:0;translate:-12px 0}to{opacity:1;translate:0 0}}
+@keyframes lumi-actor-arrive-right {from{opacity:0;translate:12px 0}to{opacity:1;translate:0 0}}
+.lumi-story[data-calm="true"] .lumi-scene-particles {display:none}
+@media (prefers-reduced-motion:reduce) {.lumi-scene-particles {display:none!important}.lumi-scene-particles i {animation:none!important}}
+.lumi-scene-particles[data-atmosphere="dust"]::before {content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 92% 70%,#e5a84e27,transparent 45%);animation:lumi-lantern-light 5.3s ease-in-out infinite alternate}
+@keyframes lumi-lantern-light {0%,100%{opacity:.42}40%{opacity:.92}75%{opacity:.64}}
+.lumi-scene-particles[data-atmosphere="holo"] i {height:2px;width:7px;border-radius:1px;background:#a5eafe;box-shadow:0 0 7px 2px #76bce24d;animation-name:lumi-holo-scan}
+@keyframes lumi-holo-scan {0%,100%{opacity:0;transform:translateX(-22px)}20%{opacity:.62}65%{opacity:.38}90%{opacity:0;transform:translateX(38px)}}
