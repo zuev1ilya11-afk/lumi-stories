@@ -294,3 +294,88 @@ test('home phrases are sequential, soft and never change button geometry', async
   await expect(phrases.first()).toHaveCSS('opacity','1');
   for(const phrase of (await phrases.all()).slice(1)) await expect(phrase).toHaveCSS('opacity','0');
 });
+
+test('library shows actual published counts and opens all three stories without changing progress', async ({page}) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await installTelegram(page, await signTelegramInitData());
+  const store=createMockApiStore();
+  store.progress={storyId:'last-online',seasonId:'season-1',episodeId:'last-online-s1-e2',sceneId:'ep2_morning',junhoScore:2,taeyunScore:1,truthScore:3,riskScore:0,flags:{first_impression:'warm'}};
+  const saved=structuredClone(store.progress);
+  await installMockLumiApi(page,store);
+  await page.route('http://lumi.test/progress?**',async route=>{
+    if(new URL(route.request().url()).searchParams.get('storyId')==='last-online')return route.fallback();
+    await route.fulfill({json:{progress:null},headers:{'Access-Control-Allow-Origin':'*'}});
+  });
+  await page.goto('/');
+  await page.getByRole('button',{name:'Истории',exact:true}).click();
+  const library=page.getByRole('region',{name:'Истории'});
+  await expect(library).toContainText('3 истории · 11 эпизодов');
+  const current=page.getByRole('button',{name:'Открыть историю «Последний онлайн»'});
+  await expect(current).toHaveAttribute('data-reading','true');
+  await expect(current).toContainText('Эпизод 2');
+  await expect(current).toContainText('Продолжить');
+  await expect(library.locator('[data-reading="true"]')).toHaveCount(1);
+  await expect(page.getByRole('button',{name:'Открыть историю «Память на двоих»'})).toContainText('1 эпизод');
+  await library.locator('img').evaluateAll(imgs=>Promise.all(imgs.map(img=>(img as HTMLImageElement).decode())));
+  const nav=await page.getByRole('navigation').boundingBox();
+  for(const card of await library.locator('.lumi-story-card').all()){
+    const b=(await card.boundingBox())!;
+    expect(b.y+b.height).toBeLessThanOrEqual(nav!.y);
+  }
+  await page.screenshot({path:'test-results/library-with-progress.png',animations:'disabled'});
+  for(const [title,id] of [['Последний онлайн','last-online'],['Дом чёрных роз','house-of-black-roses'],['Память на двоих','memory-for-two']]){
+    await page.getByRole('button',{name:`Открыть историю «${title}»`,exact:true}).click();
+    await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',id);
+    await page.getByRole('button',{name:'Назад',exact:true}).click();
+    await page.getByRole('button',{name:'Истории',exact:true}).click();
+  }
+  expect(store.progress).toEqual(saved);
+  expect(store.saves).toEqual([]);
+});
+
+test('cold library never assumes other stories unread; Roses resumes and completed pilot does not restart or offer the season', async ({page})=>{
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await installTelegram(page,await signTelegramInitData());
+  const store=createMockApiStore(false);
+  await installMockLumiApi(page,store);
+  const state={junhoScore:2,taeyunScore:1,truthScore:3,riskScore:0,flags:{}};
+  const roses={storyId:'house-of-black-roses',seasonId:'season-1',episodeId:'house-of-black-roses-s1-e2',sceneId:'gothic_ep2_morning',...state};
+  const pilot={storyId:'memory-for-two',seasonId:'season-1',episodeId:'memory-for-two-s1-e1',sceneId:'mem_ep1_end',...state};
+  await page.route('http://lumi.test/progress?**',async route=>{
+    const id=new URL(route.request().url()).searchParams.get('storyId');
+    await route.fulfill({json:{progress:id===roses.storyId?roses:id===pilot.storyId?pilot:null},headers:{'Access-Control-Allow-Origin':'*'}});
+  });
+  let invoices=0;
+  await page.route('http://lumi.test/payments/invoice**',async route=>{invoices++;await route.abort();});
+  await page.goto('/');
+  const library=page.getByRole('region',{name:'Истории'});
+  await page.getByRole('button',{name:'Истории',exact:true}).click();
+  await expect(library).toContainText('3 истории · 11 эпизодов');
+  await expect(library).not.toContainText('Не начато');
+  await expect(library.locator('[data-reading="true"]')).toHaveCount(0);
+  await page.getByRole('button',{name:'Открыть историю «Дом чёрных роз»'}).click();
+  await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',roses.storyId);
+  await page.locator('.lumi-season').getByRole('button',{name:'Продолжить',exact:true}).click();
+  await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',roses.sceneId);
+  await page.getByRole('button',{name:'Меню',exact:true}).click();
+  await page.getByRole('button',{name:'Назад',exact:true}).click();
+  await page.getByRole('button',{name:'Истории',exact:true}).click();
+  await page.getByRole('button',{name:'Открыть историю «Память на двоих»'}).click();
+  await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',pilot.storyId);
+  await expect(page.getByText('В разработке',{exact:true})).toHaveCount(4);
+  await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
+  await expect(page.locator('[data-episode-id="memory-for-two-s1-e1"]')).toContainText('Завершён');
+  await page.getByRole('button',{name:'Назад',exact:true}).click();
+  await page.getByRole('button',{name:'Истории',exact:true}).click();
+  const pilotCard=page.getByRole('button',{name:'Открыть историю «Память на двоих»'});
+  await expect(pilotCard).toContainText('Эпизод 1 завершён');
+  await expect(pilotCard).not.toContainText('Продолжить');
+  await pilotCard.click();
+  await page.locator('.lumi-season').getByRole('button',{name:'Продолжить',exact:true}).click();
+  await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',pilot.sceneId);
+  for(let i=0;i<2;i++)await page.getByRole('button',{name:'Продолжить',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'Эпизод 2 в разработке'})).toBeVisible();
+  expect(invoices).toBe(0);
+  expect(store.saves).toEqual([]);
+});

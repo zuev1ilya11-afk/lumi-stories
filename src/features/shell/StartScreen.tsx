@@ -12,6 +12,7 @@ type StartScreenProps = {
   hasProgress?: boolean;
   currentStoryId?: string;
   currentEpisodeId?: string;
+  currentEpisodeCompleted?: boolean;
   season1Owned?: boolean;
   season1PriceStars?: number;
 };
@@ -66,14 +67,18 @@ function Navigation({ tab, onTab }: { tab: StartTab; onTab(tab: StartTab): void 
   );
 }
 
-function storyCover(story: (typeof STORY_CATALOG)[number]): string {
-  if (story.coverAsset) {
-    return `linear-gradient(180deg, transparent 30%, rgba(7,5,12,.82) 100%), url(${publicAsset(story.coverAsset)})`;
-  }
-  if (story.theme === 'gothic') {
-    return 'radial-gradient(circle at 50% 18%, rgba(202,190,217,.28), transparent 19%), linear-gradient(160deg, #17111e 0%, #261428 42%, #09080d 100%)';
-  }
-  return 'linear-gradient(160deg, #21162c, #0a0910)';
+function countLabel(count: number, forms: [string, string, string]): string {
+  const last = count % 10, lastTwo = count % 100;
+  const form = lastTwo >= 11 && lastTwo <= 14 ? forms[2] : last === 1 ? forms[0] : last >= 2 && last <= 4 ? forms[1] : forms[2];
+  return `${count} ${form}`;
+}
+
+function publishedCount(story: (typeof STORY_CATALOG)[number]): number {
+  return story.episodes.filter(episode => Boolean(episode.id)).length;
+}
+
+function episodeCount(count: number): string {
+  return countLabel(count, ['эпизод', 'эпизода', 'эпизодов']);
 }
 
 export function StartScreen({
@@ -83,6 +88,7 @@ export function StartScreen({
   hasProgress = false,
   currentStoryId = 'last-online',
   currentEpisodeId = 'last-online-s1-e1',
+  currentEpisodeCompleted = false,
   season1Owned = false,
   season1PriceStars = 149,
 }: StartScreenProps) {
@@ -148,43 +154,44 @@ export function StartScreen({
 
       {tab === 'stories' ? (
         <section className="lumi-start__panel lumi-stories-library" aria-label="Истории">
-          <p className="lumi-eyebrow">Библиотека</p>
-          <h1>Истории</h1>
-          <p className="lumi-start__panel-muted">Выбери историю, в которую хочешь погрузиться.</p>
-
+          <div className="lumi-library__heading">
+            <h1>Библиотека</h1>
+            <p>{countLabel(STORY_CATALOG.filter(story => story.available).length, ['история', 'истории', 'историй'])} · {episodeCount(STORY_CATALOG.filter(story => story.available).reduce((sum, story) => sum + publishedCount(story), 0))}</p>
+          </div>
           <div className="lumi-story-catalog">
             {STORY_CATALOG.map(story => {
-              const isCurrentStory = story.id === currentStoryId;
-              const progressLabel = isCurrentStory
-                ? (hasProgress ? `${episodeLabel(currentEpisodeId)} · продолжить` : 'Эпизод 1 · бесплатно')
-                : story.pilot ? 'Премьера · Эпизод 1' : `Эпизоды 1–${story.episodes.length}`;
-
+              const reading = story.available && story.id === currentStoryId && hasProgress;
+              const count = publishedCount(story);
               return (
                 <button
                   className={`lumi-story-card${story.available ? '' : ' is-coming'}`}
                   type="button"
                   key={story.id}
+                  data-reading={reading}
+                  data-story-id={story.id}
                   disabled={!story.available}
                   aria-label={story.available ? `Открыть историю «${story.title}»` : `История «${story.title}» скоро`}
                   onClick={() => openStory(story.id)}
                 >
-                  <span
-                    className="lumi-story-card__cover"
-                    aria-hidden="true"
-                    style={{ backgroundImage: storyCover(story) }}
-                  />
+                  <span className="lumi-story-card__cover" aria-hidden="true">
+                    {story.coverAsset ? <img src={publicAsset(story.coverAsset)} alt="" /> : <Icon name="book" />}
+                  </span>
                   <span className="lumi-story-card__body">
-                    <small>{story.seasonLabel}</small>
+                    <span className="lumi-story-card__meta">{story.genre ?? story.seasonLabel}</span>
                     <strong>{story.title}</strong>
-                    <span>{story.description}</span>
-                    <span className="lumi-story-card__footer"><b>{story.available ? progressLabel : 'Скоро'}</b>{story.available && <span className="lumi-story-card__open">Открыть <Icon name="arrow" /></span>}</span>
+                    <span className="lumi-story-card__description">{story.description}</span>
+                    <span className="lumi-story-card__footer">
+                      <span className="lumi-story-card__status">
+                        <span>{story.available ? episodeCount(count) : 'Скоро'}</span>
+                        {reading ? <span className="lumi-story-card__reading">{episodeLabel(currentEpisodeId)}{currentEpisodeCompleted ? ' завершён' : ''}</span> : story.available && count > 0 ? <span className="lumi-story-card__premiere">{story.pilot ? 'Премьера · бесплатно' : '1-й бесплатно'}</span> : null}
+                      </span>
+                      {story.available && <span className="lumi-story-card__open">{reading && !currentEpisodeCompleted ? 'Продолжить' : 'Открыть'} <Icon name="arrow" /></span>}
+                    </span>
                   </span>
                 </button>
               );
             })}
           </div>
-
-          <p className="lumi-story-catalog__note">Новые истории будут автоматически появляться в этой библиотеке.</p>
         </section>
       ) : null}
 

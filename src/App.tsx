@@ -71,6 +71,7 @@ function StoryFrame(props: StoryFrameProps) {
     hasProgress={hasProgress}
     currentStoryId={props.storyId}
     currentEpisodeId={episode.id}
+    currentEpisodeCompleted={episodeCompleted}
     season1Owned={props.season1Owned}
     season1PriceStars={props.season1PriceStars}
   />;

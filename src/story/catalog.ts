@@ -9,6 +9,7 @@ export type StoryCatalogEntry = {
   order: number;
   title: string;
   description: string;
+  genre?: string;
   coverAsset?: string;
   seasonLabel: string;
   available: boolean;
@@ -22,6 +23,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
     id: 'last-online',
     order: 1,
     title: 'Последний онлайн',
+    genre: 'Романтика и тайна',
     description: 'Новый город. Загадочный сосед. И сообщения с аккаунта девушки, исчезнувшей три года назад.',
     coverAsset: 'assets/last-online/cover.webp',
     seasonLabel: 'Сезон 1',
@@ -38,6 +40,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
     id: 'house-of-black-roses',
     order: 2,
     title: 'Дом чёрных роз',
+    genre: 'Готическая мистика',
     coverAsset: 'assets/house-of-black-roses/v1/ravenhall-exterior.webp',
     description: 'Старинное поместье. Три запрета. И портрет женщины, умершей 125 лет назад с твоим лицом.',
     seasonLabel: 'Сезон 1',
@@ -55,6 +58,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
     id: 'memory-for-two',
     order: 3,
     title: 'Память на двоих',
+    genre: 'Научная фантастика',
     description: 'Астера, 2086. Чужой архив хранит воспоминание о свадьбе, которой не было.',
     coverAsset: 'assets/memory-for-two/ep1/wedding.webp',
     seasonLabel: 'Сезон 1',
