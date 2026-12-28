@@ -128,3 +128,19 @@ it('opens completed Black Roses episodes with the shared replay controls and pre
   expect(screen.getByText('Текущий эпизод')).toBeVisible();
   expect(saveProgress).not.toHaveBeenCalled();
 });
+
+it('returns from a catalogue story to the catalogue, including after switching stories', async () => {
+  connected(saved, true);
+  loadProgress.mockResolvedValue(null);
+  getPaymentStatus.mockResolvedValue({storyId:'house-of-black-roses',seasonId:'season-1',season1Owned:false,priceStars:249});
+  render(<App production />);
+  fireEvent.click(await screen.findByRole('button', { name: 'Истории' }));
+  for (const title of ['Последний онлайн','Дом чёрных роз']) {
+    fireEvent.click(screen.getByRole('button',{name:`Открыть историю «${title}»`}));
+    await screen.findByRole('heading',{name:title});
+    fireEvent.click(screen.getByRole('button',{name:'Назад'}));
+    expect(screen.getByRole('region',{name:'Истории'})).toBeVisible();
+    expect(screen.getByRole('button',{name:'Истории'})).toHaveAttribute('aria-current','page');
+  }
+  expect(saveProgress).not.toHaveBeenCalled();
+});

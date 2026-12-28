@@ -32,3 +32,12 @@ it('tracks Episode 3 and exposes only completed recaps and unlocks Episode 4 aft
   expect(onOpenRecap).toHaveBeenLastCalledWith('last-online-s1-e3');
   expect(within(screen.getByText('Ночь исчезновения').closest('article')!).getByText('Доступно')).toBeVisible();
 });
+
+
+it('opens the current episode directly from its row without unlocking future episodes', () => {
+  const onPlay = vi.fn();
+  render(<SeasonScreen hasProgress currentEpisodeId="last-online-s1-e2" onPlay={onPlay} onBack={vi.fn()} />);
+  fireEvent.click(screen.getByRole('button', { name: /Эпизод 2:.*Продолжить/ }));
+  expect(onPlay).toHaveBeenCalledOnce();
+  expect(screen.queryByRole('button', {name:/Эпизод 3:/})).not.toBeInTheDocument();
+});

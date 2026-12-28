@@ -55,4 +55,18 @@ describe('PrototypePaywall', () => {
     expect(onPurchased).not.toHaveBeenCalled();
     expect(mocks.getPaymentStatus).not.toHaveBeenCalled();
   });
+  it('keeps a safe status-check action when connectivity fails after Telegram accepts the payment', async () => {
+    mocks.getPaymentStatus.mockRejectedValueOnce(new Error('offline')).mockRejectedValueOnce(new Error('offline')).mockResolvedValue({ season1Owned: true, priceStars: 149 });
+    const onPurchased = vi.fn();
+    render(<PrototypePaywall onPurchased={onPurchased} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Купить за 149 ⭐' }));
+    const check = await screen.findByRole('button', { name: 'Проверить оплату' });
+    expect(screen.queryByRole('button', { name: 'Купить за 149 ⭐' })).not.toBeInTheDocument();
+    fireEvent.click(check);
+    await screen.findByText(/Не удалось проверить оплату/);
+    fireEvent.click(screen.getByRole('button', { name: 'Проверить оплату' }));
+    await waitFor(() => expect(onPurchased).toHaveBeenCalledOnce());
+    expect(mocks.createSeasonInvoice).toHaveBeenCalledOnce();
+  });
+
 });

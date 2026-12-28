@@ -39,6 +39,7 @@ type StoryFrameProps = {
 function StoryFrame(props: StoryFrameProps) {
   const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread'>(props.initialScreen ?? 'start');
   const [recapEpisodeId, setRecapEpisodeId] = useState<string>();
+  const [startTab, setStartTab] = useState<'home' | 'stories'>('home');
   const story = getStoryRuntime(props.storyId);
   const { sceneId, storyState } = props.progress;
   const episode = getStoryEpisode(props.storyId, props.progress.episodeId);
@@ -72,6 +73,7 @@ function StoryFrame(props: StoryFrameProps) {
 
   if (screen === 'reread' && canReread) return <RereadScreen story={story} canonical={props.progress} onExit={() => setScreen('season')} />;
   if (screen === 'start') return <StartScreen
+    initialTab={startTab}
     onStart={() => setScreen('season')}
     onOpenStory={openStory}
     userDisplayName={props.userDisplayName}
@@ -92,7 +94,7 @@ function StoryFrame(props: StoryFrameProps) {
     onPlay={openSavedEpisode}
     onOpenRecap={openRecap}
     onReread={canReread ? openReread : undefined}
-    onBack={() => setScreen('start')}
+    onBack={() => { setStartTab('stories'); setScreen('start'); }}
   />;
   if (screen === 'recap' && recapEpisodeId) return <EpisodeRecap
     episodeId={recapEpisodeId}

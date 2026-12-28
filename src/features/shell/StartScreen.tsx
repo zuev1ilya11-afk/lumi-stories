@@ -7,6 +7,7 @@ import { getEpisodeNumber } from '../../story/episodes';
 
 type StartScreenProps = {
   onStart(): void;
+  initialTab?: StartTab;
   onOpenStory?(storyId: string): void;
   userDisplayName?: string;
   hasProgress?: boolean;
@@ -83,6 +84,7 @@ function episodeCount(count: number): string {
 
 export function StartScreen({
   onStart,
+  initialTab = 'home',
   onOpenStory,
   userDisplayName = 'Игрок LUMI',
   hasProgress = false,
@@ -92,7 +94,7 @@ export function StartScreen({
   season1Owned = false,
   season1PriceStars = 149,
 }: StartScreenProps) {
-  const [tab, setTab] = useState<StartTab>('home');
+  const [tab, setTab] = useState<StartTab>(initialTab);
   const [motionEnabled, toggleMotion] = useInterfacePreference('motion');
   const systemReduced = useReducedMotion();
   const [hapticsEnabled, toggleHaptics] = useInterfacePreference('haptics');
@@ -206,7 +208,7 @@ export function StartScreen({
             <article className="lumi-start__card">
               <small>Текущая история</small>
               <strong>{currentStory.title}</strong>
-              <span>{episodeLabel(currentEpisodeId)} · {hasProgress ? 'в процессе' : 'не начато'}</span>
+              <span>{episodeLabel(currentEpisodeId)} · {currentEpisodeCompleted ? 'завершён' : hasProgress ? 'в процессе' : 'не начато'}</span>
             </article>
             <article className="lumi-start__card">
               <small>Доступ к сезону</small>

@@ -141,3 +141,10 @@ it('shows published episode counts, genres and only the active story progress in
   expect(pilot).not.toHaveTextContent('Продолжить');
   expect(library.querySelectorAll('img')).toHaveLength(3);
 });
+
+it('does not describe a completed pilot as an unfinished episode in the profile', () => {
+  render(<StartScreen onStart={vi.fn()} hasProgress currentStoryId="memory-for-two" currentEpisodeId="memory-for-two-s1-e1" currentEpisodeCompleted season1PriceStars={0} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Профиль' }));
+  expect(screen.getByText('Эпизод 1 · завершён')).toBeVisible();
+  expect(screen.queryByText('Эпизод 1 · в процессе')).not.toBeInTheDocument();
+});

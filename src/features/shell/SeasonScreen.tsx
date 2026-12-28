@@ -87,9 +87,12 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
           const episodeNumber = Number(number);
           const {state,label} = episodeStatus(episodeNumber, episodeId);
           const locked = state==='planned'||state==='paid'||state==='locked';
-          const selectable = Boolean(episodeId && onOpenRecap && state==='completed' && !locked);
+          const recap = Boolean(episodeId && onOpenRecap && state==='completed');
+          const playable = Boolean(episodeId && episodeNumber === currentEpisode && !episodeCompleted && !locked);
+          const selectable = recap || playable;
           const activate = () => {
-            if (selectable && episodeId) onOpenRecap?.(episodeId);
+            if (recap && episodeId) onOpenRecap?.(episodeId);
+            else if (playable) onPlay();
           };
           return (
           <article
@@ -99,7 +102,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
             data-episode-id={episodeId}
             role={selectable ? 'button' : undefined}
             tabIndex={selectable ? 0 : undefined}
-            aria-label={selectable ? `Эпизод ${episodeNumber}: ${title}. Краткая сводка` : undefined}
+            aria-label={selectable ? `Эпизод ${episodeNumber}: ${title}. ${recap ? 'Краткая сводка' : hasProgress ? 'Продолжить' : 'Начать'}` : undefined}
             onClick={activate}
             onKeyDown={event => {
               if (!selectable || (event.key !== 'Enter' && event.key !== ' ')) return;

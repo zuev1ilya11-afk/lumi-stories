@@ -46,6 +46,7 @@ export function PrototypePaywall({
 }: Props = {}) {
   const [pending, setPending] = useState(false);
   const [checking, setChecking] = useState(false);
+  const [awaitingConfirmation, setAwaitingConfirmation] = useState(false);
   const [notice, setNotice] = useState<string>();
   const storyTitle = getStoryCatalogEntry(storyId).title;
   const offer = `season:${storyId}:${seasonId}`;
@@ -61,6 +62,7 @@ export function PrototypePaywall({
       if (owned) {
         setNotice('Покупка подтверждена. Продолжение открыто.');
         await onPurchased?.();
+        setAwaitingConfirmation(false);
         return true;
       }
       setNotice('Telegram принял оплату, но сервер ещё подтверждает её. Нажмите «Проверить оплату».');
@@ -71,7 +73,7 @@ export function PrototypePaywall({
   }
 
   async function handlePurchase() {
-    if (pending || checking) return;
+    if (pending || checking || awaitingConfirmation) return;
     setPending(true);
     setNotice(undefined);
     void trackEvent('purchase_clicked', { episodeId, sceneId, offer, priceStars });
@@ -94,7 +96,12 @@ export function PrototypePaywall({
         setNotice('Telegram не завершил оплату. Попробуйте ещё раз.');
         return;
       }
-      await confirmOwnership(initData);
+      setAwaitingConfirmation(true);
+      try {
+        await confirmOwnership(initData);
+      } catch {
+        setNotice('Не удалось проверить оплату. Нажмите «Проверить оплату».');
+      }
     } catch {
       setNotice('Не удалось открыть оплату Telegram Stars. Попробуйте ещё раз.');
     } finally {
@@ -122,10 +129,10 @@ export function PrototypePaywall({
       <p>Эпизод 1 — бесплатно. Купи сезон «{storyTitle}», чтобы открыть все опубликованные эпизоды после первого и будущие эпизоды этого сезона.</p>
       <div className="lumi-paywall__offer"><strong>Полный сезон</strong><span>{priceStars} ⭐</span></div>
       <small>Оплата проходит внутри Telegram через Telegram Stars. Доступ выдаётся только после подтверждения платежа Telegram.</small>
-      <button className="lumi-primary" type="button" disabled={pending || checking} onClick={() => void handlePurchase()}>
+      {!awaitingConfirmation && <button className="lumi-primary" type="button" disabled={pending || checking} onClick={() => void handlePurchase()}>
         {pending ? 'Открываем оплату…' : `Купить за ${priceStars} ⭐`}
-      </button>
-      {notice?.includes('подтверждает') || notice === 'Подтверждённой покупки пока нет.' ? (
+      </button>}
+      {awaitingConfirmation ? (
         <button className="lumi-primary" type="button" disabled={pending || checking} onClick={() => void handleCheck()}>
           {checking ? 'Проверяем…' : 'Проверить оплату'}
         </button>
