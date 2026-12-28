@@ -1,3 +1,4 @@
+import memoryEpisodeOneRaw from '../content/memory-for-two/season-1/episode-1.json';
 import episodeOneRaw from '../content/house-of-black-roses/season-1/episode-1.json';
 import episodeTwoBlackRosesRaw from '../content/house-of-black-roses/season-1/episode-2.json';
 import episodeThreeBlackRosesRaw from '../content/house-of-black-roses/season-1/episode-3.json';
@@ -17,7 +18,10 @@ export type StoryRuntime = {
 
 const blackRosesEpisodes: readonly Episode[] = [parseEpisode(episodeOneRaw), parseEpisode(episodeTwoBlackRosesRaw), parseEpisode(episodeThreeBlackRosesRaw), parseEpisode(episodeFourBlackRosesRaw), parseEpisode(episodeFiveBlackRosesRaw)];
 
+const memoryEpisodes = [parseEpisode(memoryEpisodeOneRaw)] as const;
+
 const RUNTIMES: Record<string, StoryRuntime> = {
+  'memory-for-two': { id: 'memory-for-two', seasonId: 'season-1', episodes: memoryEpisodes, firstEpisode: memoryEpisodes[0], free: false },
   'last-online': {
     id: 'last-online',
     seasonId: 'season-1',

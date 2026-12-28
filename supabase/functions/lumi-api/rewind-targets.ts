@@ -7,6 +7,10 @@ export type RewindTarget = {
 };
 
 export const EPISODE_REWIND_TARGETS = {
+  'memory-for-two-s1-e1': {
+    storyId: 'memory-for-two', seasonId: 'season-1', index: 0,
+    startSceneId: 'mem_ep1_city', terminalSceneIds: ['mem_ep1_end'],
+  },
   'last-online-s1-e1': {
     storyId: 'last-online',
     seasonId: 'season-1',

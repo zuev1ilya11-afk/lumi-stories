@@ -51,7 +51,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
           <p className="lumi-eyebrow">История {story.order} · {story.seasonLabel}</p>
           <h1>{story.title}</h1>
           <p>{story.description}</p>
-          {season1PriceStars === 0
+          {story.pilot ? <p>Эпизод 1 — бесплатно. Следующие эпизоды в разработке.</p> : season1PriceStars === 0
             ? <p>Сезон открыт для вашего аккаунта.</p>
             : <p>Эпизод 1 — бесплатно. Полный сезон — {season1PriceStars} ⭐.</p>}
           <button className="lumi-primary" type="button" onClick={onPlay}>

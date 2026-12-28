@@ -13,6 +13,7 @@ export type StoryCatalogEntry = {
   seasonLabel: string;
   available: boolean;
   theme?: 'default' | 'gothic';
+  pilot?: boolean;
   episodes: readonly StoryEpisodeCatalogEntry[];
 };
 
@@ -48,6 +49,23 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
       { number: '03', id: 'house-of-black-roses-s1-e3', title: 'Чёрная роза' },
       { number: '04', id: 'house-of-black-roses-s1-e4', title: 'Бал мёртвых' },
       { number: '05', id: 'house-of-black-roses-s1-e5', title: 'Хозяйка Рейвенхолла' },
+    ],
+  },
+  {
+    id: 'memory-for-two',
+    order: 3,
+    title: 'Память на двоих',
+    description: 'Астера, 2086. Чужой архив хранит воспоминание о свадьбе, которой не было.',
+    coverAsset: 'assets/memory-for-two/ep1/wedding.webp',
+    seasonLabel: 'Сезон 1',
+    available: true,
+    pilot: true,
+    episodes: [
+      { number: '01', id: 'memory-for-two-s1-e1', title: 'Чужое воспоминание' },
+      { number: '02', title: 'Ошибка прошлого' },
+      { number: '03', title: 'Архив 2086' },
+      { number: '04', title: 'Цена правды' },
+      { number: '05', title: 'Помнить тебя' },
     ],
   },
 ];

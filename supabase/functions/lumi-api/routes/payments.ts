@@ -339,6 +339,15 @@ export async function handlePaymentStatus(
   try { player = await verifiedPlayer(request, dependencies); }
   catch { return jsonResponse({ error: 'UNAUTHORIZED' }, 401); }
 
+  // The premiere is free to read, but its unfinished season cannot be sold.
+  const query = new URL(request.url).searchParams;
+  if (query.get('storyId') === 'memory-for-two' && query.get('seasonId') === 'season-1') {
+    return jsonResponse({
+      season1Owned: false, priceStars: 0,
+      episodeRewindPriceStars: player.freeAccess === true ? 0 : dependencies.rewindPriceStars,
+      storyId: 'memory-for-two', seasonId: 'season-1',
+    });
+  }
   const target = requestedSeasonFromUrl(request);
   if (!target) return jsonResponse({ error: 'INVALID_SEASON' }, 400);
 

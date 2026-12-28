@@ -1,0 +1,32 @@
+[
+  {
+    "file": "public/assets/memory-for-two/ep1/lia-lab.webp",
+    "bytes": 146478,
+    "sha256": "0fbf46174039b574bf977850c53e5db85398eec5177d1cdce4381fadfd2eafea"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/wedding.webp",
+    "bytes": 200928,
+    "sha256": "1636f6464abded2e227a4defc7a33ec5d1880902983fa771d28656ac45c1a33d"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/city.webp",
+    "bytes": 305088,
+    "sha256": "0da9312c669de057cd7b2ed22962d559710b9d5743b51814e771108c290d88a7"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/rey-lab.webp",
+    "bytes": 165554,
+    "sha256": "26b10000480b11faca3b4cf8e6c1636a1eeeb3a8eeb430f615ade9d03d88ada4"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/archive.webp",
+    "bytes": 127932,
+    "sha256": "bbc5656b07ceb94d237a4b6b42f0a8671a2fe6f47602a39540825ab8abc5ca02"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/kael-station.webp",
+    "bytes": 148994,
+    "sha256": "fe25c83535191edeca1955f50fd50b1370e41072bd6cf176bb13d6f16edd9ea7"
+  }
+]

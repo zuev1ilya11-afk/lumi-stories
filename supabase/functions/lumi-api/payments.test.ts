@@ -656,3 +656,17 @@ Deno.test('new Black Roses chapters restore scoped entry snapshots, never zero o
     assert(restored.storyId === 'house-of-black-roses' && restored.junhoScore === 7 && restored.taeyunScore === 4 && restored.truthScore === 12 && restored.riskScore === 1 && restored.flags.prior_choice === true, 'checkpoint state lost');
   }
 });
+
+Deno.test('Memory pilot status never creates a paid season, normal rewind rule remains', async()=>{
+ const store=storeMock();
+ const deps=paymentDependencies(store);
+ const init=await validInitData();
+ const status=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId=memory-for-two&seasonId=season-1',{headers:{'X-Telegram-Init-Data':init}}),deps);
+ assert(status.status===200,'pilot status should work');
+ const result=await status.json();
+ assert(result.season1Owned===false && result.priceStars===0 && result.episodeRewindPriceStars===49,'no paid season ownership or price; existing replay price');
+ const invoice=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify({storyId:'memory-for-two',seasonId:'season-1'})}),deps);
+ assert(invoice.status===400,'pilot must not sell future chapters');
+ const reset=await episodeRewindInput('player-555111','memory-for-two-s1-e1' as Parameters<typeof episodeRewindInput>[1],deps.repository);
+ assert(reset.storyId==='memory-for-two' && reset.sceneId==='mem_ep1_city' && reset.junhoScore===0 && Object.keys(reset.flags).length===0,'story-scoped reset');
+});
