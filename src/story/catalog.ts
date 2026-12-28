@@ -72,6 +72,24 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
       { number: '05', title: 'Помнить тебя' },
     ],
   },
+  {
+    id: 'midnight-pulse',
+    order: 4,
+    title: 'Пульс полуночи',
+    genre: 'Городское фэнтези',
+    description: 'Клуб без адреса, исчезнувшая подруга и договор, который забирает следующий рассвет.',
+    coverAsset: 'assets/midnight-pulse/ep1/cover.webp',
+    seasonLabel: 'Сезон 1',
+    available: true,
+    pilot: true,
+    episodes: [
+      { number: '01', id: 'midnight-pulse-s1-e1', title: 'Приглашение без адреса' },
+      { number: '02', title: 'Танец до рассвета' },
+      { number: '03', title: 'Те, кто не отражаются в зеркалах' },
+      { number: '04', title: 'Цена желания' },
+      { number: '05', title: 'Последний рассвет' },
+    ],
+  },
 ];
 
 export function getStoryCatalogEntry(storyId: string): StoryCatalogEntry {

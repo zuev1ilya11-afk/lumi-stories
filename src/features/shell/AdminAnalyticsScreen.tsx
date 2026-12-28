@@ -6,6 +6,7 @@ const stories=[
  {id:'last-online',title:'Последний онлайн'},
  {id:'house-of-black-roses',title:'Дом чёрных роз'},
  {id:'memory-for-two',title:'Память на двоих'},
+ {id:'midnight-pulse',title:'Пульс полуночи'},
 ];
 const fmt=(date:string)=>new Intl.DateTimeFormat('ru-RU',{timeZone:'Europe/Moscow',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}).format(new Date(date));
 const n=(value:number)=>value.toLocaleString('ru-RU');

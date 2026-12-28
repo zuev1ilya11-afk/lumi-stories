@@ -264,3 +264,13 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @keyframes lumi-lantern-light {0%,100%{opacity:.42}40%{opacity:.92}75%{opacity:.64}}
 .lumi-scene-particles[data-atmosphere="holo"] i {height:2px;width:7px;border-radius:1px;background:#a5eafe;box-shadow:0 0 7px 2px #76bce24d;animation-name:lumi-holo-scan}
 @keyframes lumi-holo-scan {0%,100%{opacity:0;transform:translateX(-22px)}20%{opacity:.62}65%{opacity:.38}90%{opacity:0;transform:translateX(38px)}}
+
+/* Midnight Pulse: restrained pink/violet stage movement; no distortion of faces. */
+.lumi-story[data-story-id="midnight-pulse"] { background: #100a16; }
+.lumi-story[data-story-id="midnight-pulse"] .lumi-dialogue { border-color: #b886b459; background: #170f22eb; }
+.lumi-story[data-story-id="midnight-pulse"] .lumi-dialogue__speaker { color: #33152b; background: #efb4d2; }
+.lumi-story[data-story-id="midnight-pulse"] .lumi-choice { border-color: #c489b85c; }
+.lumi-scene-particles[data-atmosphere="neon"] i { background:#eb9dd8;box-shadow:0 0 8px 2px #e866caa0;animation-name:lumi-city-glimmer;--s:2px; }
+.lumi-scene-particles[data-atmosphere="neon"]::before { content:""; position:absolute; inset:0; background:radial-gradient(ellipse at 92% 18%, #ec49b929, transparent 62%); animation:lumi-lantern-light 5.3s ease-in-out infinite alternate; }
+.lumi-story[data-calm="true"] .lumi-scene-particles[data-atmosphere="neon"]::before, .lumi-story[data-calm="true"] .lumi-scene-particles[data-atmosphere="neon"] i {animation:none!important;opacity:0}
+@media (prefers-reduced-motion: reduce) { .lumi-scene-particles[data-atmosphere="neon"]::before { animation:none!important;opacity:0 } }

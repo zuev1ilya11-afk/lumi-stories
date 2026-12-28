@@ -7,6 +7,10 @@ export type RewindTarget = {
 };
 
 export const EPISODE_REWIND_TARGETS = {
+  'midnight-pulse-s1-e1': {
+    storyId: 'midnight-pulse', seasonId: 'season-1', index: 0,
+    startSceneId: 'cold_open', terminalSceneIds: ['reveal_end'],
+  },
   'memory-for-two-s1-e1': {
     storyId: 'memory-for-two', seasonId: 'season-1', index: 0,
     startSceneId: 'mem_ep1_city', terminalSceneIds: ['mem_ep1_end'],

@@ -343,11 +343,12 @@ export async function handlePaymentStatus(
 
   // The premiere is free to read, but its unfinished season cannot be sold.
   const query = new URL(request.url).searchParams;
-  if (query.get('storyId') === 'memory-for-two' && query.get('seasonId') === 'season-1') {
+  const pilotStory = query.get('storyId');
+  if ((pilotStory === 'memory-for-two' || pilotStory === 'midnight-pulse') && query.get('seasonId') === 'season-1') {
     return jsonResponse({
       season1Owned: false, priceStars: 0,
       episodeRewindPriceStars: player.freeAccess === true ? 0 : dependencies.rewindPriceStars,
-      storyId: 'memory-for-two', seasonId: 'season-1',
+      storyId: pilotStory, seasonId: 'season-1',
     });
   }
   const target = requestedSeasonFromUrl(request);

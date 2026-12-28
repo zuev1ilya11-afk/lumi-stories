@@ -684,3 +684,17 @@ Deno.test('referral gift opens only its awarded season, does not create an invoi
   const invoice=await (await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers,body:JSON.stringify({storyId:'house-of-black-roses',seasonId:'season-1'})}),deps)).json();
   assert(invoice.season1Owned===true&&invoice.priceStars===0&&!invoice.invoiceUrl,'gift bypasses invoice');
 });
+
+Deno.test('Midnight Pulse pilot status never creates a paid season, normal rewind rule remains', async()=>{
+ const store=storeMock();
+ const deps=paymentDependencies(store);
+ const init=await validInitData();
+ const status=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId=midnight-pulse&seasonId=season-1',{headers:{'X-Telegram-Init-Data':init}}),deps);
+ assert(status.status===200,'pilot status should work');
+ const result=await status.json();
+ assert(result.season1Owned===false && result.priceStars===0 && result.episodeRewindPriceStars===49,'no paid season ownership or price; existing replay price');
+ const invoice=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify({storyId:'midnight-pulse',seasonId:'season-1'})}),deps);
+ assert(invoice.status===400,'pilot must not sell future chapters');
+ const reset=await episodeRewindInput('player-555111','midnight-pulse-s1-e1' as Parameters<typeof episodeRewindInput>[1],deps.repository);
+ assert(reset.storyId==='midnight-pulse' && reset.sceneId==='cold_open' && reset.junhoScore===0 && Object.keys(reset.flags).length===0,'story-scoped reset');
+});

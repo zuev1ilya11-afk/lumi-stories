@@ -51,7 +51,7 @@ export function StoryScreen(props: Props) {
 
 function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, scene, viewScene, viewEpisode, variantStatus, state, onChoose, onAdvance, onMenu, nextEpisode, onNextEpisode, disabled = false, analytics = false, replay = false, season1Owned = false, season1PriceStars = 149, onRefreshOwnership, previous, onArt, chatHistory, onHistory, autoReading, onToggleAuto }: Props & { autoReading: boolean; onToggleAuto(): void; scene: Scene; viewScene: Scene; viewEpisode: Episode; variantStatus: "original"|"reviewed"|"preview"|"fallback"; previous?: string; onArt(src?: string): void; chatHistory: ChatTimelineEvent[]; onHistory(messages: ChatTimelineEvent[]): void }) {
   const systemReduced = useReducedMotion();
-  const readingControls = storyId === 'last-online' || storyId === 'house-of-black-roses' || storyId === 'memory-for-two';
+  const readingControls = getStoryCatalogEntry(storyId).available;
   const reduced = systemReduced || (readingControls && !readInterfacePreference('motion'));
   const playback = useBeatPlayback(getSceneBeats(viewScene), reduced);
   const p = getScenePresentation(viewScene, playback.beat);

@@ -5,6 +5,7 @@ const EPISODES = [
   ...Array.from({ length: 5 }, (_, i) => `last-online-s1-e${i + 1}`),
   ...Array.from({ length: 5 }, (_, i) => `house-of-black-roses-s1-e${i + 1}`),
   'memory-for-two-s1-e1',
+  'midnight-pulse-s1-e1',
 ];
 const FIRST = new Set(EPISODES.filter(id => id.endsWith('-e1')));
 const KNOWN = new Set(EPISODES);

@@ -295,7 +295,7 @@ test('home phrases are sequential, soft and never change button geometry', async
   for(const phrase of (await phrases.all()).slice(1)) await expect(phrase).toHaveCSS('opacity','0');
 });
 
-test('library shows actual published counts and opens all three stories without changing progress', async ({page}) => {
+test('library shows actual published counts and opens all four stories without changing progress', async ({page}) => {
   await page.setViewportSize({width:390,height:844});
   await page.emulateMedia({reducedMotion:'reduce'});
   await installTelegram(page, await signTelegramInitData());
@@ -310,7 +310,7 @@ test('library shows actual published counts and opens all three stories without 
   await page.goto('/');
   await page.getByRole('button',{name:'Истории',exact:true}).click();
   const library=page.getByRole('region',{name:'Истории'});
-  await expect(library).toContainText('3 истории · 11 эпизодов');
+  await expect(library).toContainText('4 истории · 12 эпизодов');
   const current=page.getByRole('button',{name:'Открыть историю «Последний онлайн»'});
   await expect(current).toHaveAttribute('data-reading','true');
   await expect(current).toContainText('Эпизод 2');
@@ -320,11 +320,12 @@ test('library shows actual published counts and opens all three stories without 
   await library.locator('img').evaluateAll(imgs=>Promise.all(imgs.map(img=>(img as HTMLImageElement).decode())));
   const nav=await page.getByRole('navigation').boundingBox();
   for(const card of await library.locator('.lumi-story-card').all()){
+    await card.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
     const b=(await card.boundingBox())!;
     expect(b.y+b.height).toBeLessThanOrEqual(nav!.y);
   }
   await page.screenshot({path:'test-results/library-with-progress.png',animations:'disabled'});
-  for(const [title,id] of [['Последний онлайн','last-online'],['Дом чёрных роз','house-of-black-roses'],['Память на двоих','memory-for-two']]){
+  for(const [title,id] of [['Последний онлайн','last-online'],['Дом чёрных роз','house-of-black-roses'],['Память на двоих','memory-for-two'],['Пульс полуночи','midnight-pulse']]){
     await page.getByRole('button',{name:`Открыть историю «${title}»`,exact:true}).click();
     await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',id);
     await page.getByRole('button',{name:'Назад',exact:true}).click();
@@ -351,7 +352,7 @@ test('cold library never assumes other stories unread; Roses resumes and complet
   await page.goto('/');
   const library=page.getByRole('region',{name:'Истории'});
   await page.getByRole('button',{name:'Истории',exact:true}).click();
-  await expect(library).toContainText('3 истории · 11 эпизодов');
+  await expect(library).toContainText('4 истории · 12 эпизодов');
   await expect(library).not.toContainText('Не начато');
   await expect(library.locator('[data-reading="true"]')).toHaveCount(0);
   await page.getByRole('button',{name:'Открыть историю «Дом чёрных роз»'}).click();

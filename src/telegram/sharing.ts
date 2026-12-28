@@ -6,7 +6,7 @@ const BOT = 'https://t.me/lumi_history_bot';
 const PUBLIC_MEDIA = 'https://zuev1ilya11-afk.github.io/lumi-stories/assets/share/';
 const REFERRAL_STORY=/^(last-online|house-of-black-roses)$/;
 const REFERRAL_TOKEN=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const SHAREABLE = ['last-online', 'house-of-black-roses', 'memory-for-two'] as const;
+const SHAREABLE = ['last-online', 'house-of-black-roses', 'memory-for-two', 'midnight-pulse'] as const;
 
 export function resolveSharedStory(initData: string): string | undefined {
   // start_param only selects the catalogue entry; it does not authorize or change progress.
@@ -26,7 +26,7 @@ export function storyShareDetails(storyId: string, referralToken?:string): { tit
   const link = `${BOT}?startapp=${encodeURIComponent(target)}`;
   const title=tr(story.title);
   const lang=getLanguage();
-  const mediaFile=story.id+(lang==='ru'?'':'.'+lang)+'.jpg';
+  const mediaFile=story.id+(lang==='ru'||story.id==='midnight-pulse'?'':'.'+lang)+'.jpg';
   const message=tr("Читаю «{0}» в LUMI. Попробуй и ты ✨",title);
   const messageUrl = new URL('https://t.me/share/url');
   messageUrl.searchParams.set('url', link);
