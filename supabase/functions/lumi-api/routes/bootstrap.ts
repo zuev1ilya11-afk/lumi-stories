@@ -7,6 +7,7 @@ import {
 export type BootstrapPayload = {
   playerId: string;
   telegramUserId: number;
+  adminAnalytics?: boolean;
   season1Owned: boolean;
   season1PriceStars: number;
   episodeRewindPriceStars: number;

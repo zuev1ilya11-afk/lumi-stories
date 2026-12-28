@@ -1,6 +1,7 @@
 import {
   LumiApiError,
   type AnalyticsPayload,
+  type AdminAnalyticsReport,
   type BootstrapResponse,
   type EpisodeRewindInvoiceResponse,
   type EpisodeRewindStatusResponse,
@@ -67,6 +68,10 @@ export function createApiClient({ baseUrl, fetcher = fetch }: ApiClientOptions) 
         method: 'POST',
         headers: telegramHeaders(initData),
       }));
+    },
+
+    async adminAnalytics(initData:string):Promise<AdminAnalyticsReport> {
+      return parseJson<AdminAnalyticsReport>(await fetcher(`${root}/admin/analytics`,{headers:telegramHeaders(initData),cache:'no-store'}));
     },
 
     async loadProgress(initData: string, storyId = STORY_ID, seasonId = SEASON_ID): Promise<ProgressDto | null> {
@@ -164,4 +169,9 @@ export function getEpisodeRewindStatus(initData: string, episodeId: string): Pro
 
 export function sendAnalytics(initData: string, event: AnalyticsPayload): Promise<void> {
   return createApiClient({ baseUrl: configuredBaseUrl() }).sendAnalytics(initData, event);
+}
+
+
+export function getAdminAnalytics(initData:string):Promise<AdminAnalyticsReport>{
+  return createApiClient({baseUrl:configuredBaseUrl()}).adminAnalytics(initData);
 }

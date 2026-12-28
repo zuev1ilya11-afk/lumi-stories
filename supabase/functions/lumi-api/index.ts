@@ -15,6 +15,7 @@ import {
   sendTelegramMessage,
 } from '../_shared/telegram-bot.ts';
 import { handleAnalytics } from './routes/analytics.ts';
+import { handleAdminAnalytics,fetchAnalyticsReport,isAnalyticsAdmin } from './routes/admin-analytics.ts';
 import { handleBootstrap } from './routes/bootstrap.ts';
 import { handleCreateEpisodeRewindInvoice, handleCreateSeasonInvoice, handleEpisodeRewindStatus, handlePaymentStatus, seasonAccess } from './routes/payments.ts';
 import { handleProgress } from './routes/progress.ts';
@@ -108,6 +109,7 @@ Deno.serve(async (request: Request) => {
   }
 
   const nowSeconds = Math.floor(Date.now() / 1000);
+  const authorizeAnalytics=async (id:number)=>{const {supabaseUrl,secretKey}=runtimeCredentials();return isAnalyticsAdmin(supabaseUrl,secretKey,id);};
 
   if (url.pathname.endsWith('/bootstrap')) {
     return handleBootstrap(request, {
@@ -125,6 +127,7 @@ Deno.serve(async (request: Request) => {
           return {
             playerId: player.id,
             telegramUserId: player.telegramUserId,
+            adminAnalytics:await authorizeAnalytics(user.id),
             ...access,
             episodeRewindPriceStars: playerAccess(player, ACCESS_POLICY).episodeRewindPriceStars,
             progress,
@@ -179,6 +182,13 @@ Deno.serve(async (request: Request) => {
           store: paymentStore,
         })
       ).season1Owned,
+    });
+  }
+
+  if (url.pathname.endsWith('/admin/analytics')) {
+    return handleAdminAnalytics(request,{
+      botToken,nowSeconds,authorize:authorizeAnalytics,
+      readReport:()=>{const {supabaseUrl,secretKey}=runtimeCredentials();return fetchAnalyticsReport(supabaseUrl,secretKey,new Date().toISOString());},
     });
   }
 

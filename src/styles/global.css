@@ -891,3 +891,34 @@ button { color: inherit; }
 .lumi-language__options button {min-width:0;padding:12px 6px;border:1px solid rgba(255,255,255,.18);background:rgba(12,9,24,.75);color:inherit;border-radius:12px;overflow-wrap:anywhere;}
 .lumi-language__options button[aria-pressed=true] {border-color:#d6b7ef;background:rgba(186,142,235,.16);}
 .lumi-start__nav button {min-width:0;overflow-wrap:anywhere;font-size:clamp(9px,2.7vw,12px);}
+
+/* Private owner dashboard, within the same mobile shell as the reader. */
+.lumi-admin {min-height:100dvh;max-width:520px;margin:0 auto;padding:16px 16px 28px;background:#100e18;color:#f5eef9;box-sizing:border-box;display:grid;align-content:start;gap:14px}
+.lumi-admin__top {display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:var(--lumi-safe-top,0px)}
+.lumi-admin__top span {font:600 .65rem/1.2 system-ui;letter-spacing:.15em;color:#d4b8db}
+.lumi-admin__top button {background:#211b2c;color:#f5eef9;border:1px solid #e8c5ed25;border-radius:50%;width:44px;height:44px;font-size:1.55rem}
+.lumi-admin__intro p {margin:0;color:#d5b9e3;font-size:.66rem;letter-spacing:.15em}
+.lumi-admin__intro h1 {margin:4px 0;font:400 2.15rem/1.1 Georgia,serif}
+.lumi-admin__intro small,.lumi-admin footer {color:#b4a9c2;font-size:.73rem;line-height:1.6}
+.lumi-admin__switch {display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#20182b;padding:4px;border-radius:12px}
+.lumi-admin__switch button {min-height:42px;border:0;border-radius:9px;color:#d6c5dc;background:transparent;font:600 .82rem system-ui}
+.lumi-admin__switch button[aria-pressed=true] {background:#614d79;color:#fff}
+.lumi-admin__grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.lumi-admin__metric,.lumi-admin__card {border:1px solid #dcb4e32b;border-radius:16px;background:#1a1524;padding:13px}
+.lumi-admin__metric {display:grid;gap:7px;min-height:76px;align-content:space-between}
+.lumi-admin__metric small,.lumi-admin__card small,.lumi-admin__card p {font-size:.73rem;line-height:1.45;color:#c6b8d2;margin:0}
+.lumi-admin__metric strong {font:600 1.65rem/1 system-ui;color:#f6e8fb}
+.lumi-admin__card h2 {margin:0 0 7px;font:400 1.2rem Georgia,serif}
+.lumi-admin__card h2 span {font:600 .75rem system-ui;color:#d7b8e3}
+.lumi-admin__funnel {margin-top:17px}
+.lumi-admin__funnel>div:first-child,.lumi-admin__episode,.lumi-admin__reader>div:first-child,.lumi-admin__reader p {display:flex;justify-content:space-between;align-items:center;gap:8px}
+.lumi-admin__funnel strong,.lumi-admin__episode span {font-size:.82rem}
+.lumi-admin__funnel b,.lumi-admin__episode b {color:#dfc4ef;font-size:.8rem;white-space:nowrap}
+.lumi-admin__bar {height:6px;border-radius:6px;background:#352a43;margin:6px 0}
+.lumi-admin__bar i {height:100%;display:block;background:linear-gradient(90deg,#9b75c6,#e2c1f1);border-radius:6px}
+.lumi-admin__episodes h3 {font-size:.86rem;color:#dbbce8;margin:15px 0 4px}
+.lumi-admin__episode {padding:8px 0;border-bottom:1px solid #dcb4e315}
+.lumi-admin__reader {border-top:1px solid #dcb4e32b;margin-top:12px;padding-top:12px}
+.lumi-admin__reader strong {font-size:.8rem;color:#e5c4f2}
+.lumi-admin__reader p {padding:4px 0}
+.lumi-admin__reader b {white-space:nowrap;color:#c8eed2;font-size:.7rem}

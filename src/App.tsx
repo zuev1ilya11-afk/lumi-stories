@@ -4,6 +4,7 @@ import { trackEvent } from './analytics/events';
 import { EpisodeRecap } from './features/shell/EpisodeRecap';
 import { SeasonScreen } from './features/shell/SeasonScreen';
 import { StartScreen } from './features/shell/StartScreen';
+import { AdminAnalyticsScreen } from './features/shell/AdminAnalyticsScreen';
 import { StoryScreen } from './features/story/StoryScreen';
 import { RereadScreen } from './features/story/RereadScreen';
 import { completedEpisodes } from './progress/reread';
@@ -35,12 +36,13 @@ type StoryFrameProps = {
   onRetry?(): Promise<void>;
   analytics?: boolean;
   userDisplayName?: string;
+  adminInitData?:string;
 };
 
 function StoryFrame(props: StoryFrameProps) {
-  const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread'>(props.initialScreen ?? 'start');
+  const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread' | 'admin'>(props.initialScreen ?? 'start');
   const [recapEpisodeId, setRecapEpisodeId] = useState<string>();
-  const [startTab, setStartTab] = useState<'home' | 'stories'>('home');
+  const [startTab, setStartTab] = useState<'home' | 'stories' | 'settings'>('home');
   const story = getStoryRuntime(props.storyId);
   const { sceneId, storyState } = props.progress;
   const episode = getStoryEpisode(props.storyId, props.progress.episodeId);
@@ -73,11 +75,13 @@ function StoryFrame(props: StoryFrameProps) {
   }
 
   if (screen === 'reread' && canReread) return <RereadScreen story={story} canonical={props.progress} onExit={() => setScreen('season')} />;
+  if (screen === 'admin' && props.adminInitData) return <AdminAnalyticsScreen initData={props.adminInitData} onBack={()=>{setStartTab('settings');setScreen('start');}} />;
   if (screen === 'start') return <StartScreen
     initialTab={startTab}
     onStart={() => setScreen('season')}
     onOpenStory={openStory}
     userDisplayName={props.userDisplayName}
+    onOpenAdmin={props.adminInitData ? ()=>setScreen('admin') : undefined}
     hasProgress={hasProgress}
     currentStoryId={props.storyId}
     currentEpisodeId={episode.id}
@@ -164,6 +168,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     season1PriceStars={progress.season1PriceStars}
     episodeRewindPriceStars={progress.episodeRewindPriceStars}
     userDisplayName={context.userDisplayName}
+    adminInitData={progress.adminAnalytics ? context.initData : undefined}
     onOpenStory={selectStory}
     onRewindComplete={async () => { await progress.reload(); }}
     onChoose={progress.choose}

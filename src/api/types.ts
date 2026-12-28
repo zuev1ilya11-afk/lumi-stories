@@ -14,6 +14,7 @@ export type ProgressDto = {
 export type BootstrapResponse = {
   playerId: string;
   telegramUserId: number;
+  adminAnalytics?: boolean;
   season1Owned: boolean;
   season1PriceStars?: number;
   episodeRewindPriceStars?: number;
@@ -57,4 +58,14 @@ export type AnalyticsPayload = {
   episodeId?: string;
   sceneId?: string;
   metadata?: Record<string, unknown>;
+};
+
+
+export type ReaderAnalyticsSummary = { opened:number; startedFirst:number; finishedFirst:number; payingReaders:number; purchases:number; stars:number };
+export type AdminAnalyticsReport = {
+  updatedAt:string; registered:number; registeredToday:number; excludedTests:number;
+  today:ReaderAnalyticsSummary; total:ReaderAnalyticsSummary;
+  episodes:{episodeId:string;started:number;finished:number;todayStarted:number;todayFinished:number}[];
+  readers:{code:string;lastActivity:string;started:string[];finished:string[]}[];
+  readerCount:number;
 };

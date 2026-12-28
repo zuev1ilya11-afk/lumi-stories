@@ -18,6 +18,7 @@ type StartScreenProps = {
   currentEpisodeCompleted?: boolean;
   season1Owned?: boolean;
   season1PriceStars?: number;
+  onOpenAdmin?():void;
 };
 
 type StartTab = 'home' | 'stories' | 'profile' | 'settings';
@@ -95,6 +96,7 @@ export function StartScreen({
   currentEpisodeCompleted = false,
   season1Owned = false,
   season1PriceStars = 149,
+  onOpenAdmin,
 }: StartScreenProps) {
   const language = useLanguage();
   const [tab, setTab] = useState<StartTab>(initialTab);
@@ -234,11 +236,11 @@ export function StartScreen({
           <p className="lumi-start__panel-muted">{tr("Интерфейс и ощущения от истории")}</p>
 
           <div className="lumi-settings">
+            {onOpenAdmin ? <button className="lumi-settings__row" type="button" onClick={onOpenAdmin}><span><strong>{tr("Статистика LUMI")}</strong><small>{tr("Только для владельца")}</small></span><b>›</b></button> : null}
             <section className="lumi-language" aria-label={tr("Язык интерфейса")}>
               <strong>{tr("Язык")}</strong>
               <div className="lumi-language__options">{LANGUAGES.map(item => <button key={item.code} type="button" lang={item.code} aria-pressed={language===item.code} onClick={()=>setLanguage(item.code)}>{item.label}</button>)}</div>
             </section>
-            {language!=="ru" && <p className="lumi-settings__note" role="status">{tr("Переводы историй готовятся. Пока текст истории на русском.")}</p>}
             <button type="button" className="lumi-settings__row" aria-pressed={motionEnabled} onClick={toggleMotion}>
               <span><strong>{tr("Анимации интерфейса")}</strong><small>{tr("Плавные переходы на главном экране")}</small></span>
               <b>{motionEnabled ? tr("Вкл") : tr("Выкл")}</b>

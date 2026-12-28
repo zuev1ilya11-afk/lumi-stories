@@ -14,6 +14,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
   season1Owned: boolean;
   season1PriceStars: number;
   episodeRewindPriceStars: number;
+  adminAnalytics:boolean;
   reload(): Promise<void>;
   choose(choiceId: string): Promise<void>;
   advance(): Promise<void>;
@@ -28,6 +29,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
   const [season1Owned, setSeason1Owned] = useState(false);
   const [season1PriceStars, setSeason1PriceStars] = useState(149);
   const [episodeRewindPriceStars, setEpisodeRewindPriceStars] = useState(49);
+  const [adminAnalytics,setAdminAnalytics]=useState(false);
   const [bootstrapAttempt, setBootstrapAttempt] = useState(0);
   const machineRef = useRef<ReturnType<typeof createProgressMachine> | null>(null);
   const bootstrapBusy = useRef(true);
@@ -83,6 +85,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
           save: (progress) => saveProgress(initData, progress),
         });
         configureAccess(access);
+        setAdminAnalytics(payload.adminAnalytics===true);
         setState(initial);
         setLoadedStoryId(story.id);
         setStatus('ready');
@@ -183,6 +186,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
       });
       pendingAnalyticsRef.current = null;
       configureAccess(access);
+      setAdminAnalytics(payload.adminAnalytics===true);
       setState(initial);
       setLoadedStoryId(story.id);
       setStatus('ready');
@@ -197,6 +201,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
     status,
     state: loadedStoryId === storyId ? state : null,
     season1Owned,
+    adminAnalytics,
     season1PriceStars,
     episodeRewindPriceStars,
     reload,
