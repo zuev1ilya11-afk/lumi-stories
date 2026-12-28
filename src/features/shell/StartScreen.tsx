@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useReducedMotion } from '../story/useReducedMotion';
 import { useInterfacePreference } from '../../interfacePreferences';
 import { publicAsset } from '../../publicAsset';
 import { STORY_CATALOG, getStoryCatalogEntry } from '../../story/catalog';
@@ -18,14 +19,16 @@ type StartScreenProps = {
 type StartTab = 'home' | 'stories' | 'profile' | 'settings';
 
 const FEATURES = [
-  ['book', 'Увлекательные истории', 'Погружайся в новые миры'],
-  ['heart', 'Герои, которые трогают', 'Настоящие эмоции и выборы'],
-  ['spark', 'Твой путь, твои решения', 'Истории, в которых ты важна'],
-  ['people', 'Сообщество единомышленников', 'Делись, обсуждай, вдохновляйся'],
+  'Погружайся в новые миры',
+  'Герои, которые трогают',
+  'Твой путь, твои решения',
 ] as const;
 
-function Icon({ name }: { name: 'book' | 'heart' | 'spark' | 'people' | 'profile' | 'settings' }) {
+function Icon({ name }: { name: 'home' | 'book' | 'heart' | 'spark' | 'people' | 'profile' | 'settings' | 'play' | 'arrow' }) {
   const paths = {
+    home: 'm3 10 9-7 9 7v11h-7v-7h-4v7H3Z',
+    play: 'm8 4 13 8-13 8Z',
+    arrow: 'M4 12h15m-6-6 6 6-6 6',
     book: 'M12 5C8 2 4 3 2 4v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-2-1-6-2-10 1Zm0 0v15',
     heart: 'M20.5 5.5c-2-2-5.5-2-8.5 1-3-3-6.5-3-8.5-1s-2 5.5 0 8L12 21l8.5-7.5c2-2.5 2-6 0-8Z',
     spark: 'm12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z',
@@ -43,6 +46,10 @@ function episodeLabel(id?: string): string {
 function Navigation({ tab, onTab }: { tab: StartTab; onTab(tab: StartTab): void }) {
   return (
     <nav className="lumi-start__nav" aria-label="Навигация LUMI">
+      <button type="button" className={tab === 'home' ? 'is-active' : ''} aria-current={tab === 'home' ? 'page' : undefined} onClick={() => onTab('home')}>
+        <Icon name="home" />
+        Главная
+      </button>
       <button type="button" className={tab === 'stories' ? 'is-active' : ''} aria-current={tab === 'stories' ? 'page' : undefined} onClick={() => onTab('stories')}>
         <Icon name="book" />
         Истории
@@ -81,6 +88,7 @@ export function StartScreen({
 }: StartScreenProps) {
   const [tab, setTab] = useState<StartTab>('home');
   const [motionEnabled, toggleMotion] = useInterfacePreference('motion');
+  const systemReduced = useReducedMotion();
   const [hapticsEnabled, toggleHaptics] = useInterfacePreference('haptics');
   const currentStory = getStoryCatalogEntry(currentStoryId);
 
@@ -116,19 +124,17 @@ export function StartScreen({
               <p className="lumi-start__subtitle">Больше, чем истории</p>
             </div>
 
-            <div className="lumi-start__features" aria-label="Возможности LUMI">
-              {FEATURES.map(([icon, label, description]) => (
-                <div className="lumi-start__feature" key={label}>
-                  <span className="lumi-start__feature-icon"><Icon name={icon} /></span>
-                  <p><strong>{label}</strong><small>{description}</small></p>
-                </div>
+            <div className="lumi-start__features" aria-hidden="true">
+              {FEATURES.map(phrase => (
+                <p className="lumi-start__feature" key={phrase}>{phrase}</p>
               ))}
             </div>
           </div>
 
           <button className="lumi-start__cta" type="button" aria-label={hasProgress ? 'Продолжить историю' : 'Начать историю'} onClick={onStart}>
-            <span aria-hidden="true">▷</span>
-            {hasProgress ? 'Продолжить' : 'Начать'}
+            <span className="lumi-start__cta-play" aria-hidden="true"><Icon name="play" /></span>
+            <span className="lumi-start__cta-copy"><strong>{hasProgress ? 'Продолжить историю' : 'Начать историю'}</strong><small>{currentStory.title}</small></span>
+            <Icon name="arrow" />
           </button>
         </section>
       ) : null}
@@ -144,14 +150,14 @@ export function StartScreen({
         <section className="lumi-start__panel lumi-stories-library" aria-label="Истории">
           <p className="lumi-eyebrow">Библиотека</p>
           <h1>Истории</h1>
-          <p className="lumi-start__panel-muted">Все истории LUMI будут собраны здесь.</p>
+          <p className="lumi-start__panel-muted">Выбери историю, в которую хочешь погрузиться.</p>
 
           <div className="lumi-story-catalog">
             {STORY_CATALOG.map(story => {
               const isCurrentStory = story.id === currentStoryId;
               const progressLabel = isCurrentStory
                 ? (hasProgress ? `${episodeLabel(currentEpisodeId)} · продолжить` : 'Эпизод 1 · бесплатно')
-                : story.seasonLabel;
+                : story.pilot ? 'Премьера · Эпизод 1' : `Эпизоды 1–${story.episodes.length}`;
 
               return (
                 <button
@@ -171,9 +177,8 @@ export function StartScreen({
                     <small>{story.seasonLabel}</small>
                     <strong>{story.title}</strong>
                     <span>{story.description}</span>
-                    <b>{story.available ? progressLabel : 'Скоро'}</b>
+                    <span className="lumi-story-card__footer"><b>{story.available ? progressLabel : 'Скоро'}</b>{story.available && <span className="lumi-story-card__open">Открыть <Icon name="arrow" /></span>}</span>
                   </span>
-                  <span className="lumi-story-card__arrow" aria-hidden="true">{story.available ? '→' : '⌁'}</span>
                 </button>
               );
             })}
@@ -226,6 +231,7 @@ export function StartScreen({
             </button>
           </div>
 
+          {systemReduced && <p className="lumi-settings__note" role="status">Анимации приостановлены настройкой устройства.</p>}
           <p className="lumi-settings__note">Настройки применяются в текущем сеансе LUMI.</p>
         </section>
       ) : null}

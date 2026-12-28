@@ -73,7 +73,7 @@
         {
           "text": "Из тумана проступают башни, а в нескольких окнах горит тёплый свет. Кто-то готовился к её приезду. Почему-то становится только холоднее.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/evelyn-arrival.webp",
+            "cg": "assets/house-of-black-roses/v1/ravenhall-exterior.webp",
             "camera": "wide",
             "motion": "none"
           }
@@ -908,7 +908,7 @@
         {
           "text": "Она умывается, проверяет замок и садится у камина. В письме нотариуса нет ни слова о розах, западном крыле или ночных посетителях.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/bedroom.webp",
+            "cg": "assets/house-of-black-roses/v1/diversity/ep1-bedroom-wait.webp",
             "camera": "wide",
             "motion": "slow-zoom"
           }
@@ -916,7 +916,7 @@
         {
           "text": "Можно позвонить утром. Попросить копию полного завещания. Узнать, почему единственная наследница до прошлой недели не знала о наследстве.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp",
+            "cg": "assets/house-of-black-roses/v1/diversity/ep1-bedroom-wait.webp",
             "camera": "wide",
             "motion": "none"
           }
@@ -932,7 +932,7 @@
         {
           "text": "Огонь оседает. Дом звучит иначе, чем городская квартира: в нём слышно расстояние между звуками. Дождь далеко, камин близко, часы где-то внизу.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/bedroom.webp",
+            "cg": "assets/house-of-black-roses/v1/diversity/ep1-bedroom-wait.webp",
             "camera": "wide",
             "motion": "slow-zoom"
           }
@@ -940,7 +940,7 @@
         {
           "text": "Ей двадцать три, она умеет ездить одна и проверять незнакомые договоры. Бояться красивого дома из-за чужого серьёзного голоса было бы глупо.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/bedroom.webp",
+            "cg": "assets/house-of-black-roses/v1/diversity/ep1-bedroom-wait.webp",
             "camera": "wide",
             "motion": "none"
           }
@@ -948,7 +948,7 @@
         {
           "text": "И всё-таки она оставляет ботинки возле кресла, носками к двери. Привычка, говорит она себе. Ничего больше.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp",
+            "cg": "assets/house-of-black-roses/v1/diversity/ep1-bedroom-wait.webp",
             "camera": "wide",
             "motion": "drift-right"
           }
@@ -979,7 +979,7 @@
         {
           "text": "Часы в холле начинают бить двенадцать. Звук проходит через перекрытия, глубокий и медленный, как будто дом считает вместе с ними.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/midnight-handle.webp",
+            "cg": "assets/house-of-black-roses/v1/diversity/ep1-midnight-clock.webp",
             "camera": "wide",
             "motion": "slow-zoom"
           }
@@ -1012,7 +1012,7 @@
         {
           "text": "Пятый удар. Шестой. Она смотрит на щель под дверью, но не видит там ни движения, ни тени.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/midnight-handle.webp",
+            "cg": "assets/house-of-black-roses/v1/diversity/ep1-midnight-clock.webp",
             "camera": "wide",
             "motion": "none"
           }
@@ -1242,7 +1242,7 @@
         {
           "text": "Наконец возвращаются обычные звуки: дождь по стеклу, короткий треск угля, шорох её собственного дыхания.",
           "presentation": {
-            "cg": "assets/house-of-black-roses/v1/bedroom.webp",
+            "cg": "assets/house-of-black-roses/v1/diversity/ep1-bedroom-wait.webp",
             "camera": "wide",
             "motion": "drift-right"
           }

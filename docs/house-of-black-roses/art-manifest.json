@@ -528,5 +528,101 @@
       "Single black petal impossibly becoming fresh on the open diary at night, no hands."
     ],
     "review": "Full frame reviewed: petal and diary, no fabricated legible text or anatomy issue."
+  },
+  {
+    "name": "ep1-bedroom-wait",
+    "file": "public/assets/house-of-black-roses/v1/diversity/ep1-bedroom-wait.webp",
+    "bytes": 193936,
+    "sha256": "4eb0f6e56474502184d82724fb70a11d9fd80ec835b3888dcaee62d5b6452313",
+    "prompt": "New portrait cinematic insert, ep1-bedroom-wait; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep1-midnight-clock",
+    "file": "public/assets/house-of-black-roses/v1/diversity/ep1-midnight-clock.webp",
+    "bytes": 185946,
+    "sha256": "39099c62d6df19b549d9d01a71b1470fa07389fac6416aa08e365f4a9d365273",
+    "prompt": "New portrait cinematic insert, ep1-midnight-clock; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep2-archive-detail",
+    "file": "public/assets/house-of-black-roses/v2/diversity/ep2-archive-detail.webp",
+    "bytes": 202128,
+    "sha256": "e44a1b2a33340b70ed25c9a92d3457e6f0b5187879cb24cc908dd5539f47e233",
+    "prompt": "New portrait cinematic insert, ep2-archive-detail; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep2-lucian-portrait",
+    "file": "public/assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp",
+    "bytes": 170544,
+    "sha256": "e948bc26a594edd5cd2aac8bad1b0a7dddeb3269bc29f1415a801e05c243c609",
+    "prompt": "New portrait cinematic insert, ep2-lucian-portrait; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep3-garden-adrian",
+    "file": "public/assets/house-of-black-roses/diversity/ep3-garden-adrian.webp",
+    "bytes": 209032,
+    "sha256": "66c6eb08edc9e2be19cab59ec88a2297ab91bacb6e584b5161fb78befc3cd6eb",
+    "prompt": "New portrait cinematic insert, ep3-garden-adrian; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep3-promise-close",
+    "file": "public/assets/house-of-black-roses/diversity/ep3-promise-close.webp",
+    "bytes": 178560,
+    "sha256": "c5f019a3e9eb7509a8b54eecbaa8082f2b3bbdbde85c34699fb1984e917d4465",
+    "prompt": "New portrait cinematic insert, ep3-promise-close; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep4-crow-memory",
+    "file": "public/assets/house-of-black-roses/diversity/ep4-crow-memory.webp",
+    "bytes": 150498,
+    "sha256": "faa4881f97da2d076eb51ca7f283d51b09500e5850fabcce7914f01641859172",
+    "prompt": "New portrait cinematic insert, ep4-crow-memory; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep4-order-guests",
+    "file": "public/assets/house-of-black-roses/diversity/ep4-order-guests.webp",
+    "bytes": 144760,
+    "sha256": "92dd5c78fbc6f212dd002b9289c4338632ecb602e20b95961b00ebb745fe0e4b",
+    "prompt": "New portrait cinematic insert, ep4-order-guests; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep4-ritual-1901",
+    "file": "public/assets/house-of-black-roses/diversity/ep4-ritual-1901.webp",
+    "bytes": 207830,
+    "sha256": "f34856f06626fcfe58b8da67df74c0449bcd5a5743026f17c565fad77575ec1e",
+    "prompt": "New portrait cinematic insert, ep4-ritual-1901; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep5-mirror-choice",
+    "file": "public/assets/house-of-black-roses/diversity/ep5-mirror-choice.webp",
+    "bytes": 145388,
+    "sha256": "740beed2e64b099f7d4b275b0405fb6db10eac02803977de30519b6a19c6d077",
+    "prompt": "New portrait cinematic insert, ep5-mirror-choice; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep5-adrian-library",
+    "file": "public/assets/house-of-black-roses/diversity/ep5-adrian-library.webp",
+    "bytes": 128360,
+    "sha256": "56720e89bcdde222a92ac9e7315eabe0b1b29822fe494b86f2125308f0a9f729",
+    "prompt": "New portrait cinematic insert, ep5-adrian-library; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
+  },
+  {
+    "name": "ep5-chapel-escape",
+    "file": "public/assets/house-of-black-roses/diversity/ep5-chapel-escape.webp",
+    "bytes": 190854,
+    "sha256": "4df8cc715171627cbd1a4e5d751ef777a0dc439b2d5911dc756ac4953918197b",
+    "prompt": "New portrait cinematic insert, ep5-chapel-escape; match Ravenhall character bible and existing illustrations; preserve plot and canonical details, warm candlelight/cool moonlight, original gothic romance.",
+    "qa": "Reviewed for scene continuity, character appearance, composition, anatomy and visible props; used only on matching dialogue beats."
   }
 ]

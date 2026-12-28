@@ -352,7 +352,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           }
         },
         {
@@ -371,7 +372,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           },
           "speaker": "Эвелин"
         },
@@ -381,7 +383,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           },
           "speaker": "Изабель"
         },
@@ -391,7 +394,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/diary-torn.webp"
           }
         },
         {
@@ -424,7 +428,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-adrian-library.webp"
           }
         },
         {
@@ -433,7 +438,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-adrian-library.webp"
           },
           "speaker": "Адриан"
         },
@@ -443,7 +449,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           },
           "speaker": "Эвелин"
         },
@@ -453,7 +460,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-adrian-library.webp"
           },
           "speaker": "Адриан"
         },
@@ -463,7 +471,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           },
           "speaker": "Эвелин"
         },
@@ -473,7 +482,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-adrian-library.webp"
           },
           "speaker": "Адриан"
         },
@@ -483,7 +493,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         }
       ],
@@ -1050,7 +1061,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           }
         },
         {
@@ -1059,7 +1071,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1069,7 +1082,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1079,7 +1093,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           }
         },
         {
@@ -1088,7 +1103,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1122,7 +1138,8 @@
             "camera": "wide",
             "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1132,7 +1149,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1142,7 +1160,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           }
         },
         {
@@ -1151,7 +1170,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1161,7 +1181,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           }
         },
         {
@@ -1170,7 +1191,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
           }
         }
       ],
@@ -1203,7 +1225,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           }
         },
         {
@@ -1309,7 +1332,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1319,7 +1343,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/diary-torn.webp"
           }
         },
         {
@@ -1328,7 +1353,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           }
         },
         {
@@ -1337,7 +1363,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1347,7 +1374,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1633,7 +1661,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1643,7 +1672,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
           }
         },
         {
@@ -1652,7 +1682,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           },
           "speaker": "Люциан"
         },
@@ -1662,7 +1693,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-chapel-escape.webp"
           }
         },
         {
@@ -1671,7 +1703,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep5-chapel-escape.webp"
           }
         }
       ],
@@ -1871,7 +1904,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
           }
         },
         {
@@ -1880,7 +1914,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
           },
           "speaker": "Адриан"
         },
@@ -1890,7 +1925,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/ending-house.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1900,7 +1936,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/ending-house.webp"
           }
         },
         {

@@ -750,7 +750,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "push-in",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           }
         },
         {
@@ -759,7 +760,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           }
         },
         {
@@ -833,7 +835,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "tension",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-guarded.webp"
           }
         },
         {
@@ -858,7 +861,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-guarded.webp"
           },
           "speaker": "Изабель"
         }
@@ -1043,7 +1047,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/adrian-photos.webp"
           }
         },
         {
@@ -1052,7 +1057,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/adrian-photos.webp"
           }
         }
       ],
@@ -1127,7 +1133,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "push-in",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-archive-detail.webp"
           }
         },
         {
@@ -1136,7 +1143,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-archive-detail.webp"
           }
         },
         {
@@ -1154,7 +1162,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "tension",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-archive-detail.webp"
           }
         },
         {
@@ -1253,7 +1262,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         },
         {
@@ -1713,7 +1723,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "tension",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/first-evelyn-room.webp"
           }
         },
         {
@@ -1722,7 +1733,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/first-evelyn-room.webp"
           }
         }
       ],
@@ -2117,7 +2129,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -2125,7 +2138,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "push-in",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -2134,7 +2148,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "tension",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -2150,7 +2165,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           },
           "speaker": "Эвелин"
         },
@@ -2159,7 +2175,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           },
           "speaker": "Люциан"
         }
@@ -2184,7 +2201,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/lucian-entrance.webp"
           }
         },
         {
@@ -2193,7 +2211,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         }
       ],
@@ -2275,7 +2294,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -2293,7 +2313,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -2326,7 +2347,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -2344,7 +2366,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -2385,7 +2408,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "push-in",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -2488,7 +2512,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
           }
         },
         {
@@ -2505,7 +2530,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-tense.webp"
           }
         },
         {
@@ -2550,7 +2576,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined.webp"
           }
         },
         {
@@ -2559,7 +2586,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined.webp"
           }
         }
       ],
@@ -2624,7 +2652,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         },
         {
@@ -2641,7 +2670,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "tension",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
           }
         },
         {
@@ -2649,7 +2679,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "push-in",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         },
         {
@@ -2657,7 +2688,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         }
       ],
@@ -2690,7 +2722,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "push-in",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/diary-torn.webp"
           }
         },
         {
@@ -2698,7 +2731,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
           }
         },
         {
@@ -2707,7 +2741,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
           }
         },
         {
@@ -2723,7 +2758,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           },
           "speaker": "Эвелин"
         },
@@ -2774,7 +2810,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
           }
         },
         {
@@ -2783,7 +2820,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined.webp"
           }
         },
         {
@@ -2792,7 +2830,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "tension",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
           }
         },
         {
@@ -2919,7 +2958,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/west-corridor.webp"
           }
         },
         {
@@ -2927,7 +2967,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/west-corridor.webp"
           },
           "speaker": "Изабель"
         },
@@ -2995,7 +3036,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/west-corridor.webp"
           }
         }
       ],
@@ -3076,7 +3118,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           },
           "speaker": "Люциан"
         },
@@ -3094,7 +3137,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           },
           "speaker": "Люциан"
         },
@@ -3103,7 +3147,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         }
       ],
@@ -3126,7 +3171,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           },
           "speaker": "Эвелин"
         },
@@ -3144,7 +3190,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           }
         },
         {
@@ -3183,7 +3230,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-tense.webp"
           },
           "speaker": "Адриан"
         },
@@ -3192,7 +3240,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           },
           "speaker": "Эвелин"
         },
@@ -3201,7 +3250,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-tense.webp"
           },
           "speaker": "Адриан"
         },
@@ -3210,7 +3260,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         }
       ],

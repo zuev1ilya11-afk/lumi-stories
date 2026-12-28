@@ -701,7 +701,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-order-guests.webp"
           }
         },
         {
@@ -710,7 +711,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-order-guests.webp"
           }
         },
         {
@@ -719,7 +721,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-order-guests.webp"
           }
         }
       ],
@@ -805,7 +808,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           },
           "speaker": "Изабель"
         },
@@ -825,7 +829,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           },
           "speaker": "Изабель"
         },
@@ -844,7 +849,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           },
           "speaker": "Изабель"
         }
@@ -869,7 +875,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-guarded.webp"
           }
         },
         {
@@ -977,7 +984,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
           },
           "speaker": "Изабель"
         },
@@ -1081,7 +1089,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           },
           "speaker": "Изабель"
         },
@@ -1091,7 +1100,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           }
         }
       ],
@@ -1115,7 +1125,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-crow-memory.webp"
           }
         },
         {
@@ -1124,7 +1135,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-crow-memory.webp"
           },
           "speaker": "Люциан"
         },
@@ -1154,7 +1166,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
           }
         }
       ],
@@ -1187,7 +1200,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-ritual-1901.webp"
           }
         },
         {
@@ -1196,7 +1210,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-ritual-1901.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1206,7 +1221,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-ritual-1901.webp"
           },
           "speaker": "Адриан"
         },
@@ -1216,7 +1232,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-ritual-1901.webp"
           }
         },
         {
@@ -1225,7 +1242,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-ritual-1901.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1235,7 +1253,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
           }
         }
       ],
@@ -1259,7 +1278,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-ritual-1901.webp"
           }
         },
         {
@@ -1268,7 +1288,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-ritual-1901.webp"
           },
           "speaker": "Адриан"
         },
@@ -1278,7 +1299,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/diversity/ep4-ritual-1901.webp"
           }
         },
         {
@@ -1298,7 +1320,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
           }
         },
         {
@@ -1307,7 +1330,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
           }
         }
       ],
@@ -1556,7 +1580,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
           }
         },
         {
@@ -1565,7 +1590,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/diary-torn.webp"
           }
         },
         {
@@ -1574,7 +1600,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/diary-torn.webp"
           }
         }
       ],

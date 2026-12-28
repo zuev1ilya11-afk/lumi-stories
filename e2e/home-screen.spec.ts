@@ -23,7 +23,7 @@ test('collapsed Telegram viewport keeps CTA and navigation separate while conten
   await expect(scroll).toBeFocused();
   await page.keyboard.press('End');
   await expect.poll(() => scroll.evaluate(el => el.scrollTop)).toBeGreaterThan(0);
-  const last = page.locator('.lumi-start__feature').last();
+  const last = page.locator('.lumi-start__features');
   await last.scrollIntoViewIfNeeded();
   const box = (await last.boundingBox())!;
   expect(box.y + box.height).toBeLessThanOrEqual(cta.y - 10);
@@ -54,7 +54,7 @@ for (const [width, height] of [[320, 568], [360, 740], [390, 844], [430, 932]]) 
       expect(navBox.y + navBox.height).toBeLessThanOrEqual(height - (safe ? 34 : 0));
       const heights: number[] = [];
       for (const card of await page.locator('.lumi-start__feature').all()) {
-        await expect(card.locator('small')).toBeVisible();
+        await expect(card).toHaveText(/.+/);
         heights.push((await card.boundingBox())!.height);
         if (!safe || width >= 360) {
           const box = (await card.boundingBox())!;
@@ -62,7 +62,7 @@ for (const [width, height] of [[320, 568], [360, 740], [390, 844], [430, 932]]) 
           expect(box.y + box.height).toBeLessThanOrEqual(scroll.y + scroll.height);
         }
       }
-      expect(Math.max(...heights) - Math.min(...heights)).toBeLessThanOrEqual(1);
+      expect(Math.max(...heights)).toBeLessThanOrEqual(48);
       for (const button of await nav.getByRole('button').all()) {
         const box = (await button.boundingBox())!;
         expect(box.height).toBeGreaterThanOrEqual(44);
@@ -70,7 +70,7 @@ for (const [width, height] of [[320, 568], [360, 740], [390, 844], [430, 932]]) 
       }
       await page.screenshot({ path: `docs/visual-qa/screenshots/home/${width}x${height}${safe ? '-telegram' : ''}.png` });
       if (safe && width === 320) {
-        const last = page.locator('.lumi-start__feature').last();
+        const last = page.locator('.lumi-start__features');
         await last.scrollIntoViewIfNeeded();
         const box = (await last.boundingBox())!;
         expect(box.y + box.height + 10).toBeLessThanOrEqual(ctaBox.y);
@@ -181,7 +181,7 @@ test('approved LUMI home composition matches the art-backed mobile layout', asyn
   );
 
   const features = page.locator('.lumi-start__feature');
-  await expect(features).toHaveCount(4);
+  await expect(features).toHaveCount(3);
   await expect(page.getByRole('button', { name: /(?:Начать|Продолжить) историю/ })).toBeVisible();
   await expect(page.getByRole('navigation', { name: 'Навигация LUMI' })).toBeVisible();
 
@@ -201,4 +201,96 @@ test('approved LUMI home composition matches the art-backed mobile layout', asyn
   });
 
   await context.close();
+});
+
+test('home introduces a visible shooting star in the first few seconds without disabling calm mode', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await installTelegram(page, await signTelegramInitData());
+  await installMockLumiApi(page, createMockApiStore());
+  await page.goto('/');
+  const star = page.locator('.lumi-start__shooting-stars i').first();
+  const peakOpacity = await star.evaluate(el => {
+    const animation = el.getAnimations()[0];
+    animation.pause();
+    let peak = 0;
+    for (let ms = 0; ms <= 4000; ms += 100) {
+      animation.currentTime = ms;
+      peak = Math.max(peak, Number(getComputedStyle(el).opacity));
+    }
+    return peak;
+  });
+  expect(peakOpacity).toBeGreaterThan(.45);
+  // Reload in OS calm mode to discard the manually seeked WAAPI animation.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await expect(star).toHaveCSS('animation-name', 'none');
+  expect(await star.evaluate(el => el.getAnimations().length)).toBe(0);
+});
+
+test('settings explain when the OS pauses motion even with the user preference enabled', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await installTelegram(page, await signTelegramInitData());
+  await installMockLumiApi(page, createMockApiStore());
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Настройки', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Анимации интерфейса/ })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByText('Анимации приостановлены настройкой устройства.')).toBeVisible();
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await expect(page.getByText('Анимации приостановлены настройкой устройства.')).toHaveCount(0);
+});
+
+test('the start action names the active story and bottom navigation always returns home', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  await installTelegram(page, await signTelegramInitData());
+  await installMockLumiApi(page, createMockApiStore());
+  await page.goto('/');
+  const cta = page.getByRole('button', { name: 'Начать историю', exact: true });
+  await expect(cta).toContainText('Последний онлайн');
+  const home = page.getByRole('button', { name: 'Главная', exact: true });
+  await expect(home).toHaveAttribute('aria-current', 'page');
+  await page.getByRole('button', { name: 'Истории', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Открыть историю «Память на двоих»' })).toContainText('Открыть');
+  const nav = page.getByRole('navigation');
+  for (const button of await nav.getByRole('button').all()) {
+    const box = (await button.boundingBox())!;
+    expect(box.width).toBeGreaterThanOrEqual(44);
+    expect(box.height).toBeGreaterThanOrEqual(44);
+    expect(await button.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+  }
+  await home.click();
+  await expect(cta).toBeVisible();
+  await expect(home).toHaveAttribute('aria-current', 'page');
+});
+
+
+test('home phrases are sequential, soft and never change button geometry', async ({page}) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await installTelegram(page, await signTelegramInitData());
+  await installMockLumiApi(page, createMockApiStore());
+  await page.goto('/');
+  const phrases=page.locator('.lumi-start__feature');
+  await expect(phrases).toHaveCount(3);
+  const cta=page.locator('.lumi-start__cta'), before=await cta.boundingBox();
+  const timeline=await phrases.evaluateAll(els=>{
+    const animations=els.map(el=>el.getAnimations()[0]);
+    animations.forEach(a=>a.pause());
+    const samples=[];
+    for(let ms=0;ms<18000;ms+=100){
+      animations.forEach(a=>a.currentTime=ms);
+      samples.push(els.map(el=>Number(getComputedStyle(el).opacity)));
+    }
+    return samples;
+  });
+  expect(timeline.every(row=>row.filter(v=>v>0.05).length<=1)).toBe(true);
+  for(const ms of [1000,7000,13000]){
+    const index=Math.floor(ms/100);
+    expect(timeline[index][Math.floor(ms/6000)]).toBeGreaterThan(.8);
+    await phrases.evaluateAll((els,ms)=>els.forEach(el=>{el.getAnimations()[0].currentTime=ms}),ms);
+    expect(await cta.boundingBox()).toEqual(before);
+    await page.screenshot({path:'test-results/home-phrase-'+ms+'.png'});
+  }
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await expect(phrases.first()).toHaveCSS('opacity','1');
+  for(const phrase of (await phrases.all()).slice(1)) await expect(phrase).toHaveCSS('opacity','0');
 });
