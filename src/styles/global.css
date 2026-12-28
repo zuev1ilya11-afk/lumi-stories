@@ -828,3 +828,60 @@ button { color: inherit; }
 .lumi-share__hint a { color: #f0d39f; }
 .lumi-share__notice { margin: 8px 0 0 !important; color: #f0d39f !important; font-size: .8rem; }
 .lumi-share__notice:empty { display: none; }
+
+/* Story detail: a compact book-like season header, with legible episode states. */
+.lumi-season { --season-accent:#f0d39f; --season-halo:rgba(95,75,124,.28); background:radial-gradient(ellipse at 75% 4%,var(--season-halo),transparent 40%),#0e111a; color:#f8f2e8; }
+.lumi-season[data-story-id="house-of-black-roses"] { --season-halo:rgba(103,46,74,.32); }
+.lumi-season[data-story-id="memory-for-two"] { --season-halo:rgba(42,91,112,.36); }
+.lumi-season .lumi-season__topbar { padding:calc(8px + var(--lumi-safe-top)) 16px 5px; gap:9px; }
+.lumi-season__topbar > strong { margin-right:auto; font-size:.8rem; font-weight:600; letter-spacing:.25em; color:#c8b69b; }
+.lumi-season__topbar .lumi-icon-button { background:rgba(18,19,29,.72); border-radius:14px; }
+.lumi-season__topbar .lumi-share__trigger--full { width:auto; min-height:44px; padding:0 12px; font-size:.76rem; border-radius:12px; background:rgba(18,19,29,.72); white-space:nowrap; }
+.lumi-season__topbar .lumi-share__trigger--full svg { width:16px;height:16px; }
+.lumi-season .lumi-season__hero { padding: 12px 16px 0; }
+.lumi-season__feature { display:grid; grid-template-columns: minmax(100px, 40%) minmax(0,1fr); align-items:center; gap:16px; padding:12px; background:linear-gradient(135deg,rgba(49,44,66,.66),rgba(22,25,38,.68)); border:1px solid rgba(238,211,167,.15); border-radius:16px; }
+.lumi-season .lumi-season__cover, .lumi-season[data-can-reread="true"] .lumi-season__cover { display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; object-position:50% 32%; margin:0; border-radius:10px; box-shadow:0 7px 22px #0006; }
+.lumi-season[data-story-id="house-of-black-roses"] .lumi-season__cover {object-position:50% 43%;}
+.lumi-season__identity { min-width:0; }
+.lumi-season .lumi-season__identity .lumi-eyebrow { margin:0 0 7px; color:var(--season-accent); font-size:.62rem; letter-spacing:.14em; }
+.lumi-season .lumi-season__hero h1 { margin:0 0 8px; color:#fff6e7; font:400 clamp(1.38rem,6.6vw,1.9rem)/1.08 Georgia,serif; overflow-wrap:break-word; }
+.lumi-season .lumi-season__hero .lumi-season__genre { margin:0 0 12px; color:#d5b98d; font-size:.78rem; line-height:1.3; }
+.lumi-season .lumi-season__hero .lumi-season__meta { margin:0; color:#c1cada; font-size:.72rem; line-height:1.35; }
+.lumi-season .lumi-season__hero .lumi-season__description { margin:14px 2px; color:#d2d7e2; font-size:.875rem; line-height:1.47; }
+.lumi-season__access { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; border-block:1px solid rgba(240,211,159,.14); margin-bottom:13px; }
+.lumi-season__access > div { min-width:0; display:grid; gap:3px; }
+.lumi-season__access small { color:#b8c0ce; font-size:.7rem; }
+.lumi-season__access strong { font-size:.79rem; font-weight:650; color:#dfe3eb; }
+.lumi-season__access > span { text-align:right; color:#edd2a3; font-size:.76rem; line-height:1.4; max-width:48%; }
+.lumi-season .lumi-season__play { display:flex; justify-content:center; align-items:center; gap:14px; min-height:49px; padding:10px 16px; color:#20170d; background:#f0d39f; border:1px solid transparent; border-radius:12px; box-shadow:0 6px 24px rgba(240,211,159,.15); }
+.lumi-season .lumi-reread-entry { margin:9px 0 0; padding:0; gap:4px; background:none; border:none; }
+.lumi-season .lumi-reread-entry .lumi-reread-action { border-radius:12px; }
+.lumi-season .lumi-season__hero .lumi-reread-entry p { margin:1px 3px 0; font-size:.73rem; line-height:1.4; color:#bdc5d3; }
+.lumi-season .lumi-episodes { padding:22px 16px 8px; gap:7px; }
+.lumi-episodes__heading { display:flex; justify-content:space-between; align-items:flex-end; gap:8px; }
+.lumi-episodes__heading .lumi-eyebrow { margin:0 0 3px; color:#d5b98d; font-size:.62rem; letter-spacing:.1em; }
+.lumi-episodes__heading h2 { margin:0; font:400 1.5rem/1.1 Georgia,serif; }
+.lumi-episodes__heading > p { margin:0 0 3px; font-size:.72rem; color:#c2cada; }
+.lumi-episodes__progress { display:flex; gap:4px; margin:4px 0 5px; }
+.lumi-episodes__progress span { height:3px; flex:1; border-radius:3px; background:rgba(204,214,228,.18); }
+.lumi-episodes__progress span[data-completed="true"] {background:var(--season-accent);}
+.lumi-season .lumi-episode { border:1px solid rgba(222,231,247,.08); border-radius:12px; background:#1b202c; padding:10px 10px; min-height:59px; display:grid; grid-template-columns:32px minmax(0,1fr) 24px; gap:10px; opacity:1; }
+.lumi-season .lumi-episode__number { display:grid; place-items:center; height:32px; border-radius:9px; background:#282d38; color:#bac3d2; font-size:.76rem; font-variant-numeric:tabular-nums; }
+.lumi-season .lumi-episode strong { display:block; font-size:.84rem; font-weight:600; line-height:1.3; color:#e7e8ee; overflow-wrap:break-word; }
+.lumi-season .lumi-episode small { color:#bec6d4; font-size:.72rem; line-height:1.3; }
+.lumi-season .lumi-episode__icon { display:grid; place-items:center; color:#aab3c2; }
+.lumi-season .lumi-episode[data-state="completed"] .lumi-episode__number { color:#afdbbc; background:#253932; }
+.lumi-season .lumi-episode[data-state="completed"] small {color:#b4d7bc;}
+.lumi-season .lumi-episode[data-state="current"], .lumi-season .lumi-episode[data-state="available"] { background:#27272c; border-color:rgba(240,211,159,.38); }
+.lumi-season .lumi-episode[data-state="current"] .lumi-episode__number, .lumi-season .lumi-episode[data-state="available"] .lumi-episode__number { background:var(--season-accent); color:#20170d; }
+.lumi-season .lumi-episode[data-state="current"] small, .lumi-season .lumi-episode[data-state="available"] small, .lumi-season .lumi-episode[data-state="paid"] small { color:#f0d39f; }
+.lumi-season .lumi-episode[data-state="planned"] { background:#151922; border-style:dashed; }
+.lumi-season .lumi-episode[data-state="planned"] strong { color:#b9c1d0; }
+.lumi-season .lumi-episode[role="button"] { cursor:pointer; }
+.lumi-season .lumi-episode[role="button"]:focus-visible { outline:2px solid var(--season-accent); outline-offset:2px; }
+@media(max-width:350px) {
+  .lumi-season__feature { gap:10px; padding:10px; }
+  .lumi-season .lumi-season__hero h1 {font-size:1.36rem;}
+  .lumi-season .lumi-season__topbar,.lumi-season .lumi-season__hero,.lumi-season .lumi-episodes {padding-inline:12px;}
+  .lumi-season .lumi-episode {gap:7px;padding:9px;}
+}
