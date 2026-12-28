@@ -1,3 +1,4 @@
+import { parseReferralStart, type ReferralBinder } from './referral.ts';
 import { jsonResponse } from '../../_shared/http.ts';
 import type { LumiRepository } from '../../_shared/repository.ts';
 import { verifyTelegramInitData } from '../../_shared/telegram.ts';
@@ -10,7 +11,7 @@ const MAX_METADATA_BYTES = 4096;
 const BODY_KEYS = new Set(['eventName', 'episodeId', 'sceneId', 'metadata']);
 
 export type AnalyticsRepository = Pick<LumiRepository, 'getOrCreatePlayer' | 'recordAnalytics'>;
-export type AnalyticsDependencies = { botToken: string; nowSeconds: number; repository: AnalyticsRepository };
+export type AnalyticsDependencies = { botToken: string; nowSeconds: number; repository: AnalyticsRepository; bindReferral?: ReferralBinder };
 
 function optionalString(value: unknown): string | undefined {
   return typeof value === 'string' && value.trim().length > 0 ? value : undefined;
@@ -47,6 +48,11 @@ export async function handleAnalytics(request: Request, dependencies: AnalyticsD
   try { body = await request.json(); } catch { return jsonResponse({ error: 'INVALID_ANALYTICS_EVENT' }, 400); }
   const event = parseBody(body);
   if (!event) return jsonResponse({ error: 'INVALID_ANALYTICS_EVENT' }, 400);
+  const ref = parseReferralStart(initData);
+  if (ref && dependencies.bindReferral) {
+    try { await dependencies.bindReferral(telegramUserId,ref); }
+    catch { return jsonResponse({error:'REFERRAL_UNAVAILABLE'},503); }
+  }
   const player = await dependencies.repository.getOrCreatePlayer(telegramUserId);
   await dependencies.repository.recordAnalytics(player.id, event);
   return new Response(null, { status: 204 });

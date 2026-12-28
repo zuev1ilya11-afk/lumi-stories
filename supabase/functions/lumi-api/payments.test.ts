@@ -670,3 +670,17 @@ Deno.test('Memory pilot status never creates a paid season, normal rewind rule r
  const reset=await episodeRewindInput('player-555111','memory-for-two-s1-e1' as Parameters<typeof episodeRewindInput>[1],deps.repository);
  assert(reset.storyId==='memory-for-two' && reset.sceneId==='mem_ep1_city' && reset.junhoScore===0 && Object.keys(reset.flags).length===0,'story-scoped reset');
 });
+
+Deno.test('referral gift opens only its awarded season, does not create an invoice or charge', async () => {
+  const deps=paymentDependencies(storeMock());
+  deps.hasReferralReward=async (_id,storyId)=>storyId==='house-of-black-roses';
+  const headers={'X-Telegram-Init-Data':await validInitData(),'Content-Type':'application/json'};
+  const status=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId=house-of-black-roses&seasonId=season-1',{headers}),deps);
+  const bonus=await status.json();
+  assert(bonus.season1Owned===true&&bonus.priceStars===0&&bonus.episodeRewindPriceStars===49,'gift is scoped, rewind still paid');
+  const ordinary=await (await handlePaymentStatus(new Request('https://example.test/payments/status',{headers}),deps)).json();
+  assert(ordinary.season1Owned===false&&ordinary.priceStars===149,'other story remains paid');
+  deps.telegram.createInvoiceLink=async()=>{throw new Error('must not create invoice');};
+  const invoice=await (await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers,body:JSON.stringify({storyId:'house-of-black-roses',seasonId:'season-1'})}),deps)).json();
+  assert(invoice.season1Owned===true&&invoice.priceStars===0&&!invoice.invoiceUrl,'gift bypasses invoice');
+});

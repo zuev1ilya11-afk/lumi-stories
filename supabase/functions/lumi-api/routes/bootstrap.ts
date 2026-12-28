@@ -1,3 +1,4 @@
+import { parseReferralStart, type ReferralBinder } from './referral.ts';
 import { jsonResponse } from '../../_shared/http.ts';
 import {
   verifyTelegramInitData,
@@ -22,6 +23,7 @@ export type BootstrapDependencies = {
   botToken: string;
   nowSeconds: number;
   repository: BootstrapRepository;
+  bindReferral?: ReferralBinder;
 };
 
 export async function handleBootstrap(
@@ -44,6 +46,11 @@ export async function handleBootstrap(
     return jsonResponse({ error: 'UNAUTHORIZED' }, 401);
   }
 
+  const ref = parseReferralStart(initData);
+  if (ref && dependencies.bindReferral) {
+    try { await dependencies.bindReferral(user.id,ref); }
+    catch { return jsonResponse({error:'REFERRAL_UNAVAILABLE'},503); }
+  }
   const payload = await dependencies.repository.bootstrapPlayer(user);
   return jsonResponse(payload);
 }

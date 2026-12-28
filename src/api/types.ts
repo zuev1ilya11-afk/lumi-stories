@@ -69,3 +69,5 @@ export type AdminAnalyticsReport = {
   readers:{code:string;lastActivity:string;started:string[];finished:string[]}[];
   readerCount:number;
 };
+
+export type ReferralOffer = { status:'available'|'rewarded'|'closed'|'ineligible'; remaining?:number; token?:string; rewardStoryId?:string };

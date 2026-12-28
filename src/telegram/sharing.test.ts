@@ -39,3 +39,14 @@ describe('story sharing helpers', () => {
     expect(openStoryEditor(details, { shareToStory, isVersionAtLeast: () => true })).toBe(false);
   });
 });
+
+it('preserves ordinary share links and decodes a validated referral locator without changing progress', () => {
+  const token='c82b1220-82a8-4fe9-9908-3d8712bc43e4';
+  const details=storyShareDetails('last-online',token);
+  expect(details.link).toBe('https://t.me/lumi_history_bot?startapp=ref_last-online_'+token);
+  expect(resolveSharedStory('start_param=ref_last-online_'+token)).toBe('last-online');
+  expect(resolveSharedStory('start_param=ref_house-of-black-roses_'+token)).toBe('house-of-black-roses');
+  expect(resolveSharedStory('start_param=ref_memory-for-two_'+token)).toBeUndefined();
+  expect(resolveSharedStory('start_param=ref_last-online_x')).toBeUndefined();
+  expect(storyShareDetails('last-online').link).toContain('startapp=story_last-online');
+});

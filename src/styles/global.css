@@ -922,3 +922,12 @@ button { color: inherit; }
 .lumi-admin__reader strong {font-size:.8rem;color:#e5c4f2}
 .lumi-admin__reader p {padding:4px 0}
 .lumi-admin__reader b {white-space:nowrap;color:#c8eed2;font-size:.7rem}
+
+/* First Ten referral invitation, only shown for a server-confirmed offer. */
+.lumi-referral-cta {display:grid;gap:6px; width:100%; margin-top:12px;padding:14px;text-align:left;border:1px solid #806c95;border-radius:16px;background:linear-gradient(135deg,#252139,#332843);color:#fff3dc;cursor:pointer}
+.lumi-referral-cta span {color:#bda9d1;font-size:.73rem;letter-spacing:.03em}
+.lumi-referral-cta strong {font-size:1rem}
+.lumi-referral-cta small,.lumi-referral-info small {color:#c6bbd1;font-size:.76rem;line-height:1.45}
+.lumi-referral-info {display:grid;gap:6px;padding:12px;border:1px solid #806c95;border-radius:12px;background:#282135;color:#f5e4c6}
+.lumi-referral-info p {margin:0;font-size:.85rem}
+.lumi-share__action[aria-disabled=true],.lumi-share__action:disabled {opacity:.55;cursor:wait}

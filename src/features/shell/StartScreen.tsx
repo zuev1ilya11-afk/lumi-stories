@@ -44,6 +44,15 @@ function Icon({ name }: { name: 'home' | 'book' | 'heart' | 'spark' | 'people' |
   return <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={paths[name]} /></svg>;
 }
 
+function avatarInitial(displayName: string): string {
+  const name = displayName.trim();
+  if (!name) return 'L';
+  const first = typeof Intl.Segmenter === 'function'
+    ? new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(name)[Symbol.iterator]().next().value?.segment
+    : Array.from(name)[0];
+  return (first || 'L').toUpperCase();
+}
+
 function episodeLabel(id?: string): string {
   return tr("Эпизод {0}", getEpisodeNumber(id));
 }
@@ -206,7 +215,7 @@ export function StartScreen({
       {tab === 'profile' ? (
         <section className="lumi-start__panel" aria-label={tr("Профиль")}>
           <p className="lumi-eyebrow">{tr("Профиль")}</p>
-          <div className="lumi-profile__avatar" aria-hidden="true">{userDisplayName.slice(0, 1).toUpperCase()}</div>
+          <div className="lumi-profile__avatar" aria-hidden="true">{avatarInitial(userDisplayName)}</div>
           <h1>{userDisplayName}</h1>
           <p className="lumi-start__panel-muted">{tr("Твои истории и прогресс LUMI")}</p>
 

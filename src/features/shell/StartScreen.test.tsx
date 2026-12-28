@@ -148,3 +148,11 @@ it('does not describe a completed pilot as an unfinished episode in the profile'
   expect(screen.getByText('Эпизод 1 · завершён')).toBeVisible();
   expect(screen.queryByText('Эпизод 1 · в процессе')).not.toBeInTheDocument();
 });
+
+it.each([['🥷','🥷'], ['👩🏽‍💻','👩🏽‍💻'], ['🇰🇷','🇰🇷'], ['  Илья','И'], ['e\u0301','E\u0301'], ['  ','L']])(
+  'renders a complete profile avatar for %s', (name, initial) => {
+    const {container} = render(<StartScreen onStart={vi.fn()} userDisplayName={name} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Профиль' }));
+    expect(container.querySelector('.lumi-profile__avatar')?.textContent).toBe(initial);
+  },
+);

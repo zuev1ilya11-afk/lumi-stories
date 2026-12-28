@@ -259,3 +259,36 @@ Deno.test('CORS allows progress PUT requests from the Mini App', () => {
     .map((method) => method.trim());
   assert(methods.includes('PUT'), 'CORS does not allow PUT progress saves');
 });
+
+import { handleReferralOffer, parseReferralStart, createReferralStore } from './routes/referral.ts';
+Deno.test('referral parsing accepts only supported story and UUID in start_param', () => {
+  const token='c82b1220-82a8-4fe9-9908-3d8712bc43e4';
+  assert(parseReferralStart('start_param=ref_last-online_'+token)?.token===token,'valid');
+  assert(parseReferralStart('start_param=ref_memory-for-two_'+token)===null,'pilot rejected');
+  assert(parseReferralStart('start_param=ref_last-online_x')===null,'invalid UUID');
+  assert(parseReferralStart('start_param=story_last-online')===null,'ordinary');
+});
+Deno.test('referral offer rejects unsigned users and validates the story', async () => {
+  let calls=0;
+  const deps={botToken:BOT_TOKEN,nowSeconds:NOW,offer:async(id:number,story:string)=>{calls++;assert(id===555111&&story==='last-online','server identity');return {status:'available' as const,remaining:9};}};
+  const bad=await handleReferralOffer(new Request('https://example.test/referral/offer',{method:'POST',body:JSON.stringify({storyId:'last-online'})}),deps);
+  assert(bad.status===401&&calls===0,'unauthorized');
+  const headers={'X-Telegram-Init-Data':await validInitData(),'Content-Type':'application/json'};
+  const invalid=await handleReferralOffer(new Request('https://example.test/referral/offer',{method:'POST',headers,body:JSON.stringify({storyId:'memory-for-two'})}),deps);
+  assert(invalid.status===400&&calls===0,'unsupported story');
+  const good=await handleReferralOffer(new Request('https://example.test/referral/offer',{method:'POST',headers,body:JSON.stringify({storyId:'last-online'})}),deps);
+  assert(good.status===200&&(await good.json()).remaining===9,'valid offer');
+});
+Deno.test('signed referral binding precedes both bootstrap and analytics getOrCreatePlayer', async () => {
+  const token='c82b1220-82a8-4fe9-9908-3d8712bc43e4';
+  const params=new URLSearchParams({auth_date:String(NOW-30),user:JSON.stringify({id:555111}),start_param:'ref_last-online_'+token});
+  const data=[...params.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>k+'='+v).join('\n');
+  params.set('hash',[...await hmac(await hmac(new TextEncoder().encode('WebAppData'),BOT_TOKEN),data)].map(b=>b.toString(16).padStart(2,'0')).join(''));
+  const events:string[]=[];
+  const bindReferral=async(id:number,ref:{token:string;storyId:string})=>{assert(id===555111&&ref.token===token&&ref.storyId==='last-online','signed referral only');events.push('bind');};
+  const bootstrap=await handleBootstrap(new Request('https://example.test/bootstrap',{method:'POST',headers:{'X-Telegram-Init-Data':params.toString()}}),{botToken:BOT_TOKEN,nowSeconds:NOW,bindReferral,repository:{async bootstrapPlayer(user){events.push('player');return {playerId:'x',telegramUserId:user.id,season1Owned:false,season1PriceStars:149,episodeRewindPriceStars:49,progress:null};}}});
+  assert(bootstrap.status===200&&events.join(',')==='bind,player','bootstrap binds first');
+  events.length=0;
+  const analytics=await handleAnalytics(new Request('https://example.test/analytics',{method:'POST',headers:{'X-Telegram-Init-Data':params.toString()},body:JSON.stringify({eventName:'app_opened'})}),{botToken:BOT_TOKEN,nowSeconds:NOW,bindReferral,repository:{async getOrCreatePlayer(id){events.push('player');return {id:'x',telegramUserId:id,season1Owned:false,createdAt:''};},async recordAnalytics(){events.push('event');}}});
+  assert(analytics.status===204&&events.join(',')==='bind,player,event','analytics binds first');
+});

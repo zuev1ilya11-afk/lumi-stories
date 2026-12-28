@@ -22,11 +22,12 @@ async function hmac(key: Uint8Array, value: string): Promise<Uint8Array> {
   return new Uint8Array(await crypto.subtle.sign('HMAC', cryptoKey, new TextEncoder().encode(value)));
 }
 
-export async function signTelegramInitData(userId = 555111, nowSeconds = 1_800_000_000): Promise<string> {
+export async function signTelegramInitData(userId = 555111, nowSeconds = 1_800_000_000, startParam?:string): Promise<string> {
   const params = new URLSearchParams({
     auth_date: String(nowSeconds - 30),
     user: JSON.stringify({ id: userId, first_name: 'Лера', username: `lumi_${userId}` }),
   });
+  if(startParam)params.set('start_param',startParam);
   const check = [...params.entries()]
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([key, value]) => `${key}=${value}`)

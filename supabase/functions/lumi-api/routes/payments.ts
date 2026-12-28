@@ -71,16 +71,17 @@ export async function seasonAccess(
   player: Player,
   storyId: string,
   seasonId: string,
-  dependencies: Pick<PaymentDependencies, 'seasonPriceStars' | 'seasonFree' | 'store'>,
+  dependencies: Pick<PaymentDependencies, 'seasonPriceStars' | 'seasonFree' | 'store' | 'hasReferralReward'>,
 ): Promise<{ season1Owned: boolean; season1PriceStars: number }> {
   const productId = seasonProductId(storyId, seasonId);
   if (!productId) throw new Error('UNSUPPORTED_SEASON');
   const free = dependencies.seasonFree === true || player.freeAccess === true;
   const legacyOwned = storyId === 'last-online' && seasonId === 'season-1' && player.season1Owned;
   const paid = legacyOwned ? true : await dependencies.store.hasPaidProduct(player.id, productId);
+  const gift = !free && !paid && Boolean(await dependencies.hasReferralReward?.(player.id, storyId));
   return {
-    season1Owned: free || paid,
-    season1PriceStars: free ? 0 : seasonPriceStarsFor(storyId, seasonId, dependencies.seasonPriceStars),
+    season1Owned: free || paid || gift,
+    season1PriceStars: free || gift ? 0 : seasonPriceStarsFor(storyId, seasonId, dependencies.seasonPriceStars),
   };
 }
 
@@ -100,6 +101,7 @@ export type PaymentDependencies = {
   seasonPriceStars: number;
   rewindPriceStars: number;
   seasonFree?: boolean;
+  hasReferralReward?(playerId:string,storyId:string):Promise<boolean>;
   repository: PaymentRepository;
   store: StarPaymentStore;
   telegram: PaymentTelegramGateway;

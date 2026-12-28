@@ -18,6 +18,7 @@ import { handleAnalytics } from './routes/analytics.ts';
 import { handleAdminAnalytics,fetchAnalyticsReport,isAnalyticsAdmin } from './routes/admin-analytics.ts';
 import { handleBootstrap } from './routes/bootstrap.ts';
 import { handleCreateEpisodeRewindInvoice, handleCreateSeasonInvoice, handleEpisodeRewindStatus, handlePaymentStatus, seasonAccess } from './routes/payments.ts';
+import { createReferralStore, handleReferralOffer } from './routes/referral.ts';
 import { handleProgress } from './routes/progress.ts';
 import { handleTelegramWebhook } from './routes/telegram-webhook.ts';
 
@@ -109,12 +110,19 @@ Deno.serve(async (request: Request) => {
   }
 
   const nowSeconds = Math.floor(Date.now() / 1000);
+  const credentials=runtimeCredentials();
+  const referrals=createReferralStore(credentials.supabaseUrl,credentials.secretKey);
+  const hasReferralReward=referrals.hasReward;
+  if (url.pathname.endsWith('/referral/offer')) {
+    return handleReferralOffer(request,{botToken,nowSeconds,offer:referrals.offer});
+  }
   const authorizeAnalytics=async (id:number)=>{const {supabaseUrl,secretKey}=runtimeCredentials();return isAnalyticsAdmin(supabaseUrl,secretKey,id);};
 
   if (url.pathname.endsWith('/bootstrap')) {
     return handleBootstrap(request, {
       botToken,
       nowSeconds,
+      bindReferral:referrals.bind,
       repository: {
         async bootstrapPlayer(user) {
           const player = await repository.getOrCreatePlayer(user.id);
@@ -123,6 +131,7 @@ Deno.serve(async (request: Request) => {
             seasonFree: SEASON_1_FREE,
             seasonPriceStars: SEASON_1_PRICE_STARS,
             store: paymentStore,
+            hasReferralReward,
           });
           return {
             playerId: player.id,
@@ -143,6 +152,7 @@ Deno.serve(async (request: Request) => {
     ...ACCESS_POLICY,
     repository,
     store: paymentStore,
+    hasReferralReward,
     telegram: {
       ensureWebhook: async () => {
         if (!supabaseUrl) throw new Error('SERVER_NOT_CONFIGURED');
@@ -180,6 +190,7 @@ Deno.serve(async (request: Request) => {
           seasonFree: SEASON_1_FREE,
           seasonPriceStars: SEASON_1_PRICE_STARS,
           store: paymentStore,
+          hasReferralReward,
         })
       ).season1Owned,
     });
@@ -193,7 +204,7 @@ Deno.serve(async (request: Request) => {
   }
 
   if (url.pathname.endsWith('/analytics')) {
-    return handleAnalytics(request, { botToken, nowSeconds, repository });
+    return handleAnalytics(request, { botToken, nowSeconds, repository, bindReferral:referrals.bind });
   }
 
   return jsonResponse({ error: 'NOT_FOUND' }, 404);

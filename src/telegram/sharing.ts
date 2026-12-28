@@ -4,20 +4,26 @@ import type { TelegramWebAppLike } from './telegram';
 
 const BOT = 'https://t.me/lumi_history_bot';
 const PUBLIC_MEDIA = 'https://zuev1ilya11-afk.github.io/lumi-stories/assets/share/';
+const REFERRAL_STORY=/^(last-online|house-of-black-roses)$/;
+const REFERRAL_TOKEN=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const SHAREABLE = ['last-online', 'house-of-black-roses', 'memory-for-two'] as const;
 
 export function resolveSharedStory(initData: string): string | undefined {
   // start_param only selects the catalogue entry; it does not authorize or change progress.
   const value = new URLSearchParams(initData).get('start_param');
-  if (!value?.startsWith('story_')) return undefined;
-  const id = value.slice('story_'.length);
+  if (!value) return undefined;
+  const ref = /^ref_(last-online|house-of-black-roses)_([0-9a-f-]+)$/i.exec(value);
+  const id = ref && REFERRAL_TOKEN.test(ref[2]) ? ref[1] : value.startsWith('story_') ? value.slice('story_'.length) : undefined;
+  if (!id) return undefined;
   return STORY_CATALOG.some(story => story.id === id && story.available) ? id : undefined;
 }
 
-export function storyShareDetails(storyId: string): { title: string; link: string; messageUrl: string; mediaUrl?: string; mediaAsset?: string; caption: string } {
+export function storyShareDetails(storyId: string, referralToken?:string): { title: string; link: string; messageUrl: string; mediaUrl?: string; mediaAsset?: string; caption: string } {
   const story = getStoryCatalogEntry(storyId);
   if (!story.available) throw new Error('Story not available');
-  const link = `${BOT}?startapp=story_${encodeURIComponent(story.id)}`;
+  const target=referralToken && REFERRAL_STORY.test(story.id) && REFERRAL_TOKEN.test(referralToken)
+    ? 'ref_'+story.id+'_'+referralToken.toLowerCase() : 'story_'+story.id;
+  const link = `${BOT}?startapp=${encodeURIComponent(target)}`;
   const title=tr(story.title);
   const lang=getLanguage();
   const mediaFile=story.id+(lang==='ru'?'':'.'+lang)+'.jpg';

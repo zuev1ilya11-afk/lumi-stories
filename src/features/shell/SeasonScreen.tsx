@@ -78,6 +78,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
         <button className="lumi-primary lumi-season__play" type="button" onClick={onPlay}>
           <span>{hasProgress ? tr("Продолжить") : tr("Начать")}</span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="m9 5 10 7-10 7z"/></svg>
         </button>
+        <StoryShareControl storyId={storyId} promoOnly />
         {onReread && <section className="lumi-reread-entry" aria-label={tr("Повторное чтение")}>
           <button className="lumi-reread-action" type="button" onClick={onReread} aria-label={tr("Перечитать с начала")}><span>{tr("Перечитать с начала · бесплатно")}</span><span aria-hidden="true">↻</span></button>
           <p>{tr("С начала до последнего завершённого эпизода. Основной сюжет останется прежним.")}</p>

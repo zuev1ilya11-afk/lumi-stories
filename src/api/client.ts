@@ -8,6 +8,7 @@ import {
   type PaymentInvoiceResponse,
   type PaymentStatusResponse,
   type ProgressDto,
+  type ReferralOffer,
 } from './types';
 
 export const STORY_ID = 'last-online';
@@ -68,6 +69,10 @@ export function createApiClient({ baseUrl, fetcher = fetch }: ApiClientOptions) 
         method: 'POST',
         headers: telegramHeaders(initData),
       }));
+    },
+
+    async referralOffer(initData:string,storyId:string):Promise<ReferralOffer> {
+      return parseJson<ReferralOffer>(await fetcher(`${root}/referral/offer`,{method:'POST',headers:telegramHeaders(initData,true),body:JSON.stringify({storyId}),cache:'no-store'}));
     },
 
     async adminAnalytics(initData:string):Promise<AdminAnalyticsReport> {
@@ -174,4 +179,8 @@ export function sendAnalytics(initData: string, event: AnalyticsPayload): Promis
 
 export function getAdminAnalytics(initData:string):Promise<AdminAnalyticsReport>{
   return createApiClient({baseUrl:configuredBaseUrl()}).adminAnalytics(initData);
+}
+
+export function getReferralOffer(initData:string,storyId:string):Promise<ReferralOffer>{
+  return createApiClient({baseUrl:configuredBaseUrl()}).referralOffer(initData,storyId);
 }
