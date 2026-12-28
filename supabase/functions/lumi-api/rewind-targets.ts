@@ -56,6 +56,27 @@ export const EPISODE_REWIND_TARGETS = {
     startSceneId: 'gothic_ep2_after_portrait',
     terminalSceneIds: ['gothic_ep2_end'],
   },
+  'house-of-black-roses-s1-e3': {
+    storyId: 'house-of-black-roses',
+    seasonId: 'season-1',
+    index: 2,
+    startSceneId: 'gothic_ep3_reflection',
+    terminalSceneIds: ['gothic_ep3_end'],
+  },
+  'house-of-black-roses-s1-e4': {
+    storyId: 'house-of-black-roses',
+    seasonId: 'season-1',
+    index: 3,
+    startSceneId: 'gothic_ep4_anniversary',
+    terminalSceneIds: ['gothic_ep4_end'],
+  },
+  'house-of-black-roses-s1-e5': {
+    storyId: 'house-of-black-roses',
+    seasonId: 'season-1',
+    index: 4,
+    startSceneId: 'gothic_ep5_voice',
+    terminalSceneIds: ['gothic_ep5_end_self', 'gothic_ep5_end_adrian', 'gothic_ep5_end_lucian', 'gothic_ep5_end_house'],
+  },
 } as const satisfies Record<string, RewindTarget>;
 
 export type RewindEpisodeId = keyof typeof EPISODE_REWIND_TARGETS;

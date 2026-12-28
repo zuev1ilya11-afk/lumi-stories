@@ -77,7 +77,7 @@ it('Episode 2 keeps every scene visually staged and all v2 assets present', () =
   ]) expect(arts.has(art), art).toBe(true);
   const manifest = JSON.parse(readFileSync('docs/house-of-black-roses/art-manifest.json', 'utf8')) as { file: string; bytes?: number; sha256?: string }[];
   const accepted = manifest.filter(item => item.file.includes('/ep2/') && item.file.endsWith('.webp'));
-  expect(accepted).toHaveLength(19);
+  expect(accepted).toHaveLength(20);
   for (const item of accepted) {
     const bytes = readFileSync(item.file);
     expect(bytes.length, item.file).toBe(item.bytes);
@@ -93,4 +93,17 @@ it('stages the mirror apparition before the warning without revealing it early',
   expect(getScenePresentation(mirror, mirror.beats![3]).cg).toContain('mirror-empty');
   expect(mirror.beats?.some(b => b.text.includes('НЕ ВЕРЬ ЕМУ'))).toBe(false);
   expect(scenes.find(s => s.id === 'gothic_ep2_end')!.beats!.at(-1)!.text).toBe('НЕ ВЕРЬ ЕМУ.');
+});
+
+it('gets the first consequential choice into the opening 30 fragments', () => {
+  const opening = episode.scenes.slice(0, episode.scenes.findIndex(s=>s.id==='gothic_ep1_rules_choice')+1);
+  expect(opening.reduce((count,scene)=>count+(scene.beats?.length??1),0)).toBeLessThanOrEqual(30);
+  expect(opening[0].beats?.[0].text).toContain('тридцать дней');
+});
+
+it('shows the envelope key only when Evelyn discovers it, not before', () => {
+  const scene=getStoryRuntime('house-of-black-roses').episodes[1].scenes.find(s=>s.id==='gothic_ep2_isabel_hint')!;
+  expect(getScenePresentation(scene,scene.beats![3]).cg).not.toContain('western-key');
+  expect(getScenePresentation(scene,scene.beats![4]).cg).toContain('western-key');
+  expect(getScenePresentation(scene,scene.beats![6]).cg).not.toContain('western-key');
 });

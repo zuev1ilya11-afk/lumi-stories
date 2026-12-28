@@ -44,7 +44,8 @@ export function StoryScreen(props: Props) {
 
 function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, scene, state, onChoose, onAdvance, onMenu, nextEpisode, onNextEpisode, disabled = false, analytics = false, season1Owned = false, season1PriceStars = 149, onRefreshOwnership, previous, onArt, chatHistory, onHistory, autoReading, onToggleAuto }: Props & { autoReading: boolean; onToggleAuto(): void; scene: Scene; previous?: string; onArt(src?: string): void; chatHistory: ChatTimelineEvent[]; onHistory(messages: ChatTimelineEvent[]): void }) {
   const systemReduced = useReducedMotion();
-  const reduced = systemReduced || (storyId === 'last-online' && !readInterfacePreference('motion'));
+  const readingControls = storyId === 'last-online' || storyId === 'house-of-black-roses';
+  const reduced = systemReduced || (readingControls && !readInterfacePreference('motion'));
   const playback = useBeatPlayback(getSceneBeats(scene), reduced);
   const p = getScenePresentation(scene, playback.beat);
   const choices = getAvailableChoices(scene, state);
@@ -86,7 +87,7 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
   }, []);
   const autoAdvancedBeat = useRef(-1);
   useEffect(() => {
-    if (storyId !== 'last-online' || !autoReading || !visible || disabled || pending || error || offer || scene.kind === 'message' || scene.kind === 'terminal' || !playback.complete || (playback.final && choices.length > 0) || autoAdvancedBeat.current === playback.index) return;
+    if (!readingControls || !autoReading || !visible || disabled || pending || error || offer || scene.kind === 'message' || scene.kind === 'terminal' || !playback.complete || (playback.final && choices.length > 0) || autoAdvancedBeat.current === playback.index) return;
     // Read the whole revealed line before advancing. Never choose, purchase or rewind.
     const delay = Math.max(1800, Math.min(5600, 1000 + playback.beat.text.length * 22));
     const timer = window.setTimeout(() => {
@@ -95,7 +96,7 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
       tapRef.current();
     }, delay);
     return () => window.clearTimeout(timer);
-  }, [storyId, autoReading, visible, disabled, pending, error, offer, scene.kind, playback.complete, playback.final, playback.index, playback.beat.text, choices.length]);
+  }, [readingControls, autoReading, visible, disabled, pending, error, offer, scene.kind, playback.complete, playback.final, playback.index, playback.beat.text, choices.length]);
   const entitlement = season1Owned || purchased;
   const episodeNumber = getEpisodeNumber(episode.id);
   const seasonComplete = !nextEpisode && episodeNumber >= getStoryCatalogEntry(storyId).episodes.length;
@@ -116,13 +117,14 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
       onMenu={onMenu}
     />;
   }
-  const endingLabels: Record<string,string> = {ep5_end_junho:'Музыка без страха',ep5_end_taeyun:'Право на будущее',ep5_end_self:'Своя история'};
-  const endingLabel = storyId === 'last-online' && seasonComplete ? endingLabels[scene.id] : undefined;
+  const endingLabels: Record<string,string> = {ep5_end_junho:'Музыка без страха',ep5_end_taeyun:'Право на будущее',ep5_end_self:'Своя история',gothic_ep5_end_self:'Своя жизнь',gothic_ep5_end_adrian:'Свобода Адриана',gothic_ep5_end_lucian:'За воротами',gothic_ep5_end_house:'Хозяйка Рейвенхолла'};
+  const endingLabel = seasonComplete ? endingLabels[scene.id] : undefined;
+  const endingArt = storyId === 'house-of-black-roses' && endingLabel ? sceneAsset(scene.presentation?.cg) ?? art : art;
   if (offer) return <section className="lumi-paywall" data-story-id={storyId} data-calm={reduced} data-ending={Boolean(endingLabel)} aria-label="Продолжение сезона">
-    {art ? <img src={art} alt="Финал эпизода" /> : null}
+    {endingArt ? <img src={endingArt} alt="Финал эпизода" /> : null}
     <div className="lumi-paywall__body">
       <p className="lumi-eyebrow">Эпизод {episodeNumber} завершён</p>
-      <h2>{nextEpisode ? (storyId === 'last-online' && episodeNumber === 4 ? 'Впереди финальная глава' : storyId === 'last-online' && episodeNumber > 1 ? 'История продолжается' : 'История только начинается') : seasonComplete ? 'Сезон 1 завершён' : `Эпизод ${episodeNumber + 1} в разработке`}</h2>
+      <h2>{nextEpisode ? (readingControls && episodeNumber === 4 ? 'Впереди финальная глава' : readingControls && episodeNumber > 1 ? 'История продолжается' : 'История только начинается') : seasonComplete ? 'Сезон 1 завершён' : `Эпизод ${episodeNumber + 1} в разработке`}</h2>
       {nextEpisode && onNextEpisode ? <>
         <p>{nextEpisode.title}</p>
         <button className="lumi-primary" type="button" disabled={pending || disabled} onClick={() => void run(onNextEpisode)}>Продолжить — Эпизод {episodeNumber + 1}</button>
@@ -141,7 +143,7 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
   return <main className={`lumi-story lumi-story--${p.mode}`} data-testid="story-stage" data-story-id={storyId} data-scene-id={scene.id} data-beat-index={playback.index} data-beat-count={getSceneBeats(scene).length}
     data-calm={reduced} data-presentation={p.mode} data-motion={p.motion} data-camera={p.camera} data-transition={p.transition}>
     <CinematicStage scene={scene} beat={playback.beat} beatIndex={playback.index} presentation={p} previous={previous} />
-    <header className="lumi-story__topbar"><div><small>LUMI · {p.location ?? 'История'}</small><strong>{episode.title}</strong></div><div className="lumi-story__actions">{storyId === 'last-online' && scene.kind !== 'terminal' ? <button className="lumi-auto-reading" type="button" aria-label="Автопродолжение" aria-pressed={autoReading} onClick={onToggleAuto}>Авто</button> : null}<button className="lumi-icon-button" type="button" onClick={onMenu} aria-label="Меню">⋯</button></div></header>
+    <header className="lumi-story__topbar"><div><small>LUMI · {p.location ?? 'История'}</small><strong>{episode.title}</strong></div><div className="lumi-story__actions">{readingControls && scene.kind !== 'terminal' ? <button className="lumi-auto-reading" type="button" aria-label="Автопродолжение" aria-pressed={autoReading} onClick={onToggleAuto}>Авто</button> : null}<button className="lumi-icon-button" type="button" onClick={onMenu} aria-label="Меню">⋯</button></div></header>
     <button className="lumi-stage-tap" type="button" aria-label="Продолжить сцену" disabled={pending || disabled || readyChoices.length > 0} onClick={event => { if (event.detail < 2) tap(); }} tabIndex={-1} />
     <div className="lumi-story__content">
       {evidenceCue ? <div className="lumi-evidence-cue" key={`${scene.id}:${playback.index}`} aria-hidden="true"><strong>{evidenceCue.time}</strong><span>{evidenceCue.label}</span></div> : null}

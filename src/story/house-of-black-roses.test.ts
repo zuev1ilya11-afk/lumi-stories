@@ -18,11 +18,11 @@ it('legacy Isabelle invitation preserves whether the player actually disclosed t
   }
 });
 
-it('registers House of Black Roses as an independent playable two-episode story', () => {
+it('registers House of Black Roses as an independent playable five-episode season', () => {
   const story = getStoryRuntime('house-of-black-roses');
   expect(story.seasonId).toBe('season-1');
   expect(story.free).toBe(false);
-  expect(story.episodes).toHaveLength(2);
+  expect(story.episodes).toHaveLength(5);
   expect(story.firstEpisode.id).toBe('house-of-black-roses-s1-e1');
   expect(story.episodes[1].id).toBe('house-of-black-roses-s1-e2');
   for (const episode of story.episodes) expect(validateEpisode(episode)).toEqual([]);

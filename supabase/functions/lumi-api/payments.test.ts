@@ -1,4 +1,4 @@
-import { handleCreateEpisodeRewindInvoice, handleCreateSeasonInvoice, handlePaymentStatus, type PaymentDependencies } from './routes/payments.ts';
+import { episodeRewindInput, handleCreateEpisodeRewindInvoice, handleCreateSeasonInvoice, handlePaymentStatus, type PaymentDependencies } from './routes/payments.ts';
 import { handleTelegramWebhook, type TelegramWebhookDependencies } from './routes/telegram-webhook.ts';
 import type { StarPaymentOrder, StarPaymentStore } from '../_shared/payments.ts';
 import type { SaveProgressInput } from '../_shared/repository.ts';
@@ -636,4 +636,23 @@ Deno.test('Black Roses pre-checkout requires the story-specific 249 Stars price'
     } }),
   }), deps);
   assert(approved === false, 'old 149 Stars Black Roses price must be rejected');
+});
+
+
+Deno.test('new Black Roses chapters restore scoped entry snapshots, never zero or current ending state', async () => {
+  const starts = [
+    ['house-of-black-roses-s1-e3', 'gothic_ep3_reflection'],
+    ['house-of-black-roses-s1-e4', 'gothic_ep4_anniversary'],
+    ['house-of-black-roses-s1-e5', 'gothic_ep5_voice'],
+  ] as const;
+  for (const [episodeId, startSceneId] of starts) {
+    const restored = await episodeRewindInput('player', episodeId, {
+      async getEpisodeCheckpoint(playerId, storyId, seasonId, targetEpisodeId) {
+        assert(playerId === 'player' && storyId === 'house-of-black-roses' && seasonId === 'season-1' && targetEpisodeId === episodeId, 'wrong checkpoint scope');
+        return { playerId, storyId, seasonId, episodeId, sceneId: startSceneId, junhoScore: 7, taeyunScore: 4, truthScore: 12, riskScore: 1, flags: { gothic_gallery_choice: 'alone', prior_choice: true }, updatedAt: 'now' };
+      },
+    });
+    assert(restored.episodeId === episodeId && restored.sceneId === startSceneId, 'wrong rewind scene');
+    assert(restored.storyId === 'house-of-black-roses' && restored.junhoScore === 7 && restored.taeyunScore === 4 && restored.truthScore === 12 && restored.riskScore === 1 && restored.flags.prior_choice === true, 'checkpoint state lost');
+  }
 });

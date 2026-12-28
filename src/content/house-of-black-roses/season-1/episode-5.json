@@ -1,0 +1,1952 @@
+{
+  "id": "house-of-black-roses-s1-e5",
+  "title": "Хозяйка Рейвенхолла",
+  "startSceneId": "gothic_ep5_voice",
+  "requiredSceneIds": [
+    "gothic_ep5_voice",
+    "gothic_ep5_ground_choice",
+    "gothic_ep5_inheritance",
+    "gothic_ep5_adrian_bind",
+    "gothic_ep5_crow_truth",
+    "gothic_ep5_proof_choice",
+    "gothic_ep5_reunion",
+    "gothic_ep5_chamber",
+    "gothic_ep5_last_conversation",
+    "gothic_ep5_final_choice"
+  ],
+  "scenes": [
+    {
+      "id": "gothic_ep5_voice",
+      "kind": "narrative",
+      "text": "«Я ждала тебя сто двадцать пять лет». Слова звучат уже внутри Эвелин. В зеркале первая Эвелин улыбается, хотя сама она едва заставляет себя вдохнуть.\n\nПервая Эвелин: Ты устала быть чужой. Я знаю, каково это. Здесь всё уже твоё.\n\nЭвелин: Моё имя — не место, в которое может войти кто угодно.\n\nЭвелин смотрит на вырванную страницу дневника. Именно её дом прятал все эти годы. На обороте появляется запись о том, что ритуал требует живой наследницы.\n\nВоспоминания, сны о коридоре и письмо нотариуса вдруг связываются. Дом не просто узнавал её — он звал её домой.\n\nДо второго рассвета осталось всего несколько часов. Если она не сделает выбор сама, дом будет снова пытаться говорить за неё.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня · рассвет",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
+      },
+      "beats": [
+        {
+          "text": "«Я ждала тебя сто двадцать пять лет». Слова звучат уже внутри Эвелин. В зеркале первая Эвелин улыбается, хотя сама она едва заставляет себя вдохнуть.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Ты устала быть чужой. Я знаю, каково это. Здесь всё уже твоё.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Моё имя — не место, в которое может войти кто угодно.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Эвелин смотрит на вырванную страницу дневника. Именно её дом прятал все эти годы. На обороте появляется запись о том, что ритуал требует живой наследницы.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Воспоминания, сны о коридоре и письмо нотариуса вдруг связываются. Дом не просто узнавал её — он звал её домой.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "До второго рассвета осталось всего несколько часов. Если она не сделает выбор сама, дом будет снова пытаться говорить за неё.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_ground_choice"
+    },
+    {
+      "id": "gothic_ep5_ground_choice",
+      "kind": "narrative",
+      "text": "Голос напоминает ей о том, что никогда не случалось в её жизни. Она может закрепить настоящее прежде, чем идти в западное крыло.\n\nЧто поможет остаться собой?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
+      },
+      "beats": [
+        {
+          "text": "Голос напоминает ей о том, что никогда не случалось в её жизни. Она может закрепить настоящее прежде, чем идти в западное крыло.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Что поможет остаться собой?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic5_ground_write",
+          "text": "Записать собственные воспоминания",
+          "nextSceneId": "gothic_ep5_ground_write",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": -1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep5_ground",
+              "value": "write"
+            }
+          ]
+        },
+        {
+          "id": "gothic5_ground_isabel",
+          "text": "Попросить Изабель быть свидетелем",
+          "nextSceneId": "gothic_ep5_ground_isabel",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep5_ground",
+              "value": "isabel"
+            }
+          ]
+        },
+        {
+          "id": "gothic5_ground_face",
+          "text": "Ответить отражению без страха",
+          "nextSceneId": "gothic_ep5_ground_face",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep5_ground",
+              "value": "face"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep5_ground_write",
+      "kind": "narrative",
+      "text": "Эвелин открывает свой настоящий блокнот. Имена друзей, учёба, любимый кофе на остановке, обычный город, где она когда-то опоздала на поезд.\n\nОна не пытается доказать, что её жизнь была идеальной. Она записывает именно то, что делало её своей.\n\nНа полях появляется чужой почерк: «Это всё можно заменить». Эвелин зачёркивает фразу и подписывает лист собственным именем.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
+      },
+      "beats": [
+        {
+          "text": "Эвелин открывает свой настоящий блокнот. Имена друзей, учёба, любимый кофе на остановке, обычный город, где она когда-то опоздала на поезд.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она не пытается доказать, что её жизнь была идеальной. Она записывает именно то, что делало её своей.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "На полях появляется чужой почерк: «Это всё можно заменить». Эвелин зачёркивает фразу и подписывает лист собственным именем.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_inheritance"
+    },
+    {
+      "id": "gothic_ep5_ground_isabel",
+      "kind": "narrative",
+      "text": "Изабель приходит по её просьбе и оставляет дверь открытой. Она не смотрит в зеркало, пока Эвелин записывает свой рассказ.\n\nИзабель: Я запомню, как ты вошла сюда сегодня. И если услышу оба голоса, спрошу тебя, а не дом.\n\nЭвелин: Мне нужно, чтобы ты считала мои слова свидетельством, а не распоряжением Ордена.\n\nИзабель соглашается. Она держит копии документов при себе, не забирая оригиналы.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
+      },
+      "beats": [
+        {
+          "text": "Изабель приходит по её просьбе и оставляет дверь открытой. Она не смотрит в зеркало, пока Эвелин записывает свой рассказ.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я запомню, как ты вошла сюда сегодня. И если услышу оба голоса, спрошу тебя, а не дом.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Мне нужно, чтобы ты считала мои слова свидетельством, а не распоряжением Ордена.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Изабель соглашается. Она держит копии документов при себе, не забирая оригиналы.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_inheritance"
+    },
+    {
+      "id": "gothic_ep5_ground_face",
+      "kind": "narrative",
+      "text": "Эвелин: Ты не станешь мной, даже если ты знала этот дом раньше.\n\nПервая Эвелин: Ты произносишь это так, словно имя можно спасти одним словом.\n\nЭвелин: Нет. Но я могу решать, что мне принадлежит.\n\nОтражение перестаёт улыбаться. Впервые его спокойствие даёт трещину — не от угрозы, а от того, что Эвелин отказалась спорить по его правилам.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркало",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
+      },
+      "beats": [
+        {
+          "text": "Ты не станешь мной, даже если ты знала этот дом раньше.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Ты произносишь это так, словно имя можно спасти одним словом.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Нет. Но я могу решать, что мне принадлежит.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Отражение перестаёт улыбаться. Впервые его спокойствие даёт трещину — не от угрозы, а от того, что Эвелин отказалась спорить по его правилам.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_inheritance"
+    },
+    {
+      "id": "gothic_ep5_inheritance",
+      "kind": "narrative",
+      "text": "Изабель принесла копию завещания и протокол последнего бала. Они лежат рядом: современная подпись нотариуса и старые чернила, которыми писала первая Эвелин.\n\nНаследство не выдумано. Но условие о тридцати днях переходило из поколения в поколение, пока дом ждал наследницу с подходящим лицом и именем.\n\nИзабель: Рейвенхолл не умеет создавать жизнь. Он может только повторять то, что запомнил. Ему понадобилась та, чью личность можно переписать.\n\nЭвелин: Он хотел, чтобы я осталась здесь достаточно долго.\n\nИзабель: Да. И твои сны были не воспоминаниями о твоём прошлом. Дом звал тебя, пока ты не знала, куда тебя зовут.\n\nЭвелин переворачивает вырванную страницу. Там записано, что первая Эвелин хотела победить смерть, но её сознание осталось внутри дома, смешавшись с его памятью.\n\nС тех пор дом пытается найти живого человека, которого можно назвать её именем.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · утро",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/order-record.webp"
+      },
+      "beats": [
+        {
+          "text": "Изабель принесла копию завещания и протокол последнего бала. Они лежат рядом: современная подпись нотариуса и старые чернила, которыми писала первая Эвелин.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Наследство не выдумано. Но условие о тридцати днях переходило из поколения в поколение, пока дом ждал наследницу с подходящим лицом и именем.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Рейвенхолл не умеет создавать жизнь. Он может только повторять то, что запомнил. Ему понадобилась та, чью личность можно переписать.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Он хотел, чтобы я осталась здесь достаточно долго.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Да. И твои сны были не воспоминаниями о твоём прошлом. Дом звал тебя, пока ты не знала, куда тебя зовут.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Эвелин переворачивает вырванную страницу. Там записано, что первая Эвелин хотела победить смерть, но её сознание осталось внутри дома, смешавшись с его памятью.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "С тех пор дом пытается найти живого человека, которого можно назвать её именем.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_adrian_bind"
+    },
+    {
+      "id": "gothic_ep5_adrian_bind",
+      "kind": "narrative",
+      "text": "Адриан читает страницу и медленно закрывает глаза. Он больше не отрицает то, что случилось.\n\nАдриан: Она умирала, а я обещал, что не оставлю её. Когда она завершила ритуал, дом услышал это обещание и сделал его частью себя.\n\nЭвелин: Поэтому ты не стареешь?\n\nАдриан: И не могу надолго уйти за ворота. Каждую годовщину я вижу тот же вечер. Иногда забываю, какой год сейчас.\n\nЭвелин: Ты любишь её или меня?\n\nАдриан: Я любил её. Ты не обязана принимать эту любовь на себя. Если мне повезёт узнать тебя, это будет другая история.\n\nЭвелин не просит нового обещания. Она хочет, чтобы Адриан впервые мог сам выбрать, оставаться ли в доме.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-grief.webp"
+      },
+      "beats": [
+        {
+          "text": "Адриан читает страницу и медленно закрывает глаза. Он больше не отрицает то, что случилось.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она умирала, а я обещал, что не оставлю её. Когда она завершила ритуал, дом услышал это обещание и сделал его частью себя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Поэтому ты не стареешь?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "И не могу надолго уйти за ворота. Каждую годовщину я вижу тот же вечер. Иногда забываю, какой год сейчас.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Ты любишь её или меня?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Я любил её. Ты не обязана принимать эту любовь на себя. Если мне повезёт узнать тебя, это будет другая история.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Эвелин не просит нового обещания. Она хочет, чтобы Адриан впервые мог сам выбрать, оставаться ли в доме.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_crow_truth"
+    },
+    {
+      "id": "gothic_ep5_crow_truth",
+      "kind": "narrative",
+      "text": "Люциан приносит последнюю страницу отцовских записей и показывает на ней дату исчезновения. Дом в ту ночь удержал его отца, пытавшегося выйти из комнаты памяти.\n\nВ воспоминании отец успел оставить тетрадь на каменной кафедре. Записи говорят о человеке, который понял, что не сможет уйти. Они не называют место его тела.\n\nЛюциан: Я искал его столько лет. Дом обещает показать мне ещё один кадр, если я снова войду.\n\nЭвелин: Он знает, что ты готов поверить любому голосу, чтобы увидеть отца.\n\nЛюциан: Да. И я не дам ему использовать это против нас. Я помогу разорвать связь, а не торговать чужими жизнями.\n\nЛюциан закрывает тетрадь. Он не получил невозможного воскрешения. Но получил правду о последней попытке отца и возможность закончить поиски иначе.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Часовня · утро",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
+      },
+      "beats": [
+        {
+          "text": "Люциан приносит последнюю страницу отцовских записей и показывает на ней дату исчезновения. Дом в ту ночь удержал его отца, пытавшегося выйти из комнаты памяти.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "В воспоминании отец успел оставить тетрадь на каменной кафедре. Записи говорят о человеке, который понял, что не сможет уйти. Они не называют место его тела.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я искал его столько лет. Дом обещает показать мне ещё один кадр, если я снова войду.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Он знает, что ты готов поверить любому голосу, чтобы увидеть отца.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Да. И я не дам ему использовать это против нас. Я помогу разорвать связь, а не торговать чужими жизнями.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Люциан закрывает тетрадь. Он не получил невозможного воскрешения. Но получил правду о последней попытке отца и возможность закончить поиски иначе.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_proof_choice"
+    },
+    {
+      "id": "gothic_ep5_proof_choice",
+      "kind": "narrative",
+      "text": "Если довериться документам, можно найти способ разорвать связь самой наследницы, вывести хранителя по его согласию или открыть дорогу к часовне для ухода вместе с Люцианом.\n\nЭвелин ещё раз решает, чего не хватает для своего плана.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Записи Ордена",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/order-record.webp"
+      },
+      "beats": [
+        {
+          "text": "Если довериться документам, можно найти способ разорвать связь самой наследницы, вывести хранителя по его согласию или открыть дорогу к часовне для ухода вместе с Люцианом.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин ещё раз решает, чего не хватает для своего плана.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic5_proof_release",
+          "text": "Проверить способ освобождения хранителя",
+          "nextSceneId": "gothic_ep5_proof_release",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep4_release_proof",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "gothic5_proof_crow",
+          "text": "Сверить путь к часовне в записях Кроу",
+          "nextSceneId": "gothic_ep5_proof_crow",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep4_crow_proof",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "gothic5_proof_self",
+          "text": "Зафиксировать право наследницы отказаться",
+          "nextSceneId": "gothic_ep5_proof_self",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep5_own_choice",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep5_proof_release",
+      "kind": "narrative",
+      "text": "Изабель сверяет протокол и старое обещание Адриана. В них нет требования сохранить Рейвенхолл после его освобождения.\n\nИзабель: Но он должен отказаться от обещания сам. Если ты заставишь его выбрать свободу, дом получит ещё одно обещание, данное за человека.\n\nЭвелин отмечает эту возможность. Доверие Адриана важно не как ключ к награде, а как причина, по которой он может ей поверить.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/order-record.webp"
+      },
+      "beats": [
+        {
+          "text": "Изабель сверяет протокол и старое обещание Адриана. В них нет требования сохранить Рейвенхолл после его освобождения.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Но он должен отказаться от обещания сам. Если ты заставишь его выбрать свободу, дом получит ещё одно обещание, данное за человека.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Эвелин отмечает эту возможность. Доверие Адриана важно не как ключ к награде, а как причина, по которой он может ей поверить.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_reunion"
+    },
+    {
+      "id": "gothic_ep5_proof_crow",
+      "kind": "narrative",
+      "text": "Люциан сверяет план отца со старой описью. Часовня соединена с западным крылом проходом, который остаётся открыт, когда дом теряет связь с памятью.\n\nЛюциан: Он не гарантирует, что дом исчезнет. Зато позволит нам выбраться, не отдавая ему твоё имя.\n\nЭвелин записывает путь как подтверждённый архивным планом, а не обещание, произнесённое зеркалом.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Часовня",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
+      },
+      "beats": [
+        {
+          "text": "Люциан сверяет план отца со старой описью. Часовня соединена с западным крылом проходом, который остаётся открыт, когда дом теряет связь с памятью.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Он не гарантирует, что дом исчезнет. Зато позволит нам выбраться, не отдавая ему твоё имя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Эвелин записывает путь как подтверждённый архивным планом, а не обещание, произнесённое зеркалом.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_reunion"
+    },
+    {
+      "id": "gothic_ep5_proof_self",
+      "kind": "narrative",
+      "text": "Эвелин находит в протоколе подпись первой Эвелин. Она перечитывает строку о согласии. Ритуал начался с её решения, но не даёт ей права решать за наследниц.\n\nОна подписывает отдельный лист: «Я не принимаю эту память в качестве собственной жизни».\n\nИзабель делает копию. Теперь отказ существует и за пределами голоса дома.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/diary-torn.webp"
+      },
+      "beats": [
+        {
+          "text": "Эвелин находит в протоколе подпись первой Эвелин. Она перечитывает строку о согласии. Ритуал начался с её решения, но не даёт ей права решать за наследниц.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она подписывает отдельный лист: «Я не принимаю эту память в качестве собственной жизни».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Изабель делает копию. Теперь отказ существует и за пределами голоса дома.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_reunion"
+    },
+    {
+      "id": "gothic_ep5_reunion",
+      "kind": "narrative",
+      "text": "У лестницы снова собрались все трое. Изабель остаётся у выхода с копиями. Люциан проверяет, свободна ли дверь к часовне. Адриан смотрит на лестницу, словно впервые видит её конец.\n\nЭвелин знает, что любовь, доверие и правда не измеряются одним разговором. Но этот разговор может изменить то, как она вступит в последнюю комнату.\n\nКому хочется сказать свои последние слова до рассвета?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "У западной лестницы",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-conflict.webp"
+      },
+      "beats": [
+        {
+          "text": "У лестницы снова собрались все трое. Изабель остаётся у выхода с копиями. Люциан проверяет, свободна ли дверь к часовне. Адриан смотрит на лестницу, словно впервые видит её конец.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин знает, что любовь, доверие и правда не измеряются одним разговором. Но этот разговор может изменить то, как она вступит в последнюю комнату.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Кому хочется сказать свои последние слова до рассвета?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic5_bond_adrian",
+          "text": "Поговорить с Адрианом",
+          "nextSceneId": "gothic_ep5_bond_adrian",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep5_bond",
+              "value": "adrian"
+            }
+          ]
+        },
+        {
+          "id": "gothic5_bond_lucian",
+          "text": "Поговорить с Люцианом",
+          "nextSceneId": "gothic_ep5_bond_lucian",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "taeyunScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep5_bond",
+              "value": "lucian"
+            }
+          ]
+        },
+        {
+          "id": "gothic5_bond_self",
+          "text": "Побыть одной и собраться",
+          "nextSceneId": "gothic_ep5_bond_self",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            },
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": -1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep5_bond",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep5_bond_adrian",
+      "kind": "narrative",
+      "text": "Эвелин: Я хочу, чтобы у тебя была жизнь, а не обязанность. Но даже если ты не можешь уйти, я не останусь по обещанию, которое дал другой человек.\n\nАдриан: Ты права. Я слишком долго путал любовь и долг.\n\nОн протягивает ладонь и ждёт. Эвелин сама решает расстояние между ними. На мгновение они молчат не потому, что скрывают правду, а потому что больше нечего скрывать.\n\nАдриан: Что бы ты ни выбрала, я больше не буду принимать решение за тебя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западная лестница",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-grief.webp"
+      },
+      "beats": [
+        {
+          "text": "Я хочу, чтобы у тебя была жизнь, а не обязанность. Но даже если ты не можешь уйти, я не останусь по обещанию, которое дал другой человек.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Ты права. Я слишком долго путал любовь и долг.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Он протягивает ладонь и ждёт. Эвелин сама решает расстояние между ними. На мгновение они молчат не потому, что скрывают правду, а потому что больше нечего скрывать.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Что бы ты ни выбрала, я больше не буду принимать решение за тебя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        }
+      ],
+      "nextSceneId": "gothic_ep5_chamber"
+    },
+    {
+      "id": "gothic_ep5_bond_lucian",
+      "kind": "narrative",
+      "text": "Люциан: Я говорил, что Рейвенхолл нужно уничтожить. Теперь понимаю, что это не единственный способ не дать ему победить.\n\nЭвелин: Я не хочу, чтобы твоя жизнь закончилась тем же поиском, что и жизнь твоего отца.\n\nЛюциан складывает тетрадь в сумку, и впервые она выглядит не как оружие, а как память о человеке, которого он любил.\n\nЛюциан: Когда мы выйдем, давай узнаем, куда ведёт дорога. Без чужого плана на нашу жизнь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "У часовни",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
+      },
+      "beats": [
+        {
+          "text": "Я говорил, что Рейвенхолл нужно уничтожить. Теперь понимаю, что это не единственный способ не дать ему победить.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Я не хочу, чтобы твоя жизнь закончилась тем же поиском, что и жизнь твоего отца.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Люциан складывает тетрадь в сумку, и впервые она выглядит не как оружие, а как память о человеке, которого он любил.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Когда мы выйдем, давай узнаем, куда ведёт дорога. Без чужого плана на нашу жизнь.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        }
+      ],
+      "nextSceneId": "gothic_ep5_chamber"
+    },
+    {
+      "id": "gothic_ep5_bond_self",
+      "kind": "narrative",
+      "text": "Эвелин садится на нижнюю ступень и слушает дождь. Она решает, что не обязана выбирать любовь, чтобы получить хороший финал своей истории.\n\nОна вспоминает свой первый день у ворот, учёбу, друзей, долг за жильё и простую мечту иметь дом, из которого можно уйти, когда захочется.\n\nОна берёт дневник. Если дом может повторять чужие слова, пусть услышит её собственные.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западная лестница",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
+      },
+      "beats": [
+        {
+          "text": "Эвелин садится на нижнюю ступень и слушает дождь. Она решает, что не обязана выбирать любовь, чтобы получить хороший финал своей истории.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она вспоминает свой первый день у ворот, учёбу, друзей, долг за жильё и простую мечту иметь дом, из которого можно уйти, когда захочется.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она берёт дневник. Если дом может повторять чужие слова, пусть услышит её собственные.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_chamber"
+    },
+    {
+      "id": "gothic_ep5_chamber",
+      "kind": "narrative",
+      "text": "Дверь открывает новый ключ, найденный после надписи на зеркале. Старая комната выглядит почти так же, как в памяти 1901 года.\n\nЗа стеклом стоит первая Эвелин. На лице — та самая молодость, которую она пыталась сохранить. Но её взгляд одновременно принадлежит многим людям.\n\nПервая Эвелин: Ты могла бы прекратить бояться времени. Здесь всё, что ты любишь, останется рядом.\n\nЭвелин: Даже если оно не хочет оставаться?\n\nЗеркало показывает Адриана, Люциана, Изабель и её собственную прошлую жизнь — как картинки, которые можно заменить другими.\n\nПервая Эвелин: Ты уже носишь моё имя. Зачем тебе сопротивляться тому, что всегда ждало тебя?\n\nТеперь Эвелин знает полную правду. Первая Эвелин стала частью сознания Рейвенхолла, а дом хочет не смерти наследницы, а её замены.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната памяти · предрассвет",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
+      },
+      "beats": [
+        {
+          "text": "Дверь открывает новый ключ, найденный после надписи на зеркале. Старая комната выглядит почти так же, как в памяти 1901 года.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "За стеклом стоит первая Эвелин. На лице — та самая молодость, которую она пыталась сохранить. Но её взгляд одновременно принадлежит многим людям.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Ты могла бы прекратить бояться времени. Здесь всё, что ты любишь, останется рядом.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Даже если оно не хочет оставаться?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Зеркало показывает Адриана, Люциана, Изабель и её собственную прошлую жизнь — как картинки, которые можно заменить другими.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Ты уже носишь моё имя. Зачем тебе сопротивляться тому, что всегда ждало тебя?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Теперь Эвелин знает полную правду. Первая Эвелин стала частью сознания Рейвенхолла, а дом хочет не смерти наследницы, а её замены.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_last_conversation"
+    },
+    {
+      "id": "gothic_ep5_last_conversation",
+      "kind": "narrative",
+      "text": "Эвелин: Ты хотела жить. Но дом не вернул тебе жизнь. Он сохранил только то, что боялся потерять.\n\nПервая Эвелин: Я не хотела исчезать.\n\nНа мгновение чужое лицо становится совсем человеческим. Эвелин видит страх двадцатидвухлетней женщины, не успевшей прожить свою жизнь.\n\nЭвелин: Я понимаю. Но другой человек не принадлежит тебе.\n\nПервая Эвелин не отвечает. В отражении на секунду появляется открытая дорога, а затем снова темнота.\n\nАдриан, Люциан и Изабель остаются у порога. Никто не может сделать окончательный выбор вместо неё.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната памяти",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
+      },
+      "beats": [
+        {
+          "text": "Ты хотела жить. Но дом не вернул тебе жизнь. Он сохранил только то, что боялся потерять.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Я не хотела исчезать.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "На мгновение чужое лицо становится совсем человеческим. Эвелин видит страх двадцатидвухлетней женщины, не успевшей прожить свою жизнь.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я понимаю. Но другой человек не принадлежит тебе.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Первая Эвелин не отвечает. В отражении на секунду появляется открытая дорога, а затем снова темнота.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Адриан, Люциан и Изабель остаются у порога. Никто не может сделать окончательный выбор вместо неё.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_final_choice"
+    },
+    {
+      "id": "gothic_ep5_final_choice",
+      "kind": "narrative",
+      "text": "У неё есть один бесспорный выход — отказаться от чужой памяти и защитить своё имя. Но если она нашла нужные доказательства и заслужила доверие, открыты и другие дороги.\n\nОна может попытаться освободить Адриана, довериться плану Люциана или добровольно принять связь с Рейвенхоллом. Любое решение необратимо меняет эту историю.\n\nКакой жизни она хочет?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Рейвенхолл · окончательный выбор",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
+      },
+      "beats": [
+        {
+          "text": "У неё есть один бесспорный выход — отказаться от чужой памяти и защитить своё имя. Но если она нашла нужные доказательства и заслужила доверие, открыты и другие дороги.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она может попытаться освободить Адриана, довериться плану Люциана или добровольно принять связь с Рейвенхоллом. Любое решение необратимо меняет эту историю.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Какой жизни она хочет?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic_final_self",
+          "text": "Разорвать связь. Выбрать собственную жизнь",
+          "nextSceneId": "gothic_ep5_self_release",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ending",
+              "value": "self"
+            }
+          ]
+        },
+        {
+          "id": "gothic_final_adrian",
+          "text": "Освободить Адриана вместе с ним",
+          "nextSceneId": "gothic_ep5_adrian_release",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ending",
+              "value": "adrian"
+            }
+          ],
+          "conditions": [
+            {
+              "kind": "scoreAtLeast",
+              "score": "junhoScore",
+              "value": 3
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "gothic_ep4_release_proof",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "gothic_final_lucian",
+          "text": "Довериться плану Люциана и уйти",
+          "nextSceneId": "gothic_ep5_lucian_release",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ending",
+              "value": "lucian"
+            }
+          ],
+          "conditions": [
+            {
+              "kind": "scoreAtLeast",
+              "score": "taeyunScore",
+              "value": 3
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "gothic_ep4_crow_proof",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "gothic_final_house",
+          "text": "Принять силу Рейвенхолла",
+          "nextSceneId": "gothic_ep5_house_release",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ending",
+              "value": "house"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep5_self_release",
+      "kind": "narrative",
+      "text": "Эвелин: Я отказываюсь от твоих воспоминаний как от своих. Я Эвелин, но не та, кого ты ждёшь.\n\nОна раскрывает подписанный лист, подтверждающий её отказ. Не разрывает дневник и не уничтожает лицо первой Эвелин — она просто называет свою жизнь своей.\n\nВ зеркале первая Эвелин смотрит на неё так, будто только сейчас поняла, что перед ней другой человек.\n\nПервая Эвелин: Тогда я не вернусь.\n\nЭвелин: Ты можешь быть тем, кем была, без того чтобы отнимать мою жизнь.\n\nДом теряет силу удерживать наследницу. Узоры на зеркале темнеют, стены возвращаются в тишину.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната памяти",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
+      },
+      "beats": [
+        {
+          "text": "Я отказываюсь от твоих воспоминаний как от своих. Я Эвелин, но не та, кого ты ждёшь.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Она раскрывает подписанный лист, подтверждающий её отказ. Не разрывает дневник и не уничтожает лицо первой Эвелин — она просто называет свою жизнь своей.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "В зеркале первая Эвелин смотрит на неё так, будто только сейчас поняла, что перед ней другой человек.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Тогда я не вернусь.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Ты можешь быть тем, кем была, без того чтобы отнимать мою жизнь.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Дом теряет силу удерживать наследницу. Узоры на зеркале темнеют, стены возвращаются в тишину.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_self_epilogue"
+    },
+    {
+      "id": "gothic_ep5_self_epilogue",
+      "kind": "narrative",
+      "text": "Адриан и Люциан ждут у входа. Никто не спрашивает, почему Эвелин не выбрала его. Изабель выносит копии в архив.\n\nЭвелин решает передать нотариусу документы и отказаться от обязательства прожить тридцать дней. Она не отдаёт дому ещё одно обещание ради наследства.\n\nОна уходит одна по мокрой дороге. Впереди обычный город, долги, неизвестность — и свобода принимать собственные решения.\n\nНа телефоне снова появляется сеть. Эвелин пишет подруге: «Я возвращаюсь. Расскажу, когда буду дома».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "За воротами · рассвет",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/ending-self.webp"
+      },
+      "beats": [
+        {
+          "text": "Адриан и Люциан ждут у входа. Никто не спрашивает, почему Эвелин не выбрала его. Изабель выносит копии в архив.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин решает передать нотариусу документы и отказаться от обязательства прожить тридцать дней. Она не отдаёт дому ещё одно обещание ради наследства.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она уходит одна по мокрой дороге. Впереди обычный город, долги, неизвестность — и свобода принимать собственные решения.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "На телефоне снова появляется сеть. Эвелин пишет подруге: «Я возвращаюсь. Расскажу, когда буду дома».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_end_self"
+    },
+    {
+      "id": "gothic_ep5_end_self",
+      "kind": "terminal",
+      "text": "Рейвенхолл остаётся за её спиной. Она не перестала быть человеком, который хочет любви. Она просто больше не считает её платой за право жить.\n\nНа каменных плитах бывшей комнаты памяти, среди серого пепла, медленно раскрывается одна чёрная роза.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Своя жизнь",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/ending-self.webp"
+      },
+      "beats": [
+        {
+          "text": "Рейвенхолл остаётся за её спиной. Она не перестала быть человеком, который хочет любви. Она просто больше не считает её платой за право жить.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "На каменных плитах бывшей комнаты памяти, среди серого пепла, медленно раскрывается одна чёрная роза.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/ash-rose.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep5_adrian_release",
+      "kind": "narrative",
+      "text": "Эвелин: Здесь есть запись о том, что обещание должно быть твоим. Ты можешь его отдать обратно, если сам захочешь.\n\nАдриан смотрит на первую Эвелин. За сто двадцать пять лет ему столько раз казалось, что отпустить её означает предать.\n\nАдриан: Я обещал тебе защиту, а не вечное пленение. Я больше не буду держать ни тебя, ни себя ради того вечера.\n\nПервая Эвелин: Ты уходишь?\n\nАдриан: Да. Но не потому, что ты не была важна. Потому что мы оба имели право жить.\n\nОн добровольно отказывается от клятвы. Связь между ним и домом гаснет. Эвелин повторяет собственное имя, не позволяя памяти заменить её личность.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната памяти",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-grief.webp"
+      },
+      "beats": [
+        {
+          "text": "Здесь есть запись о том, что обещание должно быть твоим. Ты можешь его отдать обратно, если сам захочешь.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Адриан смотрит на первую Эвелин. За сто двадцать пять лет ему столько раз казалось, что отпустить её означает предать.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я обещал тебе защиту, а не вечное пленение. Я больше не буду держать ни тебя, ни себя ради того вечера.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Ты уходишь?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Да. Но не потому, что ты не была важна. Потому что мы оба имели право жить.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Он добровольно отказывается от клятвы. Связь между ним и домом гаснет. Эвелин повторяет собственное имя, не позволяя памяти заменить её личность.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_adrian_epilogue"
+    },
+    {
+      "id": "gothic_ep5_adrian_epilogue",
+      "kind": "narrative",
+      "text": "Они выходят к воротам. Адриан останавливается на границе, где раньше любая попытка уйти заканчивалась болью. Сейчас дорога открыта.\n\nОн делает шаг за ворота. Потом ещё один. Смотрит на свет, который впервые за сто двадцать пять лет не связан с Рейвенхоллом.\n\nАдриан: Я не знаю, сколько времени у меня теперь будет.\n\nЭвелин: Тогда будем узнавать. Не возвращаться в прошлое.\n\nЛюциан и Изабель выносят доказательства. Эвелин знает: первая любовь Адриана останется памятью, но он не будет возвращать её ценой живого человека.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Ворота · рассвет",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/ending-adrian.webp"
+      },
+      "beats": [
+        {
+          "text": "Они выходят к воротам. Адриан останавливается на границе, где раньше любая попытка уйти заканчивалась болью. Сейчас дорога открыта.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Он делает шаг за ворота. Потом ещё один. Смотрит на свет, который впервые за сто двадцать пять лет не связан с Рейвенхоллом.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я не знаю, сколько времени у меня теперь будет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Тогда будем узнавать. Не возвращаться в прошлое.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Люциан и Изабель выносят доказательства. Эвелин знает: первая любовь Адриана останется памятью, но он не будет возвращать её ценой живого человека.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_end_adrian"
+    },
+    {
+      "id": "gothic_ep5_end_adrian",
+      "kind": "terminal",
+      "text": "Они идут по освещённой дороге, не торопясь обещать вечность. Адриан впервые улыбается так, будто завтрашний день может быть другим.\n\nВ пустой комнате Рейвенхолла среди серого пепла медленно раскрывается одна чёрная роза.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Свобода Адриана",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/ending-adrian.webp"
+      },
+      "beats": [
+        {
+          "text": "Они идут по освещённой дороге, не торопясь обещать вечность. Адриан впервые улыбается так, будто завтрашний день может быть другим.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "В пустой комнате Рейвенхолла среди серого пепла медленно раскрывается одна чёрная роза.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/ash-rose.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep5_lucian_release",
+      "kind": "narrative",
+      "text": "Эвелин: Люциан. Мы нашли путь, который твой отец оставил. Я доверяю нашему плану — но отказываюсь обещать дому что-либо взамен.\n\nЛюциан показывает схему выхода, сверенную с архивом. Он не пытается забрать тетрадь первой Эвелин. Они передают копии Изабель.\n\nЛюциан: Папа искал ответ. Я больше не буду отдавать чужую жизнь за возможность услышать его голос.\n\nЭвелин называет себя и отказывается от предложенной замены. Дом теряет хватку, пропуская их к проходу часовни.\n\nАдриан остаётся у открытой двери и сам решает свою дальнейшую судьбу. Изабель обещает не закрывать дело Рейвенхолла и не прятать свидетельства.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната памяти",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
+      },
+      "beats": [
+        {
+          "text": "Люциан. Мы нашли путь, который твой отец оставил. Я доверяю нашему плану — но отказываюсь обещать дому что-либо взамен.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Люциан показывает схему выхода, сверенную с архивом. Он не пытается забрать тетрадь первой Эвелин. Они передают копии Изабель.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Папа искал ответ. Я больше не буду отдавать чужую жизнь за возможность услышать его голос.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Эвелин называет себя и отказывается от предложенной замены. Дом теряет хватку, пропуская их к проходу часовни.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Адриан остаётся у открытой двери и сам решает свою дальнейшую судьбу. Изабель обещает не закрывать дело Рейвенхолла и не прятать свидетельства.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_lucian_epilogue"
+    },
+    {
+      "id": "gothic_ep5_lucian_epilogue",
+      "kind": "narrative",
+      "text": "На станции пахнет кофе и железной дорогой. Эвелин смотрит на список обычных поездов, в котором нет ни одного слова о наследии.\n\nЛюциан: Я думал, что после Рейвенхолла мне больше некуда идти.\n\nЭвелин: Почему бы не начать с места, куда мы сами выберем билет?\n\nОн усмехается. В сумке лежит отцовская тетрадь, но теперь ей не нужно вести его по следам.\n\nЭвелин и Люциан договариваются, что не вернутся к дому без ясной причины. Впереди жизнь, которую они могут прожить без чужих правил.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Станция · рассвет",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/ending-lucian.webp"
+      },
+      "beats": [
+        {
+          "text": "На станции пахнет кофе и железной дорогой. Эвелин смотрит на список обычных поездов, в котором нет ни одного слова о наследии.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я думал, что после Рейвенхолла мне больше некуда идти.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Почему бы не начать с места, куда мы сами выберем билет?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Он усмехается. В сумке лежит отцовская тетрадь, но теперь ей не нужно вести его по следам.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин и Люциан договариваются, что не вернутся к дому без ясной причины. Впереди жизнь, которую они могут прожить без чужих правил.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_end_lucian"
+    },
+    {
+      "id": "gothic_ep5_end_lucian",
+      "kind": "terminal",
+      "text": "Их поезд трогается. Эвелин смотрит на отражение в стекле: оно движется одновременно с ней. Люциан сидит рядом, и тишина не пугает.\n\nДалеко за поворотом, в комнате Рейвенхолла, среди серого пепла медленно раскрывается одна чёрная роза.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "За воротами",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/ending-lucian.webp"
+      },
+      "beats": [
+        {
+          "text": "Их поезд трогается. Эвелин смотрит на отражение в стекле: оно движется одновременно с ней. Люциан сидит рядом, и тишина не пугает.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Далеко за поворотом, в комнате Рейвенхолла, среди серого пепла медленно раскрывается одна чёрная роза.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/ash-rose.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep5_house_release",
+      "kind": "narrative",
+      "text": "Эвелин: Я не хочу больше быть человеком, которому говорят, что ему нельзя. Если дом предложил силу, я хочу решить сама, принимать ли её.\n\nИзабель просит её остановиться. Адриан напоминает о цене. Люциан не пытается удержать Эвелин силой.\n\nПервая Эвелин: Ты наконец поняла.\n\nЭвелин: Нет. Я не стану заменой. Я приму связь на своих условиях.\n\nОна берёт чёрную розу. Зеркало становится тихим. Дом принимает её как хозяйку, но Эвелин не может проверить, действительно ли он принял все условия.\n\nВ первый миг ей кажется, что власть над Рейвенхоллом принадлежит ей. Во второй она замечает, что не помнит имя своей подруги.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната памяти",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
+      },
+      "beats": [
+        {
+          "text": "Я не хочу больше быть человеком, которому говорят, что ему нельзя. Если дом предложил силу, я хочу решить сама, принимать ли её.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Изабель просит её остановиться. Адриан напоминает о цене. Люциан не пытается удержать Эвелин силой.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Ты наконец поняла.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Нет. Я не стану заменой. Я приму связь на своих условиях.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Она берёт чёрную розу. Зеркало становится тихим. Дом принимает её как хозяйку, но Эвелин не может проверить, действительно ли он принял все условия.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "В первый миг ей кажется, что власть над Рейвенхоллом принадлежит ей. Во второй она замечает, что не помнит имя своей подруги.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_house_epilogue"
+    },
+    {
+      "id": "gothic_ep5_house_epilogue",
+      "kind": "narrative",
+      "text": "Утром Эвелин стоит на лестнице в тёмном бархатном платье. Дом исполняет её желания, свечи вспыхивают от одного взгляда.\n\nИзабель забирает документы и уходит, чтобы наблюдать за поместьем снаружи. Люциан тоже уходит. Адриан смотрит на неё, не зная, с кем разговаривает.\n\nАдриан: Эвелин?\n\nЭвелин: Да.\n\nОна уверена, что сказала это сама. Но на мгновение не может объяснить, какую Эвелин он имел в виду.\n\nДом подарил ей власть. Цена ещё только начинает становиться видна.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Большой холл · рассвет",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/ending-house.webp"
+      },
+      "beats": [
+        {
+          "text": "Утром Эвелин стоит на лестнице в тёмном бархатном платье. Дом исполняет её желания, свечи вспыхивают от одного взгляда.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Изабель забирает документы и уходит, чтобы наблюдать за поместьем снаружи. Люциан тоже уходит. Адриан смотрит на неё, не зная, с кем разговаривает.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Да.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Она уверена, что сказала это сама. Но на мгновение не может объяснить, какую Эвелин он имел в виду.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Дом подарил ей власть. Цена ещё только начинает становиться видна.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep5_end_house"
+    },
+    {
+      "id": "gothic_ep5_end_house",
+      "kind": "terminal",
+      "text": "В галерее появляется новая рама. На табличке нет даты смерти. Эвелин касается края дерева и узнаёт жест женщины, написанной сто двадцать пять лет назад.\n\nНа холодном полу комнаты памяти среди серого пепла медленно раскрывается одна чёрная роза.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Хозяйка Рейвенхолла",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep5/ending-house.webp"
+      },
+      "beats": [
+        {
+          "text": "В галерее появляется новая рама. На табличке нет даты смерти. Эвелин касается края дерева и узнаёт жест женщины, написанной сто двадцать пять лет назад.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "На холодном полу комнаты памяти среди серого пепла медленно раскрывается одна чёрная роза.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/ash-rose.webp"
+          }
+        }
+      ]
+    }
+  ]
+}

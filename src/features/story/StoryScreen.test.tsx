@@ -30,8 +30,7 @@ it('reveals the Ravenhall mirror writing only after the apparition has disappear
   rerender(stage(mirror, 3));
   expect(container.querySelector('.lumi-rose-mirror-warning')).not.toBeInTheDocument();
   rerender(stage(end, 0));
-  expect(container.querySelector('.lumi-rose-mirror-warning')).toHaveTextContent('НЕ ВЕРЬ ЕМУ.');
-  expect(container.querySelector('.lumi-rose-mirror-warning')).toHaveAttribute('data-revealed', 'false');
+  expect(container.querySelector('.lumi-rose-mirror-warning')).not.toBeInTheDocument();
   rerender(stage(end, 1));
   expect(container.querySelector('.lumi-rose-mirror-warning')).toHaveAttribute('data-revealed', 'true');
 });

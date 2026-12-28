@@ -136,7 +136,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 }
 .lumi-rose-mirror-fog { position: absolute; z-index: 2; left: 21%; top: 10%; width: 58%; height: 49%; border-radius: 50%; background: radial-gradient(ellipse, transparent 30%, #d5dfdf25 65%, transparent 78%); filter: blur(12px); animation: lumi-rose-fog 3s ease-out both; }
 .lumi-rose-mirror-warning { position: absolute; z-index: 3; top: 29%; left: 22%; width: 56%; text-align: center; color: #e8efed; font: italic 600 clamp(1.05rem, 5vw, 1.65rem)/1.5 Georgia, serif; letter-spacing: .08em; text-shadow: 0 1px 5px #07101d; animation: lumi-rose-writing 3.5s ease-out both; }
-.lumi-rose-mirror-warning[data-revealed="true"] { animation: none; opacity: 1; clip-path: none; }
+
 @keyframes lumi-rose-dust { to { background-position: 32px -85px; } }
 @keyframes lumi-rose-candle { from { opacity: .4; } to { opacity: .9; } }
 @keyframes lumi-rose-fog { from { opacity: 0; } to { opacity: 1; } }
@@ -177,3 +177,6 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 .lumi-chat-stage[data-scene-id="ep5_last_message"][data-calm="false"] [data-signature-message="true"] .lumi-soa__bubble { animation: lumi-final-message 1.15s ease-out both; }
 @keyframes lumi-final-message { 0% { opacity: .2; box-shadow: 0 0 18px #ceb1ec70; } 100% { opacity: 1; box-shadow: none; } }
 @media (prefers-reduced-motion: reduce) { .lumi-evidence-cue, .lumi-paywall[data-ending] > img, .lumi-story .lumi-choices, .lumi-chat-stage [data-signature-message="true"] .lumi-soa__bubble { animation: none !important; } }
+
+/* Gothic story: respect the reader’s own reduced-motion preference. */
+.lumi-story[data-story-id="house-of-black-roses"][data-calm="true"] .lumi-ambient::after, .lumi-story[data-calm="true"] .lumi-rose-mirror-fog, .lumi-story[data-calm="true"] .lumi-rose-mirror-warning, .lumi-paywall[data-story-id="house-of-black-roses"][data-calm="true"] { animation: none !important; }

@@ -175,3 +175,26 @@ it('shows the specific ending title only after the terminal words have been read
  expect(screen.queryByText('Твой финал: Своя история')).not.toBeInTheDocument();tap();
  expect(screen.getByText('Твой финал: Своя история')).toBeVisible();expect(screen.getByRole('heading',{name:'Сезон 1 завершён'})).toBeVisible();
 });
+
+it('Ravenhall optional automatic reading stops before the choice', async () => {
+  vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+  const e=structuredClone(raw) as unknown as Episode;e.scenes[0].choices=[{id:'yes',text:'Yes',nextSceneId:'b'}];
+  const onChoose=vi.fn(),onAdvance=vi.fn();
+  render(<StoryScreen storyId="house-of-black-roses" episode={e} sceneId="a" state={state} onChoose={onChoose} onAdvance={onAdvance}/>);
+  const auto=screen.getByRole('button',{name:'Автопродолжение'});
+  expect(auto).toHaveAttribute('aria-pressed','false');
+  fireEvent.click(auto);
+  await act(async()=>{vi.advanceTimersByTime(2000)});
+  expect(screen.getByRole('button',{name:'Yes'})).toBeVisible();
+  await act(async()=>{vi.advanceTimersByTime(20000)});
+  expect(onChoose).not.toHaveBeenCalled();expect(onAdvance).not.toHaveBeenCalled();
+});
+
+it('Ravenhall respects manually disabled animations without modifying progress',()=>{
+  sessionStorage.setItem('lumi:interface:motion','off');
+  try{
+    render(<StoryScreen storyId="house-of-black-roses" episode={raw as unknown as Episode} sceneId="a" state={state} onChoose={vi.fn()} onAdvance={vi.fn()}/>);
+    expect(screen.getByTestId('story-stage')).toHaveAttribute('data-calm','true');
+    expect(screen.getByText('First line.')).toBeVisible();
+  }finally{sessionStorage.removeItem('lumi:interface:motion')}
+});

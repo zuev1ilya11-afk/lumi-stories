@@ -411,5 +411,122 @@
       "Edit this diary still-life for the final missing-page reveal. Same table, black leather small diary, side sketch of identical small chapel labeled Кроу and single black petal; preserve lighting/style. OPEN book at its VERY LAST PAGE: on LEFT a complete handwritten yellow page, on RIGHT the exposed inside BLACK back cover, and a NARROW RAGGED STRIP of torn yellow paper remains immediately beside the CENTRAL BINDING. The missing leaf was ripped at the SPINE, not outer edge. Make this unambiguous. Left whole page exact Cyrillic visible handwriting: «Я совершила ошибку. Адриан обещает всё исправить.» date '17 октября 1901'. No hands. Whole book physically coherent, one spine, pages attached along middle. Portrait2:3."
     ],
     "review": "Reviewed full frame: matching identity, natural visible limbs/prop contact, coherent scene. Imagegen corrections applied before encoding."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep2/western-key.webp",
+    "bytes": 187406,
+    "sha256": "239185c3c2688081ff483fa1579c07f68ee9e313d194aea703f1a450577bf7ec",
+    "prompts": [
+      "Gothic archive still life: opened envelope, plausible brass key, blank card and inventory slip with circle crossed by three thorns."
+    ],
+    "review": "Full frame reviewed: physical key and envelope, three-thorn emblem, no characters or inaccurate legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep3/garden-rose.webp",
+    "bytes": 189924,
+    "sha256": "ae5494167ea2b3fb6cb0ccfa12db6b5f20f67596911efca93880c032a9a05aff",
+    "prompts": [
+      "Black rose in western garden at dawn"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep3/ball-1901.webp",
+    "bytes": 304500,
+    "sha256": "7614000224c35257b06b2414876f967d0e318e6af1be5de630dc18e8f43f7638",
+    "prompts": [
+      "Wide 1901 ball; revised to remove misleading foreground couple"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep3/first-evelyn-ball.webp",
+    "bytes": 132896,
+    "sha256": "42bbcaadc5ac92b7bab6363dc81f491079504abf70c59a763ef8e77a76fb89cb",
+    "prompts": [
+      "First Evelyn and Adrian in period dress on last evening"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep3/order-record.webp",
+    "bytes": 217146,
+    "sha256": "37e2c6a9f24f2a771ba09cf06918bdd8b3a30a290da54dca8aa9636cd16dd112",
+    "prompts": [
+      "Order archival folio and three thorn emblem"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep4/ritual-chamber.webp",
+    "bytes": 170372,
+    "sha256": "0a04df7051fcb7b9a50622e9b62f91d45379795791618e122f7bce7d1370e15d",
+    "prompts": [
+      "Hidden room of memory, mirror and basin"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep5/mirror-confrontation.webp",
+    "bytes": 162420,
+    "sha256": "b132f4f2b9617156cd145c8bdd16248900000699a2897593f721b31552e7f379",
+    "prompts": [
+      "Modern Evelyn and distinct supernatural first Evelyn reflection"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep5/ending-self.webp",
+    "bytes": 230746,
+    "sha256": "bed1915fe20011c8c396728fe77d3be06f043706526fa353213357bb97f55c5e",
+    "prompts": [
+      "Evelyn independent on dawn road"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep5/ending-adrian.webp",
+    "bytes": 211076,
+    "sha256": "1dcaff47c54bd6cab8e69cad4087271fa413de6034a10f2b6e71b9b98100f0a9",
+    "prompts": [
+      "Evelyn and Adrian beyond the open gate"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep5/ending-lucian.webp",
+    "bytes": 158356,
+    "sha256": "a6663b2ed774c4841d9bb673b8a8bdbd21485f80fdd92070b9b233b84bf03061",
+    "prompts": [
+      "Evelyn and Lucian at village railway platform"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep5/ending-house.webp",
+    "bytes": 155508,
+    "sha256": "b301539c68ad6c319ec0eae9531d922e8e8fe06411ff631156bc5ea4d8780905",
+    "prompts": [
+      "Evelyn in burgundy dress on grand staircase"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep5/ash-rose.webp",
+    "bytes": 157214,
+    "sha256": "522d667171911fe6b347c4cadcaa69091852f9cb35aad3c43a2764b80e8ae265",
+    "prompts": [
+      "Shared symbolic final rose emerging from ash"
+    ],
+    "review": "Reviewed full-frame composition, character identity, visible limbs and props; verified no misleading foreground characters or invented legible dates."
+  },
+  {
+    "file": "public/assets/house-of-black-roses/ep3/petal-awakens.webp",
+    "bytes": 187276,
+    "sha256": "bfc5aacd60d2dac75f3a731002f773ccc6755002bd5da188f90022104909ada2",
+    "prompts": [
+      "Single black petal impossibly becoming fresh on the open diary at night, no hands."
+    ],
+    "review": "Full frame reviewed: petal and diary, no fabricated legible text or anatomy issue."
   }
 ]

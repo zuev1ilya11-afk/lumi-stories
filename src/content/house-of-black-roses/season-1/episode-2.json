@@ -1161,8 +1161,10 @@
           "text": "В описи рядом со знаком Эвелин замечает конверт: «Западное крыло. 1901». Внутри маленький латунный ключ и пустая карточка.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
-            "effect": "none"
+            "motion": "push-in",
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/western-key.webp",
+            "transition": "crossfade"
           }
         },
         {

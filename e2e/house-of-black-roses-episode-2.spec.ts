@@ -91,7 +91,8 @@ for(const {name,route,scores} of routes) {
       }
     }
     await expect(page.getByText('Эпизод 2 завершён',{exact:true})).toBeVisible();
-    await expect(page.getByRole('heading',{name:'Эпизод 3 в разработке'})).toBeVisible();
+    await expect(page.getByRole('heading',{name:'История продолжается'})).toBeVisible();
+    await expect(page.getByRole('button',{name:'Продолжить — Эпизод 3',exact:true})).toBeVisible();
     expect([...visited]).toEqual(expected.sceneIds);
     expect(store.progress).toMatchObject({...expected.state,...scores,sceneId:'gothic_ep2_end',episodeId:episode.id});
     expect(store.progress.flags).toMatchObject(inherited.flags);
@@ -114,7 +115,7 @@ test('Ravenhall Episode 1 → 2 saves once and reloads without losing inherited 
   await open(page,store); expect(store.saves).toHaveLength(1);
 });
 
-const samples=[['after_portrait',0],['isabel_arrival',0],['photos_reveal',1],['west_alone',0],['diary_core',2],['lucian_meet',0],['mirror',2],['end',1]] as const;
+const samples=[['after_portrait',0],['isabel_arrival',0],['photos_reveal',1],['isabel_hint',4],['west_alone',0],['diary_core',2],['lucian_meet',0],['mirror',2],['end',1]] as const;
 for(const [width,height] of [[320,568],[390,844],[430,932]]) {
   test(`Ravenhall E2 key art, choices and mirror at ${width}×${height}`,async({page})=>{
     test.setTimeout(120_000); await page.setViewportSize({width,height});
@@ -143,12 +144,15 @@ for(const [width,height] of [[320,568],[390,844],[430,932]]) {
 test('Ravenhall mirror animates gently and reduced motion reveals text on the next beat',async({page})=>{
   const store=makeStore('gothic_ep2_end'); await setup(page,store,false); await open(page,store);
   const warning=page.locator('.lumi-rose-mirror-warning');
+  await expect(warning).toHaveCount(0);
+  await page.waitForTimeout(3800);
+  await expect(warning).toHaveCount(0);
+  await page.getByRole('button',{name:'Продолжить',exact:true}).click();
+  if (await warning.count()===0) await page.getByRole('button',{name:'Продолжить',exact:true}).click();
+  await expect(warning).toHaveAttribute('data-revealed','true');
   await expect(warning).toHaveCSS('animation-name','lumi-rose-writing');
   await page.emulateMedia({reducedMotion:'reduce'});
-  await expect(warning).toBeHidden();
   await expect(warning).toHaveCSS('animation-name','none');
-  await page.getByRole('button',{name:'Продолжить',exact:true}).click();
-  await expect(warning).toHaveAttribute('data-revealed','true');
   await expect(warning).toBeVisible();
   expect(store.saves).toHaveLength(0);
 });

@@ -27,7 +27,7 @@ export function CinematicStage({ scene, beat, presentation: p, previous, beatInd
       {background ? <CrossfadeImage src={background} previous={previous} className="lumi-story__backdrop" /> : null}
       <div className="lumi-ambient" data-ambient={p.ambient ?? 'none'} />
       {fog ? <div className="lumi-rose-mirror-fog" /> : null}
-      {warning ? <div className="lumi-rose-mirror-warning" data-revealed={beatIndex > 0}>НЕ ВЕРЬ ЕМУ.</div> : null}
+      {warning && beatIndex > 0 ? <div className="lumi-rose-mirror-warning" data-revealed="true">НЕ ВЕРЬ ЕМУ.</div> : null}
     </div></div>
     {characters.map(c => <div key={c.id} className="lumi-actor" data-testid="stage-character" data-position={c.position ?? 'center'} data-depth={c.depth ?? 'foreground'} data-framing={c.framing ?? 'full-body'} data-emotion={c.emotion} data-pose={c.pose}>
       <CrossfadeImage src={sceneAsset(c.src)!} className="lumi-story__character" />

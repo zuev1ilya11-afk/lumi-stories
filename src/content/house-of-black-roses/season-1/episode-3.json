@@ -1,0 +1,2560 @@
+{
+  "id": "house-of-black-roses-s1-e3",
+  "title": "Чёрная роза",
+  "startSceneId": "gothic_ep3_reflection",
+  "requiredSceneIds": [
+    "gothic_ep3_reflection",
+    "gothic_ep3_door_choice",
+    "gothic_ep3_dawn",
+    "gothic_ep3_rose",
+    "gothic_ep3_rose_choice",
+    "gothic_ep3_touch",
+    "gothic_ep3_ball",
+    "gothic_ep3_promise",
+    "gothic_ep3_memory_choice",
+    "gothic_ep3_return_garden",
+    "gothic_ep3_adrian_truth",
+    "gothic_ep3_adrian_choice",
+    "gothic_ep3_archive",
+    "gothic_ep3_order_choice",
+    "gothic_ep3_order_rule",
+    "gothic_ep3_chapel",
+    "gothic_ep3_lucian_choice",
+    "gothic_ep3_evening",
+    "gothic_ep3_apparition",
+    "gothic_ep3_end"
+  ],
+  "scenes": [
+    {
+      "id": "gothic_ep3_reflection",
+      "kind": "narrative",
+      "text": "Надпись исчезает, когда Эвелин касается стекла. Ладонь остаётся сухой, хотя зеркало было покрыто туманом.\n\nНЕ ВЕРЬ ЕМУ. Два слова, которые звучат уже внутри её головы. Она пытается вспомнить, когда в последний раз смотрела на собственное лицо без страха.\n\nНа тумбочке лежит ключ. Не тот маленький ключ от западного крыла, который она оставила в сумке. Этот тяжёлый, с розой на головке.\n\nЭвелин кладёт оба ключа рядом. Они не могут быть одним и тем же. По ту сторону двери слышатся шаги.\n\nАдриан: Эвелин? Я слышал, как ты проснулась.\n\nЭвелин: И как давно ты стоишь под моей дверью?\n\nОна смотрит на часы. После полуночи. Первое правило больше не кажется нелепым.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня · ночь",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/mirror-empty.webp"
+      },
+      "beats": [
+        {
+          "text": "Надпись исчезает, когда Эвелин касается стекла. Ладонь остаётся сухой, хотя зеркало было покрыто туманом.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "НЕ ВЕРЬ ЕМУ. Два слова, которые звучат уже внутри её головы. Она пытается вспомнить, когда в последний раз смотрела на собственное лицо без страха.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "На тумбочке лежит ключ. Не тот маленький ключ от западного крыла, который она оставила в сумке. Этот тяжёлый, с розой на головке.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин кладёт оба ключа рядом. Они не могут быть одним и тем же. По ту сторону двери слышатся шаги.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин? Я слышал, как ты проснулась.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "И как давно ты стоишь под моей дверью?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Она смотрит на часы. После полуночи. Первое правило больше не кажется нелепым.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_door_choice"
+    },
+    {
+      "id": "gothic_ep3_door_choice",
+      "kind": "narrative",
+      "text": "Адриан: Я не войду без твоего разрешения. Просто скажи, что с тобой всё в порядке.\n\nЧто оставить между собой и Адрианом — закрытую дверь или ещё одну тайну?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня · ночь",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
+      },
+      "beats": [
+        {
+          "text": "Я не войду без твоего разрешения. Просто скажи, что с тобой всё в порядке.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Что оставить между собой и Адрианом — закрытую дверь или ещё одну тайну?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic3_show",
+          "text": "Рассказать о надписи",
+          "nextSceneId": "gothic_ep3_door_show",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_mirror_response",
+              "value": "show"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_key",
+          "text": "Спросить о новом ключе",
+          "nextSceneId": "gothic_ep3_door_key",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_mirror_response",
+              "value": "key"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_space",
+          "text": "Попросить его уйти",
+          "nextSceneId": "gothic_ep3_door_space",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": -1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_mirror_response",
+              "value": "space"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep3_door_show",
+      "kind": "narrative",
+      "text": "Эвелин не открывает дверь полностью. Она рассказывает, какие слова увидела на стекле.\n\nАдриан: Я бы очень хотел, чтобы это предупреждение значило только одно.\n\nЭвелин: То есть ты знаешь, кто его оставил?\n\nАдриан: Я знаю голос. Но не могу обещать, что теперь это тот же человек.\n\nОн не просит отдать ключ. Впервые его молчание выглядит не как запрет, а как страх.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня · ночь",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-conflict.webp"
+      },
+      "beats": [
+        {
+          "text": "Эвелин не открывает дверь полностью. Она рассказывает, какие слова увидела на стекле.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я бы очень хотел, чтобы это предупреждение значило только одно.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "То есть ты знаешь, кто его оставил?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Я знаю голос. Но не могу обещать, что теперь это тот же человек.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Он не просит отдать ключ. Впервые его молчание выглядит не как запрет, а как страх.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_dawn"
+    },
+    {
+      "id": "gothic_ep3_door_key",
+      "kind": "narrative",
+      "text": "Эвелин: Почему на моём столе появился ещё один ключ?\n\nЗа дверью становится тихо. Эвелин слышит только собственное дыхание.\n\nАдриан: Если на головке роза, не пробуй его в замках. Это старая вещь. Дом иногда возвращает вещи, которые считал потерянными.\n\nЭвелин: И ты называешь это нормальным?\n\nАдриан: Нет. Именно поэтому я прошу тебя не торопиться.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня · ночь",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
+      },
+      "beats": [
+        {
+          "text": "Почему на моём столе появился ещё один ключ?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "За дверью становится тихо. Эвелин слышит только собственное дыхание.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Если на головке роза, не пробуй его в замках. Это старая вещь. Дом иногда возвращает вещи, которые считал потерянными.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "И ты называешь это нормальным?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Нет. Именно поэтому я прошу тебя не торопиться.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        }
+      ],
+      "nextSceneId": "gothic_ep3_dawn"
+    },
+    {
+      "id": "gothic_ep3_door_space",
+      "kind": "narrative",
+      "text": "Эвелин: Я хочу побыть одна. Пожалуйста.\n\nАдриан: Хорошо. Я буду в холле, если понадобится.\n\nШаги удаляются. Эвелин проверяет замок и кладёт новый ключ в отдельный карман.\n\nНе всё, что зовёт её по имени, имеет право войти. И не всякая забота даёт право распоряжаться её ответами.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня · ночь",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
+      },
+      "beats": [
+        {
+          "text": "Я хочу побыть одна. Пожалуйста.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Хорошо. Я буду в холле, если понадобится.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Шаги удаляются. Эвелин проверяет замок и кладёт новый ключ в отдельный карман.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Не всё, что зовёт её по имени, имеет право войти. И не всякая забота даёт право распоряжаться её ответами.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_dawn"
+    },
+    {
+      "id": "gothic_ep3_dawn",
+      "kind": "narrative",
+      "text": "Утром дождь действительно прекращается. На столе у окна лежит дневник; рядом — два ключа. Ночью она записала в блокноте точное время появления надписи.\n\nЭвелин называет вслух три обычные вещи: своё имя, возраст и город, в котором училась. Ей не нравится, что приходится убеждать себя в том, что она всегда знала.\n\nАдриан оставил чай и записку: «Не выходи к розарию одна». Она складывает записку, не отвечая.\n\nВоздух в восточном саду пахнет мокрой землёй. Но возле западной стены дорожка сухая, как будто дождь обошёл её стороной.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Рейвенхолл · рассвет",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/ravenhall-exterior.webp"
+      },
+      "beats": [
+        {
+          "text": "Утром дождь действительно прекращается. На столе у окна лежит дневник; рядом — два ключа. Ночью она записала в блокноте точное время появления надписи.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин называет вслух три обычные вещи: своё имя, возраст и город, в котором училась. Ей не нравится, что приходится убеждать себя в том, что она всегда знала.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Адриан оставил чай и записку: «Не выходи к розарию одна». Она складывает записку, не отвечая.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Воздух в восточном саду пахнет мокрой землёй. Но возле западной стены дорожка сухая, как будто дождь обошёл её стороной.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_rose"
+    },
+    {
+      "id": "gothic_ep3_rose",
+      "kind": "narrative",
+      "text": "Среди голых кустов распустилась одна роза. Чёрная — такая глубокая, будто на её лепестках заканчивается свет.\n\nНа каменной плите под кустом виднеется знакомый знак: круг, перечёркнутый тремя шипами. Тот же рисунок был в архиве Изабель.\n\nЭвелин слышит очень слабую музыку, хотя в саду нет ни колонок, ни людей. Она делает шаг ближе. Цветок поворачивается к ней, не по ветру.\n\nАдриан появляется у арки и резко останавливается.\n\nАдриан: Не трогай её. Пожалуйста.\n\nЭвелин: Ты запретил мне это ещё до того, как я увидела сад. Значит, знал, что она появится.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад · рассвет",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/garden-rose.webp"
+      },
+      "beats": [
+        {
+          "text": "Среди голых кустов распустилась одна роза. Чёрная — такая глубокая, будто на её лепестках заканчивается свет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "На каменной плите под кустом виднеется знакомый знак: круг, перечёркнутый тремя шипами. Тот же рисунок был в архиве Изабель.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин слышит очень слабую музыку, хотя в саду нет ни колонок, ни людей. Она делает шаг ближе. Цветок поворачивается к ней, не по ветру.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Адриан появляется у арки и резко останавливается.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Не трогай её. Пожалуйста.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Ты запретил мне это ещё до того, как я увидела сад. Значит, знал, что она появится.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "nextSceneId": "gothic_ep3_rose_choice"
+    },
+    {
+      "id": "gothic_ep3_rose_choice",
+      "kind": "narrative",
+      "text": "Если растение опасно, она должна понять почему. Если это улика — сохранить доказательство. Как действовать?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/garden-rose.webp"
+      },
+      "beats": [
+        {
+          "text": "Если растение опасно, она должна понять почему. Если это улика — сохранить доказательство. Как действовать?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic3_rose_call",
+          "text": "Позвать Адриана поближе",
+          "nextSceneId": "gothic_ep3_rose_call",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 1
+            },
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": -1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_rose_method",
+              "value": "call"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_rose_study",
+          "text": "Изучить цветок самостоятельно",
+          "nextSceneId": "gothic_ep3_rose_study",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            },
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_rose_method",
+              "value": "study"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_rose_record",
+          "text": "Включить запись на телефоне",
+          "nextSceneId": "gothic_ep3_rose_record",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_rose_method",
+              "value": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep3_rose_call",
+      "kind": "narrative",
+      "text": "Эвелин: Подойди. Мне нужен не запрет, а свидетель.\n\nАдриан выходит из арки, но держится в шаге от неё. Он смотрит на цветок, словно узнаёт голос давнего собеседника.\n\nАдриан: Я рядом. Если услышишь музыку, скажи мне.\n\nЭвелин тянется к стеблю, желая понять, откуда взялось это странное тепло.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-conflict.webp"
+      },
+      "beats": [
+        {
+          "text": "Подойди. Мне нужен не запрет, а свидетель.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Адриан выходит из арки, но держится в шаге от неё. Он смотрит на цветок, словно узнаёт голос давнего собеседника.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я рядом. Если услышишь музыку, скажи мне.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Эвелин тянется к стеблю, желая понять, откуда взялось это странное тепло.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_touch"
+    },
+    {
+      "id": "gothic_ep3_rose_study",
+      "kind": "narrative",
+      "text": "Она наклоняется, приглядываясь к бархатным жилкам. Под ними пульсирует тусклое отражение свечи, хотя свечи рядом нет.\n\nВ телефоне нет сети, но камера показывает обычный куст. Глазами она видит совсем другое.\n\nЭвелин решает: лучше проверить это сейчас, чем позволить дому выбрать время за неё.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/garden-rose.webp"
+      },
+      "beats": [
+        {
+          "text": "Она наклоняется, приглядываясь к бархатным жилкам. Под ними пульсирует тусклое отражение свечи, хотя свечи рядом нет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "В телефоне нет сети, но камера показывает обычный куст. Глазами она видит совсем другое.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин решает: лучше проверить это сейчас, чем позволить дому выбрать время за неё.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_touch"
+    },
+    {
+      "id": "gothic_ep3_rose_record",
+      "kind": "narrative",
+      "text": "Она ставит телефон на каменную подставку и включает запись. В кадре куст, мокрая стена и её рукав.\n\nЭвелин: Утро. Западное крыло. Цветок распустился после ночной надписи.\n\nЕсли потом ей скажут, что всё было сном, останется хотя бы собственный голос. Эвелин протягивает руку к стеблю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/garden-rose.webp"
+      },
+      "beats": [
+        {
+          "text": "Она ставит телефон на каменную подставку и включает запись. В кадре куст, мокрая стена и её рукав.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Утро. Западное крыло. Цветок распустился после ночной надписи.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Если потом ей скажут, что всё было сном, останется хотя бы собственный голос. Эвелин протягивает руку к стеблю.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_touch"
+    },
+    {
+      "id": "gothic_ep3_touch",
+      "kind": "narrative",
+      "text": "Стебель ломается почти бесшумно. Ни укола, ни боли — только резкое ощущение падения, будто земля перестала быть землёй.\n\nМузыка становится громче. Свет хлещет сквозь ресницы.\n\nКогда Эвелин открывает глаза, в руке больше нет розы.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/garden-rose.webp"
+      },
+      "beats": [
+        {
+          "text": "Стебель ломается почти бесшумно. Ни укола, ни боли — только резкое ощущение падения, будто земля перестала быть землёй.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "tension",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Музыка становится громче. Свет хлещет сквозь ресницы.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "effect": "dark-pulse",
+            "cg": "assets/house-of-black-roses/ep3/ball-1901.webp",
+            "haptic": "light"
+          }
+        },
+        {
+          "text": "Когда Эвелин открывает глаза, в руке больше нет розы.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_ball"
+    },
+    {
+      "id": "gothic_ep3_ball",
+      "kind": "narrative",
+      "text": "Рейвенхолл полон голосов. В зале горят сотни свечей, скрипки ведут вальс, на лестнице шелестят длинные платья.\n\nНа столике у двери нет электрических проводов и телефона. Гость проходит перед Эвелин так близко, что должен был задеть плечом. Но не замечает её.\n\nОна пытается спросить, какой сейчас год. Никто не отвечает. На раскрытой программе вечера напечатано: октябрь 1901.\n\nЭвелин понимает, что она смотрит не сон и не постановку. Дом показывает вечер, которого не должно быть.\n\nУ окна стоит женщина с тем же лицом, только волосы собраны высоко и на платье — тёмный бархат.\n\nТа смеётся на чью-то шутку. Но после каждого смешка взгляд возвращается к двери, за которой скрывается лестница.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Рейвенхолл · память 1901",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/ball-1901.webp"
+      },
+      "beats": [
+        {
+          "text": "Рейвенхолл полон голосов. В зале горят сотни свечей, скрипки ведут вальс, на лестнице шелестят длинные платья.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "На столике у двери нет электрических проводов и телефона. Гость проходит перед Эвелин так близко, что должен был задеть плечом. Но не замечает её.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она пытается спросить, какой сейчас год. Никто не отвечает. На раскрытой программе вечера напечатано: октябрь 1901.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин понимает, что она смотрит не сон и не постановку. Дом показывает вечер, которого не должно быть.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "У окна стоит женщина с тем же лицом, только волосы собраны высоко и на платье — тёмный бархат.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+          }
+        },
+        {
+          "text": "Та смеётся на чью-то шутку. Но после каждого смешка взгляд возвращается к двери, за которой скрывается лестница.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_promise"
+    },
+    {
+      "id": "gothic_ep3_promise",
+      "kind": "narrative",
+      "text": "Адриан подходит к женщине. Такой же молодой, как сейчас. Его голос не изменился за сто двадцать пять лет.\n\nПервая Эвелин: Я устала ждать. Каждый раз, когда дело касается меня, кто-то решает, сколько ещё мне ждать.\n\nАдриан: Мы договорились, что ты ничего не будешь делать до утра.\n\nПервая Эвелин: Утром они снова скажут, что я слишком много хочу. А ты снова скажешь, что боишься за меня.\n\nОна протягивает ему чёрную розу. Он не берёт её. Вальс продолжается, но рядом с ними как будто нет музыки.\n\nВ этот момент дверь у западной лестницы приоткрывается. В коридоре мелькает человек со знаком шипов.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Бал · 1901",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+      },
+      "beats": [
+        {
+          "text": "Адриан подходит к женщине. Такой же молодой, как сейчас. Его голос не изменился за сто двадцать пять лет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я устала ждать. Каждый раз, когда дело касается меня, кто-то решает, сколько ещё мне ждать.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Мы договорились, что ты ничего не будешь делать до утра.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Утром они снова скажут, что я слишком много хочу. А ты снова скажешь, что боишься за меня.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Она протягивает ему чёрную розу. Он не берёт её. Вальс продолжается, но рядом с ними как будто нет музыки.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "В этот момент дверь у западной лестницы приоткрывается. В коридоре мелькает человек со знаком шипов.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_memory_choice"
+    },
+    {
+      "id": "gothic_ep3_memory_choice",
+      "kind": "narrative",
+      "text": "Воспоминание уже дрожит. У неё есть только несколько мгновений, чтобы узнать что-нибудь настоящее.\n\nЗа кем проследить?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Бал · 1901",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/ball-1901.webp"
+      },
+      "beats": [
+        {
+          "text": "Воспоминание уже дрожит. У неё есть только несколько мгновений, чтобы узнать что-нибудь настоящее.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "За кем проследить?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic3_memory_evelyn",
+          "text": "За первой Эвелин",
+          "nextSceneId": "gothic_ep3_memory_evelyn",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_memory_clue",
+              "value": "letter"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_memory_adrian",
+          "text": "За Адрианом",
+          "nextSceneId": "gothic_ep3_memory_adrian",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 1
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_memory_clue",
+              "value": "promise"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_memory_order",
+          "text": "За гостями со знаком шипов",
+          "nextSceneId": "gothic_ep3_memory_order",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_memory_clue",
+              "value": "order"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep3_memory_evelyn",
+      "kind": "narrative",
+      "text": "Первая Эвелин идёт к столику, где лежат пустые конверты. Она вынимает сложенный лист из рукава и пишет ещё одну строку.\n\n«Если я больше не услышу себя — не возвращай меня чужим голосом».\n\nОна прячет письмо под программой бала. Эвелин хочет прочитать подпись, но буквы расплываются.\n\nЕй остаётся не объяснение, а просьба, поставленная самой первой Эвелин.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Бал · память",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+      },
+      "beats": [
+        {
+          "text": "Первая Эвелин идёт к столику, где лежат пустые конверты. Она вынимает сложенный лист из рукава и пишет ещё одну строку.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "«Если я больше не услышу себя — не возвращай меня чужим голосом».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она прячет письмо под программой бала. Эвелин хочет прочитать подпись, но буквы расплываются.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Ей остаётся не объяснение, а просьба, поставленная самой первой Эвелин.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_return_garden"
+    },
+    {
+      "id": "gothic_ep3_memory_adrian",
+      "kind": "narrative",
+      "text": "Адриан выходит из зала вслед за гостем в тёмной одежде. Они разговаривают тихо возле лестницы.\n\nАдриан: Я не давал согласия от её имени. И не позволю вам сделать это.\n\nГость отвечает что-то неслышное. В памяти только Адриан остаётся отчётливым, словно кто-то специально вырезал слова собеседника.\n\nАдриан: Если дом удерживает людей, это не означает, что он имеет право на них.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Бал · память",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+      },
+      "beats": [
+        {
+          "text": "Адриан выходит из зала вслед за гостем в тёмной одежде. Они разговаривают тихо возле лестницы.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я не давал согласия от её имени. И не позволю вам сделать это.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Гость отвечает что-то неслышное. В памяти только Адриан остаётся отчётливым, словно кто-то специально вырезал слова собеседника.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Если дом удерживает людей, это не означает, что он имеет право на них.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        }
+      ],
+      "nextSceneId": "gothic_ep3_return_garden"
+    },
+    {
+      "id": "gothic_ep3_memory_order",
+      "kind": "narrative",
+      "text": "У нескольких гостей на перчатках и булавках повторяется один знак. Круг и три шипа.\n\nОни стоят возле закрытой двери и спорят о том, что нельзя позволить выйти за ворота.\n\nОдну из фамилий Эвелин различает: Морроу. Ей хочется подойти ближе, но свечи вытягиваются в длинные световые полосы.\n\nСтены Рейвенхолла будто сводятся вокруг неё. Музыка обрывается.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Бал · память",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/order-record.webp"
+      },
+      "beats": [
+        {
+          "text": "У нескольких гостей на перчатках и булавках повторяется один знак. Круг и три шипа.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Они стоят возле закрытой двери и спорят о том, что нельзя позволить выйти за ворота.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Одну из фамилий Эвелин различает: Морроу. Ей хочется подойти ближе, но свечи вытягиваются в длинные световые полосы.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Стены Рейвенхолла будто сводятся вокруг неё. Музыка обрывается.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_return_garden"
+    },
+    {
+      "id": "gothic_ep3_return_garden",
+      "kind": "narrative",
+      "text": "Эвелин возвращается с резким вдохом. Под коленом мокрый камень, на ладони — засохший лепесток.\n\nНесколько минут она не может назвать год. Потом видит свой телефон и записанное утром имя. Современность возвращается по кусочкам.\n\nЦветка на кусте больше нет. Воспоминание оставило след, который можно взять в руки.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад · утро",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/garden-rose.webp"
+      },
+      "beats": [
+        {
+          "text": "Эвелин возвращается с резким вдохом. Под коленом мокрый камень, на ладони — засохший лепесток.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Несколько минут она не может назвать год. Потом видит свой телефон и записанное утром имя. Современность возвращается по кусочкам.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Цветка на кусте больше нет. Воспоминание оставило след, который можно взять в руки.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_return_alone",
+      "transitions": [
+        {
+          "nextSceneId": "gothic_ep3_return_call",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "gothic_ep3_rose_method",
+              "value": "call"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "gothic_ep3_return_record",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "gothic_ep3_rose_method",
+              "value": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep3_return_call",
+      "kind": "narrative",
+      "text": "Адриан рядом, стоит на одном колене, но не касается её, пока она сама не поднимает голову.\n\nАдриан: Музыка?\n\nЭвелин: Да. Я видела бал. И тебя.\n\nОн закрывает глаза на долю секунды. Эвелин не ожидала увидеть на его лице столько усталости.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-conflict.webp"
+      },
+      "beats": [
+        {
+          "text": "Адриан рядом, стоит на одном колене, но не касается её, пока она сама не поднимает голову.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Музыка?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Да. Я видела бал. И тебя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Он закрывает глаза на долю секунды. Эвелин не ожидала увидеть на его лице столько усталости.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_adrian_truth"
+    },
+    {
+      "id": "gothic_ep3_return_record",
+      "kind": "narrative",
+      "text": "Телефон сохранил запись. На видео только куст и неподвижная Эвелин, но в середине, вместо шума листвы, слышится несколько тактов скрипки.\n\nОна сохраняет копию, не пытаясь объяснить, что именно услышала. По тропе подходит Адриан.\n\nАдриан: Ты видела?\n\nЭвелин: Тебя. Ты был там.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/garden-rose.webp"
+      },
+      "beats": [
+        {
+          "text": "Телефон сохранил запись. На видео только куст и неподвижная Эвелин, но в середине, вместо шума листвы, слышится несколько тактов скрипки.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она сохраняет копию, не пытаясь объяснить, что именно услышала. По тропе подходит Адриан.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Ты видела?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Тебя. Ты был там.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "nextSceneId": "gothic_ep3_adrian_truth"
+    },
+    {
+      "id": "gothic_ep3_return_alone",
+      "kind": "narrative",
+      "text": "Никого рядом нет. Эвелин садится на низкую стену и повторяет собственное имя. Только потом она видит Адриана в конце тропы.\n\nАдриан: Что ты видела?\n\nЭвелин: Тебя. Ты был там.\n\nОн не отрицает. В его лице нет удивления, только боль.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
+      },
+      "beats": [
+        {
+          "text": "Никого рядом нет. Эвелин садится на низкую стену и повторяет собственное имя. Только потом она видит Адриана в конце тропы.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Что ты видела?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Тебя. Ты был там.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Он не отрицает. В его лице нет удивления, только боль.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_adrian_truth"
+    },
+    {
+      "id": "gothic_ep3_adrian_truth",
+      "kind": "narrative",
+      "text": "Адриан: Не все воспоминания можно пережить второй раз.\n\nЭвелин: Она тоже сорвала розу. Ты сказал ей ждать утра.\n\nАдриан: Да. Я помню тот вечер. Каждый год я пытаюсь забыть, но у Рейвенхолла нет привычки отпускать.\n\nЭто первое прямое признание. Мужчина с фотографий не просто похож на Адриана — это он.\n\nЭвелин: Что случилось с ней?\n\nАдриан: Я не могу дать тебе честный ответ, пока ты видишь только куски прошлого. Но я больше не стану отрицать, что был там.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-conflict.webp"
+      },
+      "beats": [
+        {
+          "text": "Не все воспоминания можно пережить второй раз.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Она тоже сорвала розу. Ты сказал ей ждать утра.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Да. Я помню тот вечер. Каждый год я пытаюсь забыть, но у Рейвенхолла нет привычки отпускать.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Это первое прямое признание. Мужчина с фотографий не просто похож на Адриана — это он.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Что случилось с ней?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Я не могу дать тебе честный ответ, пока ты видишь только куски прошлого. Но я больше не стану отрицать, что был там.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        }
+      ],
+      "nextSceneId": "gothic_ep3_adrian_choice"
+    },
+    {
+      "id": "gothic_ep3_adrian_choice",
+      "kind": "narrative",
+      "text": "Эвелин чувствует, что может добиться большего. Или сохранить расстояние, пока не найдёт полную картину.\n\nКак ответить Адриану?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-grief.webp"
+      },
+      "beats": [
+        {
+          "text": "Эвелин чувствует, что может добиться большего. Или сохранить расстояние, пока не найдёт полную картину.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Как ответить Адриану?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic3_adrian_truth",
+          "text": "Потребовать правду",
+          "nextSceneId": "gothic_ep3_adrian_demand",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_adrian_reply",
+              "value": "demand"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_adrian_help",
+          "text": "Показать лепесток и попросить помощи",
+          "nextSceneId": "gothic_ep3_adrian_help",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_adrian_reply",
+              "value": "help"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_adrian_hide",
+          "text": "Скрыть подробности воспоминания",
+          "nextSceneId": "gothic_ep3_adrian_hide",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_adrian_reply",
+              "value": "hide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep3_adrian_demand",
+      "kind": "narrative",
+      "text": "Эвелин: Ты всё время говоришь о правде так, словно это вещь, которую надо выдавать по частям. Я не она.\n\nАдриан: Я знаю. Иногда дом заставляет забыть разницу. Я боюсь не того, что ты узнаешь правду, а того, что он заставит тебя принять её за собственную память.\n\nОн признаёт своё бессмертие, но причину обещает показать в доме, когда она будет готова смотреть без розы.\n\nЭвелин записывает: бессмертие подтверждено, причина не доказана.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-grief.webp"
+      },
+      "beats": [
+        {
+          "text": "Ты всё время говоришь о правде так, словно это вещь, которую надо выдавать по частям. Я не она.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Я знаю. Иногда дом заставляет забыть разницу. Я боюсь не того, что ты узнаешь правду, а того, что он заставит тебя принять её за собственную память.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Он признаёт своё бессмертие, но причину обещает показать в доме, когда она будет готова смотреть без розы.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин записывает: бессмертие подтверждено, причина не доказана.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_archive"
+    },
+    {
+      "id": "gothic_ep3_adrian_help",
+      "kind": "narrative",
+      "text": "Она раскрывает ладонь. Адриан смотрит на лепесток и не пытается забрать его.\n\nЭвелин: Мне нужна помощь. Не защита вместо правды.\n\nАдриан: Тогда я буду свидетелем, а не тем, кто решает за тебя.\n\nОни стоят в саду, не торопясь сближаться. На этот раз его предложение звучит как обещание, которое можно проверить.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/adrian-grief.webp"
+      },
+      "beats": [
+        {
+          "text": "Она раскрывает ладонь. Адриан смотрит на лепесток и не пытается забрать его.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Мне нужна помощь. Не защита вместо правды.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Тогда я буду свидетелем, а не тем, кто решает за тебя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Они стоят в саду, не торопясь сближаться. На этот раз его предложение звучит как обещание, которое можно проверить.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_archive"
+    },
+    {
+      "id": "gothic_ep3_adrian_hide",
+      "kind": "narrative",
+      "text": "Эвелин закрывает ладонь. Она говорит только о музыке и бале.\n\nАдриан: Я не имею права требовать, чтобы ты рассказала всё. Но если услышишь голос снова, не оставайся с ним одна.\n\nОна кивает, не обещая доверия. В блокноте появляется ещё одна запись: он помнит 1901 год.\n\nЛепесток остаётся у неё.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Западный сад",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
+      },
+      "beats": [
+        {
+          "text": "Эвелин закрывает ладонь. Она говорит только о музыке и бале.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я не имею права требовать, чтобы ты рассказала всё. Но если услышишь голос снова, не оставайся с ним одна.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Она кивает, не обещая доверия. В блокноте появляется ещё одна запись: он помнит 1901 год.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Лепесток остаётся у неё.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_archive"
+    },
+    {
+      "id": "gothic_ep3_archive",
+      "kind": "narrative",
+      "text": "В архиве пахнет нагретой бумагой и кофе. Изабель замечает её ещё у двери, но первым делом закрывает книгу, которую читала.\n\nЭвелин: Я увидела 1901 год. Там был знак с шипами.\n\nИзабель не смеётся. Она долго смотрит на Эвелин, затем достаёт из нижнего ящика закрытую папку.\n\nНа обложке знакомый круг и три шипа. Под ним старая фамилия Моро.\n\nИзабель: Орден Шипов. Моя семья следит за Рейвенхоллом несколько поколений. Я не всё рассказала тебе вчера.\n\nЭвелин: Следит или сторожит?\n\nИзабель: Иногда это одно и то же. Но я здесь не для того, чтобы решать, кого дом имеет право удержать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Деревенский архив · день",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/isabel-guarded.webp"
+      },
+      "beats": [
+        {
+          "text": "В архиве пахнет нагретой бумагой и кофе. Изабель замечает её ещё у двери, но первым делом закрывает книгу, которую читала.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я увидела 1901 год. Там был знак с шипами.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Изабель не смеётся. Она долго смотрит на Эвелин, затем достаёт из нижнего ящика закрытую папку.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "На обложке знакомый круг и три шипа. Под ним старая фамилия Моро.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep3/order-record.webp"
+          }
+        },
+        {
+          "text": "Орден Шипов. Моя семья следит за Рейвенхоллом несколько поколений. Я не всё рассказала тебе вчера.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Следит или сторожит?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Иногда это одно и то же. Но я здесь не для того, чтобы решать, кого дом имеет право удержать.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "nextSceneId": "gothic_ep3_order_choice"
+    },
+    {
+      "id": "gothic_ep3_order_choice",
+      "kind": "narrative",
+      "text": "Изабель предлагает изучить лепесток. Эвелин вспоминает, что доверие не обязано означать передачу единственного доказательства.\n\nКак поступить?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/order-record.webp"
+      },
+      "beats": [
+        {
+          "text": "Изабель предлагает изучить лепесток. Эвелин вспоминает, что доверие не обязано означать передачу единственного доказательства.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Как поступить?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic3_order_trust",
+          "text": "Доверить Изабель лепесток",
+          "nextSceneId": "gothic_ep3_order_trust",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_petal_custody",
+              "value": "isabel"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_order_keep",
+          "text": "Оставить его себе",
+          "nextSceneId": "gothic_ep3_order_keep",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": -1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_petal_custody",
+              "value": "evelyn"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_order_docs",
+          "text": "Потребовать документы Ордена",
+          "nextSceneId": "gothic_ep3_order_docs",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_petal_custody",
+              "value": "documented"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep3_order_trust",
+      "kind": "narrative",
+      "text": "Эвелин кладёт лепесток на чистый лист. Изабель фотографирует его и помещает в бумажный конверт, подписывая, кому он принадлежит.\n\nИзабель: Я верну его. Но сначала хочу сверить с архивом. Похожий образец был у исследователя Кроу.\n\nОна возвращает конверт Эвелин после осмотра. Доказательство не исчезает, а Изабель получает разрешение проверить его.\n\nЭвелин: Отныне никаких спрятанных папок.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
+      },
+      "beats": [
+        {
+          "text": "Эвелин кладёт лепесток на чистый лист. Изабель фотографирует его и помещает в бумажный конверт, подписывая, кому он принадлежит.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Я верну его. Но сначала хочу сверить с архивом. Похожий образец был у исследователя Кроу.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Она возвращает конверт Эвелин после осмотра. Доказательство не исчезает, а Изабель получает разрешение проверить его.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Отныне никаких спрятанных папок.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "nextSceneId": "gothic_ep3_order_rule"
+    },
+    {
+      "id": "gothic_ep3_order_keep",
+      "kind": "narrative",
+      "text": "Эвелин: Я покажу его тебе, но он останется у меня.\n\nИзабель: Это разумно. Я не буду настаивать.\n\nИзабель сравнивает рисунок с фотографией гербов и записывает номер папки. Нечёткая эмблема оказывается одной и той же.\n\nЭвелин прячет лепесток. Впервые кто-то уважает её отказ без торга.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/isabel-guarded.webp"
+      },
+      "beats": [
+        {
+          "text": "Я покажу его тебе, но он останется у меня.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Это разумно. Я не буду настаивать.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Изабель сравнивает рисунок с фотографией гербов и записывает номер папки. Нечёткая эмблема оказывается одной и той же.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин прячет лепесток. Впервые кто-то уважает её отказ без торга.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_order_rule"
+    },
+    {
+      "id": "gothic_ep3_order_docs",
+      "kind": "narrative",
+      "text": "Изабель раскладывает три инвентарные карточки. Каждая датирована другим десятилетием; на всех повторяется знак.\n\nИзабель: Эти бумаги подтверждают наблюдения Ордена, но не дают полной картины. Мы не знаем, что в доме думает и чего хочет.\n\nЭвелин делает копии с разрешения Изабель и отмечает, что часть документов изъята из архива.\n\nТеперь у неё есть источник, который можно проверить независимо от слов Адриана.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep3/order-record.webp"
+      },
+      "beats": [
+        {
+          "text": "Изабель раскладывает три инвентарные карточки. Каждая датирована другим десятилетием; на всех повторяется знак.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эти бумаги подтверждают наблюдения Ордена, но не дают полной картины. Мы не знаем, что в доме думает и чего хочет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Эвелин делает копии с разрешения Изабель и отмечает, что часть документов изъята из архива.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Теперь у неё есть источник, который можно проверить независимо от слов Адриана.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_order_rule"
+    },
+    {
+      "id": "gothic_ep3_order_rule",
+      "kind": "narrative",
+      "text": "Изабель: Одна вещь важнее документов. Если ты увидишь событие и вдруг почувствуешь, что оно произошло с тобой, запиши то, что точно помнишь о собственной жизни.\n\nЭвелин: Почему?\n\nИзабель: У дома есть память. Мы не уверены, что он отличает человека от того, чей образ запомнил.\n\nИзабель показывает карточку с фамилией Кроу. Исследователь искал тот же знак несколько лет назад. После визита он исчез.\n\nЭвелин вспоминает часовню и Люциана. Вот почему он пришёл туда не случайно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
+      },
+      "beats": [
+        {
+          "text": "Одна вещь важнее документов. Если ты увидишь событие и вдруг почувствуешь, что оно произошло с тобой, запиши то, что точно помнишь о собственной жизни.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Почему?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "У дома есть память. Мы не уверены, что он отличает человека от того, чей образ запомнил.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Изабель показывает карточку с фамилией Кроу. Исследователь искал тот же знак несколько лет назад. После визита он исчез.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин вспоминает часовню и Люциана. Вот почему он пришёл туда не случайно.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_chapel"
+    },
+    {
+      "id": "gothic_ep3_chapel",
+      "kind": "narrative",
+      "text": "В часовне Люциан перекладывает обрывки бумаг в потрёпанную кожаную папку. Видит Эвелин и убирает нож для вскрытия конвертов в карман.\n\nЛюциан: Ты нарушила последнее правило.\n\nЭвелин: Откуда ты знаешь?\n\nЛюциан: У тебя на рукаве чёрная пыль. Я видел такую в тетради отца.\n\nОн раскрывает папку. Между конспектами лежит рисунок розы и фамилия Рейвен. Последняя запись обрывается на слове «лестница».\n\nЛюциан: Адриан не защищает тебя от этого дома. Он защищает этот дом от тебя.\n\nЭвелин: И ты, разумеется, не преследуешь собственную цель?\n\nЛюциан: Преследую. Просто больше не хочу делать вид, что мы оба пришли сюда погулять.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Часовня · сумерки",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/lucian-entrance.webp"
+      },
+      "beats": [
+        {
+          "text": "В часовне Люциан перекладывает обрывки бумаг в потрёпанную кожаную папку. Видит Эвелин и убирает нож для вскрытия конвертов в карман.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Ты нарушила последнее правило.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Откуда ты знаешь?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "У тебя на рукаве чёрная пыль. Я видел такую в тетради отца.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Он раскрывает папку. Между конспектами лежит рисунок розы и фамилия Рейвен. Последняя запись обрывается на слове «лестница».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Адриан не защищает тебя от этого дома. Он защищает этот дом от тебя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "И ты, разумеется, не преследуешь собственную цель?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Преследую. Просто больше не хочу делать вид, что мы оба пришли сюда погулять.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        }
+      ],
+      "nextSceneId": "gothic_ep3_lucian_choice"
+    },
+    {
+      "id": "gothic_ep3_lucian_choice",
+      "kind": "narrative",
+      "text": "Люциан предлагает искать недостающую страницу вместе. Эвелин видит выбор, но не хочет превращаться в инструмент чужого расследования.\n\nЧто она ответит?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Часовня",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
+      },
+      "beats": [
+        {
+          "text": "Люциан предлагает искать недостающую страницу вместе. Эвелин видит выбор, но не хочет превращаться в инструмент чужого расследования.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Что она ответит?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "gothic3_lucian_help",
+          "text": "Помочь Люциану с поиском",
+          "nextSceneId": "gothic_ep3_lucian_help",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "taeyunScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_lucian_reply",
+              "value": "help"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_lucian_trade",
+          "text": "Предложить обмен информацией",
+          "nextSceneId": "gothic_ep3_lucian_trade",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            },
+            {
+              "kind": "inc",
+              "score": "taeyunScore",
+              "by": 1
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_lucian_reply",
+              "value": "trade"
+            }
+          ]
+        },
+        {
+          "id": "gothic3_lucian_adrian",
+          "text": "Вернуться к Адриану",
+          "nextSceneId": "gothic_ep3_lucian_adrian",
+          "effects": [
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 2
+            },
+            {
+              "kind": "setFlag",
+              "flag": "gothic_ep3_lucian_reply",
+              "value": "adrian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gothic_ep3_lucian_help",
+      "kind": "narrative",
+      "text": "Эвелин: Мы можем искать вместе. Но я не хочу, чтобы ты решал за меня.\n\nЛюциан: Это справедливо. Мой отец тоже хотел доказать, что контролирует происходящее. Я не повторю его ошибку.\n\nОн протягивает ей копию плана часовни. Не руку, не обещание, а то, чем может помочь прямо сейчас.\n\nЭвелин замечает, что рядом с ним стены кажутся чуть менее тесными.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Часовня",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
+      },
+      "beats": [
+        {
+          "text": "Мы можем искать вместе. Но я не хочу, чтобы ты решал за меня.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Это справедливо. Мой отец тоже хотел доказать, что контролирует происходящее. Я не повторю его ошибку.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Он протягивает ей копию плана часовни. Не руку, не обещание, а то, чем может помочь прямо сейчас.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Эвелин замечает, что рядом с ним стены кажутся чуть менее тесными.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_evening"
+    },
+    {
+      "id": "gothic_ep3_lucian_trade",
+      "kind": "narrative",
+      "text": "Эвелин: Я рассказываю про розу, ты показываешь все записи, которые касаются моего дома. Без удобных пропусков.\n\nЛюциан: Договорились. И если что-то проверить нельзя, так и запишем.\n\nОни сверяют даты на двух листах. Эвелин замечает, что исчезновение Кроу совпадает с ночами, когда в доме снова загорались старые свечи.\n\nЭто ещё не ответ, но хороший вопрос для следующей встречи.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Часовня",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
+      },
+      "beats": [
+        {
+          "text": "Я рассказываю про розу, ты показываешь все записи, которые касаются моего дома. Без удобных пропусков.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Договорились. И если что-то проверить нельзя, так и запишем.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Они сверяют даты на двух листах. Эвелин замечает, что исчезновение Кроу совпадает с ночами, когда в доме снова загорались старые свечи.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Это ещё не ответ, но хороший вопрос для следующей встречи.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_evening"
+    },
+    {
+      "id": "gothic_ep3_lucian_adrian",
+      "kind": "narrative",
+      "text": "Эвелин: Я хочу сначала услышать Адриана. Мне не мешает знать твою версию, но я не буду принимать её за приговор.\n\nЛюциан: Хорошо. Если вспомнишь номер листа, приходи.\n\nОн не удерживает её и оставляет копию плана у края кафедры.\n\nЕё выбор не закрывает дорогу назад. Эвелин забирает лист.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Часовня",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/lucian-entrance.webp"
+      },
+      "beats": [
+        {
+          "text": "Я хочу сначала услышать Адриана. Мне не мешает знать твою версию, но я не буду принимать её за приговор.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Хорошо. Если вспомнишь номер листа, приходи.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Он не удерживает её и оставляет копию плана у края кафедры.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Её выбор не закрывает дорогу назад. Эвелин забирает лист.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_evening"
+    },
+    {
+      "id": "gothic_ep3_evening",
+      "kind": "narrative",
+      "text": "Поздним вечером Эвелин ловит отражение в стекле окна. Она поднимает руку, а отражение на долю секунды запаздывает.\n\nОна закрывает шторы и записывает: это произошло без прикосновения к розе. Затем находит конверт с лепестком и убирает в дневник.\n\nВ спальне она накрывает зеркало тканью. В тишине слышит голос, похожий на собственный.\n\nЭвелин: Чего ты от меня хочешь?\n\nТкань слегка шевелится, хотя окно закрыто. Её зеркало молчит до тех пор, пока она не решается снять покрывало.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Спальня · вечер",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/mirror-empty.webp"
+      },
+      "beats": [
+        {
+          "text": "Поздним вечером Эвелин ловит отражение в стекле окна. Она поднимает руку, а отражение на долю секунды запаздывает.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она закрывает шторы и записывает: это произошло без прикосновения к розе. Затем находит конверт с лепестком и убирает в дневник.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "В спальне она накрывает зеркало тканью. В тишине слышит голос, похожий на собственный.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Чего ты от меня хочешь?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Ткань слегка шевелится, хотя окно закрыто. Её зеркало молчит до тех пор, пока она не решается снять покрывало.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_apparition"
+    },
+    {
+      "id": "gothic_ep3_apparition",
+      "kind": "narrative",
+      "text": "В отражении стоит первая Эвелин. Не призрачная тень, а лицо, знакомое до мучительной точности.\n\nУ неё холодные зелёные глаза. Сама Эвелин держит покрывало в руке, но та уже опустила обе руки.\n\nОна открывает рот, и тишина становится похожа на чужой вдох.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркало · ночь",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/mirror-reflection.webp"
+      },
+      "beats": [
+        {
+          "text": "В отражении стоит первая Эвелин. Не призрачная тень, а лицо, знакомое до мучительной точности.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "У неё холодные зелёные глаза. Сама Эвелин держит покрывало в руке, но та уже опустила обе руки.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        },
+        {
+          "text": "Она открывает рот, и тишина становится похожа на чужой вдох.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "effect": "none"
+          }
+        }
+      ],
+      "nextSceneId": "gothic_ep3_end"
+    },
+    {
+      "id": "gothic_ep3_end",
+      "kind": "terminal",
+      "text": "Первая Эвелин: Он снова сделает это.\n\nЗеркало становится обычным. Эвелин открывает дневник. Высохший лепесток, который она только что убрала, лежит на странице и медленно раскрывается.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркало · ночь",
+        "ambient": "dust",
+        "transition": "crossfade",
+        "cg": "assets/house-of-black-roses/ep2/mirror-reflection.webp"
+      },
+      "beats": [
+        {
+          "text": "Он снова сделает это.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "effect": "none"
+          },
+          "speaker": "Первая Эвелин"
+        },
+        {
+          "text": "Зеркало становится обычным. Эвелин открывает дневник. Высохший лепесток, который она только что убрала, лежит на странице и медленно раскрывается.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep3/petal-awakens.webp"
+          }
+        }
+      ]
+    }
+  ]
+}
