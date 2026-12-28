@@ -2,6 +2,7 @@ import { publicAsset } from '../../publicAsset';
 import { getStoryCatalogEntry } from '../../story/catalog';
 import { getEpisodeNumber } from '../../story/episodes';
 import { getStoryRuntime } from '../../story/stories';
+import { StoryShareControl } from './StoryShareControl';
 
 type SeasonScreenProps = {
   storyId?: string;
@@ -12,10 +13,11 @@ type SeasonScreenProps = {
   season1PriceStars?: number;
   onPlay(): void;
   onOpenRecap?(episodeId: string): void;
+  onReread?(): void;
   onBack(): void;
 };
 
-export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, onPlay, onOpenRecap, onBack }: SeasonScreenProps) {
+export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, onPlay, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
   const story = getStoryCatalogEntry(storyId);
   const runtime = getStoryRuntime(storyId);
   const activeEpisodeId = currentEpisodeId ?? runtime.firstEpisode.id;
@@ -35,11 +37,11 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
     : 'radial-gradient(circle at 50% 18%, rgba(208,194,220,.28), transparent 20%), linear-gradient(160deg, #211322, #0b0910 72%)';
 
   return (
-    <main className="lumi-season" data-story-id={storyId}>
+    <main className="lumi-season" data-story-id={storyId} data-can-reread={Boolean(onReread)}>
       <header className="lumi-topbar">
         <button className="lumi-icon-button" type="button" onClick={onBack} aria-label="Назад">‹</button>
         <strong>LUMI</strong>
-        <span className="lumi-topbar__spacer" />
+        <StoryShareControl storyId={storyId} compact />
       </header>
       <section className="lumi-season__hero">
         <div
@@ -59,6 +61,10 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
           </button>
         </div>
       </section>
+      {onReread && <section className="lumi-reread-entry" aria-label="Повторное чтение">
+        <div><strong>Перечитать бесплатно</strong><p>С начала до последнего завершённого эпизода. Новые выборы только для этого чтения, основной сюжет останется прежним.</p></div>
+        <button className="lumi-reread-action" type="button" onClick={onReread}>Перечитать с начала <span aria-hidden="true">→</span></button>
+      </section>}
       <section className="lumi-episodes" aria-label="Эпизоды сезона">
         {story.episodes.map(({ number, id: episodeId, title }) => {
           const episodeNumber = Number(number);

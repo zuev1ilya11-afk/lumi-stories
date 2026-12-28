@@ -8,6 +8,7 @@ type EpisodeRecapProps = {
   episodeId: string;
   rewindPriceStars?: number;
   onRewindComplete?(episodeId: string): Promise<void> | void;
+  onReread?(): void;
   onBack(): void;
 };
 
@@ -32,6 +33,7 @@ export function EpisodeRecap({
   episodeId,
   rewindPriceStars = 49,
   onRewindComplete,
+  onReread,
   onBack,
 }: EpisodeRecapProps) {
   const recap = EPISODE_RECAPS[episodeId as keyof typeof EPISODE_RECAPS];
@@ -126,6 +128,11 @@ export function EpisodeRecap({
           ))}
         </ol>
         <p className="lumi-recap__note">Ранее сделанные выборы сохранены. Сводка ничего не меняет в истории.</p>
+
+        {onReread && <section className="lumi-reread-entry lumi-reread-entry--recap" aria-label="Повторное чтение">
+          <div><strong>Перечитать без изменения сюжета</strong><p>Бесплатно, с начала истории. Временные решения не заменяют твои прежние выборы.</p></div>
+          <button className="lumi-reread-action" type="button" disabled={pending || checking || needsCheck || confirming} onClick={onReread}>Перечитать с начала <span aria-hidden="true">→</span></button>
+        </section>}
 
         {onRewindComplete ? (
           <section className="lumi-recap__rewind" aria-label="Изменить события эпизода">

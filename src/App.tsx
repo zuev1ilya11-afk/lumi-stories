@@ -4,11 +4,14 @@ import { EpisodeRecap } from './features/shell/EpisodeRecap';
 import { SeasonScreen } from './features/shell/SeasonScreen';
 import { StartScreen } from './features/shell/StartScreen';
 import { StoryScreen } from './features/story/StoryScreen';
+import { RereadScreen } from './features/story/RereadScreen';
+import { completedEpisodes } from './progress/reread';
 import { useProgress } from './progress/useProgress';
 import { createProgressMachine, progressFromDto, type ProgressState } from './progress/model';
 import { getScene } from './story/engine';
 import { getNextStoryEpisode, getStoryEpisode, getStoryRuntime } from './story/stories';
 import { getTelegramContext, readyTelegramApp, TelegramContextError, type TelegramContext } from './telegram/telegram';
+import { resolveSharedStory } from './telegram/sharing';
 
 function isProductionBuild(): boolean {
   return import.meta.env.PROD;
@@ -34,13 +37,16 @@ type StoryFrameProps = {
 };
 
 function StoryFrame(props: StoryFrameProps) {
-  const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap'>(props.initialScreen ?? 'start');
+  const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread'>(props.initialScreen ?? 'start');
   const [recapEpisodeId, setRecapEpisodeId] = useState<string>();
   const story = getStoryRuntime(props.storyId);
   const { sceneId, storyState } = props.progress;
   const episode = getStoryEpisode(props.storyId, props.progress.episodeId);
   const hasProgress = episode.id !== story.firstEpisode.id || sceneId !== story.firstEpisode.startSceneId;
   const episodeCompleted = getScene(episode, sceneId).kind === 'terminal';
+
+  const canReread = (props.status === undefined || props.status === 'ready') && completedEpisodes(story, props.progress).length > 0;
+  function openReread() { if (canReread) setScreen('reread'); }
 
   function openSavedEpisode() {
     setScreen('story');
@@ -64,6 +70,7 @@ function StoryFrame(props: StoryFrameProps) {
     setScreen('recap');
   }
 
+  if (screen === 'reread' && canReread) return <RereadScreen story={story} canonical={props.progress} onExit={() => setScreen('season')} />;
   if (screen === 'start') return <StartScreen
     onStart={() => setScreen('season')}
     onOpenStory={openStory}
@@ -84,11 +91,13 @@ function StoryFrame(props: StoryFrameProps) {
     season1PriceStars={props.season1PriceStars}
     onPlay={openSavedEpisode}
     onOpenRecap={openRecap}
+    onReread={canReread ? openReread : undefined}
     onBack={() => setScreen('start')}
   />;
   if (screen === 'recap' && recapEpisodeId) return <EpisodeRecap
     episodeId={recapEpisodeId}
     rewindPriceStars={props.episodeRewindPriceStars}
+    onReread={canReread ? openReread : undefined}
     onRewindComplete={props.onRewindComplete ? async (episodeId) => {
       await props.onRewindComplete?.(episodeId);
       setRecapEpisodeId(undefined);
@@ -123,9 +132,10 @@ function StoryFrame(props: StoryFrameProps) {
 }
 
 function ConnectedPrototype({ context }: { context: TelegramContext }) {
-  const [storyId, setStoryId] = useState('last-online');
+  const [sharedStoryId] = useState(() => resolveSharedStory(context.initData));
+  const [storyId, setStoryId] = useState(sharedStoryId ?? 'last-online');
   const [selectionRevision, setSelectionRevision] = useState(0);
-  const [initialScreen, setInitialScreen] = useState<'start' | 'season'>('start');
+  const [initialScreen, setInitialScreen] = useState<'start' | 'season'>(sharedStoryId ? 'season' : 'start');
   const progress = useProgress(context.initData, storyId);
 
   useEffect(() => {

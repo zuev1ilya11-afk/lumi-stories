@@ -5,9 +5,9 @@ import { useReducedMotion } from '../story/useReducedMotion';
 import { AttachmentViewer } from './AttachmentViewer';
 
 export type ChatTimelineEvent = { type: 'message'; message: ChatMessage } | { type: 'attachment'; src: string; label?: string };
-type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean };
+type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean; replay?: boolean };
 function messageKey(m: ChatMessage) { return `${m.from}:${m.text}`; }
-export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = 'Сегодня · 23:46', calm = false }: Props) {
+export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = 'Сегодня · 23:46', calm = false, replay = false }: Props) {
   const systemReduced = useReducedMotion();
   const reduced = systemReduced || calm;
   const [timeline] = useState<ChatTimelineEvent[]>(() => {
@@ -59,9 +59,9 @@ export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, di
   }
   return <section className="lumi-soa" aria-label="Переписка с SOA" data-chat-complete={complete}>
     <header className="lumi-soa__header">
-      <button className="lumi-soa__back" type="button" aria-label="Меню" onClick={onMenu}>‹</button>
+      <button className="lumi-soa__back" type="button" aria-label={replay ? "Выйти из перечитывания" : "Меню"} onClick={onMenu}>‹</button>
       <div className="lumi-soa__avatar" aria-hidden="true">S</div>
-      <div className="lumi-soa__identity"><strong>SOA</strong><small>{typing ? 'печатает…' : scene.chat?.status ?? 'была в сети очень давно'}</small></div><span className="lumi-soa__secure" aria-hidden="true">⋮</span>
+      <div className="lumi-soa__identity"><strong>SOA</strong><small>{replay ? 'Перечитывание' : typing ? 'печатает…' : scene.chat?.status ?? 'была в сети очень давно'}</small></div><span className="lumi-soa__secure" aria-hidden="true">⋮</span>
     </header>
     <div className="lumi-soa__thread" ref={thread} role="log" aria-live="polite" aria-relevant="additions text">
       <div className="lumi-soa__date">{dateLabel}</div>

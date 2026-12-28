@@ -797,3 +797,34 @@ button { color: inherit; }
   color: var(--lumi-accent) !important;
   text-align: center;
 }
+
+/* Rereading is a separate, local session: saving new choices is not implied. */
+.lumi-reread-entry { display: grid; gap: 12px; margin: 16px 16px 8px; padding: 14px; border: 1px solid rgba(238,211,167,.23); border-radius: 14px; background: #171a26; }
+.lumi-reread-entry strong { color: #fff3da; font: 400 1.08rem/1.3 Georgia,serif; }
+.lumi-reread-entry p { color: #c3c4d2; font-size: .79rem; line-height: 1.5; margin: 5px 0 0; }
+.lumi-reread-action { display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; min-height:44px; padding:9px 12px; border:1px solid rgba(240,211,159,.38); border-radius:9px; color:#f0d39f; background:rgba(240,211,159,.06); font-size:.85rem; font-weight:600; text-align:left; cursor:pointer; }
+.lumi-reread-action:disabled { opacity:.5; cursor:not-allowed; }
+.lumi-reread-entry--recap { margin: 16px 0; }
+/* Returning readers need the actions and episode list, not a full-height poster. */
+.lumi-season[data-can-reread="true"] .lumi-season__cover { width: min(100%, 208px); margin-inline:auto; border-radius:20px; }
+.lumi-season[data-can-reread="true"] .lumi-season__hero h1 { margin-top:12px; }
+.lumi-season[data-can-reread="true"] .lumi-season__hero .lumi-eyebrow { margin-top:12px; }
+
+/* Explicit, private-by-default story sharing. */
+.lumi-share__trigger svg { flex-shrink: 0; }
+.lumi-share__trigger--full { display: flex; justify-content: center; align-items: center; gap: 8px; width: 100%; min-height: 48px; border: 1px solid rgba(241,219,179,.35); background: #1b1721; border-radius: 12px; color: #f0d39f; cursor: pointer; font-weight: 600; }
+.lumi-share { position: fixed; inset: auto 0 0; width: min(100% - 24px, 490px); max-width: 100%; max-height: calc(100dvh - var(--lumi-safe-top) - 16px - var(--lumi-safe-bottom)); padding: 18px; margin: auto auto calc(12px + var(--lumi-safe-bottom)); overflow-y: auto; overscroll-behavior: contain; border-radius: 22px; background: #161620; color: #fff6e7; border: 1px solid rgba(221,206,178,.26); box-shadow: 0 18px 50px #0008; }
+.lumi-share::backdrop { background: rgba(3,3,7,.7); }
+.lumi-share__heading { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 12px; }
+.lumi-share__heading h2 { margin: 0; font: 400 1.65rem Georgia, serif; }
+.lumi-share__preview { display: flex; align-items: center; gap: 14px; padding: 10px 0 16px; }
+.lumi-share__preview img { width: 64px; height: 114px; flex-shrink: 0; object-fit: contain; border-radius: 9px; }
+.lumi-share__preview strong { font: 400 1.25rem Georgia, serif; }
+.lumi-share__preview p { margin: 6px 0 0; font-size: .82rem; color: #c4bdce; line-height: 1.4; }
+.lumi-share__action { display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; min-height: 46px; border: 1px solid #d5bd8836; background: #211e28; color: #f5deaa; text-align: left; text-decoration: none; font-weight: 600; padding: 12px 14px; border-radius: 10px; cursor: pointer; margin-bottom: 8px; }
+.lumi-share__action--primary { color: #20170d; background: #f0d39f; }
+.lumi-share__link { width: 100%; min-height: 44px; margin-top: 4px; background: #0e0e16; color: #d7d1dc; border: 1px solid #d5bd8836; padding: 9px; font-size: .74rem; border-radius: 8px; }
+.lumi-share__hint { margin: 10px 0 4px !important; color: #bfb9c9 !important; font-size: .78rem; line-height: 1.45; }
+.lumi-share__hint a { color: #f0d39f; }
+.lumi-share__notice { margin: 8px 0 0 !important; color: #f0d39f !important; font-size: .8rem; }
+.lumi-share__notice:empty { display: none; }

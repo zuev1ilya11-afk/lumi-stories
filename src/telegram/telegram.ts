@@ -3,6 +3,7 @@ export type TelegramUserDisplay = {
   first_name?: string;
   last_name?: string;
   username?: string;
+  is_premium?: boolean;
 };
 
 export type TelegramInvoiceStatus = 'paid' | 'cancelled' | 'failed' | 'pending';
@@ -10,6 +11,9 @@ export type TelegramInvoiceStatus = 'paid' | 'cancelled' | 'failed' | 'pending';
 export type TelegramWebAppLike = {
   initData?: string;
   initDataUnsafe?: { user?: TelegramUserDisplay };
+  isVersionAtLeast?: (version: string) => boolean;
+  openTelegramLink?: (url: string) => void;
+  shareToStory?: (mediaUrl: string, params?: { text?: string; widget_link?: { url: string; name?: string } }) => void;
   HapticFeedback?: { impactOccurred(style: 'light' | 'medium'): void };
   ready?: () => void;
   expand?: () => void;
