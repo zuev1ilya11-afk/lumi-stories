@@ -561,7 +561,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -569,11 +569,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -635,7 +636,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -643,11 +644,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -710,7 +712,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/remorseful.svg",
+            "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
             "emotion": "remorseful",
             "position": "center",
             "framing": "medium",
@@ -718,11 +720,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -785,7 +788,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -793,11 +796,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -905,7 +909,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/remorseful.svg",
+            "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
             "emotion": "remorseful",
             "position": "right",
             "framing": "medium",
@@ -965,7 +969,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/remorseful.svg",
+            "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
             "emotion": "remorseful",
             "position": "right",
             "framing": "medium",
@@ -1024,7 +1028,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "right",
             "framing": "medium",
@@ -1090,7 +1094,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -1098,11 +1102,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -1163,7 +1168,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/remorseful.svg",
+            "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
             "emotion": "remorseful",
             "position": "center",
             "framing": "medium",
@@ -1171,11 +1176,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -1238,7 +1244,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -1246,11 +1252,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -1313,7 +1320,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/serious.svg",
+            "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
             "emotion": "serious",
             "position": "center",
             "framing": "medium",
@@ -1321,11 +1328,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -1388,7 +1396,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/serious.svg",
+            "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
             "emotion": "serious",
             "position": "center",
             "framing": "medium",
@@ -1396,11 +1404,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -1508,7 +1517,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/serious.svg",
+            "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
             "emotion": "serious",
             "position": "right",
             "framing": "medium",
@@ -1568,7 +1577,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "right",
             "framing": "medium",
@@ -1627,7 +1636,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "right",
             "framing": "medium",
@@ -1685,7 +1694,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -1693,11 +1702,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -1757,7 +1767,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -1765,11 +1775,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -1829,7 +1840,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/serious.svg",
+            "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
             "emotion": "serious",
             "position": "center",
             "framing": "medium",
@@ -1837,11 +1848,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -1959,7 +1971,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -1967,11 +1979,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -2024,7 +2037,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -2032,11 +2045,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -2089,7 +2103,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -2097,11 +2111,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -2439,7 +2454,7 @@
       "id": "ep5_aftermath",
       "kind": "narrative",
       "text": "Первые публикации выходят осторожно: без адреса Соа и без предположений о её нынешней жизни.\n\nГлавное меняется в формулировке. Исчезновение больше не описывают как загадку, начавшуюся с Джунхо.\n\nВ центре оказываются документы VANTA, ложные сводки и подтверждённый маршрут Соа к служебному выходу.\n\nЛера выключает экран. Последняя незакрытая вещь — старый телефон Хан.",
-      "background": "assets/last-online/ep4/backgrounds/morning-room.webp",
+      "background": "assets/last-online/v2/backgrounds/room.webp",
       "presentation": {
         "mode": "cinematic",
         "location": "Квартира Леры · вечер",
@@ -2495,7 +2510,7 @@
       "id": "ep5_device_handover",
       "kind": "dialogue",
       "text": "Хан при Лере и Мине передаёт старый телефон юристу. Устройство помещают в пакет и фиксируют время.\n\nХан: Я больше не могу писать с него. И не буду входить в аккаунт с другого устройства.\n\nЛера видит, как пакет запечатывают.\n\nЧерез несколько секунд её собственный телефон вибрирует.",
-      "background": "assets/last-online/ep2/backgrounds/archive.webp",
+      "background": "assets/last-online/ep5/backgrounds/legal-office.webp",
       "presentation": {
         "mode": "standard",
         "location": "Независимый юридический офис · вечер",
@@ -2515,7 +2530,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/remorseful.svg",
+            "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
             "emotion": "remorseful",
             "position": "center",
             "framing": "medium",
@@ -2523,11 +2538,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -2536,7 +2552,9 @@
           "text": "Хан при Лере и Мине передаёт старый телефон юристу. Устройство помещают в пакет и фиксируют время.",
           "presentation": {
             "camera": "wide",
-            "motion": "none"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep5/cg/evidence-phone.webp",
+            "transition": "crossfade"
           }
         },
         {
@@ -2558,7 +2576,9 @@
           "text": "Через несколько секунд её собственный телефон вибрирует.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "tension",
+            "effect": "dark-pulse",
+            "haptic": "light"
           }
         }
       ],
@@ -2568,7 +2588,7 @@
       "id": "ep5_last_message",
       "kind": "message",
       "text": "SOA: Спасибо.",
-      "background": "assets/last-online/ep2/backgrounds/archive.webp",
+      "background": "assets/last-online/ep5/backgrounds/legal-office.webp",
       "presentation": {
         "mode": "phone",
         "location": "Независимый юридический офис · вечер",
@@ -2606,7 +2626,7 @@
       "id": "ep5_last_reply_choice",
       "kind": "narrative",
       "text": "Одно слово. Без фотографии, подсказки или требования.\n\nХан смотрит на запечатанный пакет. Мина — на Леру.\n\nЛера может ответить, оставить сообщение без ответа или просто сохранить экран.",
-      "background": "assets/last-online/ep2/backgrounds/archive.webp",
+      "background": "assets/last-online/ep5/backgrounds/legal-office.webp",
       "presentation": {
         "mode": "standard",
         "location": "Независимый юридический офис · вечер",
@@ -2626,7 +2646,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -2634,11 +2654,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -2723,7 +2744,7 @@
       "id": "ep5_last_reply_thanks",
       "kind": "message",
       "text": "Лера: Береги себя.\n\nСообщение не доставлено.",
-      "background": "assets/last-online/ep2/backgrounds/archive.webp",
+      "background": "assets/last-online/ep5/backgrounds/legal-office.webp",
       "presentation": {
         "mode": "phone",
         "location": "Независимый юридический офис · вечер",
@@ -2772,7 +2793,7 @@
       "id": "ep5_last_reply_silent",
       "kind": "narrative",
       "text": "Лера не отвечает. На этот раз молчание — её выбор, а не чужой приговор.\n\nОна обновляет чат. Статус исчезает.",
-      "background": "assets/last-online/ep2/backgrounds/archive.webp",
+      "background": "assets/last-online/ep5/backgrounds/legal-office.webp",
       "presentation": {
         "mode": "standard",
         "location": "Независимый юридический офис · вечер",
@@ -2792,7 +2813,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -2800,11 +2821,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -2830,7 +2852,7 @@
       "id": "ep5_last_reply_save",
       "kind": "narrative",
       "text": "Лера сохраняет экран вместе со временем получения. Хан всё ещё стоит напротив запечатанного устройства.\n\nКогда Лера возвращается в чат, профиль уже недоступен.",
-      "background": "assets/last-online/ep2/backgrounds/archive.webp",
+      "background": "assets/last-online/ep5/backgrounds/legal-office.webp",
       "presentation": {
         "mode": "standard",
         "location": "Независимый юридический офис · вечер",
@@ -2850,7 +2872,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/neutral.svg",
+            "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
             "emotion": "neutral",
             "position": "center",
             "framing": "medium",
@@ -2858,11 +2880,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/friendly.webp",
-            "emotion": "friendly",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -2888,7 +2911,7 @@
       "id": "ep5_account_gone",
       "kind": "narrative",
       "text": "Аккаунт SOA больше не открывается. Нет фотографии, статуса и истории профиля — только сохранённая переписка.\n\nХан не могла отправить последнее сообщение с телефона в пакете. Но у Соа могла остаться другая сессия.\n\nИли это было запланировано заранее. Или объяснение всё ещё впереди.\n\nЛера впервые позволяет вопросу остаться вопросом.",
-      "background": "assets/last-online/ep2/backgrounds/archive.webp",
+      "background": "assets/last-online/ep5/backgrounds/legal-office.webp",
       "presentation": {
         "mode": "cinematic",
         "location": "Независимый юридический офис · вечер",
@@ -2908,7 +2931,7 @@
           },
           {
             "id": "han",
-            "src": "assets/last-online/ep5/characters/han/remorseful.svg",
+            "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
             "emotion": "remorseful",
             "position": "center",
             "framing": "medium",
@@ -2916,11 +2939,12 @@
           },
           {
             "id": "mina",
-            "src": "assets/last-online/v2/characters/mina/surprised.webp",
-            "emotion": "surprised",
+            "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+            "emotion": "concerned",
             "position": "right",
             "framing": "medium",
-            "depth": "foreground"
+            "depth": "foreground",
+            "pose": "concerned"
           }
         ]
       },
@@ -3068,7 +3092,7 @@
       "id": "ep5_junho_epilogue",
       "kind": "dialogue",
       "text": "У Джунхо снова открыто пианино. На этот раз на пюпитре не старая мелодия Соа, а чистый лист.\n\nПубликации перестали называть его единственной причиной исчезновения. Но он не просит стереть фотографию и свой поступок.\n\nДжунхо: Я начал писать снова. Без агентства. Пока только для себя.\n\nЛера: Это уже звучит как твоё решение.",
-      "background": "assets/last-online/v2/backgrounds/hallway.webp",
+      "background": "assets/last-online/ep5/backgrounds/junho-piano-evening.webp",
       "presentation": {
         "mode": "cinematic",
         "location": "Квартира Джунхо · вечер",
@@ -3134,7 +3158,7 @@
       "id": "ep5_junho_music",
       "kind": "dialogue",
       "text": "Он играет несколько тихих тактов и останавливается раньше, чем музыка превращается в выступление.\n\nДжунхо: Раньше я думал, что вернуться к музыке — значит доказать всем, что они ошибались.\n\nЛера: А сейчас?\n\nДжунхо: Сейчас хочу понять, что останется, если никому ничего не доказывать.",
-      "background": "assets/last-online/v2/backgrounds/hallway.webp",
+      "background": "assets/last-online/ep5/backgrounds/junho-piano-evening.webp",
       "presentation": {
         "mode": "cinematic",
         "location": "Квартира Джунхо · вечер",
@@ -3201,7 +3225,7 @@
       "id": "ep5_junho_romance",
       "kind": "dialogue",
       "text": "Лера садится рядом, оставляя между ними привычное расстояние. Джунхо не сокращает его первым.\n\nДжунхо: Можно я однажды приглашу тебя сюда не из-за Соа?\n\nЛера: Можно. Но без загадочных фотографий и признаний в два часа ночи.\n\nОн улыбается. На этот раз это похоже на начало, а не на возвращение.",
-      "background": "assets/last-online/v2/backgrounds/hallway.webp",
+      "background": "assets/last-online/ep5/backgrounds/junho-piano-evening.webp",
       "presentation": {
         "mode": "cinematic",
         "location": "Квартира Джунхо · вечер",
@@ -3271,7 +3295,7 @@
       "presentation": {
         "mode": "cinematic",
         "location": "Хансу · ночь",
-        "camera": "medium",
+        "camera": "wide",
         "position": "center",
         "motion": "slow-zoom",
         "transition": "crossfade",
@@ -3293,7 +3317,8 @@
             "framing": "medium",
             "depth": "foreground"
           }
-        ]
+        ],
+        "cg": "assets/last-online/ep5/cg/ending-junho.webp"
       },
       "beats": [
         {
@@ -3306,21 +3331,21 @@
         {
           "text": "Он возвращается к музыке на своих условиях. Лера остаётся рядом не потому, что должна закончить историю Соа.",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         },
         {
           "text": "На её телефоне больше нет аккаунта SOA. Только сохранённое одно слово: «Спасибо.»",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         },
         {
           "text": "КОНЕЦ СЕЗОНА 1 · «ПОСЛЕДНИЙ ОНЛАЙН»",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         }
@@ -3530,7 +3555,7 @@
       "presentation": {
         "mode": "cinematic",
         "location": "Хансу · ночь",
-        "camera": "medium",
+        "camera": "wide",
         "position": "center",
         "motion": "slow-zoom",
         "transition": "crossfade",
@@ -3552,7 +3577,8 @@
             "framing": "medium",
             "depth": "foreground"
           }
-        ]
+        ],
+        "cg": "assets/last-online/ep5/cg/ending-taeyun.webp"
       },
       "beats": [
         {
@@ -3565,21 +3591,21 @@
         {
           "text": "Лера выбирает быть рядом с ним не как свидетель старой ночи, а как человек со своей жизнью.",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         },
         {
           "text": "Аккаунт SOA исчез. Последнее сообщение осталось без объяснения: «Спасибо.»",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         },
         {
           "text": "КОНЕЦ СЕЗОНА 1 · «ПОСЛЕДНИЙ ОНЛАЙН»",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         }
@@ -3768,11 +3794,11 @@
       "id": "ep5_end_self",
       "kind": "terminal",
       "text": "Правда стала публичной без возвращения Соа в чужой скандал. Расследование VANTA продолжается уже без Леры в роли приманки.\n\nЛера выбирает собственную историю и людей рядом с собой по одной причине: потому что сама этого хочет.\n\nПоследний онлайн так и не получил окончательного объяснения.\n\nКОНЕЦ СЕЗОНА 1 · «ПОСЛЕДНИЙ ОНЛАЙН»",
-      "background": "assets/last-online/ep4/backgrounds/morning-room.webp",
+      "background": "assets/last-online/v2/backgrounds/room.webp",
       "presentation": {
         "mode": "cinematic",
         "location": "Квартира Леры · ночь",
-        "camera": "medium",
+        "camera": "wide",
         "position": "center",
         "motion": "slow-zoom",
         "transition": "crossfade",
@@ -3786,7 +3812,8 @@
             "framing": "medium",
             "depth": "foreground"
           }
-        ]
+        ],
+        "cg": "assets/last-online/ep5/cg/ending-self.webp"
       },
       "beats": [
         {
@@ -3799,21 +3826,21 @@
         {
           "text": "Лера выбирает собственную историю и людей рядом с собой по одной причине: потому что сама этого хочет.",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         },
         {
           "text": "Последний онлайн так и не получил окончательного объяснения.",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         },
         {
           "text": "КОНЕЦ СЕЗОНА 1 · «ПОСЛЕДНИЙ ОНЛАЙН»",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none"
           }
         }

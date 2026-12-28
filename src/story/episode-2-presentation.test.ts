@@ -27,3 +27,14 @@ it('preserves Episode 1 flags and terminates all Episode 2 choice routes', () =>
   }
   expect(reached.size).toBe(53);
 });
+
+it('uses the established daylight apartment in all next-morning branches', () => {
+  const morning = episode.scenes.filter(s => s.presentation?.location === 'Квартира Леры · следующее утро');
+  expect(morning).toHaveLength(4);
+  for (const scene of morning) {
+    expect(scene.background, scene.id).toBe('assets/last-online/ep2/backgrounds/morning-room.webp');
+    for (const beat of scene.beats ?? []) {
+      if (beat.background) expect(beat.background, scene.id).toBe('assets/last-online/ep2/backgrounds/morning-room.webp');
+    }
+  }
+});

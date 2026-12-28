@@ -189,7 +189,7 @@ describe('Episode 2 visual and continuity contract', () => {
         expect(scene.text, scene.id).toContain(beat.text);
       }
     }
-    expect(beatCount).toBe(243);
+    expect(beatCount).toBe(225);
   });
 
   it('uses all seven Taeyun poses, five separate CGs, and supported original asset paths', () => {

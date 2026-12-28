@@ -34,3 +34,19 @@ export function nearbyAssets(episode: Episode, scene: Scene, index: number): str
     ...episode.scenes.filter(s => nextIds.has(s.id)).flatMap(s => presentationAssets(s, getSceneBeats(s)[0])),
   ])];
 }
+
+// A reader sees the clue only when the corresponding line actually reveals it.
+const EVIDENCE_CUES: Record<string,{time:string;label:string}>={
+  ep2_last_call:{time:'02:17',label:'Звонок · со слов Тэюна'},
+  ep2_archive_0226:{time:'02:26',label:'Архивная запись'},
+  ep3_viewing:{time:'02:19',label:'Восстановленная запись'},
+  ep5_registry:{time:'02:41',label:'Журнал приёма документов'},
+};
+export function getEvidenceCue(scene:Scene,beat?:Beat):{time:string;label:string}|undefined {
+  const cue=EVIDENCE_CUES[scene.id];
+  if (!cue || !beat) return undefined;
+  // The archival viewing scene mentions the time once before the image is restored.
+  if (scene.id==='ep3_viewing' && !beat.text.startsWith('02:19.')) return undefined;
+  if (scene.id==='ep5_registry' && !beat.text.includes('В строке 02:41')) return undefined;
+  return beat.text.includes(cue.time)?cue:undefined;
+}

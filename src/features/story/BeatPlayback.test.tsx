@@ -122,3 +122,56 @@ it('retires the previous transparent pose after crossfade even with reduced moti
   act(() => vi.advanceTimersByTime(400));
   expect(document.querySelector('img[src="/art/old.webp"]')).not.toBeInTheDocument();
 });
+
+it('optional auto reading advances a completed beat without saving and advances the logical scene once', async () => {
+  vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+  const {onAdvance}=play();
+  const auto=screen.getByRole('button',{name:'Автопродолжение'});
+  expect(auto).toHaveAttribute('aria-pressed','false');
+  act(()=>vi.advanceTimersByTime(6000));expect(onAdvance).not.toHaveBeenCalled();
+  fireEvent.click(auto);
+  await act(async()=>{vi.advanceTimersByTime(2000)});
+  expect(screen.getByText('Second line.')).toBeVisible();expect(onAdvance).not.toHaveBeenCalled();
+  await act(async()=>{vi.advanceTimersByTime(2000)});
+  expect(onAdvance).toHaveBeenCalledTimes(1);
+});
+
+it('auto reading stops at choices and never chooses for the player', async () => {
+  vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+  const e=structuredClone(raw) as unknown as Episode;e.scenes[0].choices=[{id:'yes',text:'Yes',nextSceneId:'b'}];
+  const onChoose=vi.fn(),onAdvance=vi.fn();render(<StoryScreen episode={e} sceneId="a" state={state} onChoose={onChoose} onAdvance={onAdvance}/>);
+  fireEvent.click(screen.getByRole('button',{name:'Автопродолжение'}));
+  await act(async()=>{vi.advanceTimersByTime(2000)});expect(screen.getByRole('button',{name:'Yes'})).toBeVisible();
+  await act(async()=>{vi.advanceTimersByTime(20000)});expect(onChoose).not.toHaveBeenCalled();expect(onAdvance).not.toHaveBeenCalled();
+});
+
+it('auto reading pauses when the tab is hidden and when the reader turns it off', async () => {
+  vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+  const hidden=vi.spyOn(document,'visibilityState','get').mockReturnValue('visible');
+  try {const {onAdvance}=play();const auto=screen.getByRole('button',{name:'Автопродолжение'});fireEvent.click(auto);
+    hidden.mockReturnValue('hidden');act(()=>document.dispatchEvent(new Event('visibilitychange')));
+    await act(async()=>{vi.advanceTimersByTime(20000)});expect(screen.getByText('First line.')).toBeVisible();
+    hidden.mockReturnValue('visible');act(()=>document.dispatchEvent(new Event('visibilitychange')));
+    fireEvent.click(auto);await act(async()=>{vi.advanceTimersByTime(20000)});expect(onAdvance).not.toHaveBeenCalled();expect(screen.getByText('First line.')).toBeVisible();
+  }finally{hidden.mockRestore()}
+});
+
+it('auto reading never enters a terminal offer automatically', async () => {
+  vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+  const onAdvance=vi.fn();render(<StoryScreen episode={raw as unknown as Episode} sceneId="b" state={state} onChoose={vi.fn()} onAdvance={onAdvance}/>);
+  expect(screen.queryByRole('button',{name:'Автопродолжение'})).not.toBeInTheDocument();
+  await act(async()=>{vi.advanceTimersByTime(20000)});expect(onAdvance).not.toHaveBeenCalled();expect(screen.getByText('End')).toBeVisible();
+});
+
+it('first-story reading honours disabling animations without changing scene or choice state',()=>{
+  sessionStorage.setItem('lumi:interface:motion','off');
+  try{play();expect(screen.getByTestId('story-stage')).toHaveAttribute('data-calm','true');expect(screen.getByText('First line.')).toBeVisible();}finally{sessionStorage.removeItem('lumi:interface:motion')}
+});
+
+it('shows the specific ending title only after the terminal words have been read',()=>{
+ vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+ const e:Episode={id:'last-online-s1-e5',title:'Последний онлайн',startSceneId:'ep5_end_self',scenes:[{id:'ep5_end_self',kind:'terminal',text:'Конец'}]};
+ render(<StoryScreen episode={e} sceneId="ep5_end_self" state={state} onChoose={vi.fn()} onAdvance={vi.fn()}/>);
+ expect(screen.queryByText('Твой финал: Своя история')).not.toBeInTheDocument();tap();
+ expect(screen.getByText('Твой финал: Своя история')).toBeVisible();expect(screen.getByRole('heading',{name:'Сезон 1 завершён'})).toBeVisible();
+});

@@ -10,7 +10,7 @@ import { PrototypePaywall } from '../paywall/PrototypePaywall';
 import { ChoiceList } from './ChoiceList';
 import { CinematicStage } from './CinematicStage';
 import { DialogueBox } from './DialogueBox';
-import { getSceneBeats, getScenePresentation, nearbyAssets, sceneAsset } from './presentation';
+import { getSceneBeats, getScenePresentation, getEvidenceCue, nearbyAssets, sceneAsset } from './presentation';
 import { useBeatPlayback } from './useBeatPlayback';
 import { useReducedMotion } from './useReducedMotion';
 
@@ -34,15 +34,17 @@ type Props = {
 
 export function StoryScreen(props: Props) {
   const scene = getScene(props.episode, props.sceneId);
+  const [autoReading, setAutoReading] = useState(false);
   const chatHistory = useRef<ChatTimelineEvent[]>([]);
   const previous = useRef<string | undefined>(undefined);
   const previousArt = previous.current;
 
-  return <ScenePlayer key={`${props.episode.id}:${scene.id}`} {...props} scene={scene} previous={previousArt} onArt={src => { previous.current = src; }} chatHistory={chatHistory.current} onHistory={messages => { chatHistory.current = messages; }} />;
+  return <ScenePlayer key={`${props.episode.id}:${scene.id}`} {...props} scene={scene} previous={previousArt} onArt={src => { previous.current = src; }} chatHistory={chatHistory.current} onHistory={messages => { chatHistory.current = messages; }} autoReading={autoReading} onToggleAuto={() => setAutoReading(value => !value)} />;
 }
 
-function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, scene, state, onChoose, onAdvance, onMenu, nextEpisode, onNextEpisode, disabled = false, analytics = false, season1Owned = false, season1PriceStars = 149, onRefreshOwnership, previous, onArt, chatHistory, onHistory }: Props & { scene: Scene; previous?: string; onArt(src?: string): void; chatHistory: ChatTimelineEvent[]; onHistory(messages: ChatTimelineEvent[]): void }) {
-  const reduced = useReducedMotion();
+function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, scene, state, onChoose, onAdvance, onMenu, nextEpisode, onNextEpisode, disabled = false, analytics = false, season1Owned = false, season1PriceStars = 149, onRefreshOwnership, previous, onArt, chatHistory, onHistory, autoReading, onToggleAuto }: Props & { autoReading: boolean; onToggleAuto(): void; scene: Scene; previous?: string; onArt(src?: string): void; chatHistory: ChatTimelineEvent[]; onHistory(messages: ChatTimelineEvent[]): void }) {
+  const systemReduced = useReducedMotion();
+  const reduced = systemReduced || (storyId === 'last-online' && !readInterfacePreference('motion'));
   const playback = useBeatPlayback(getSceneBeats(scene), reduced);
   const p = getScenePresentation(scene, playback.beat);
   const choices = getAvailableChoices(scene, state);
@@ -74,6 +76,26 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
       else void run(onAdvance);
     }
   }
+  const tapRef = useRef(tap);
+  tapRef.current = tap;
+  const [visible, setVisible] = useState(() => document.visibilityState !== 'hidden');
+  useEffect(() => {
+    const update = () => setVisible(document.visibilityState !== 'hidden');
+    document.addEventListener('visibilitychange', update);
+    return () => document.removeEventListener('visibilitychange', update);
+  }, []);
+  const autoAdvancedBeat = useRef(-1);
+  useEffect(() => {
+    if (storyId !== 'last-online' || !autoReading || !visible || disabled || pending || error || offer || scene.kind === 'message' || scene.kind === 'terminal' || !playback.complete || (playback.final && choices.length > 0) || autoAdvancedBeat.current === playback.index) return;
+    // Read the whole revealed line before advancing. Never choose, purchase or rewind.
+    const delay = Math.max(1800, Math.min(5600, 1000 + playback.beat.text.length * 22));
+    const timer = window.setTimeout(() => {
+      if (document.visibilityState === 'hidden' || lock.current) return;
+      autoAdvancedBeat.current = playback.index;
+      tapRef.current();
+    }, delay);
+    return () => window.clearTimeout(timer);
+  }, [storyId, autoReading, visible, disabled, pending, error, offer, scene.kind, playback.complete, playback.final, playback.index, playback.beat.text, choices.length]);
   const entitlement = season1Owned || purchased;
   const episodeNumber = getEpisodeNumber(episode.id);
   const seasonComplete = !nextEpisode && episodeNumber >= getStoryCatalogEntry(storyId).episodes.length;
@@ -94,31 +116,35 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
       onMenu={onMenu}
     />;
   }
-  if (offer) return <section className="lumi-paywall" data-story-id={storyId} aria-label="Продолжение сезона">
+  const endingLabels: Record<string,string> = {ep5_end_junho:'Музыка без страха',ep5_end_taeyun:'Право на будущее',ep5_end_self:'Своя история'};
+  const endingLabel = storyId === 'last-online' && seasonComplete ? endingLabels[scene.id] : undefined;
+  if (offer) return <section className="lumi-paywall" data-story-id={storyId} data-calm={reduced} data-ending={Boolean(endingLabel)} aria-label="Продолжение сезона">
     {art ? <img src={art} alt="Финал эпизода" /> : null}
     <div className="lumi-paywall__body">
       <p className="lumi-eyebrow">Эпизод {episodeNumber} завершён</p>
-      <h2>{nextEpisode ? 'История только начинается' : seasonComplete ? 'Сезон 1 завершён' : `Эпизод ${episodeNumber + 1} в разработке`}</h2>
+      <h2>{nextEpisode ? (storyId === 'last-online' && episodeNumber === 4 ? 'Впереди финальная глава' : storyId === 'last-online' && episodeNumber > 1 ? 'История продолжается' : 'История только начинается') : seasonComplete ? 'Сезон 1 завершён' : `Эпизод ${episodeNumber + 1} в разработке`}</h2>
       {nextEpisode && onNextEpisode ? <>
         <p>{nextEpisode.title}</p>
         <button className="lumi-primary" type="button" disabled={pending || disabled} onClick={() => void run(onNextEpisode)}>Продолжить — Эпизод {episodeNumber + 1}</button>
-      </> : <p>{seasonComplete ? 'Финал сезона сохранён.' : 'Продолжение истории появится позже.'}</p>}
+      </> : <>{endingLabel ? <p className="lumi-ending-title">Твой финал: {endingLabel}</p> : null}<p>{seasonComplete ? 'Финал сезона сохранён.' : 'Продолжение истории появится позже.'}</p></>}
       {onMenu ? <button className="lumi-primary" type="button" onClick={onMenu}>К сезону</button> : null}
       {error && !disabled ? <p role="alert">Не удалось продолжить. Попробуйте ещё раз.</p> : null}
     </div>
   </section>;
-  if (scene.kind === 'message') return <main className="lumi-chat-stage" data-scene-id={scene.id} data-motion="phone">
+  if (scene.kind === 'message') return <main className="lumi-chat-stage" data-scene-id={scene.id} data-motion="phone" data-calm={reduced}>
     <div className="lumi-chat-stage__wallpaper" aria-hidden="true" />
-    <SoaChatScreen scene={scene} availableChoices={choices} onChoose={id => run(() => onChoose(id), id)} onAdvance={() => run(onAdvance)} disabled={pending || disabled} onMenu={onMenu} history={chatHistory} onHistory={onHistory} dateLabel={episodeNumber > 1 ? 'Сегодня' : undefined} />
+    <SoaChatScreen scene={scene} availableChoices={choices} onChoose={id => run(() => onChoose(id), id)} onAdvance={() => run(onAdvance)} disabled={pending || disabled} onMenu={onMenu} history={chatHistory} onHistory={onHistory} dateLabel={episodeNumber > 1 ? 'Сегодня' : undefined} calm={reduced} />
     {error && !disabled ? <p role="alert">Не удалось продолжить. Попробуйте ещё раз.</p> : null}
   </main>;
   const readyChoices = playback.final && playback.complete ? choices : [];
+  const evidenceCue = storyId === 'last-online' && playback.complete ? getEvidenceCue(scene, playback.beat) : undefined;
   return <main className={`lumi-story lumi-story--${p.mode}`} data-testid="story-stage" data-story-id={storyId} data-scene-id={scene.id} data-beat-index={playback.index} data-beat-count={getSceneBeats(scene).length}
-    data-presentation={p.mode} data-motion={p.motion} data-camera={p.camera} data-transition={p.transition}>
+    data-calm={reduced} data-presentation={p.mode} data-motion={p.motion} data-camera={p.camera} data-transition={p.transition}>
     <CinematicStage scene={scene} beat={playback.beat} beatIndex={playback.index} presentation={p} previous={previous} />
-    <header className="lumi-story__topbar"><div><small>LUMI · {p.location ?? 'История'}</small><strong>{episode.title}</strong></div><button className="lumi-icon-button" type="button" onClick={onMenu} aria-label="Меню">⋯</button></header>
+    <header className="lumi-story__topbar"><div><small>LUMI · {p.location ?? 'История'}</small><strong>{episode.title}</strong></div><div className="lumi-story__actions">{storyId === 'last-online' && scene.kind !== 'terminal' ? <button className="lumi-auto-reading" type="button" aria-label="Автопродолжение" aria-pressed={autoReading} onClick={onToggleAuto}>Авто</button> : null}<button className="lumi-icon-button" type="button" onClick={onMenu} aria-label="Меню">⋯</button></div></header>
     <button className="lumi-stage-tap" type="button" aria-label="Продолжить сцену" disabled={pending || disabled || readyChoices.length > 0} onClick={event => { if (event.detail < 2) tap(); }} tabIndex={-1} />
     <div className="lumi-story__content">
+      {evidenceCue ? <div className="lumi-evidence-cue" key={`${scene.id}:${playback.index}`} aria-hidden="true"><strong>{evidenceCue.time}</strong><span>{evidenceCue.label}</span></div> : null}
       <DialogueBox beat={playback.beat} visibleText={playback.visibleText} complete={playback.complete} index={playback.index} total={getSceneBeats(scene).length}
         canTap={readyChoices.length === 0} disabled={pending || disabled} onTap={tap} />
       <ChoiceList choices={readyChoices} disabled={pending || disabled} selected={selected} onChoose={id => run(() => onChoose(id), id)} />

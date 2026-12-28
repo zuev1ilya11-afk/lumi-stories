@@ -98,3 +98,39 @@ it('Episode 5 keeps characters on every non-chat scene and makes Han visible thr
 
   expect(episode.scenes.some(scene => scene.presentation?.cg?.includes('/ep4/'))).toBe(false);
 });
+
+it('uses authored raster sprites for Han in every episode-five scene instead of flat SVG placeholders', () => {
+  const episode = getNextEpisode('last-online-s1-e4')!;
+  const sprites = episode.scenes.flatMap(scene => [scene.presentation, ...(scene.beats ?? []).map(beat => beat.presentation)]).flatMap(p => p?.characters ?? []).filter(c => c.id === 'han');
+  expect(sprites.length).toBeGreaterThan(20);
+  expect(sprites.every(c => c.src.endsWith('.webp'))).toBe(true);
+  expect(new Set(sprites.map(c => c.src)).size).toBe(3);
+});
+
+it('sets distinct background art for the lawyer office and Junho piano room, and keeps Lera’s night scenes at night', () => {
+  const episode = getNextEpisode('last-online-s1-e4')!;
+  const named = [
+    ['Независимый юридический офис · вечер','assets/last-online/ep5/backgrounds/legal-office.webp',7],
+    ['Квартира Джунхо · вечер','assets/last-online/ep5/backgrounds/junho-piano-evening.webp',3],
+    ['Квартира Леры · вечер','assets/last-online/v2/backgrounds/room.webp',1],
+    ['Квартира Леры · ночь','assets/last-online/v2/backgrounds/room.webp',1],
+  ] as const;
+  for (const [location,background,count] of named) {
+    const scenes=episode.scenes.filter(s=>s.presentation?.location===location);
+    expect(scenes).toHaveLength(count);
+    for (const scene of scenes) {
+      expect(scene.background, scene.id).toBe(background);
+      for (const beat of scene.beats ?? []) if(beat.background) expect(beat.background,scene.id).toBe(background);
+    }
+  }
+});
+
+it('keeps Mina attentive rather than waving and smiling during Han confession and legal handover', () => {
+  const episode = getNextEpisode('last-online-s1-e4')!;
+  for (const id of ['ep5_sender_reveal','ep5_device_handover']) {
+    const scene=episode.scenes.find(s=>s.id===id)!;
+    for (const p of [scene.presentation,...(scene.beats??[]).map(b=>b.presentation)]) {
+      for(const actor of p?.characters??[]) if(actor.id==='mina')expect(actor.src,id).toBe('assets/last-online/ep5/characters/mina/concerned.webp');
+    }
+  }
+});

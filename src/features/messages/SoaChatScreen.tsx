@@ -5,10 +5,11 @@ import { useReducedMotion } from '../story/useReducedMotion';
 import { AttachmentViewer } from './AttachmentViewer';
 
 export type ChatTimelineEvent = { type: 'message'; message: ChatMessage } | { type: 'attachment'; src: string; label?: string };
-type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string };
+type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean };
 function messageKey(m: ChatMessage) { return `${m.from}:${m.text}`; }
-export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = 'Сегодня · 23:46' }: Props) {
-  const reduced = useReducedMotion();
+export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = 'Сегодня · 23:46', calm = false }: Props) {
+  const systemReduced = useReducedMotion();
+  const reduced = systemReduced || calm;
   const [timeline] = useState<ChatTimelineEvent[]>(() => {
     const messages = scene.chat?.messages ?? scene.text.split(/\n\s*\n/u).filter(Boolean).map(text => ({ from: 'soa' as const, text: text.replace(/^SOA:\s*/u, '') }));
     const added: ChatTimelineEvent[] = messages.filter(m => !history.some(h => h.type === 'message' && messageKey(h.message) === messageKey(m))).map(message => ({ type: 'message', message }));
@@ -71,7 +72,7 @@ export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, di
         const message = event.message;
         return message.from === 'system'
           ? <p className="lumi-soa__system" data-from="system" key={`${i}-${message.text}`}>{message.text}</p>
-          : <div className={`lumi-soa__message lumi-soa__message--${message.from}`} data-from={message.from} key={`${i}-${message.text}`}>
+          : <div className={`lumi-soa__message lumi-soa__message--${message.from}`} data-from={message.from} data-signature-message={scene.id === 'ep5_last_message' && message.text === 'Спасибо.'} key={`${i}-${message.text}`}>
             <p className="lumi-soa__bubble">{message.text}</p>
             {message.from === 'lera' ? <small className="lumi-soa__meta">{readUntil > i ? `✓✓ ${message.meta ?? 'прочитано'}` : '✓ отправлено'}</small> : null}
           </div>;

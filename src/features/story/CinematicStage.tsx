@@ -22,7 +22,7 @@ export function CinematicStage({ scene, beat, presentation: p, previous, beatInd
   const warning = scene.id === 'gothic_ep2_end';
   const fog = mirror && (warning || beatIndex > 0);
   const characters = p.cg ? [] : p.characters ?? (scene.character ? [{ id: scene.character.split('-')[0], src: sceneAsset(scene.character, 'characters')!, emotion: 'neutral' }] : []);
-  return <div className="lumi-stage-layers" data-cg={Boolean(p.cg)} aria-hidden="true">
+  return <div className="lumi-stage-layers" data-cg={Boolean(p.cg)} data-three-person-frame={scene.id.startsWith('ep5_') && characters.length === 3} aria-hidden="true">
     <div className="lumi-framing" data-camera={p.camera}><div className="lumi-camera" data-motion={p.motion} data-position={p.position ?? 'center'}>
       {background ? <CrossfadeImage src={background} previous={previous} className="lumi-story__backdrop" /> : null}
       <div className="lumi-ambient" data-ambient={p.ambient ?? 'none'} />

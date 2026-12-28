@@ -146,3 +146,34 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
   .lumi-rose-mirror-fog, .lumi-rose-mirror-warning { animation: none !important; }
   .lumi-rose-mirror-warning[data-revealed="false"] { visibility: hidden; }
 }
+
+/* Episode 5 group conversations: keep each actor's face in its own column. */
+.lumi-stage-layers[data-three-person-frame="true"] .lumi-actor { top: 14%; bottom: 12%; width: 64%; left: 18%; transform: scale(1.28); }
+.lumi-stage-layers[data-three-person-frame="true"] .lumi-actor[data-position="left"] { left: -15%; }
+.lumi-stage-layers[data-three-person-frame="true"] .lumi-actor[data-position="right"] { left: 51%; }
+
+/* Opt-in reading mode, always manual at choices and the terminal offer. */
+.lumi-story__topbar .lumi-story__actions { display: flex; flex-direction: row; flex: 0 0 auto; align-items: center; gap: 6px; }
+.lumi-story__topbar > div:first-child { min-width: 0; flex: 1 1 auto; }
+.lumi-auto-reading { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 44px; min-width: 58px; padding: 6px 8px; border: 1px solid #e8c5ef50; border-radius: 22px; background: #100e1ab0; color: #e8d2f3; font: 600 .68rem/1 system-ui; white-space: nowrap; }
+.lumi-auto-reading::before { content: ""; display: block; width: 0; height: 0; border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 6px solid currentColor; }
+.lumi-auto-reading[aria-pressed="true"]::before { width: 6px; height: 8px; border: 0; border-inline: 2px solid currentColor; }
+.lumi-auto-reading[aria-pressed="true"] { background: #6b4c85; border-color: #e8c5ef; }
+.lumi-story[data-calm="true"] .lumi-camera, .lumi-story[data-calm="true"] .lumi-framing, .lumi-story[data-calm="true"] .lumi-ambient, .lumi-story[data-calm="true"] .lumi-actor, .lumi-story[data-calm="true"] .lumi-actor img, .lumi-story[data-calm="true"] .lumi-story__backdrop, .lumi-story[data-calm="true"] .lumi-dialogue, .lumi-story[data-calm="true"] .lumi-beat-progress i, .lumi-chat-stage[data-calm="true"] * { animation: none !important; transition: none !important; }
+.lumi-story[data-calm="true"] .lumi-cinematic-effect { display: none; }
+.lumi-story[data-calm="true"] .lumi-story__backdrop.is-loaded, .lumi-story[data-calm="true"] .lumi-actor img.is-loaded { opacity: 1; }
+
+/* A short, source-labelled cue reinforces the actual evidence without inventing facts. */
+.lumi-evidence-cue { display: flex; align-items: center; justify-content: flex-start; gap: 8px; width: fit-content; max-width: 100%; margin: 0 0 7px; padding: 6px 11px; border: 1px solid #d6c6e05c; border-radius: 12px; background: #100e1ae8; color: #eadff2; font: 500 .71rem/1.2 system-ui; }
+.lumi-evidence-cue strong { font: 700 .88rem/1 system-ui; font-variant-numeric: tabular-nums; color: #ffd9a8; }
+.lumi-story[data-calm="false"] .lumi-evidence-cue { animation: lumi-clue-in .45s ease-out both; }
+@keyframes lumi-clue-in { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.lumi-paywall[data-ending="true"] > img { max-height: 64dvh; object-position: center 30%; }
+.lumi-ending-title { color: #f0d7ae !important; font-weight: 650; }
+.lumi-paywall[data-ending="true"][data-calm="false"] > img { animation: lumi-ending-reveal .8s ease-out both; }
+@keyframes lumi-ending-reveal { from { opacity: .35; transform: scale(.985); } to { opacity: 1; transform: scale(1); } }
+.lumi-story[data-story-id="last-online"][data-calm="false"] .lumi-choices { animation: lumi-choices-in .3s ease-out both; }
+@keyframes lumi-choices-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+.lumi-chat-stage[data-scene-id="ep5_last_message"][data-calm="false"] [data-signature-message="true"] .lumi-soa__bubble { animation: lumi-final-message 1.15s ease-out both; }
+@keyframes lumi-final-message { 0% { opacity: .2; box-shadow: 0 0 18px #ceb1ec70; } 100% { opacity: 1; box-shadow: none; } }
+@media (prefers-reduced-motion: reduce) { .lumi-evidence-cue, .lumi-paywall[data-ending] > img, .lumi-story .lumi-choices, .lumi-chat-stage [data-signature-message="true"] .lumi-soa__bubble { animation: none !important; } }

@@ -269,3 +269,21 @@ it('shows the completed season state after Episode 5', () => {
   expect(screen.getByText(/Финал сезона сохранён/)).toBeVisible();
   expect(screen.queryByText('Эпизод 6 в разработке')).not.toBeInTheDocument();
 });
+
+it('labels the transition from episode 4 to the finale as the final chapter, not the beginning', () => {
+  const fourth: Episode = { id: 'last-online-s1-e4', title: 'Ночь исчезновения', startSceneId: 'end', scenes: [{ id: 'end', kind: 'terminal', text: 'Конец' }] };
+  const fifth: Episode = { ...fourth, id: 'last-online-s1-e5', title: 'Последний онлайн' };
+  render(<StoryScreen episode={fourth} nextEpisode={fifth} sceneId="end" state={state} onChoose={vi.fn()} onAdvance={vi.fn()} onNextEpisode={vi.fn()} season1Owned />);
+  fireEvent.click(screen.getByRole('button', { name: 'Продолжить' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Продолжить' }));
+  expect(screen.getByRole('heading', { name: 'Впереди финальная глава' })).toBeVisible();
+  expect(screen.getByRole('button', {name:'Продолжить — Эпизод 5'})).toBeVisible();
+});
+
+it('uses a distinct three-person framing for Han, Lera and Mina in episode five', () => {
+  const scene=getStoryRuntime('last-online').episodes[4].scenes.find(s=>s.id==='ep5_sender_reveal')!;
+  const b=scene.beats![0];
+  const {container}=render(<CinematicStage scene={scene} beat={b} presentation={getScenePresentation(scene,b)} />);
+  expect(container.querySelector('.lumi-stage-layers')).toHaveAttribute('data-three-person-frame','true');
+  expect(container.querySelectorAll('.lumi-actor')).toHaveLength(3);
+});
