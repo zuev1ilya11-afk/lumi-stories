@@ -6,7 +6,7 @@ type PlaybackRequest={name:string};
 const paths={music:'music',ambient:'ambience',typing:'effects',effect:'effects'};
 // Original ambience recordings are peak-normalized but quieter on average
 // than the melodic tracks; this mix compensates while retaining user volume.
-const ambientLevels:Record<AmbientCue,number>={rain:1.35,city:1.1,club:1.25,lab:.86,hall:1.2,wind:1.2,cafe:1.12,tram:1.1,cinema:1.04,room:.7,fireplace:1.17};
+const ambientLevels:Record<AmbientCue,number>={rain:1.35,'rain-indoor':.85,city:1.1,club:1.25,lab:.86,hall:1.2,wind:1.2,cafe:1.12,tram:1.1,cinema:1.04,room:.7,fireplace:1.17};
 export class AudioMixer {
  private context?:AudioContext;
  private output?:DynamicsCompressorNode;

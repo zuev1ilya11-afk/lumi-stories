@@ -6,16 +6,28 @@ import {parseEpisode} from './schema';
 import {enumeratePaths} from './validator';
 import {getScenePresentation} from '../features/story/presentation';
 const zero={junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{}};
+// Text contract updated only by the explicit continuity editorial audit (2026-12-29);
+// The separately frozen structural hashes below are still from exact d1db production.
 const expected=[
- '2c2eba86df0d80c00346f97b3b5ad3f18ef2634dc087593d9a68e0b04da36931',
- 'c57be61905bed157f97014c31a050e7843e00ab0329304d21f5bf844e1424fc0',
- '90e20329ce9b1f5596f860550fc96cce1b5666ae155f406246c420471780368f',
- '57a8a457fea815e918ebbd5c092e22474823f2a6ab07df2cc4c3129d32fa1a2f',
- 'ba57037af5dd89d85f0b089b47e8031f7847fa1895e859294c10bd9c089e64a5'
+ 'e97629dc0bb85b1ddb77bef7a0d06bc4a6b11899e7ff4bf0a46212bc7744f700',
+ '087a4c8eaf754de6484a024d3683fc3f9671e449d01766263c3595bd663f1154',
+ '3cd8e1a8bcd0567b2a0b9de67f98b2a8f491670a1d408ae8d2c3d110d3cf6bd1',
+ '2d9f374f64f30cbca41b4d2f9b21989d52ce91bafd492a5d9f058d2338b90820',
+ 'bfc0414778e70020e4ea335043166834fa3334b5dbd12030c88b7bc7b9c03cf0'
+];
+const expectedStructure=[
+ 'f48652524d992bf0445809d6141ce144b7385ef9e295f20834c1e455f5ffdf34',
+ '990975a61813232c9833f69c2c9c3c76d47b76a0280199eb3fd8a03f01a6320d',
+ '9b12d2079a999dcf530839bb12698d798857d8839a162bdb9c30fa174171bb46',
+ 'bbb12119d608139f40f0f9284a89638fb4690688c223a1bb8b408ccc763e30a3',
+ '9433225cea55e5c6b0ae62efaafb8fe9f6248f38085e902fa77cfe5e097399ac'
 ];
 const epRaw=expected.map((_,i)=>JSON.parse(readFileSync('src/content/house-of-black-roses/season-1/episode-'+(i+1)+'.json','utf8')));
-it('keeps every line, scene ID, choice, flag, condition and transition byte-equivalent to production excluding presentation',()=>{
+it('keeps every line, scene ID, choice, flag, condition and transition byte-equivalent to the approved editorial baseline excluding presentation',()=>{
  for(const [i,e] of epRaw.entries())expect(createHash('sha256').update(JSON.stringify(e,(k,v)=>k==='presentation'?undefined:v)).digest('hex')).toBe(expected[i]);
+});
+it('preserves production scene, beat, speaker, choice, flag, conditions, and transitions excluding only approved text/art changes',()=>{
+ for(const [i,e]of epRaw.entries())expect(createHash('sha256').update(JSON.stringify(e,(k,v)=>k==='presentation'||k==='text'?undefined:v)).digest('hex')).toBe(expectedStructure[i]);
 });
 it('limits uninterrupted duplicate artwork along reachable paths in all five chapters',()=>{
  const limits=[5,7,7,7,7];

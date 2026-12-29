@@ -28,5 +28,25 @@
     "file": "public/assets/memory-for-two/ep1/kael-station.webp",
     "bytes": 148994,
     "sha256": "fe25c83535191edeca1955f50fd50b1370e41072bd6cf176bb13d6f16edd9ea7"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/rey-call-warm.webp",
+    "bytes": 70186,
+    "sha256": "359644c5cfde76e89fcacde11822e38f15ae3baf3894261e56b58cdac5141d7d"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/rey-call-attentive.webp",
+    "bytes": 69644,
+    "sha256": "824a42faca2103ee8ee4078534eb83f2e27719175b3f01b4edbbee6c5677365e"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/watch-crack.webp",
+    "bytes": 136650,
+    "sha256": "0dae2063b7be584a0156c02488fcf1b1e92b4f2bd16e58b991b8801e2903b7db"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/watch-synchron.webp",
+    "bytes": 136344,
+    "sha256": "792cb5e9646aa0c98a8ef6c697c8bccc554f57a8c276c58c55f68f655c108e8b"
   }
 ]

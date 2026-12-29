@@ -89,3 +89,20 @@ it('retries a loop whose decode completed during an iOS-style context interrupti
  expect(sources).toHaveLength(1);
  await mixer.unlock();await flush();expect(sources).toHaveLength(1);
 });
+
+it('crosses indoor/outdoor rain without overlapping permanent loops and plays distinct authored foley once',async()=>{
+ const {mixer,load,sources}=fixture();mixer.setPreferences({...DEFAULT_AUDIO_PREFS,enabled:true});
+ mixer.setCue({music:'black-roses',ambient:'rain-indoor'},'rain-transition');
+ await mixer.unlock();await flush();
+ expect(load).toHaveBeenCalledWith(expect.stringContaining('/ambience/rain-indoor.m4a'));
+ mixer.setCue({music:'black-roses',ambient:'rain',effect:'knock',effectBeat:2},'rain-transition');await flush();
+ expect(load).toHaveBeenCalledWith(expect.stringContaining('/ambience/rain-v2.m4a'));
+ expect(load).toHaveBeenCalledWith(expect.stringContaining('/effects/knock.m4a'));
+ expect(sources[0].stop).not.toHaveBeenCalled();expect(sources[1].stop).toHaveBeenCalledTimes(1);
+ const count=sources.filter(x=>!x.loop).length;
+ mixer.setCue({music:'black-roses',ambient:'rain',effect:'knock',effectBeat:2},'rain-transition');await flush();
+ expect(sources.filter(x=>!x.loop)).toHaveLength(count);
+ mixer.setCue({music:'black-roses',ambient:'rain',effect:'creak',effectBeat:3},'rain-transition');await flush();
+ expect(load).toHaveBeenCalledWith(expect.stringContaining('/effects/creak.m4a'));
+ expect(sources.filter(x=>!x.loop)).toHaveLength(count+1);
+});

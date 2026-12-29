@@ -20,7 +20,8 @@ import { useBeatPlayback } from './useBeatPlayback';
 import { useReducedMotion } from './useReducedMotion';
 import { useReaderAudio } from '../audio/useReaderAudio';
 import { SoundControl } from '../audio/SoundControl';
-import { cueForScene } from '../audio/sceneAudio';
+import { cueForScene,correctVisualWeather } from '../audio/sceneAudio';
+import {getAudioPrefs} from '../audio/audioPrefs';
 import type {AudioMixer} from '../audio/AudioMixer';
 
 type Props = {
@@ -71,7 +72,15 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
   const choices = getAvailableChoices(scene, state).map(c=>viewScene.choices?.find(x=>x.id===c.id)??c);
   const [offer, setOffer] = useState(false);
   const [purchased, setPurchased] = useState(false);
+  const [chatNotification,setChatNotification]=useState<number|null>(null);
   const audioCue=cueForScene(storyId,scene,getScenePresentation(scene,getSceneBeats(scene)[playback.index]),playback.index);
+  // A scripted notification in a message scene is synchronized to the actual
+  // new incoming bubble, not the unrelated narrative typewriter clock.
+  const chatHasNotification=scene.kind==='message'&&getSceneBeats(scene).some((beat,i)=>cueForScene(storyId,scene,getScenePresentation(scene,beat),i).effect==='phone');
+  if(scene.kind==='message'){
+    if(audioCue.effect==='phone'||audioCue.effect==='typing'){delete audioCue.effect;delete audioCue.effectBeat;}
+    if(chatHasNotification&&chatNotification!==null){audioCue.effect='phone';audioCue.effectBeat=chatNotification;audioCue.focus=true;}
+  }
   useEffect(()=>{audio.setCue(offer?undefined:audioCue,`${episode.id}:${scene.id}`);},[audio,offer,episode.id,scene.id,playback.index,audioCue.music,audioCue.ambient,audioCue.effect,audioCue.effectBeat,audioCue.focus]);
   const art = sceneAsset(p.cg ?? playback.beat.background ?? scene.background);
   useEffect(() => { onArt(art); }, [art, onArt]);
@@ -182,14 +191,14 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
   if (scene.kind === 'message') return <main className="lumi-chat-stage" data-scene-id={scene.id} data-motion="phone" data-calm={reduced} data-translation={variantStatus} data-replay={replay}>
     <div className="lumi-chat-stage__wallpaper" aria-hidden="true" />
     {variantStatus==="preview" && <div className="lumi-translation-preview">{tr("Черновой перевод · предпросмотр")}</div>}
-    <SoaChatScreen scene={viewScene} availableChoices={choices} onChoose={id => run(() => onChoose(id), id)} onAdvance={() => run(onAdvance)} disabled={pending || disabled} onMenu={onMenu} history={chatHistory} onHistory={onHistory} dateLabel={episodeNumber > 1 ? tr("Сегодня") : undefined} calm={reduced} replay={replay} canonicalChoiceId={replay?replayChoiceId??null:undefined} soundControl={<SoundControl mixer={audio}/>} onTypingChange={value=>audio.setTyping(value)} />
+    <SoaChatScreen scene={viewScene} availableChoices={choices} onChoose={id => run(() => onChoose(id), id)} onAdvance={() => run(onAdvance)} disabled={pending || disabled} onMenu={onMenu} history={chatHistory} onHistory={onHistory} dateLabel={episodeNumber > 1 ? tr("Сегодня") : undefined} calm={reduced} replay={replay} canonicalChoiceId={replay?replayChoiceId??null:undefined} soundControl={<SoundControl mixer={audio}/>} onTypingChange={value=>audio.setTyping(value)} onIncomingReveal={index=>{if(chatHasNotification&&getAudioPrefs().enabled)setChatNotification(previous=>previous??index);}} />
     {error && !disabled ? <p role="alert">{tr("Не удалось продолжить. Попробуйте ещё раз.")}</p> : null}
   </main>;
   const readyChoices = playback.final && playback.complete ? choices : [];
   const evidenceCue = storyId === 'last-online' && playback.complete ? getEvidenceCue(scene, getSceneBeats(scene)[playback.index]) : undefined;
   return <main className={`lumi-story lumi-story--${p.mode}`} data-testid="story-stage" data-story-id={storyId} data-scene-id={scene.id} data-beat-index={playback.index} data-beat-count={getSceneBeats(scene).length}
     data-calm={reduced} data-translation={variantStatus} data-replay={replay} data-presentation={p.mode} data-motion={p.motion} data-camera={p.camera} data-transition={p.transition}>
-    <CinematicStage scene={scene} beat={playback.beat} beatIndex={playback.index} presentation={p} previous={previous} holdMotion={readyChoices.length>0} />
+    <CinematicStage scene={scene} beat={playback.beat} beatIndex={playback.index} presentation={correctVisualWeather(p,audioCue.ambient)} previous={previous} holdMotion={readyChoices.length>0} />
     <header className="lumi-story__topbar"><div><small>{replay ? tr("Перечитывание") : 'LUMI'} · {p.location ?? tr("История")}</small><strong>{tr(viewEpisode.title)}</strong></div><div className="lumi-story__actions"><SoundControl mixer={audio}/>{readingControls && scene.kind !== 'terminal' ? <button className="lumi-auto-reading" type="button" aria-label={tr("Автопродолжение")} aria-pressed={autoReading} onClick={onToggleAuto}>{tr("Авто")}</button> : null}<button className="lumi-icon-button" type="button" onClick={onMenu} aria-label={replay ? tr("Выйти из перечитывания") : tr("Меню")} title={replay ? tr("Выйти из перечитывания") : tr("К эпизодам")}>‹</button></div></header>
     <button className="lumi-stage-tap" type="button" aria-label={tr("Продолжить сцену")} disabled={pending || disabled || readyChoices.length > 0} onClick={event => { if (event.detail < 2) tap(); }} tabIndex={-1} />
     <div className="lumi-story__content">

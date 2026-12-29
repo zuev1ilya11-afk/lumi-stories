@@ -1,0 +1,228 @@
+{
+  "storyId": "midnight-pulse",
+  "scenes": {
+    "thrift": {
+      "ambient": "rain-indoor"
+    },
+    "ticket": {
+      "ambient": "rain-indoor"
+    },
+    "ticket_choice": {
+      "ambient": "rain-indoor"
+    },
+    "inspect": {
+      "ambient": "rain-indoor"
+    },
+    "joke": {
+      "ambient": "rain-indoor"
+    },
+    "warn": {
+      "ambient": "rain-indoor"
+    },
+    "room": {
+      "ambient": "rain-indoor"
+    },
+    "message_choice": {
+      "ambient": "rain-indoor"
+    },
+    "answer": {
+      "ambient": "rain-indoor"
+    },
+    "ignore": {
+      "ambient": "rain-indoor"
+    },
+    "entrance": {
+      "beats": {
+        "1": "door"
+      }
+    },
+    "challenge": {
+      "ambientBeats": {
+        "1": null,
+        "2": null
+      }
+    },
+    "escape": {
+      "ambientBeats": {
+        "3": "rain"
+      }
+    },
+    "street_after": {
+      "beats": {
+        "0": "footstep"
+      }
+    },
+    "reveal_end": {
+      "ambient": "rain"
+    },
+    "e2_roof": {
+      "ambient": "rain"
+    },
+    "e2_city": {
+      "ambientBeats": {
+        "3": "city",
+        "4": "city"
+      },
+      "beats": {
+        "1": "knock"
+      }
+    },
+    "e2_map_choice": {
+      "ambient": "city"
+    },
+    "e2_station": {
+      "ambient": "hall"
+    },
+    "e2_platform": {
+      "ambient": "hall",
+      "beats": {
+        "1": "footstep"
+      }
+    },
+    "e2_platform_part1_branch0": {
+      "ambient": "hall",
+      "beats": {
+        "0": null
+      }
+    },
+    "e2_platform_part1_branch1": {
+      "ambient": "hall"
+    },
+    "e2_platform_part1_branch2": {
+      "ambient": "hall"
+    },
+    "e2_platform_part2_branch0": {
+      "ambient": "hall"
+    },
+    "e2_platform_part2_branch1": {
+      "ambient": "hall"
+    },
+    "e2_platform_part3": {
+      "ambient": "hall",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "e2_nika_balcony": {
+      "beats": {
+        "0": "footstep"
+      }
+    },
+    "e2_dance_pixie": {
+      "beats": {
+        "1": "footstep"
+      }
+    },
+    "e2_inner": {
+      "ambient": "room"
+    },
+    "e2_copy": {
+      "ambient": "room"
+    },
+    "e2_cut": {
+      "ambient": "room"
+    },
+    "e2_ledger": {
+      "ambient": "room"
+    },
+    "e2_pull": {
+      "beats": {
+        "4": "door"
+      }
+    },
+    "e2_staff": {
+      "ambient": "room"
+    },
+    "e2_truth_choice": {
+      "ambient": "room"
+    },
+    "e2_noel_truth": {
+      "ambient": "room"
+    },
+    "e2_noel_action": {
+      "ambient": "room"
+    },
+    "e2_mirror_clock": {
+      "beats": {
+        "1": "glass-knock"
+      }
+    },
+    "e3_voice": {
+      "ambient": "room",
+      "beats": {
+        "5": "footstep"
+      }
+    },
+    "e3_mara": {
+      "beats": {
+        "2": "footstep"
+      }
+    },
+    "e3_pixie": {
+      "beats": {
+        "5": "footstep"
+      }
+    },
+    "e3_record_room": {
+      "ambient": "room"
+    },
+    "e3_tape_choice": {
+      "ambient": "room"
+    },
+    "e3_tape_nika": {
+      "ambient": "room"
+    },
+    "e3_tape_leya": {
+      "ambient": "room"
+    },
+    "e3_tape_cashier": {
+      "ambient": "room"
+    },
+    "e3_mara_shift": {
+      "ambient": "room",
+      "beats": {
+        "1": "door"
+      }
+    },
+    "e3_bond_mara": {
+      "ambient": "room"
+    },
+    "e3_register": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "e3_witness_choice": {
+      "ambient": "room"
+    },
+    "e3_witness_leya": {
+      "ambient": "room"
+    },
+    "e3_witness_other": {
+      "ambient": "room"
+    },
+    "e3_witness_crew": {
+      "ambient": "room"
+    },
+    "e3_exit_map": {
+      "ambient": "room"
+    },
+    "e3_end": {
+      "beats": {
+        "3": "footstep",
+        "5": null
+      }
+    },
+    "sign": {
+      "beats": {
+        "1": "chime"
+      }
+    },
+    "e2_corridor_part2": {
+      "beats": {
+        "2": "footstep"
+      }
+    }
+  }
+}

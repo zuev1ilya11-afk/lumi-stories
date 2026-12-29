@@ -40,8 +40,8 @@ it('matches published environments rather than treating every scene as city or m
 });
 it('adds rain at existing authored rainy moments even when not tagged visually',()=>{
   const s={id:'ep1_return_home',kind:'dialogue' as const,text:''};
-  expect(cueForScene('last-online',s,{location:'Восьмой этаж',ambient:'none'}).ambient).toBe('rain');
-  expect(cueForScene('last-online',{...s,id:'ep3_junho_close'},{location:'Дом Леры · под навесом'}).ambient).toBe('rain');
+  expect(cueForScene('last-online',s,{location:'Восьмой этаж',ambient:'none'}).ambient).toBe('rain-indoor');
+  expect(cueForScene('last-online',{...s,id:'ep3_junho_close'},{location:'Дом Леры · под навесом'}).ambient).toBe('rain-indoor');
   expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep3_dawn'},{location:'Рейвенхолл · рассвет',ambient:'dust'}).ambient).not.toBe('rain');
 });
 it('plays only the authored event beat, and ducks score at reveals',()=>{
@@ -58,7 +58,7 @@ it('assigns the original scene beds in new chapters without changing story graph
  expect(cueForScene('midnight-pulse',s,{location:'Старый трамвай'}).ambient).toBe('tram');
  expect(cueForScene('last-online',{...s,id:'s2e1_14'},{location:'Экран · 20:46'})).toMatchObject({ambient:'cinema',focus:true});
  expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep1_room'},{location:'Спальня Эвелин'}).ambient).toBe('fireplace');
- expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep1_ignored_door'},{location:'Спальня Эвелин'},3).effect).toBe('glass');
+ expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep1_ignored_door'},{location:'Спальня Эвелин'},3).effect).toBe('glass-thud');
  expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep1_ignored_door'},{location:'Спальня Эвелин'},4).effect).toBeUndefined();
 });
 it('assigns stable mystery and emotional scores by canonical arc, never by beat animation or locale',()=>{

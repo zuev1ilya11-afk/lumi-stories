@@ -1,6 +1,6 @@
 {
   "episodeId": "last-online-s1-e4",
-  "sourceSha256": "4d3289f1ed56e46db8ffe533d05cd29f5a6bb246bbefc48c59a84ed7c7779972",
+  "sourceSha256": "7308e57261108dc4dd97919317c22f86a8b27a062727055ab6835f4a1107a287",
   "status": "reviewed",
   "language": "en",
   "strings": {
@@ -437,9 +437,9 @@
     "scene/ep4_last_note/presentation/location": "Lera's apartment · Evening",
     "scene/ep4_end/beat/0/text": "Through the wall the piano lid softly closes. Lera looks at the dark screen.",
     "scene/ep4_end/beat/1/text": "Other people's versions no longer stand in for facts. The next answer must lead to the person who saw the second copy.",
-    "scene/ep4_end/beat/2/text": "One episode remains — and the last part of that night.",
+    "scene/ep4_end/beat/2/text": "Who accepted the second set of documents? And why is the stranger so certain it was not the intended recipient?",
     "scene/ep4_end/beat/3/text": "END OF EPISODE 4 · \"The Night She Disappeared\"",
-    "scene/ep4_end/text": "Through the wall the piano lid softly closes. Lera looks at the dark screen.\n\nOther people's versions no longer stand in for facts. The next answer must lead to the person who saw the second copy.\n\nOne episode remains — and the last part of that night.\n\nEND OF EPISODE 4 · \"The Night She Disappeared\"",
+    "scene/ep4_end/text": "Through the wall the piano lid softly closes. Lera looks at the dark screen.\n\nOther people's versions no longer stand in for facts. The next answer must lead to the person who saw the second copy.\n\nWho accepted the second set of documents? And why is the stranger so certain it was not the intended recipient?\n\nEND OF EPISODE 4 · \"The Night She Disappeared\"",
     "scene/ep4_end/presentation/location": "Lera's apartment · Evening"
   }
 }

@@ -69,9 +69,9 @@ it('approved EN, DE and KO cover all exact source fields without changing branch
 });
 it('warm romance and rain, tense ledger, and phone and door effects occur on the authored beats',()=>{
  for(const id of ['br2e1_adrian_talk','br2e1_lucian_talk','br2e1_adrian_kiss','br2e1_lucian_kiss']){
-  const s=getScene(ep,id);expect(cueForScene('house-of-black-roses',s,getScenePresentation(s,s.beats![0]))).toMatchObject({music:'mood-warm',ambient:'rain'});
+  const s=getScene(ep,id);expect(cueForScene('house-of-black-roses',s,getScenePresentation(s,s.beats![0]))).toMatchObject({music:'mood-warm',ambient:'rain-indoor'});
  }
- for(const [id,index,effect] of [['br2e1_ledger_enter',0,'door'],['br2e1_message_first',0,'phone'],['br2e1_end',2,'phone']] as const){
+ for(const [id,index,effect] of [['br2e1_ledger_enter',0,'click'],['br2e1_message_first',0,'phone'],['br2e1_end',2,'phone']] as const){
   const s=getScene(ep,id);expect(cueForScene('house-of-black-roses',s,getScenePresentation(s,s.beats![index]),index).effect).toBe(effect);
  }
  const s=getScene(ep,'br2e1_ledger_clue');expect(cueForScene('house-of-black-roses',s,getScenePresentation(s,s.beats![0])).music).toBe('mood-mystery');

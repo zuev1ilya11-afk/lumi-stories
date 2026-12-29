@@ -1,6 +1,6 @@
 {
   "episodeId": "last-online-s1-e4",
-  "sourceSha256": "4d3289f1ed56e46db8ffe533d05cd29f5a6bb246bbefc48c59a84ed7c7779972",
+  "sourceSha256": "7308e57261108dc4dd97919317c22f86a8b27a062727055ab6835f4a1107a287",
   "status": "reviewed",
   "language": "de",
   "strings": {
@@ -437,9 +437,9 @@
     "scene/ep4_last_note/presentation/location": "Leras Wohnung · Abend",
     "scene/ep4_end/beat/0/text": "Hinter der Wand schließt sich leise der Klavierdeckel. Lera blickt auf den dunklen Bildschirm.",
     "scene/ep4_end/beat/1/text": "Die Versionen anderer ersetzen ihr nicht länger die Fakten. Die nächste Antwort muss sie zu dem Menschen führen, der die zweite Kopie gesehen hat.",
-    "scene/ep4_end/beat/2/text": "Eine Episode bleibt — und der letzte Teil jener Nacht.",
+    "scene/ep4_end/beat/2/text": "Wer hat den zweiten Unterlagensatz entgegengenommen? Und warum ist der Unbekannte so sicher, dass er nicht beim vorgesehenen Empfänger landete?",
     "scene/ep4_end/beat/3/text": "ENDE VON EPISODE 4 · »Die Nacht ihres Verschwindens«",
-    "scene/ep4_end/text": "Hinter der Wand schließt sich leise der Klavierdeckel. Lera blickt auf den dunklen Bildschirm.\n\nDie Versionen anderer ersetzen ihr nicht länger die Fakten. Die nächste Antwort muss sie zu dem Menschen führen, der die zweite Kopie gesehen hat.\n\nEine Episode bleibt — und der letzte Teil jener Nacht.\n\nENDE VON EPISODE 4 · »Die Nacht ihres Verschwindens«",
+    "scene/ep4_end/text": "Hinter der Wand schließt sich leise der Klavierdeckel. Lera blickt auf den dunklen Bildschirm.\n\nDie Versionen anderer ersetzen ihr nicht länger die Fakten. Die nächste Antwort muss sie zu dem Menschen führen, der die zweite Kopie gesehen hat.\n\nWer hat den zweiten Unterlagensatz entgegengenommen? Und warum ist der Unbekannte so sicher, dass er nicht beim vorgesehenen Empfänger landete?\n\nENDE VON EPISODE 4 · »Die Nacht ihres Verschwindens«",
     "scene/ep4_end/presentation/location": "Leras Wohnung · Abend"
   }
 }

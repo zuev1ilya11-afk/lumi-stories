@@ -1,10 +1,47 @@
 import type {Scene,ScenePresentation} from '../../story/schema';
 import {musicMood,type SceneMood} from './sceneMood';
+import lastOnline from './authored/last-online.json';
+import roses from './authored/house-of-black-roses.json';
+import memory from './authored/memory-for-two.json';
+import pulse from './authored/midnight-pulse.json';
 export type AudioPrefs={enabled:boolean;music:number;effects:number};
 export type MusicCue='home'|'last-online'|'black-roses'|'memory'|'midnight'|SceneMood;
-export type AmbientCue='rain'|'city'|'club'|'lab'|'hall'|'wind'|'cafe'|'tram'|'cinema'|'room'|'fireplace';
-export type EffectCue='door'|'typing'|'phone'|'glass';
+export type AmbientCue='rain'|'rain-indoor'|'city'|'club'|'lab'|'hall'|'wind'|'cafe'|'tram'|'cinema'|'room'|'fireplace';
+export type EffectCue='door'|'typing'|'phone'|'glass'|'knock'|'knock-once'|'knock-triple'|'glass-knock'|'creak'|'footstep'|'tick'|'doorbell'|'clock-alarm'|'clock-crackle'|'click'|'thud'|'chime'|'chime-double'|'clatter'|'glass-thud'|'door-footsteps';
 export type SceneAudioCue={music:MusicCue;ambient?:AmbientCue;effect?:EffectCue;effectBeat?:number;focus?:boolean};
+export type AuthoredAudioCorrection={ambient?:AmbientCue|null;ambientBeats?:Readonly<Record<string,AmbientCue|null>>;beats?:Readonly<Record<string,EffectCue|null>>};
+type AuthoredStory={storyId:string;scenes:Record<string,AuthoredAudioCorrection>};
+const auditedStories=[lastOnline,roses,memory,pulse] as AuthoredStory[];
+const correctedAudio=new Map(auditedStories.map(story=>[story.storyId,story.scenes]));
+export function applyAuthoredCorrection(cue:SceneAudioCue,entry:AuthoredAudioCorrection|undefined,index:number):SceneAudioCue{
+ if(!entry)return cue;
+ const result={...cue};
+ const beat=String(index);
+ const ambient=entry.ambientBeats&&Object.hasOwn(entry.ambientBeats,beat)?entry.ambientBeats[beat]:entry.ambient;
+ if(ambient===null)delete result.ambient;
+ else if(ambient!==undefined)result.ambient=ambient;
+ if(entry.beats&&Object.hasOwn(entry.beats,beat)){
+  const effect=entry.beats[beat];
+  if(effect===null){delete result.effect;delete result.effectBeat;}
+  else{result.effect=effect;result.effectBeat=index;}
+ }
+ return result;
+}
+// Rain behind a window/roof must not sound like standing outdoors. The
+// story/scene/beat manifest overrides ambiguous or mixed locations exactly.
+function rainAtLocation(location:string):AmbientCue{
+ if(/оранжере|стеклянн.{0,6}сад/u.test(location))return 'rain-indoor';
+ const exterior=/улиц|балкон|крыш|у ворот|за ворот|крыльцо|дорог|переход над|мост над|под навесом|у оград|снаружи|двор|сад/u.test(location);
+ const interior=/квартир|спальн|комнат|архив|магазин|кафе|оранжере|стеклянный сад|лаборато|коридор|холл|лестниц|этаж|кино|вагон|танцпол|зал|редакци|студи|фойе|гардероб/u.test(location);
+ return !exterior&&interior?'rain-indoor':'rain';
+}
+const effectCues=new Set<EffectCue>(['door','typing','phone','glass','knock','knock-once','knock-triple','glass-knock','creak','footstep','tick','doorbell','clock-alarm','clock-crackle','click','thud','chime','chime-double','clatter','glass-thud','door-footsteps']);
+/** Do not draw foreground raindrops over a room, a dry scene, or a
+ * sheltered window shot. The illustration itself may still depict rain
+ * outside; only the full-screen weather overlay is suppressed. */
+export function correctVisualWeather(p:ScenePresentation,ambient:AmbientCue|undefined):ScenePresentation{
+ return p.ambient==='rain'&&ambient!=='rain'?{...p,ambient:'none'}:p;
+}
 const music:Record<string,MusicCue>={'last-online':'last-online','house-of-black-roses':'black-roses','memory-for-two':'memory','midnight-pulse':'midnight'};
 export const DEFAULT_AUDIO_PREFS:AudioPrefs={enabled:false,music:0.22,effects:0.30};
 const levels=(x:unknown,fallback:number)=>typeof x==='number'&&Number.isFinite(x)?Math.max(0,Math.min(1,x)):fallback;
@@ -33,7 +70,7 @@ const eventBeats:Record<string,Record<number,EffectCue>>={
 export function cueForScene(storyId:string,scene:Scene,p:ScenePresentation,beatIndex=0):SceneAudioCue{
  const result:SceneAudioCue={music:musicMood(storyId,scene.id)??music[storyId]??'last-online'};
  const location=p.location?.toLowerCase()??'';
- if(p.ambient==='rain'||rainScenes.has(scene.id)||storyId==='midnight-pulse'&&/комната леи · 21:36|секонд-хенд «луна»/u.test(location)) result.ambient='rain';
+ if(p.ambient==='rain'||rainScenes.has(scene.id)||storyId==='midnight-pulse'&&/комната леи · 21:36|секонд-хенд «луна»/u.test(location)) result.ambient=rainAtLocation(location);
  else if(fireplaceScenes.has(scene.id)) result.ambient='fireplace';
  else if(/nocturne.*(?:танц|диджейск|сцена|бар|балкон|внутренний круг|верхняя площадка)/u.test(location)) result.ambient='club';
  else if(/кафе/u.test(location)) result.ambient='cafe';
@@ -47,11 +84,12 @@ export function cueForScene(storyId:string,scene:Scene,p:ScenePresentation,beatI
  // Flashbacks, closeups of private notes and choice screens can intentionally
  // remain quiet. Explicitly intense presentation gets more space, not louder music.
  if(focusScenes.has(scene.id)||p.motion==='tension'||p.motion==='reveal'||p.effect==='flash'||p.effect==='dark-pulse')result.focus=true;
- if(p.sound==='door'||p.sound==='typing'||p.sound==='phone'||p.sound==='glass') result.effect=p.sound;
+ if(effectCues.has(p.sound as EffectCue)) result.effect=p.sound as EffectCue;
  else if(eventBeats[scene.id]?.[beatIndex]){
   result.effect=eventBeats[scene.id][beatIndex];result.effectBeat=beatIndex;
  }
  else if(/(?:^|_)door_(?:open|opens|close|closes)(?:_|$)/u.test(scene.id)) result.effect='door';
- if(result.effect)result.focus=true;
- return result;
+ const corrected=applyAuthoredCorrection(result,correctedAudio.get(storyId)?.[scene.id],beatIndex);
+ if(corrected.effect)corrected.focus=true;
+ return corrected;
 }

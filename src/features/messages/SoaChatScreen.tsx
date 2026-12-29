@@ -6,9 +6,9 @@ import { useReducedMotion } from '../story/useReducedMotion';
 import { AttachmentViewer } from './AttachmentViewer';
 
 export type ChatTimelineEvent = { type: 'message'; message: ChatMessage } | { type: 'attachment'; src: string; label?: string };
-type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean; replay?: boolean; canonicalChoiceId?: string|null; soundControl?:ReactNode; onTypingChange?(typing:boolean):void };
+type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean; replay?: boolean; canonicalChoiceId?: string|null; soundControl?:ReactNode; onTypingChange?(typing:boolean):void; onIncomingReveal?(timelineIndex:number):void };
 function messageKey(m: ChatMessage) { return `${m.from}:${m.text}`; }
-export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = tr("Сегодня · 23:46"), calm = false, replay = false, canonicalChoiceId, soundControl, onTypingChange }: Props) {
+export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = tr("Сегодня · 23:46"), calm = false, replay = false, canonicalChoiceId, soundControl, onTypingChange, onIncomingReveal }: Props) {
   const systemReduced = useReducedMotion();
   const reduced = systemReduced || calm;
   const [timeline] = useState<ChatTimelineEvent[]>(() => {
@@ -35,6 +35,18 @@ export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, di
   const typing = !reduced && ((!allEvents && next?.type === 'message' && next.message.from === 'soa') || (allEvents && !tailDone));
   const typingCallback=useRef(onTypingChange);typingCallback.current=onTypingChange;
   useEffect(()=>{typingCallback.current?.(typing);return()=>typingCallback.current?.(false);},[typing]);
+  // Only new incoming bubbles can make a notification. History, outgoing
+  // messages and system rows are silent. Reveal-all uses one latest cue.
+  const revealCallback=useRef(onIncomingReveal);revealCallback.current=onIncomingReveal;
+  const notifiedThrough=useRef(history.length);
+  useEffect(()=>{
+    const from=Math.max(notifiedThrough.current,history.length);
+    let incoming=-1;
+    for(let i=from;i<visible;i++){const event=timeline[i];if(event?.type==='message'&&event.message.from==='soa')incoming=i;}
+    notifiedThrough.current=Math.max(notifiedThrough.current,visible);
+    if(incoming>=0)revealCallback.current?.(incoming);
+  },[visible,history.length,timeline]);
+
   useEffect(() => {
     if (reduced) { setVisible(timeline.length); setReadUntil(timeline.length); setTailDone(true); return; }
     if (allEvents) return;

@@ -1,0 +1,1187 @@
+{
+  "storyId": "last-online",
+  "scenes": {
+    "ep1_arrival": {
+      "ambient": "rain-indoor",
+      "ambientBeats": {
+        "0": null
+      }
+    },
+    "ep1_building": {
+      "ambient": "hall",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "ep1_first_meet": {
+      "ambient": "hall"
+    },
+    "ep1_choice_first_impression": {
+      "ambient": "hall"
+    },
+    "ep1_first_impression_warm": {
+      "ambient": "hall"
+    },
+    "ep1_first_impression_guarded": {
+      "ambient": "hall",
+      "beats": {
+        "6": "door"
+      }
+    },
+    "ep1_first_impression_cold": {
+      "ambient": "hall",
+      "beats": {
+        "3": "door"
+      }
+    },
+    "ep1_move_in": {
+      "ambient": "room"
+    },
+    "ep1_first_night": {
+      "ambient": "room",
+      "beats": {
+        "2": "phone"
+      }
+    },
+    "ep1_room_settle": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep1_soa_ping": {
+      "ambient": "room"
+    },
+    "ep1_soa_first_message": {
+      "ambient": "room"
+    },
+    "ep1_choice_soa_message": {
+      "ambient": "room"
+    },
+    "ep1_soa_tell": {
+      "ambient": "room",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "ep1_soa_hide": {
+      "ambient": "room",
+      "beats": {
+        "2": "footstep"
+      }
+    },
+    "ep1_soa_reply": {
+      "ambient": "room"
+    },
+    "ep1_after_confrontation": {
+      "ambient": "room"
+    },
+    "ep1_old_article_detail": {
+      "ambient": "room"
+    },
+    "ep1_soa_second_ping": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep1_soa_photo_intro": {
+      "ambient": "room"
+    },
+    "ep1_old_photo": {
+      "ambient": "room"
+    },
+    "ep1_choice_photo_response": {
+      "ambient": "room"
+    },
+    "ep1_photo_call_junho": {
+      "ambient": "room",
+      "beats": {
+        "1": "phone"
+      }
+    },
+    "ep1_photo_save": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep1_photo_reply": {
+      "ambient": "room"
+    },
+    "ep1_end_paywall": {
+      "ambient": "room"
+    },
+    "ep1_university_gate": {
+      "ambient": "city"
+    },
+    "ep1_meet_mina": {
+      "ambient": "city"
+    },
+    "ep1_campus_cafe": {
+      "ambient": "cafe"
+    },
+    "ep1_reveal_junho": {
+      "ambient": "cafe"
+    },
+    "ep1_choice_search_scandal": {
+      "ambient": "cafe"
+    },
+    "ep1_search_deep": {
+      "ambient": "cafe"
+    },
+    "ep1_search_basic": {
+      "ambient": "cafe"
+    },
+    "ep1_search_close": {
+      "ambient": "cafe"
+    },
+    "ep1_scandal_aftertaste": {
+      "ambient": "room"
+    },
+    "ep1_return_home": {
+      "ambient": "rain-indoor",
+      "ambientBeats": {
+        "0": "rain-indoor",
+        "1": "hall",
+        "2": "hall",
+        "3": "hall"
+      },
+      "beats": {
+        "0": "footstep",
+        "3": "door"
+      }
+    },
+    "ep1_hallway_second_meet": {
+      "ambient": "hall",
+      "beats": {
+        "5": "door"
+      }
+    },
+    "ep1_after_soa_choice": {
+      "ambient": "hall",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "ep1_noise_hall": {
+      "ambient": "hall"
+    },
+    "ep1_junho_door": {
+      "ambient": "hall"
+    },
+    "ep1_junho_warning": {
+      "ambient": "hall"
+    },
+    "ep1_choice_junho_confrontation": {
+      "ambient": "hall"
+    },
+    "ep1_confront_trust": {
+      "ambient": "hall"
+    },
+    "ep1_confront_evade": {
+      "ambient": "hall",
+      "beats": {
+        "6": "door"
+      }
+    },
+    "ep2_morning": {
+      "ambient": "room"
+    },
+    "ep2_morning_called": {
+      "ambient": "room"
+    },
+    "ep2_morning_saved": {
+      "ambient": "room"
+    },
+    "ep2_morning_replied": {
+      "ambient": "room"
+    },
+    "ep2_hall": {
+      "ambient": "hall"
+    },
+    "ep2_hall_trust": {
+      "ambient": "hall"
+    },
+    "ep2_hall_evaded": {
+      "ambient": "hall"
+    },
+    "ep2_soa_history": {
+      "ambient": "hall"
+    },
+    "ep2_soa_told": {
+      "ambient": "hall"
+    },
+    "ep2_soa_hidden": {
+      "ambient": "hall",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep2_soa_replied": {
+      "ambient": "hall"
+    },
+    "ep2_mina": {
+      "ambient": "cafe"
+    },
+    "ep2_event": {
+      "ambient": "hall"
+    },
+    "ep2_call": {
+      "ambient": "hall",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep2_recognized": {
+      "ambient": "hall"
+    },
+    "ep2_phone_truth": {
+      "ambient": "hall"
+    },
+    "ep2_phone_demand": {
+      "ambient": "hall"
+    },
+    "ep2_phone_lie": {
+      "ambient": "hall"
+    },
+    "ep2_archive_taeyun": {
+      "ambient": "hall",
+      "beats": {
+        "3": "footstep"
+      }
+    },
+    "ep2_archive_mina": {
+      "ambient": "hall"
+    },
+    "ep2_archive_soa": {
+      "ambient": "hall"
+    },
+    "ep2_card_intro": {
+      "ambient": "hall"
+    },
+    "ep2_card_choice": {
+      "ambient": "hall"
+    },
+    "ep2_card_take": {
+      "ambient": "hall"
+    },
+    "ep2_card_refuse": {
+      "ambient": "hall"
+    },
+    "ep2_card_send": {
+      "ambient": "hall",
+      "beats": {
+        "2": "phone"
+      }
+    },
+    "ep2_last_call": {
+      "ambient": "room"
+    },
+    "ep2_photo_choice": {
+      "ambient": "room"
+    },
+    "ep2_photo_full": {
+      "ambient": "room"
+    },
+    "ep2_photo_pendant": {
+      "ambient": "room"
+    },
+    "ep2_photo_refuse": {
+      "ambient": "room"
+    },
+    "ep2_soa_incoming": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep2_soa_outgoing": {
+      "ambient": "room"
+    },
+    "ep2_archive_choice": {
+      "ambient": "room"
+    },
+    "ep2_archive_permission": {
+      "ambient": "room"
+    },
+    "ep2_archive_0226": {
+      "ambient": "room"
+    },
+    "ep2_archive_reflection": {
+      "ambient": "room"
+    },
+    "ep2_archive_deep": {
+      "ambient": "room"
+    },
+    "ep2_archive_caution": {
+      "ambient": "room"
+    },
+    "ep2_rooftop": {
+      "ambient": "wind"
+    },
+    "ep2_rooftop_choice": {
+      "ambient": "wind"
+    },
+    "ep2_rooftop_believe": {
+      "ambient": "wind",
+      "beats": {
+        "4": "phone"
+      }
+    },
+    "ep2_rooftop_suspect": {
+      "ambient": "wind",
+      "beats": {
+        "4": "phone"
+      }
+    },
+    "ep2_rooftop_junho": {
+      "ambient": "wind"
+    },
+    "ep2_junho_close": {
+      "ambient": "wind",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "ep2_junho_distant": {
+      "ambient": "wind"
+    },
+    "ep2_soa_door": {
+      "ambient": "wind"
+    },
+    "ep2_lift_checkpoint": {
+      "ambient": "hall",
+      "beats": {
+        "1": "door"
+      }
+    },
+    "ep2_lift_yours": {
+      "ambient": "hall",
+      "beats": {
+        "4": "footstep"
+      }
+    },
+    "ep2_lift_his": {
+      "ambient": "hall",
+      "beats": {
+        "3": "footstep"
+      }
+    },
+    "ep2_blocked": {
+      "ambient": "hall",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "ep2_confrontation": {
+      "ambient": "hall"
+    },
+    "ep2_end": {
+      "ambient": "hall"
+    },
+    "ep3_elevator": {
+      "ambient": "hall"
+    },
+    "ep3_card_returned": {
+      "ambient": "hall"
+    },
+    "ep3_card_kept": {
+      "ambient": "hall"
+    },
+    "ep3_card_photo": {
+      "ambient": "hall"
+    },
+    "ep3_boundary": {
+      "ambient": "hall"
+    },
+    "ep3_stop_argument": {
+      "ambient": "hall"
+    },
+    "ep3_ask_taeyun": {
+      "ambient": "hall"
+    },
+    "ep3_ask_junho": {
+      "ambient": "hall"
+    },
+    "ep3_han": {
+      "ambient": "hall"
+    },
+    "ep3_exit": {
+      "ambient": "rain",
+      "ambientBeats": {
+        "0": "hall",
+        "1": "hall",
+        "2": "hall"
+      }
+    },
+    "ep3_public_choice": {
+      "ambient": "rain"
+    },
+    "ep3_public_taeyun": {
+      "ambient": "rain"
+    },
+    "ep3_public_speak": {
+      "ambient": "rain"
+    },
+    "ep3_public_leave": {
+      "ambient": "rain-indoor"
+    },
+    "ep3_morning": {
+      "ambient": "cafe"
+    },
+    "ep3_mina_archive": {
+      "ambient": "cafe"
+    },
+    "ep3_mina_other": {
+      "ambient": "cafe"
+    },
+    "ep3_recovery_call": {
+      "ambient": "cafe",
+      "beats": {
+        "0": "phone",
+        "4": "phone"
+      }
+    },
+    "ep3_taeyun_arrival": {
+      "ambient": "cafe"
+    },
+    "ep3_taeyun_close": {
+      "ambient": "cafe"
+    },
+    "ep3_taeyun_careful": {
+      "ambient": "cafe"
+    },
+    "ep3_taeyun_exit": {
+      "ambient": "cafe"
+    },
+    "ep3_viewing": {
+      "ambient": "room"
+    },
+    "ep3_restored": {
+      "ambient": "room"
+    },
+    "ep3_limits": {
+      "ambient": "room"
+    },
+    "ep3_evidence_choice": {
+      "ambient": "room"
+    },
+    "ep3_keep_evidence": {
+      "ambient": "room"
+    },
+    "ep3_show_junho": {
+      "ambient": "hall"
+    },
+    "ep3_show_taeyun": {
+      "ambient": "wind"
+    },
+    "ep3_taeyun_answer": {
+      "ambient": "wind"
+    },
+    "ep3_contact_taeyun": {
+      "ambient": "room"
+    },
+    "ep3_taeyun_answer_phone": {
+      "ambient": "room"
+    },
+    "ep3_answer_boundary": {
+      "ambient": "room",
+      "beats": {
+        "2": "phone"
+      }
+    },
+    "ep3_soa_pressure": {
+      "ambient": "room"
+    },
+    "ep3_breathing": {
+      "ambient": "room",
+      "beats": {
+        "2": null
+      }
+    },
+    "ep3_closeness": {
+      "ambient": "room"
+    },
+    "ep3_mina_evening": {
+      "ambient": "room"
+    },
+    "ep3_night_notes": {
+      "ambient": "room"
+    },
+    "ep3_soa_question": {
+      "ambient": "room"
+    },
+    "ep3_reply_choice": {
+      "ambient": "room"
+    },
+    "ep3_reply_proof": {
+      "ambient": "room"
+    },
+    "ep3_reply_boundary": {
+      "ambient": "room"
+    },
+    "ep3_reply_silent": {
+      "ambient": "room",
+      "beats": {
+        "2": "phone"
+      }
+    },
+    "ep3_soa_final": {
+      "ambient": "room"
+    },
+    "ep3_end": {
+      "ambient": "room"
+    },
+    "ep3_junho_arrival": {
+      "ambient": "rain-indoor"
+    },
+    "ep3_junho_close": {
+      "ambient": "rain-indoor"
+    },
+    "ep3_junho_careful": {
+      "ambient": "rain-indoor"
+    },
+    "ep3_junho_exit": {
+      "ambient": "hall",
+      "ambientBeats": {
+        "0": "rain-indoor"
+      }
+    },
+    "ep4_morning": {
+      "ambient": "room"
+    },
+    "ep4_morning_proof": {
+      "ambient": "room"
+    },
+    "ep4_morning_boundary": {
+      "ambient": "room"
+    },
+    "ep4_morning_silent": {
+      "ambient": "room"
+    },
+    "ep4_junho_arrival": {
+      "ambient": "room"
+    },
+    "ep4_junho_question": {
+      "ambient": "room"
+    },
+    "ep4_ask_photo": {
+      "ambient": "room"
+    },
+    "ep4_ask_help": {
+      "ambient": "room"
+    },
+    "ep4_ask_silence": {
+      "ambient": "room"
+    },
+    "ep4_junho_common": {
+      "ambient": "room"
+    },
+    "ep4_junho_after": {
+      "ambient": "room"
+    },
+    "ep4_taeyun_arrival": {
+      "ambient": "room"
+    },
+    "ep4_taeyun_account": {
+      "ambient": "room"
+    },
+    "ep4_taeyun_late": {
+      "ambient": "room"
+    },
+    "ep4_taeyun_choice": {
+      "ambient": "room"
+    },
+    "ep4_taeyun_record": {
+      "ambient": "room"
+    },
+    "ep4_taeyun_fear": {
+      "ambient": "room"
+    },
+    "ep4_taeyun_boundary": {
+      "ambient": "room"
+    },
+    "ep4_archive_invitation": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep4_records_arrival": {
+      "ambient": "room"
+    },
+    "ep4_records_proof": {
+      "ambient": "room"
+    },
+    "ep4_records_suppression": {
+      "ambient": "room"
+    },
+    "ep4_records_choice": {
+      "ambient": "room"
+    },
+    "ep4_check_orders": {
+      "ambient": "room"
+    },
+    "ep4_check_route": {
+      "ambient": "room"
+    },
+    "ep4_check_copy": {
+      "ambient": "room"
+    },
+    "ep4_records_route": {
+      "ambient": "room"
+    },
+    "ep4_evening": {
+      "ambient": "room"
+    },
+    "ep4_soa_returns": {
+      "ambient": "room"
+    },
+    "ep4_reply_choice": {
+      "ambient": "room"
+    },
+    "ep4_soa_proof": {
+      "ambient": "room"
+    },
+    "ep4_soa_limit": {
+      "ambient": "room"
+    },
+    "ep4_soa_silent": {
+      "ambient": "room",
+      "beats": {
+        "1": "phone"
+      }
+    },
+    "ep4_soa_last": {
+      "ambient": "room"
+    },
+    "ep4_last_note": {
+      "ambient": "room"
+    },
+    "ep4_end": {
+      "ambient": "room"
+    },
+    "ep4_night_call": {
+      "ambient": null
+    },
+    "ep4_night_corridor": {
+      "ambient": null
+    },
+    "ep4_night_exit": {
+      "ambient": null
+    },
+    "ep4_outside": {
+      "ambient": "city"
+    },
+    "ep4_closeness_junho": {
+      "ambient": "city"
+    },
+    "ep4_closeness_taeyun": {
+      "ambient": "city"
+    },
+    "ep4_closeness_mina": {
+      "ambient": "city"
+    },
+    "ep4_trust_choice": {
+      "ambient": "city"
+    },
+    "ep4_trust_junho": {
+      "ambient": "city"
+    },
+    "ep4_junho_warm": {
+      "ambient": "city"
+    },
+    "ep4_junho_guarded": {
+      "ambient": "city"
+    },
+    "ep4_trust_taeyun": {
+      "ambient": "city"
+    },
+    "ep4_taeyun_warm": {
+      "ambient": "city"
+    },
+    "ep4_taeyun_guarded": {
+      "ambient": "city"
+    },
+    "ep4_trust_none": {
+      "ambient": "city"
+    },
+    "ep5_morning": {
+      "ambient": "room"
+    },
+    "ep5_morning_proof": {
+      "ambient": "room"
+    },
+    "ep5_morning_limit": {
+      "ambient": "room"
+    },
+    "ep5_morning_silent": {
+      "ambient": "room"
+    },
+    "ep5_han_call": {
+      "ambient": "room"
+    },
+    "ep5_archive_arrival": {
+      "ambient": "room"
+    },
+    "ep5_registry": {
+      "ambient": "room"
+    },
+    "ep5_han_admission": {
+      "ambient": "room"
+    },
+    "ep5_han_question": {
+      "ambient": "room"
+    },
+    "ep5_ask_silence": {
+      "ambient": "room"
+    },
+    "ep5_ask_soa": {
+      "ambient": "room"
+    },
+    "ep5_ask_account": {
+      "ambient": "room"
+    },
+    "ep5_survival_proof": {
+      "ambient": "room"
+    },
+    "ep5_escape": {
+      "ambient": "room"
+    },
+    "ep5_device": {
+      "ambient": "room"
+    },
+    "ep5_sender_reveal": {
+      "ambient": "room"
+    },
+    "ep5_han_response": {
+      "ambient": "room"
+    },
+    "ep5_han_angry": {
+      "ambient": "room"
+    },
+    "ep5_han_understand": {
+      "ambient": "room"
+    },
+    "ep5_han_evidence": {
+      "ambient": "room"
+    },
+    "ep5_second_copy": {
+      "ambient": "room"
+    },
+    "ep5_statement": {
+      "ambient": "room"
+    },
+    "ep5_release_choice": {
+      "ambient": "room"
+    },
+    "ep5_release_lawyer": {
+      "ambient": "room"
+    },
+    "ep5_release_joint": {
+      "ambient": "room"
+    },
+    "ep5_release_public": {
+      "ambient": "room"
+    },
+    "ep5_aftermath": {
+      "ambient": "room"
+    },
+    "ep5_device_handover": {
+      "ambient": "room",
+      "beats": {
+        "3": "phone"
+      }
+    },
+    "ep5_last_message": {
+      "ambient": "room"
+    },
+    "ep5_last_reply_choice": {
+      "ambient": "room"
+    },
+    "ep5_last_reply_thanks": {
+      "ambient": "room"
+    },
+    "ep5_last_reply_silent": {
+      "ambient": "room"
+    },
+    "ep5_last_reply_save": {
+      "ambient": "room"
+    },
+    "ep5_account_gone": {
+      "ambient": "room"
+    },
+    "ep5_junho_epilogue": {
+      "ambient": "room"
+    },
+    "ep5_junho_music": {
+      "ambient": "room"
+    },
+    "ep5_junho_romance": {
+      "ambient": "room"
+    },
+    "ep5_end_self": {
+      "ambient": "room"
+    },
+    "ep5_partner_gate": {
+      "ambient": "city"
+    },
+    "ep5_partner_junho": {
+      "ambient": "city",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep5_partner_taeyun": {
+      "ambient": "city",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep5_partner_none": {
+      "ambient": "city",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "ep5_taeyun_romance": {
+      "ambient": "city"
+    },
+    "ep5_self_epilogue": {
+      "ambient": "city"
+    },
+    "ep5_self_story": {
+      "ambient": "city"
+    },
+    "ep5_self_future": {
+      "ambient": "city",
+      "ambientBeats": {
+        "3": "room"
+      }
+    },
+    "ep5_commit_gate": {
+      "ambient": "hall"
+    },
+    "ep5_commit_junho": {
+      "ambient": "hall"
+    },
+    "ep5_commit_taeyun": {
+      "ambient": "hall"
+    },
+    "ep5_commit_none": {
+      "ambient": "hall"
+    },
+    "ep5_taeyun_epilogue": {
+      "ambient": "hall"
+    },
+    "ep5_taeyun_statement": {
+      "ambient": "hall"
+    },
+    "ep5_submission": {
+      "ambient": null
+    },
+    "ep5_future_choice": {
+      "ambient": null
+    },
+    "ep5_end_junho": {
+      "ambient": null
+    },
+    "ep5_end_taeyun": {
+      "ambient": null
+    },
+    "s2e1_01": {
+      "ambient": "cinema"
+    },
+    "s2e1_07": {
+      "ambient": "cinema"
+    },
+    "s2e1_08": {
+      "ambient": "cinema"
+    },
+    "s2e1_09": {
+      "ambient": "cinema"
+    },
+    "s2e1_09_junho": {
+      "ambient": "cinema"
+    },
+    "s2e1_09_taeyun": {
+      "ambient": "cinema"
+    },
+    "s2e1_09_self": {
+      "ambient": "cinema"
+    },
+    "s2e1_10": {
+      "ambient": "cinema"
+    },
+    "s2e1_11": {
+      "ambient": "cinema"
+    },
+    "s2e1_12": {
+      "ambient": "cinema"
+    },
+    "s2e1_13": {
+      "ambient": "cinema"
+    },
+    "s2e1_14": {
+      "ambient": "cinema"
+    },
+    "s2e1_15": {
+      "ambient": "cinema"
+    },
+    "s2e1_16": {
+      "ambient": "cinema"
+    },
+    "s2e1_17": {
+      "ambient": "cinema",
+      "beats": {
+        "2": "typing"
+      }
+    },
+    "s2e1_18": {
+      "ambient": "cinema"
+    },
+    "s2e1_19": {
+      "ambient": "cinema"
+    },
+    "s2e1_20": {
+      "ambient": "cinema"
+    },
+    "s2e1_21": {
+      "ambient": "cinema"
+    },
+    "s2e1_22": {
+      "ambient": "cinema"
+    },
+    "s2e1_23": {
+      "ambient": "cinema"
+    },
+    "s2e1_24": {
+      "ambient": "cinema"
+    },
+    "s2e1_02": {
+      "ambient": "city"
+    },
+    "s2e1_03": {
+      "ambient": "city"
+    },
+    "s2e1_03_restore": {
+      "ambient": null
+    },
+    "s2e1_04": {
+      "ambient": "room"
+    },
+    "s2e1_06": {
+      "ambient": "room"
+    },
+    "s2e1_26": {
+      "ambient": "room"
+    },
+    "s2e1_27": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "s2e1_28": {
+      "ambient": "room"
+    },
+    "s2e1_29": {
+      "ambient": "room"
+    },
+    "s2e1_30": {
+      "ambient": "room"
+    },
+    "s2e1_31": {
+      "ambient": "room"
+    },
+    "s2e1_32": {
+      "ambient": "room"
+    },
+    "s2e1_05": {
+      "ambient": "cafe",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "s2e1_25": {
+      "ambient": "tram"
+    },
+    "s2e1_25_solo": {
+      "ambient": "tram"
+    },
+    "s2e1_25_notes": {
+      "ambient": "tram"
+    },
+    "s2e1_25_junho": {
+      "ambient": "tram"
+    },
+    "s2e1_25_taeyun": {
+      "ambient": "tram"
+    },
+    "s2e1_25_self": {
+      "ambient": "tram"
+    },
+    "s2e2_01": {
+      "ambient": "room",
+      "beats": {
+        "1": "phone"
+      }
+    },
+    "s2e2_01_context": {
+      "ambient": "room"
+    },
+    "s2e2_02": {
+      "ambient": "room"
+    },
+    "s2e2_03": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e2_04": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "s2e2_05": {
+      "ambient": "room"
+    },
+    "s2e2_06": {
+      "ambient": "room"
+    },
+    "s2e2_06_context": {
+      "ambient": "room"
+    },
+    "s2e2_07": {
+      "ambient": "room"
+    },
+    "s2e2_08": {
+      "ambient": "room"
+    },
+    "s2e2_09": {
+      "ambient": "room"
+    },
+    "s2e2_10": {
+      "ambient": "room"
+    },
+    "s2e2_11": {
+      "ambient": "room"
+    },
+    "s2e2_12": {
+      "ambient": "room"
+    },
+    "s2e2_13": {
+      "ambient": "room",
+      "beats": {
+        "0": "typing"
+      }
+    },
+    "s2e2_14": {
+      "ambient": "room",
+      "beats": {
+        "1": "phone"
+      }
+    },
+    "s2e2_16": {
+      "ambient": "room"
+    },
+    "s2e2_18": {
+      "ambient": "room",
+      "ambientBeats": {
+        "1": "wind",
+        "2": "wind",
+        "3": "wind"
+      }
+    },
+    "s2e2_19": {
+      "ambient": "room"
+    },
+    "s2e2_20": {
+      "ambient": "room"
+    },
+    "s2e2_21": {
+      "ambient": "room"
+    },
+    "s2e2_22": {
+      "ambient": "room"
+    },
+    "s2e2_23": {
+      "ambient": "room"
+    },
+    "s2e2_30": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "s2e2_30_junho": {
+      "ambient": "room"
+    },
+    "s2e2_30_taeyun": {
+      "ambient": "room"
+    },
+    "s2e2_30_self": {
+      "ambient": "room"
+    },
+    "s2e2_31_junho": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "2": "phone"
+      }
+    },
+    "s2e2_31_taeyun": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "2": "phone"
+      }
+    },
+    "s2e2_31_self": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "2": "phone"
+      }
+    },
+    "s2e2_15": {
+      "ambient": "hall",
+      "beats": {
+        "1": "phone"
+      }
+    },
+    "s2e2_24": {
+      "ambient": "hall"
+    },
+    "s2e2_15_restore": {
+      "ambient": null
+    },
+    "s2e2_30_restore": {
+      "ambient": null
+    },
+    "s2e2_17": {
+      "ambient": "wind",
+      "beats": {
+        "4": "phone"
+      }
+    },
+    "s2e2_25": {
+      "ambient": "city"
+    },
+    "s2e2_26": {
+      "ambient": "city"
+    },
+    "s2e2_27": {
+      "ambient": "city"
+    },
+    "s2e2_28": {
+      "ambient": "city"
+    },
+    "s2e2_29": {
+      "ambient": "city"
+    }
+  }
+}

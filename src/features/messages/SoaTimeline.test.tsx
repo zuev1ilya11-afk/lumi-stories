@@ -81,3 +81,19 @@ it('keeps received attachments in chronological history across photo-choice and 
   expect(screen.queryByText('Yes')).not.toBeInTheDocument();
   expect(screen.getByLabelText('SOA печатает')).toBeVisible();
 });
+
+it('sounds only newly revealed incoming messages, never historical or outgoing bubbles',()=>{
+ const incoming=vi.fn();
+ const history:import('./SoaChatScreen').ChatTimelineEvent[]=[{type:'message',message:{from:'soa',text:'Question'}}];
+ const s:Scene={...scene,attachment:undefined,chat:{messages:[{from:'soa',text:'Question'},{from:'lera',text:'Answer'},{from:'soa',text:'Fresh'},{from:'system',text:'Lost connection'}]}};
+ render(<SoaChatScreen scene={s} availableChoices={[]} onChoose={vi.fn()} onAdvance={vi.fn()} history={history} onIncomingReveal={incoming}/>);
+ expect(incoming).not.toHaveBeenCalled();expect(screen.getByText('Answer')).toBeVisible();
+ time(650);expect(screen.getByText('Fresh')).toBeVisible();expect(incoming).toHaveBeenCalledTimes(1);expect(incoming).toHaveBeenCalledWith(2);
+ time(650);expect(incoming).toHaveBeenCalledTimes(1);
+});
+it('instant reveal emits a single notification event for the newest incoming message, not every skipped bubble',()=>{
+ const incoming=vi.fn();const s:Scene={...scene,attachment:undefined,chat:{messages:[{from:'soa',text:'One'},{from:'soa',text:'Two'},{from:'lera',text:'Reply'}]}};
+ render(<SoaChatScreen scene={s} availableChoices={[]} onChoose={vi.fn()} onAdvance={vi.fn()} onIncomingReveal={incoming}/>);
+ expect(incoming).not.toHaveBeenCalled();fireEvent.click(screen.getByRole('button',{name:'Показать сообщения'}));
+ expect(incoming).toHaveBeenCalledTimes(1);expect(incoming).toHaveBeenCalledWith(1);
+});

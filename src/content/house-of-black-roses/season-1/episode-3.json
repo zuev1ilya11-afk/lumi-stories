@@ -120,7 +120,7 @@
         "location": "Спальня · ночь",
         "ambient": "dust",
         "transition": "crossfade",
-        "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
+        "cg": "assets/house-of-black-roses/editorial/adrian-door-concern.webp"
       },
       "beats": [
         {
@@ -130,7 +130,7 @@
             "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/midnight-handle.webp"
+            "cg": "assets/house-of-black-roses/editorial/adrian-door-concern.webp"
           },
           "speaker": "Адриан"
         },
@@ -141,7 +141,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/reactions/evelyn-startled-bedroom.webp"
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-worried.webp"
           }
         }
       ],
@@ -202,22 +202,23 @@
     {
       "id": "gothic_ep3_door_show",
       "kind": "narrative",
-      "text": "Эвелин не открывает дверь полностью. Она рассказывает, какие слова увидела на стекле.\n\nАдриан: Я бы очень хотел, чтобы это предупреждение значило только одно.\n\nЭвелин: То есть ты знаешь, кто его оставил?\n\nАдриан: Я знаю голос. Но не могу обещать, что теперь это тот же человек.\n\nОн не просит отдать ключ. Впервые его молчание выглядит не как запрет, а как страх.",
+      "text": "Не отпирая дверь, Эвелин рассказывает Адриану через неё, какие слова увидела на стекле.\n\nАдриан: Я бы очень хотел, чтобы это предупреждение значило только одно.\n\nЭвелин: То есть ты знаешь, кто его оставил?\n\nАдриан: Я знаю голос. Но не могу обещать, что теперь это тот же человек.\n\nОн не просит отпереть дверь. Впервые его молчание выглядит не как запрет, а как страх.",
       "presentation": {
         "mode": "cinematic",
         "location": "Спальня · ночь",
         "ambient": "dust",
         "transition": "crossfade",
-        "cg": "assets/house-of-black-roses/ep2/adrian-conflict.webp"
+        "cg": "assets/house-of-black-roses/editorial/evelyn-door-worried.webp"
       },
       "beats": [
         {
-          "text": "Эвелин не открывает дверь полностью. Она рассказывает, какие слова увидела на стекле.",
+          "text": "Не отпирая дверь, Эвелин рассказывает Адриану через неё, какие слова увидела на стекле.",
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-worried.webp"
           }
         },
         {
@@ -227,7 +228,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
+            "cg": "assets/house-of-black-roses/editorial/adrian-door-concern.webp"
           },
           "speaker": "Адриан"
         },
@@ -238,7 +239,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-firm.webp"
           },
           "speaker": "Эвелин"
         },
@@ -249,18 +250,18 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/adrian-tense.webp"
+            "cg": "assets/house-of-black-roses/editorial/adrian-door-resigned.webp"
           },
           "speaker": "Адриан"
         },
         {
-          "text": "Он не просит отдать ключ. Впервые его молчание выглядит не как запрет, а как страх.",
+          "text": "Он не просит отпереть дверь. Впервые его молчание выглядит не как запрет, а как страх.",
           "presentation": {
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
+            "cg": "assets/house-of-black-roses/editorial/adrian-door-resigned.webp"
           }
         }
       ],
@@ -269,23 +270,23 @@
     {
       "id": "gothic_ep3_door_key",
       "kind": "narrative",
-      "text": "Эвелин: Почему на моём столе появился ещё один ключ?\n\nЗа дверью становится тихо. Эвелин слышит только собственное дыхание.\n\nАдриан: Если на головке роза, не пробуй его в замках. Это старая вещь. Дом иногда возвращает вещи, которые считал потерянными.\n\nЭвелин: И ты называешь это нормальным?\n\nАдриан: Нет. Именно поэтому я прошу тебя не торопиться.",
+      "text": "Эвелин: Почему на моей тумбочке появился ещё один ключ?\n\nЗа дверью становится тихо. Эвелин слышит только собственное дыхание.\n\nАдриан: Если на головке роза, не пробуй его в замках. Это старая вещь. Дом иногда возвращает вещи, которые считал потерянными.\n\nЭвелин: И ты называешь это нормальным?\n\nАдриан: Нет. Именно поэтому я прошу тебя не торопиться.",
       "presentation": {
         "mode": "cinematic",
         "location": "Спальня · ночь",
         "ambient": "dust",
         "transition": "crossfade",
-        "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
+        "cg": "assets/house-of-black-roses/editorial/evelyn-door-firm.webp"
       },
       "beats": [
         {
-          "text": "Почему на моём столе появился ещё один ключ?",
+          "text": "Почему на моей тумбочке появился ещё один ключ?",
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-firm.webp"
           },
           "speaker": "Эвелин"
         },
@@ -296,7 +297,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/midnight-handle.webp"
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-worried.webp"
           }
         },
         {
@@ -306,7 +307,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/adrian-guarded.webp"
+            "cg": "assets/house-of-black-roses/editorial/adrian-door-concern.webp"
           },
           "speaker": "Адриан"
         },
@@ -317,7 +318,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-firm.webp"
           },
           "speaker": "Эвелин"
         },
@@ -328,7 +329,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/adrian-warning.webp"
+            "cg": "assets/house-of-black-roses/editorial/adrian-door-resigned.webp"
           },
           "speaker": "Адриан"
         }
@@ -344,7 +345,7 @@
         "location": "Спальня · ночь",
         "ambient": "dust",
         "transition": "crossfade",
-        "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
+        "cg": "assets/house-of-black-roses/editorial/evelyn-door-firm.webp"
       },
       "beats": [
         {
@@ -353,7 +354,8 @@
             "camera": "medium",
             "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-firm.webp"
           },
           "speaker": "Эвелин"
         },
@@ -364,7 +366,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/midnight-handle.webp"
+            "cg": "assets/house-of-black-roses/editorial/adrian-door-concern.webp"
           },
           "speaker": "Адриан"
         },
@@ -375,7 +377,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/bedroom.webp"
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-worried.webp"
           }
         },
         {
@@ -385,7 +387,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
+            "cg": "assets/house-of-black-roses/editorial/evelyn-door-firm.webp"
           }
         }
       ],
@@ -522,7 +524,7 @@
     {
       "id": "gothic_ep3_rose_choice",
       "kind": "narrative",
-      "text": "Если растение опасно, она должна понять почему. Если это улика — сохранить доказательство. Как действовать?",
+      "text": "Она собирается осторожно проверить стебель, хотя помнит предупреждение. Ей нужен способ не остаться без свидетеля или записи, если дом снова подменит её память.",
       "presentation": {
         "mode": "cinematic",
         "location": "Западный сад",
@@ -532,7 +534,7 @@
       },
       "beats": [
         {
-          "text": "Если растение опасно, она должна понять почему. Если это улика — сохранить доказательство. Как действовать?",
+          "text": "Она собирается осторожно проверить стебель, хотя помнит предупреждение. Ей нужен способ не остаться без свидетеля или записи, если дом снова подменит её память.",
           "presentation": {
             "camera": "wide",
             "motion": "none",
@@ -1145,7 +1147,7 @@
     {
       "id": "gothic_ep3_memory_order",
       "kind": "narrative",
-      "text": "У нескольких гостей на перчатках и булавках повторяется один знак. Круг и три шипа.\n\nОни стоят возле закрытой двери и спорят о том, что нельзя позволить выйти за ворота.\n\nОдну из фамилий Эвелин различает: Морроу. Ей хочется подойти ближе, но свечи вытягиваются в длинные световые полосы.\n\nСтены Рейвенхолла будто сводятся вокруг неё. Музыка обрывается.",
+      "text": "У нескольких гостей на перчатках и булавках повторяется один знак. Круг и три шипа.\n\nОни стоят возле закрытой двери и спорят о том, что нельзя позволить выйти за ворота.\n\nЕй слышится «Морроу» — почти как фамилия Изабель, но она не уверена, что расслышала правильно. Свечи вытягиваются в длинные световые полосы.\n\nСтены Рейвенхолла будто сводятся вокруг неё. Музыка обрывается.",
       "presentation": {
         "mode": "cinematic",
         "location": "Бал · память",
@@ -1174,7 +1176,7 @@
           }
         },
         {
-          "text": "Одну из фамилий Эвелин различает: Морроу. Ей хочется подойти ближе, но свечи вытягиваются в длинные световые полосы.",
+          "text": "Ей слышится «Морроу» — почти как фамилия Изабель, но она не уверена, что расслышала правильно. Свечи вытягиваются в длинные световые полосы.",
           "presentation": {
             "camera": "wide",
             "motion": "none",
@@ -1436,7 +1438,7 @@
     {
       "id": "gothic_ep3_adrian_truth",
       "kind": "narrative",
-      "text": "Адриан: Не все воспоминания можно пережить второй раз.\n\nЭвелин: Она тоже сорвала розу. Ты сказал ей ждать утра.\n\nАдриан: Да. Я помню тот вечер. Каждый год я пытаюсь забыть, но у Рейвенхолла нет привычки отпускать.\n\nЭто первое прямое признание. Мужчина с фотографий не просто похож на Адриана — это он.\n\nЭвелин: Что случилось с ней?\n\nАдриан: Я не могу дать тебе честный ответ, пока ты видишь только куски прошлого. Но я больше не стану отрицать, что был там.",
+      "text": "Адриан: Не все воспоминания можно пережить второй раз.\n\nЭвелин: У неё тоже была чёрная роза. Ты сказал ей ждать утра.\n\nАдриан: Да. Я помню тот вечер. Каждый год я пытаюсь забыть, но у Рейвенхолла нет привычки отпускать.\n\nЭто первое прямое признание. Мужчина с фотографий не просто похож на Адриана — это он.\n\nЭвелин: Что случилось с ней?\n\nАдриан: Я не могу дать тебе честный ответ, пока ты видишь только куски прошлого. Но я больше не стану отрицать, что был там.",
       "presentation": {
         "mode": "cinematic",
         "location": "Западный сад",
@@ -1457,7 +1459,7 @@
           "speaker": "Адриан"
         },
         {
-          "text": "Она тоже сорвала розу. Ты сказал ей ждать утра.",
+          "text": "У неё тоже была чёрная роза. Ты сказал ей ждать утра.",
           "presentation": {
             "camera": "wide",
             "motion": "none",
@@ -1892,7 +1894,7 @@
       "choices": [
         {
           "id": "gothic3_order_trust",
-          "text": "Доверить Изабель лепесток",
+          "text": "Разрешить Изабель изучить лепесток",
           "nextSceneId": "gothic_ep3_order_trust",
           "effects": [
             {
@@ -2533,7 +2535,7 @@
     {
       "id": "gothic_ep3_evening",
       "kind": "narrative",
-      "text": "Поздним вечером Эвелин ловит отражение в стекле окна. Она поднимает руку, а отражение на долю секунды запаздывает.\n\nОна закрывает шторы и записывает: это произошло без прикосновения к розе. Затем находит конверт с лепестком и убирает в дневник.\n\nВ спальне она накрывает зеркало тканью. В тишине слышит голос, похожий на собственный.\n\nЭвелин: Чего ты от меня хочешь?\n\nТкань слегка шевелится, хотя окно закрыто. Её зеркало молчит до тех пор, пока она не решается снять покрывало.",
+      "text": "Поздним вечером Эвелин ловит отражение в стекле окна. Она поднимает руку, а отражение на долю секунды запаздывает.\n\nОна закрывает шторы и записывает: это произошло без прикосновения к розе. Затем находит сохранённый лепесток и убирает его в дневник.\n\nВ спальне она накрывает зеркало тканью. В тишине слышит голос, похожий на собственный.\n\nЭвелин: Чего ты от меня хочешь?\n\nТкань слегка шевелится, хотя окно закрыто. Её зеркало молчит до тех пор, пока она не решается снять покрывало.",
       "presentation": {
         "mode": "cinematic",
         "location": "Спальня · вечер",
@@ -2552,7 +2554,7 @@
           }
         },
         {
-          "text": "Она закрывает шторы и записывает: это произошло без прикосновения к розе. Затем находит конверт с лепестком и убирает в дневник.",
+          "text": "Она закрывает шторы и записывает: это произошло без прикосновения к розе. Затем находит сохранённый лепесток и убирает его в дневник.",
           "presentation": {
             "camera": "wide",
             "motion": "none",
