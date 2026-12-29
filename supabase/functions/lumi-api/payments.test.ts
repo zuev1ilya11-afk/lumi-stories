@@ -761,6 +761,14 @@ Deno.test('admin stores early sale price and keeps season two locked before chap
  for(const invalid of [-1,0,1.2,10001,'199',null])assert((await write({...request,priceStars:invalid,version:2})).status===400,'invalid price accepted');
  assert((await write({...request,storyId:'unknown',version:2})).status===400,'unknown story accepted');
  assert(updates===1,'invalid or stale request changed pricing');
+ // Edge-first rollout must continue serving the five existing rows before the additive migration.
+ rows=[...rows,{storyId:'house-of-black-roses',seasonId:'season-2',priceStars:null,version:1}];
+ const expanded=await handleAdminPrices(new Request('https://example.test/admin/prices',{headers}),deps);
+ const newPrice=(await expanded.json()).seasons?.find((r:SeasonPriceRow)=>r.storyId==='house-of-black-roses'&&r.seasonId==='season-2');
+ assert(expanded.status===200&&newPrice?.priceStars===null&&newPrice.saleReady===false,'new S2 must appear unpriced and not sellable');
+ const newSaved=await write({storyId:'house-of-black-roses',seasonId:'season-2',priceStars:199,version:1});
+ assert(newSaved.status===200&&(await newSaved.json()).season.saleReady===false,'new S2 owner price must not open sale');
+
  const second=await write({storyId:'last-online',seasonId:'season-2',priceStars:199,version:1});
  assert(second.status===200&&(await second.json()).season.saleReady===false,'S2 price stores but sale closed until E2');
  const pilotInvoice=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers,body:JSON.stringify({storyId:'memory-for-two',seasonId:'season-1'})}),{...paymentDependencies(storeMock()),readSeasonPrice:async()=>199});

@@ -66,7 +66,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
         <StoryShareControl storyId={storyId} />
       </header>
       <section className="lumi-season__hero">
-        {storyId==='last-online'&&onOpenSeason2&&season2InitData&&<Season2Gate key={`${activeEpisodeId}:${episodeCompleted}:${season2InitData}`} initData={season2InitData} onOpen={onOpenSeason2}/>}
+        {onOpenSeason2&&season2InitData&&<Season2Gate key={`${storyId}:${activeEpisodeId}:${episodeCompleted}:${season2InitData}`} storyId={storyId} initData={season2InitData} onOpen={onOpenSeason2}/>}
         <div className="lumi-season__feature">
           {story.coverAsset && <img className="lumi-season__cover" alt="" src={publicAsset(story.coverAsset)} />}
           <div className="lumi-season__identity">

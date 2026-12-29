@@ -1,0 +1,200 @@
+[dispatch]
+Drei Wochen später. In Ravenhall hat sich inmitten der grauen Asche lautlos eine einzelne schwarze Rose geöffnet.
+[intro_adrian]
+Evelyn erwacht von einem Poltern in der Küche. Adrian steht vor verstreuten Tassen, als wäre das ein Problem, auf das ihn hundertfünfundzwanzig Jahre nicht vorbereitet hätten.
+Wolltest du Frühstück machen oder den Wasserkocher verhören?
+Das Brot habe ich bereits besiegt. Der Wasserkocher leistet Widerstand.
+Sie lacht, und er hält inne. Nicht aus Angst. Als wollte er ihr Lachen bewahren.
+Auf der Fußmatte liegt ein Umschlag. Keine Briefmarke, kein Absender. Nur ihr Name.
+[letter_adrian]
+Darin liegen ein schwarzes Rosenblatt und ein Satz in Evelyns eigener Handschrift: „Wenn du dir erlaubst zu lieben, wird das Haus sich zurückholen, was ihm gehört.“
+Adrian liest ihn zweimal.
+Frag nicht, ob ich diese Handschrift schon einmal gesehen habe. Frag, warum sie mich erschreckt hat.
+[intro_lucian]
+Findest du immer noch, dass ich das schlechteste Café der Welt ausgesucht habe?
+Ich finde, es verdient ein eigenes Kapitel in deiner Biografie.
+Er lacht. Zum ersten Mal seit Langem muss Evelyn nicht alle fünf Minuten aus dem Fenster schauen. Hinter der Scheibe erstreckt sich eine ganz gewöhnliche Stadt.
+Der Schaffner reicht ihr einen Umschlag. Jemand habe ihn gebeten, ihn einer Reisenden namens Evelyn zu übergeben.
+[letter_lucian]
+Darin liegen ein schwarzes Rosenblatt und eine Warnung in ihrer eigenen Handschrift: „Wenn du dir erlaubst zu lieben, wird das Haus sich zurückholen, was ihm gehört.“
+Das stand nicht im Notizbuch meines Vaters.
+Was stand darin?
+Eine Notiz über jemanden, der zurückkehrte, um etwas zurückzuholen, das nicht zurückgebracht werden konnte. Ich dachte, er meinte das Erbe.
+[intro_self]
+Seit drei Wochen genießt Evelyn das Recht, selbst über die kleinsten Dinge zu entscheiden. Wie lange sie schläft. Wem sie antwortet. Welchen Tag sie allein verbringt. Ihre Schulden sind nicht verschwunden, aber keine Wand flüstert mehr ihren Namen.
+Unter der Tür liegt ein Umschlag. Ein schwarzes Rosenblatt. Ein Satz in ihrer Handschrift: „Wenn du dir erlaubst zu lieben, wird das Haus sich zurückholen, was ihm gehört.“
+Evelyn betrachtet die Buchstaben lange. Dann fotografiert sie den Brief und ruft Isabelle an.
+Ich habe einen neuen Hinweis. Keinen Hilferuf. Einen Hinweis.
+[intro_house]
+Evelyn hat drei Wörter gelernt, mit denen sie absolute Stille herbeiführen kann. Doch heute, als sie versucht, sich an eine liebe Freundin zu erinnern, kommt die Stille von selbst.
+Im leeren Rahmen der Galerie erscheint ein Umschlag. Darin liegen ein schwarzes Rosenblatt und eine Warnung in ihrer Handschrift: „Wenn du dir erlaubst zu lieben, wird das Haus sich zurückholen, was ihm gehört.“
+Adrian erscheint auf der Schwelle. Ohne Einladung macht er keinen weiteren Schritt.
+Sag mir, was du wissen willst.
+Ich möchte wissen, welcher Teil von mir diese Frage gerade stellt.
+Sie ruft Isabelle an. Deren Namen hat sie vor Kurzem in ein Notizbuch geschrieben, um ihn nicht wieder zu vergessen.
+[intro_neutral]
+Evelyn erhält einen Umschlag mit einem schwarzen Rosenblatt. Darin steht in ihrer eigenen Handschrift: „Wenn du dir erlaubst zu lieben, wird das Haus sich zurückholen, was ihm gehört.“
+Sie will nicht voreilig raten, wer ihn hinterlassen hat. Zuerst muss sie die Unterlagen sehen, die Isabelle aus Ravenhall mitgenommen hat.
+[letter_choice]
+Bevor Evelyn zum Archiv geht, entscheidet sie, was sie mit dem Brief macht.
+?Den Brief jemandem zeigen, dem ich vertraue
+?Zuerst alles selbst überprüfen
+?So tun, als hätte ich keine Angst
+[letter_share_gate]
+Es hätte wenig Sinn, die Existenz des Briefes zu verheimlichen. Doch über den nächsten Schritt entscheidet sie selbst.
+[letter_shared_adrian]
+Ich möchte, dass du den ganzen Brief siehst. Aber ich möchte nicht, dass du für mich entscheidest.
+Einverstanden. Wir fangen mit den Fakten an.
+[letter_shared_lucian]
+Ich möchte dir alles zeigen. Entscheide nur nicht für mich, ja?
+Gut. Du entscheidest über den ersten Schritt.
+[letter_shared_house]
+Lies die Warnung. Das Original behalte ich vorerst bei mir.
+Wie du möchtest.
+[letter_shared_other]
+Isabelle, hör zu. Ich möchte verstehen, was dieser Brief bedeutet.
+Dann beginnen wir im Archiv.
+[letter_verify]
+Evelyn fotografiert den Brief und notiert die kleinen Eigenheiten der Handschrift. Das Original legt sie zurück in den Umschlag. Sie wird nichts für echt erklären, nur weil es ihrer Handschrift ähnelt.
+[letter_hide_result]
+Evelyn tut so, als sei alles in Ordnung. Doch unter der Papierlasche raschelt das Rosenblatt leise. Sie fotografiert den Brief und verabredet sich doch mit Isabelle.
+[archive_arrive]
+Isabelle schiebt Evelyn eine Kiste mit Kopien der Unterlagen zu, die sie aus Ravenhall gerettet hat. Die Papiere sind nun nach Datum sortiert.
+Ich habe keine weitere Regel des Hauses gefunden. Ich habe gefunden, was die Regeln verbergen sollten.
+Auf dem Blatt stehen die Namen der Mitglieder des Dornenordens. Neben manchen Namen stehen zwei Daten in Tinte. Das erste stimmt mit bekannten Aufzeichnungen überein. Das zweite liegt manchmal Jahre in der Zukunft.
+[archive_dates]
+Vorhersagen?
+Das dachte ich zunächst auch. Aber hier ist die Unterschrift einer Frau, die vor diesem Eintrag starb.
+Isabelle dreht das Blatt um. Eine Hand, die der ersten Evelyn sehr ähnelt, hat ergänzt: „Einst sah ich das Morgen und machte es unvermeidlich.“
+Evelyn legt den modernen Brief daneben. Die Handschrift der Warnung stimmt mit ihrer eigenen überein, nicht aber mit der historischen Unterschrift. Sie entdeckt einen winzigen Punkt unter einem Buchstaben, den nur sie setzt, wenn sie sich beeilt.
+[archive_warning]
+Wenn das Haus die Vergangenheit fälschen kann, wer profitiert dann davon, mir die Zukunft glaubhaft zu machen?
+Von der Straße ertönt ein dumpfer Schlag. Eine Sekunde lang erlischt das Licht. Als es zurückkehrt, liegt das Rosenblatt unbeweglich auf dem Tisch, aber zwei Regentropfen erscheinen daneben. Das Archiv ist trocken; das Fenster geschlossen.
+Ich erzähle Adrian und Lucian nur, was ich im Archiv gefunden habe. Eure Gespräche bleiben eure Sache.
+[companion_choice]
+Am Abend rinnt Regen über die Glasscheiben des überdachten Wintergartens. Die Laternen gehen nacheinander an. Evelyn entscheidet, wem sie ein vertrauliches Gespräch anvertrauen möchte.
+?Mit Adrian sprechen
+?Mit Lucian sprechen
+?Die Daten mit Isabelle prüfen
+?Allein nachforschen
+[adrian_talk]
+Ich weiß, was du in ihr siehst. Aber wen siehst du in mir?
+Er antwortet nicht sofort.
+Einen Menschen, der mich zu oft nach Dingen gefragt hat, über die ich lieber geschwiegen hätte. Du musst weder sie noch meine Hoffnung sein.
+Und wenn ich nicht warten möchte, bis du aufhörst, in der Vergangenheit zu leben?
+Dann werde ich dich nicht bitten zu warten.
+Zum ersten Mal klingt es nicht wie eine Entscheidung, die er für sie beide getroffen hat.
+[adrian_choice]
+Adrian streckt die Hand aus, hält inne und fragt leise:
+Darf ich?
+?Seine Hand nehmen und ihn küssen
+?Seine Hand nehmen
+?Bitte bleib vorerst einfach neben mir
+[adrian_kiss]
+Evelyn macht den letzten Schritt selbst. Er wartet auf ihre Zustimmung, und erst als sie nickt, küssen sie sich. Eine Sekunde lang ist der Regen auf dem Glas das einzige Geräusch.
+Heute muss ich nicht wissen, was morgen geschieht.
+Sie lächelt. Nicht weil die Gefahr verschwunden ist, sondern weil sie endlich selbst entscheiden kann.
+[adrian_hand]
+Evelyn nimmt seine Hand. Einige Sekunden stehen sie schweigend da. Er zieht sie nicht näher, sondern fragt nur, ob ihr kalt ist.
+[adrian_distance]
+Bitte bleib vorerst einfach neben mir.
+So lange du möchtest.
+Er hält Abstand. Sie muss ihre eigene Grenze nicht erklären.
+[adrian_friendly]
+Danke, dass du mir das erzählt hast. Ich musste eigene Antworten hören, nicht nur die Geschichte der ersten Evelyn.
+Ich verstehe.
+[lucian_talk]
+Dein Vater hat dir ein Notizbuch hinterlassen. Das Haus hat mir ein fremdes Gesicht hinterlassen. Was für ein Paar, oder?
+Ich möchte nicht, dass wir zwei weitere Menschen werden, die nach einem fremden Drehbuch leben.
+Glaubst du wirklich, dass du vergessen kannst, wonach du so lange gesucht hast?
+Nein. Aber ich kann aufhören, Wissen mit dem Recht zu verwechseln, für dich zu entscheiden.
+Er holt ein Notizbuch aus der Tasche und legt es ungeöffnet zwischen sie.
+[lucian_choice]
+Möchtest du die Seite sehen? Oder sollen wir einfach ein paar Minuten hier sitzen?
+?Ihn bitten zu bleiben und ihn küssen
+?Die Seite gemeinsam ansehen
+?Reden und Abstand halten
+[lucian_kiss]
+Evelyn bittet ihn zu bleiben und beugt sich als Erste zu ihm. Lucian fragt leise, ob sie sicher ist. Sie nickt. Ihr Kuss ist kurz, warm und wunderbar gewöhnlich.
+Diese Seite würde ich wirklich niemandem geben wollen.
+Sie lacht, diesmal nicht über einen Scherz, sondern vor Erleichterung.
+[lucian_notes]
+Sie lesen die Seite auf dem Telefon. Lucian erklärt nur, was er sicher weiß, und gibt ehrlich zu, dass er den Rest nicht versteht.
+[lucian_distance]
+Lass uns einfach reden.
+Sehr gern.
+Er versucht nicht, aus dem Gespräch mehr zu machen. Das Notizbuch bleibt geschlossen, bis sie ihn selbst bittet, es zu öffnen.
+[lucian_friendly]
+Wir müssen nicht Teil einer fremden Geschichte sein. Danke, dass du mir das erzählt hast.
+Gut. Dann suchen wir nach dem, was wir überprüfen können.
+[isabelle_talk]
+Evelyn fotografiert die beiden Blätter bei unterschiedlichem Licht. Isabelle bringt Kaffee und setzt sich neben sie.
+Sieh dir das zweite Datum neben diesem Namen an. Das ist morgen.
+Auf dem Papier erscheint ein Wasserzeichen aus zwei gekreuzten Schlüsseln. Isabelle fotografiert es gesondert.
+[self_talk]
+Isabelle bringt Kaffee und lässt Evelyn wie gewünscht in Ruhe arbeiten. Evelyn vergleicht die Daten selbst bei unterschiedlichem Licht.
+Neben einem Datum, das mit dem morgigen Tag übereinstimmt, erscheint ein Wasserzeichen aus zwei gekreuzten Schlüsseln. Evelyn speichert ein Foto.
+[meet_again]
+Isabelle meldet sich bei Evelyn. Auf der Rückseite einer Archivkarte wurde die Adresse eines geschlossenen Lesesaals im Keller des Museums gefunden.
+Sie verabreden sich an der Tür. Isabelle bleibt erreichbar, während Evelyn den Raum untersucht.
+[ledger_enter]
+Der Schlüssel aus dem Archivtresor passt zur Tür. Isabelle wartet am Ausgang und bleibt erreichbar.
+Auf dem Tisch liegt ein aufgeschlagenes Buch mit dunklem Einband. Evelyn bemerkt Handflächenabdrücke im Staub. Jemand hat das Buch gerade berührt.
+[ledger_company]
+Evelyn lässt die Tür offen und überlegt, ob sie mit jemandem an ihrer Seite zum Tisch gehen soll.
+[ledger_with_adrian]
+Adrian, bleib hier bei mir. Wenn es uns Angst macht, gehen wir einfach.
+Gut.
+[ledger_with_lucian]
+Lucian, ein zweites Paar Augen wäre hilfreich. Lass uns zum Tisch gehen.
+Gehen wir. Den Ausgang lassen wir offen.
+[ledger_with_isabelle]
+Isabelle, ich möchte, dass wir das Buch gemeinsam prüfen.
+Ich bin hier.
+[ledger_clue]
+Die Seiten handeln nicht vom Anwesen. Auf jeder stehen zwei Namen und eine Zeile, die wie ein Versprechen klingt. Manche Namen sind durchgestrichen, andere verblassen vor ihren Augen.
+An einer leeren Stelle auf der Seite erscheint langsam „Evelyn“. Daneben bleibt eine Zeile frei. Die Uhrzeit darüber: morgen, 23:59 Uhr.
+Evelyn bemerkt, dass das Wort „verspreche“ durchgestrichen wurde. Darunter steht: „Nicht Liebe. Eine Garantie.“
+[ledger_choice]
+Sie wird keinen Namen eintragen. Doch der Hinweis muss gesichert werden.
+?Die Seite fotografieren
+?Das Buch nicht berühren und die Spuren prüfen
+?Versuchen, die Zeile unter dem Namen zu lesen
+[ledger_photo_result]
+Evelyn fotografiert die Seite, ohne den Einband zu berühren. Das Bild bleibt auf dem Bildschirm, selbst als die Buchstaben auf dem Papier zu verblassen beginnen.
+[ledger_key_result]
+Auf dem Boden liegt eine Metallplatte mit dem Symbol zweier Schlüssel. Evelyn fotografiert sie und notiert ihren Standort. Sie nimmt weder das Buch mit noch unterschreibt sie einen Vertrag.
+[ledger_read_result]
+Evelyn beugt sich näher. Die Buchstaben bilden die Worte: „Nenne ihn.“ Sie weigert sich, irgendeinen Namen auszusprechen. Das Rosenblatt im Umschlag zerfällt.
+[leave_ledger]
+Evelyn verlässt den Raum und lässt das Buch auf dem Tisch liegen. Sie erklärt Isabelle, was sie gesehen hat. Nun haben sie die Adresse, die Uhrzeit und die Bestätigung, dass das Buch existiert.
+Die Straße ist leer. In den Fenstern der Nachbargebäude spiegeln sich die Laternen. Bis morgen Abend bleibt etwas mehr als ein Tag.
+[last_choice_gate]
+Sie halten vor einem Café, das gerade schließt. Evelyn bemerkt, wie erschöpft sie ist. Nun kann sie entscheiden, was sie bis morgen braucht.
+[night_adrian_choice]
+Möchtest du, dass ich bei dir bleibe? Oder brauchst du jetzt etwas Zeit für dich?
+?Zeit miteinander verbringen
+?Zeit allein verbringen
+[night_adrian_stay_result]
+Heute kann ich hier sein.
+Evelyn verlangt keine Versprechen für morgen. Sie entscheidet sich einfach für diesen Abend.
+[night_lucian_choice]
+Möchtest du, dass ich bei dir bleibe? Oder brauchst du jetzt etwas Zeit für dich?
+?Zeit miteinander verbringen
+?Zeit allein verbringen
+[night_lucian_stay_result]
+Heute kann ich hier sein.
+Evelyn verlangt keine Versprechen für morgen. Sie entscheidet sich einfach für diesen Abend.
+[night_self]
+Evelyn bleibt allein mit einer Tasse heißen Tees. In dieser einfachen Entscheidung liegt etwas Wichtiges: Niemand verlangt, dass sie für ihre eigene Zeit mit dem Versprechen eines anderen bezahlt.
+[night_house]
+Am Tor überprüft Evelyn ihr Notizbuch. Isabelles Name steht noch auf der Seite. Sie spricht ihn laut aus und prüft, ob eine ihrer neuen Erinnerungen verschwunden ist.
+[message_first]
+Das Telefon vibriert. Eine Nachricht von Isabelle: „Ich habe die Fotos verglichen. Die Handschrift auf dem Brief ist wirklich deine. Aber ich muss dir noch etwas zeigen. Versprich niemandem etwas, bevor wir uns treffen.“
+Eine zweite Nachricht erscheint. Sie wurde von ihrer eigenen Nummer gesendet. Der Zeitstempel ist unmöglich: morgen, 23:59 Uhr.
+„Ich habe mich schon entschieden. Wiederhole meinen Fehler nicht.“
+[end]
+Der Anhang ist ein Foto von Evelyns Hand auf der Buchseite. Die Handfläche verdeckt die Unterschrift. Am Handgelenk zeichnet sich eine dünne schwarze Linie ab, wie die Ader eines Rosenblatts.
+Das ist jetzt nicht da.
+Das Telefon vibriert erneut. „Ich wusste nicht, dass er das Versprechen hören würde.“
+Draußen öffnen Passanten ihre Regenschirme. Evelyn beobachtet die Tropfen. Für einen Augenblick folgt die Spiegelung im Glas ihrer Bewegung nicht.

@@ -3,6 +3,10 @@ import { useEffect, useState } from 'react';
 import { trackEvent } from './analytics/events';
 import { EpisodeRecap } from './features/shell/EpisodeRecap';
 import { Season2Screen } from './features/shell/Season2Screen';
+import { RosesSeason2DraftScreen } from './features/shell/RosesSeason2DraftScreen';
+import rosesDraft from './content/house-of-black-roses/season-2/episode-1.json';
+import { parseEpisode } from './story/schema';
+const rosesPremiereEpisode=parseEpisode(rosesDraft);
 import { SeasonScreen } from './features/shell/SeasonScreen';
 import { StartScreen } from './features/shell/StartScreen';
 import { AdminAnalyticsScreen } from './features/shell/AdminAnalyticsScreen';
@@ -115,6 +119,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1PriceStars={props.season1PriceStars}
     seasonSaleAvailable={props.seasonSaleAvailable}
   />;
+  if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
     storyId={props.storyId}
@@ -125,7 +130,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1PriceStars={props.season1PriceStars}
     seasonSaleAvailable={props.seasonSaleAvailable}
     onPlay={openSavedEpisode}
-    onOpenSeason2={props.storyId==='last-online'&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
+    onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
     onOpenRecap={openRecap}
     onReread={canReread ? openReread : undefined}
@@ -156,7 +161,7 @@ function StoryFrame(props: StoryFrameProps) {
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
         season2InitData={props.readerInitData}
-        onOpenSeason2={props.storyId==='last-online'&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
+        onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
         onOpenLibrary={() => {setStartTab('stories');setScreen('start');}}
         disabled={props.status === 'loading' || props.status === 'saving' || props.status === 'error'}
         analytics={props.analytics}

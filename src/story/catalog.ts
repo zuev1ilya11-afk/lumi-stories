@@ -41,6 +41,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
   {
     id: 'house-of-black-roses',
     order: 2,
+    additionalPublishedEpisodes: 1,
     title: 'Дом чёрных роз',
     genre: 'Готическая мистика',
     coverAsset: 'assets/house-of-black-roses/v1/ravenhall-exterior.webp',

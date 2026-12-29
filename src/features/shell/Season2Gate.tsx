@@ -1,21 +1,23 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { season2Request, type S2Snapshot } from '../../api/season2';
+import { rosesSeason2Request } from '../../api/rosesSeason2Draft';
 import { tr } from '../../i18n/language';
 
 type GateStatus = S2Snapshot['status'] | 'loading' | 'error';
 
 // The local episode number is not an entitlement. Ask the authenticated server
 // for the verified ending (or an already started, independently saved season).
-export function Season2Gate({initData,onOpen,variant='catalog',fallback}:{initData:string;onOpen:()=>void;variant?:'catalog'|'finale';fallback?:ReactNode}) {
+export function Season2Gate({initData,onOpen,storyId='last-online',variant='catalog',fallback}:{initData:string;onOpen:()=>void;storyId?:string;variant?:'catalog'|'finale';fallback?:ReactNode}) {
   const [status,setStatus] = useState<GateStatus>('loading');
   const [attempt,setAttempt] = useState(0);
   useEffect(()=>{
     const abort = new AbortController();
-    season2Request(initData,undefined,abort.signal)
+    const request=storyId==='house-of-black-roses'?rosesSeason2Request:season2Request;
+    request(initData,undefined,abort.signal)
       .then(data=>{if(!abort.signal.aborted)setStatus(data.status);})
       .catch(()=>{if(!abort.signal.aborted)setStatus('error');});
     return ()=>abort.abort();
-  },[initData,attempt]);
+  },[initData,attempt,storyId]);
   const available=status==='eligible'||status==='confirm'||status==='ready';
   const note=<>
     {status==='blocked'&&<p className="lumi-season-gate-note" role="status">{tr(variant==='finale'?"Сначала нужен подтверждённый завершённый финал первого сезона.":"После завершения первого сезона")}</p>}

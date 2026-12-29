@@ -24,6 +24,7 @@ import { createReferralStore, handleReferralOffer } from './routes/referral.ts';
 import { createChapterDispatchStore, handleChapterDispatch, sendChapterTelegramMessage, verifyReleasedChapter } from './routes/chapter-dispatch.ts';
 import { createChapterSubscriptionStore, handleChapterSubscription } from './routes/chapter-subscriptions.ts';
 import { createSeason2Store, handleSeason2 } from './routes/season2.ts';
+import { createRosesSeason2Store, handleRosesSeason2 } from './routes/roses-season2-draft.ts';
 import { handleProgress } from './routes/progress.ts';
 import { handleTelegramWebhook } from './routes/telegram-webhook.ts';
 
@@ -33,6 +34,8 @@ const PUBLISHED_STORIES = ['last-online','house-of-black-roses','memory-for-two'
 // This release contains exactly the separately verified S2E1 premiere.
 // An explicit false environment value remains an emergency rollback switch.
 const S2_PREMIERE_RELEASED = true;
+// Release preparation may deploy an otherwise identical staging copy with this one boolean false.
+const ROSES_S2_PREMIERE_RELEASED = true;
 const SEASON_1_PRICE_STARS = 149;
 const EPISODE_REWIND_PRICE_STARS = 49;
 const ACCESS_POLICY = {
@@ -141,6 +144,9 @@ Deno.serve(async (request: Request) => {
   }
 
   const nowSeconds = Math.floor(Date.now() / 1000);
+  if(url.pathname.endsWith('/roses-season2-premiere')) {
+    return handleRosesSeason2(request,{enabled:ROSES_S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_ROSES_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createRosesSeason2Store(credentials.supabaseUrl,credentials.secretKey)});
+  }
   if(url.pathname.endsWith('/season2-premiere')) {
     return handleSeason2(request,{enabled:S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createSeason2Store(credentials.supabaseUrl,credentials.secretKey)});
   }

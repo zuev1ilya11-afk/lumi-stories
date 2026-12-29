@@ -26,8 +26,12 @@ export async function handleAdminPrices(request:Request,deps:{botToken:string;no
  if(request.method==='GET'){
   try{
    const rows=await deps.store.list();
-   if(rows.length!==SEASON_PRICE_CATALOG.length)throw new Error('MISSING_PRICE_ROWS');
-   const seasons=SEASON_PRICE_CATALOG.map(target=>{const matches=rows.filter(r=>r.storyId===target.storyId&&r.seasonId===target.seasonId);if(matches.length!==1)throw new Error('MISSING_PRICE_ROW');return toPublicRow(matches[0]);});
+   // Edge is deployed before the additive migration so existing pricing stays
+   // available. Only this one new disabled season may be absent temporarily.
+   const isNew=(row:{storyId:string;seasonId:string})=>row.storyId==='house-of-black-roses'&&row.seasonId==='season-2';
+   const targets=rows.some(isNew)?SEASON_PRICE_CATALOG:SEASON_PRICE_CATALOG.filter(row=>!isNew(row));
+   if(rows.length!==targets.length)throw new Error('MISSING_PRICE_ROWS');
+   const seasons=targets.map(target=>{const matches=rows.filter(r=>r.storyId===target.storyId&&r.seasonId===target.seasonId);if(matches.length!==1)throw new Error('MISSING_PRICE_ROW');return toPublicRow(matches[0]);});
    return reply({seasons});
   }catch{return reply({error:'PRICES_UNAVAILABLE'},503);}
  }

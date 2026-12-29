@@ -1,0 +1,200 @@
+[dispatch]
+Three weeks later. In Ravenhall, a single black rose has quietly unfurled amid the grey ashes.
+[intro_adrian]
+Evelyn wakes to a crash in the kitchen. Adrian stands before a scatter of cups as if facing a problem that a hundred and twenty-five years had never prepared him for.
+Were you making breakfast, or interrogating the kettle?
+I've defeated the bread. The kettle is resisting.
+She laughs, and he goes still. Not out of fear, but as though he wants to keep that laugh safe.
+An envelope lies on the doormat. No stamp, no return address. Only her name.
+[letter_adrian]
+Inside is a black petal and a sentence in Evelyn's own handwriting: “If you let yourself fall in love, the house will reclaim what is its own.”
+Adrian reads it twice.
+Don't ask if I've seen this handwriting before. Ask why it frightened me.
+[intro_lucian]
+Do you still think I chose the worst café in the world?
+I think it deserves a chapter of your biography all to itself.
+He laughs. For the first time in a long while, Evelyn has no reason to look out the window every five minutes. An ordinary city stretches beyond the glass.
+The conductor hands her an envelope. Someone, he says, asked him to deliver it to a passenger called Evelyn.
+[letter_lucian]
+Inside is a black petal and a warning in her own handwriting: “If you let yourself fall in love, the house will reclaim what is its own.”
+That wasn't in my father's notebook.
+What was?
+A note about someone who returned for something that couldn't be brought back. I thought he meant the inheritance.
+[intro_self]
+For three weeks, Evelyn has enjoyed the right to choose even the smallest things. How long to sleep. Who to answer. Which day to spend alone. Her debts haven't disappeared, but no wall whispers her name anymore.
+Under the door is an envelope. A black petal. A sentence in her handwriting: “If you let yourself fall in love, the house will reclaim what is its own.”
+Evelyn looks at the letters for a long time. Then she photographs the note and calls Isabelle.
+I've got a new clue. Not a plea for rescue. A clue.
+[intro_house]
+Evelyn has learned three words that can turn silence absolute. But today, when she tries to remember a dear friend, the silence comes on its own.
+An envelope appears in the empty frame in the gallery. Inside lies a black petal and a warning in her handwriting: “If you let yourself fall in love, the house will reclaim what is its own.”
+Adrian appears at the threshold. He doesn't take another step without an invitation.
+Tell me what you want to know.
+I want to know which part of me is asking the question.
+She calls Isabelle, whose name she recently wrote in a notebook so she would not forget it again.
+[intro_neutral]
+Evelyn receives an envelope with a black petal. Inside, in her own handwriting, is the warning: “If you let yourself fall in love, the house will reclaim what is its own.”
+She won't rush to guess who left it. First she needs to see the papers Isabelle brought out of Ravenhall.
+[letter_choice]
+Before she goes to the archive, Evelyn decides what to do with the letter.
+?Show the letter to someone I trust
+?Check everything myself first
+?Pretend I'm not frightened
+[letter_share_gate]
+There would be little point in hiding the fact that the letter exists. But the decision about what happens next remains hers.
+[letter_shared_adrian]
+I want you to see the whole letter. But I don't want you to make the decision for me.
+Agreed. We'll start with the facts.
+[letter_shared_lucian]
+I want to show you everything. Just don't decide for me, all right?
+All right. You choose the first step.
+[letter_shared_house]
+Read the warning. I'll keep the original for now.
+As you wish.
+[letter_shared_other]
+Isabelle, listen. I want to understand what this letter means.
+Then we'll start with the archive.
+[letter_verify]
+Evelyn photographs the letter and notes the small peculiarities of the handwriting. She puts the original back in the envelope. She won't call something genuine merely because it looks like her own writing.
+[letter_hide_result]
+Evelyn pretends everything is fine. But the petal rustles softly under the paper flap. She photographs the letter and arranges to meet Isabelle after all.
+[archive_arrive]
+Isabelle slides a box of copied documents recovered from Ravenhall towards Evelyn. The papers are now sorted by date.
+I didn't find another rule of the house. I found what the rules were meant to hide.
+On the sheet are the names of members of the Order of Thorns. Two dates are written in ink beside some of the names. The first matches existing records. The second is sometimes years ahead.
+[archive_dates]
+Predictions?
+That's what I thought at first. But here is the signature of a woman who died before this entry was made.
+Isabelle turns the page over. A hand very like the first Evelyn's has added: “Once I saw tomorrow, and made it inevitable.”
+Evelyn lays the modern letter next to it. The warning matches her own writing, but not the historical signature. She notices a tiny mark under a letter, something only she does when she's in a hurry.
+[archive_warning]
+If the house can counterfeit the past, who stands to gain from making me believe in the future?
+A dull thud comes from the street. The lights go out for a second. When they return, the petal rests motionless on the table, but two drops of rain appear beside it. The archive is dry; the window is closed.
+I'll tell Adrian and Lucian only what I found in the archive. Your conversations with them will remain your own.
+[companion_choice]
+By evening, rain runs down the glass of the covered conservatory. The lamps come on one by one. Evelyn decides whom to trust with a private conversation.
+?Speak to Adrian
+?Speak to Lucian
+?Check the dates with Isabelle
+?Investigate on my own
+[adrian_talk]
+I know what you see in her. But who do you see in me?
+He doesn't answer at once.
+Someone who's asked me too often about things I would rather keep silent. You don't have to be her, or my hope.
+And what if I don't want to wait until you've stopped living in the past?
+Then I won't ask you to wait.
+For the first time, it doesn't sound like a decision made for both of them.
+[adrian_choice]
+Adrian extends his hand, stops, and asks quietly:
+May I?
+?Take his hand and kiss him
+?Take his hand
+?For now, just stay beside me
+[adrian_kiss]
+Evelyn takes the last step herself. He waits for her agreement, and only after she nods do they kiss. For a second, the rain on the glass is the only sound.
+Today, I don't need to know what tomorrow will bring.
+She smiles. Not because the danger has gone, but because at last she can decide for herself.
+[adrian_hand]
+Evelyn takes his hand. They stand silent for a few seconds. He doesn't pull her closer; he only asks if she's cold.
+[adrian_distance]
+For now, just stay beside me.
+For as long as you want.
+He keeps his distance. She doesn't need to explain her own boundary.
+[adrian_friendly]
+Thank you for telling me. I needed to hear answers of my own, not just the first Evelyn's story.
+I understand.
+[lucian_talk]
+Your father left you a notebook. The house left me someone else's face. Quite a pair, aren't we?
+I don't want us to become two more people living by someone else's script.
+Do you really think you can forget everything you've been pursuing?
+No. But I can stop mistaking knowledge for the right to decide for you.
+He takes a notebook from his pocket and places it between them without opening it.
+[lucian_choice]
+Would you like to see the page? Or should we just sit for a couple of minutes?
+?Ask him to stay and kiss him
+?Look at the page together
+?Talk while keeping my distance
+[lucian_kiss]
+Evelyn asks him to stay and leans towards him first. Lucian quietly asks if she's sure. She nods. Their kiss is brief, warm and wonderfully ordinary.
+Now that's a page I wouldn't want to give away.
+She laughs, this time not at a joke, but with relief.
+[lucian_notes]
+They read the page on the phone. Lucian explains only what he knows for certain and admits honestly that he doesn't understand the rest.
+[lucian_distance]
+Let's just talk.
+I'd like that.
+He doesn't try to turn the conversation into something more. The notebook stays closed until she asks him to open it.
+[lucian_friendly]
+We don't have to be part of someone else's story. Thank you for telling me.
+All right. Let's look for what we can verify.
+[isabelle_talk]
+Evelyn photographs the two sheets in different light. Isabelle brings coffee and sits down beside her.
+Look at the second date beside this name. It's tomorrow.
+A watermark of two crossed keys appears in the paper. Isabelle photographs it separately.
+[self_talk]
+Isabelle brings coffee and leaves Evelyn to work in silence, as she asked. Evelyn compares the dates in different light herself.
+Beside one date, which matches tomorrow, a watermark of two crossed keys appears. Evelyn saves a photo.
+[meet_again]
+Isabelle contacts Evelyn. The address of a closed reading room in the museum basement has been found on the back of an archive card.
+They arrange to meet at the door. Isabelle will stay in touch while Evelyn investigates the room.
+[ledger_enter]
+The key from the archive safe fits the door. Isabelle waits by the exit and stays in touch.
+An open book in a dark binding lies on the table. Evelyn notices palm marks in the dust. Someone has just touched the book.
+[ledger_company]
+Evelyn leaves the door open and considers whether to go over to the table with someone by her side.
+[ledger_with_adrian]
+Adrian, stay here with me. If it gets frightening, we'll simply leave.
+All right.
+[ledger_with_lucian]
+Lucian, another pair of eyes would be useful. Let's go to the table.
+Let's go. We'll leave the exit open.
+[ledger_with_isabelle]
+Isabelle, I want us to examine the book together.
+I'm right here.
+[ledger_clue]
+The pages are not about the estate. Each bears two names and a line that resembles a promise. Some names are crossed out; others fade before her eyes.
+In an empty space on the page, “Evelyn” slowly appears. Beside it is a blank line. The time above it is tomorrow, 23:59.
+Evelyn notices that the word “promise” has been crossed out, and below it is written: “Not love. A guarantee.”
+[ledger_choice]
+She won't enter anyone's name. But the clue needs to be preserved.
+?Photograph the page
+?Avoid touching the book and examine the marks
+?Try to read the line below the name
+[ledger_photo_result]
+Evelyn photographs the page without touching the binding. The image remains on the screen even as the letters on the paper begin to fade.
+[ledger_key_result]
+On the floor is a metal plate bearing the symbol of two keys. Evelyn photographs it and notes its position. She neither takes the book nor signs a contract.
+[ledger_read_result]
+Evelyn leans closer. The letters form the words: “Name him.” She refuses to name anyone. The petal in the envelope crumbles.
+[leave_ledger]
+Evelyn leaves the room, leaving the book on the table. She explains to Isabelle what she saw. They now have the address, the time and confirmation that the book exists.
+The street is deserted. Lamps reflect in the windows of nearby buildings. There is a little over a day until tomorrow evening.
+[last_choice_gate]
+They stop near a café that is about to close. Evelyn notices how exhausted she is. Now she can decide what she needs before tomorrow.
+[night_adrian_choice]
+Would you like me to stay beside you? Or do you need some time alone?
+?Spend time together
+?Spend time alone
+[night_adrian_stay_result]
+I can be here today.
+Evelyn asks for no promises about tomorrow. She simply chooses this evening.
+[night_lucian_choice]
+Would you like me to stay beside you? Or do you need some time alone?
+?Spend time together
+?Spend time alone
+[night_lucian_stay_result]
+I can be here today.
+Evelyn asks for no promises about tomorrow. She simply chooses this evening.
+[night_self]
+Evelyn stays alone with a cup of hot tea. There is something important in this simple choice: nobody demands that she pay for her own time with someone else's promise.
+[night_house]
+At the gates, Evelyn checks her notebook. Isabelle's name is still on the page. She speaks it aloud and checks whether any of her new memories have vanished.
+[message_first]
+The phone vibrates. A message from Isabelle: “I compared the photographs. The handwriting on the letter really is yours. But I need to show you something else. Don't promise anyone anything until we meet.”
+A second message appears. It was sent from her own number. Its timestamp is impossible: tomorrow, 23:59.
+“I've already made my choice. Don't repeat my mistake.”
+[end]
+The attachment is a photograph of Evelyn's hand on the book's page. Her palm conceals the signature; a thin black line like the vein of a petal marks her wrist.
+That isn't there now.
+The phone vibrates again. “I didn't know he would hear the promise.”
+Outside, passers-by open their umbrellas. Evelyn watches the drops. For a moment, the reflection in the glass does not follow her movement.

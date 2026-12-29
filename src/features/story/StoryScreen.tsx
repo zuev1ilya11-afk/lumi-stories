@@ -169,8 +169,8 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
       </> : <>{endingLabel ? <p className="lumi-ending-title">{tr("Твой финал: {0}",endingLabel)}</p> : null}<p>{seasonComplete ? tr("Финал сезона сохранён.") : tr("Продолжение истории появится позже.")}</p></>}
       {!nextEpisode && <div className="lumi-chapter-ending">
         {catalogNext && <div className="lumi-chapter-ending__teaser"><small>{tr("Следующая глава")}</small><strong>{tr(catalogNext.title)}</strong></div>}
-        {seasonComplete&&storyId==='last-online'&&season2InitData&&onOpenSeason2?
-          <Season2Gate initData={season2InitData} onOpen={onOpenSeason2} variant="finale" fallback={onOpenLibrary&&<button className="lumi-primary" type="button" onClick={onOpenLibrary}>{tr("Выбрать другую историю")} <span aria-hidden="true">→</span></button>}/>:
+        {seasonComplete&&season2InitData&&onOpenSeason2?
+          <Season2Gate storyId={storyId} initData={season2InitData} onOpen={onOpenSeason2} variant="finale" fallback={onOpenLibrary&&<button className="lumi-primary" type="button" onClick={onOpenLibrary}>{tr("Выбрать другую историю")} <span aria-hidden="true">→</span></button>}/>:
           onOpenLibrary&&<button className="lumi-primary" type="button" onClick={onOpenLibrary}>{tr("Выбрать другую историю")} <span aria-hidden="true">→</span></button>}
         <ChapterSubscription storyId={storyId}/>
         <StoryShareControl storyId={storyId} />

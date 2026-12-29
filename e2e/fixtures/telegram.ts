@@ -120,7 +120,7 @@ export async function installMockLumiApi(page: Page, store: MockApiStore): Promi
       return;
     }
 
-    if (url.pathname.endsWith('/season2-premiere')) {
+    if (url.pathname.endsWith('/season2-premiere') || url.pathname.endsWith('/roses-season2-premiere')) {
       await route.fulfill({ status: 200, headers: cors, body: JSON.stringify({ status: 'blocked', episodePreviewFree: true, season2Owned: false }) });
       return;
     }
