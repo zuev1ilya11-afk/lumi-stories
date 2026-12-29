@@ -30,7 +30,7 @@ import { handleTelegramWebhook } from './routes/telegram-webhook.ts';
 
 const STORY_ID = 'last-online';
 const SEASON_ID = 'season-1';
-const PUBLISHED_STORIES = ['last-online','house-of-black-roses','memory-for-two','midnight-pulse'] as const;
+const PUBLISHED_STORIES = ['last-online','house-of-black-roses','memory-for-two','midnight-pulse','white-noise'] as const;
 // This release contains exactly the separately verified S2E1 premiere.
 // An explicit false environment value remains an emergency rollback switch.
 const S2_PREMIERE_RELEASED = true;

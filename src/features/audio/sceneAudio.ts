@@ -4,6 +4,7 @@ import lastOnline from './authored/last-online.json';
 import roses from './authored/house-of-black-roses.json';
 import memory from './authored/memory-for-two.json';
 import pulse from './authored/midnight-pulse.json';
+import whiteNoise from './authored/white-noise.json';
 export type AudioPrefs={enabled:boolean;music:number;effects:number};
 export type MusicCue='home'|'last-online'|'black-roses'|'memory'|'midnight'|SceneMood;
 export type AmbientCue='rain'|'rain-indoor'|'city'|'club'|'lab'|'hall'|'wind'|'cafe'|'tram'|'cinema'|'room'|'fireplace';
@@ -11,7 +12,7 @@ export type EffectCue='door'|'typing'|'phone'|'glass'|'knock'|'knock-once'|'knoc
 export type SceneAudioCue={music:MusicCue;ambient?:AmbientCue;effect?:EffectCue;effectBeat?:number;focus?:boolean};
 export type AuthoredAudioCorrection={ambient?:AmbientCue|null;ambientBeats?:Readonly<Record<string,AmbientCue|null>>;beats?:Readonly<Record<string,EffectCue|null>>};
 type AuthoredStory={storyId:string;scenes:Record<string,AuthoredAudioCorrection>};
-const auditedStories=[lastOnline,roses,memory,pulse] as AuthoredStory[];
+const auditedStories=[lastOnline,roses,memory,pulse,whiteNoise] as AuthoredStory[];
 const correctedAudio=new Map(auditedStories.map(story=>[story.storyId,story.scenes]));
 export function applyAuthoredCorrection(cue:SceneAudioCue,entry:AuthoredAudioCorrection|undefined,index:number):SceneAudioCue{
  if(!entry)return cue;

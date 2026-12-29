@@ -34,6 +34,7 @@ const groups:Record<string,{mystery:string;warm:string}>={
   warm:`mem_ep1_wedding mem_ep1_first mem_ep1_restore mem_ep1_kael_detail mem_ep1_kael_choice mem_ep1_listen mem_ep1_show_proof mem_ep1_leave
  mem_ep2_10_listen mem_ep2_10_evidence mem_ep2_10_distance mem_ep2_10 mem_ep2_10_after mem_ep2_11 mem_ep2_12 mem_ep2_13 mem_ep2_14 mem_ep2_15`
  },
+ 'white-noise':{mystery:`wn_birthday wn_candle wn_c1b wn_school wn_father wn_company wn_light wn_debt wn_pressure wn_c3 wn_c3c wn_bus wn_warning wn_c5 wn_c5a wn_c5b wn_c5c wn_goodbye wn_last_message wn_end`,warm:`wn_angelina wn_c1 wn_c1a wn_cake wn_ribbon wn_bus_stop wn_friend_boundary wn_shelf wn_makeup wn_self_image wn_c2 wn_c2a wn_c2b wn_c2c wn_gul wn_mark wn_photo_talk wn_c3a wn_c3b wn_walk_offer wn_c4 wn_c4a wn_c4b wn_c4c wn_contact`},
  'midnight-pulse':{
   mystery:`cold_open     vanish search    mirror_entry mirror_nika rules deal_choice sign refuse escape  call roof reveal_end
          e2_inner e2_labels e2_labels_part1_branch0 e2_labels_part1_branch1 e2_labels_part1_branch2 e2_labels_part2 e2_label_choice e2_copy e2_cut e2_ledger e2_pull e2_corridor e2_corridor_part1_branch0 e2_corridor_part1_branch1 e2_corridor_part2 e2_archive e2_mirror_clock e2_end`,

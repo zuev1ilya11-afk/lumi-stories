@@ -127,7 +127,7 @@ it('shows published episode counts, genres and only the active story progress in
   render(<StartScreen onStart={vi.fn()} onOpenStory={vi.fn()} hasProgress currentStoryId="house-of-black-roses" currentEpisodeId="house-of-black-roses-s1-e3" />);
   fireEvent.click(screen.getByRole('button', { name: 'Истории' }));
   const library = screen.getByRole('region', { name: 'Истории' });
-  expect(library).toHaveTextContent('4 истории · 16 эпизодов');
+  expect(library).toHaveTextContent('5 историй · 17 эпизодов');
   const current = screen.getByRole('button', { name: 'Открыть историю «Дом чёрных роз»' });
   expect(current).toHaveTextContent('Готическая мистика');
   expect(current).toHaveTextContent('Эпизод 3');
@@ -139,7 +139,7 @@ it('shows published episode counts, genres and only the active story progress in
   expect(pilot).toHaveTextContent('1-й бесплатно');
   expect(pilot).not.toHaveTextContent('5 эпизодов');
   expect(pilot).not.toHaveTextContent('Продолжить');
-  expect(library.querySelectorAll('img')).toHaveLength(4);
+  expect(library.querySelectorAll('img')).toHaveLength(5);
 });
 
 it('does not describe a completed pilot as an unfinished episode in the profile', () => {

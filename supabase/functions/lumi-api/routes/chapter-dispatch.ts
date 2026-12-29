@@ -3,7 +3,7 @@ import type {NoticeLanguage} from './chapter-subscriptions.ts';
 
 export const MAX_BATCH=5;
 export const MAX_RELEASE=20;
-const chapterPattern=/^(last-online|house-of-black-roses|memory-for-two|midnight-pulse)-s[1-9]\d*-e[1-9]\d*$/;
+const chapterPattern=/^(last-online|house-of-black-roses|memory-for-two|midnight-pulse|white-noise)-s[1-9]\d*-e[1-9]\d*$/;
 const assetPattern=/^assets\/index-[A-Za-z0-9_-]+\.js$/;
 const gitShaPattern=/^[0-9a-f]{40}$/;
 const digestPattern=/^[0-9a-f]{64}$/;
@@ -50,6 +50,7 @@ const TITLES:Record<string,Record<NoticeLanguage,string>>={
  'house-of-black-roses':{ru:'Дом чёрных роз',en:'House of Black Roses',ko:'검은 장미의 저택',de:'Haus der schwarzen Rosen'},
  'memory-for-two':{ru:'Память на двоих',en:'A Memory for Two',ko:'두 사람의 기억',de:'Erinnerung für zwei'},
  'midnight-pulse':{ru:'Пульс полуночи',en:'Midnight Pulse',ko:'자정의 맥박',de:'Mitternachtspuls'},
+ 'white-noise':{ru:'Белый шум',en:'White Noise',ko:'백색 소음',de:'Weißes Rauschen'},
 };
 export function chapterNoticeText(release:ApprovedChapterRelease,language:NoticeLanguage){
  const title=TITLES[release.storyId][language];

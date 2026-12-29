@@ -1,0 +1,203 @@
+{
+  "storyId": "white-noise",
+  "scenes": {
+    "wn_birthday": {
+      "ambient": "room",
+      "beats": {
+        "3": "phone",
+        "5": "phone"
+      }
+    },
+    "wn_candle": {
+      "ambient": "room",
+      "beats": {
+        "2": "phone"
+      }
+    },
+    "wn_angelina": {
+      "ambient": "room",
+      "beats": {
+        "0": "doorbell"
+      }
+    },
+    "wn_c1": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_c1a": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_c1b": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_cake": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_school": {
+      "ambient": "hall",
+      "beats": {}
+    },
+    "wn_father": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_ribbon": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_bus_stop": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_company": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_friend_boundary": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_shelf": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_makeup": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_self_image": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_c2": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_c2a": {
+      "ambient": "room",
+      "beats": {
+        "0": "click"
+      }
+    },
+    "wn_c2b": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn_c2c": {
+      "ambient": "room",
+      "beats": {
+        "0": "click"
+      }
+    },
+    "wn_gul": {
+      "ambient": "club",
+      "beats": {}
+    },
+    "wn_light": {
+      "ambient": "club",
+      "beats": {
+        "2": "click"
+      }
+    },
+    "wn_mark": {
+      "ambient": "club",
+      "beats": {}
+    },
+    "wn_photo_talk": {
+      "ambient": "club",
+      "beats": {}
+    },
+    "wn_debt": {
+      "ambient": "club",
+      "beats": {}
+    },
+    "wn_pressure": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_c3": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_c3a": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_c3b": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_c3c": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_walk_offer": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_c4": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_c4a": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_c4b": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_c4c": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_contact": {
+      "ambient": "wind",
+      "beats": {}
+    },
+    "wn_bus": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_warning": {
+      "ambient": "city",
+      "beats": {
+        "3": "phone",
+        "5": "phone"
+      }
+    },
+    "wn_c5": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_c5a": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_c5b": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_c5c": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_goodbye": {
+      "ambient": "city",
+      "beats": {}
+    },
+    "wn_last_message": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "wn_end": {
+      "ambient": "room",
+      "beats": {}
+    }
+  }
+}

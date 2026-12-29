@@ -1,7 +1,7 @@
 import {jsonResponse} from '../../_shared/http.ts';
 import {verifyTelegramInitData} from '../../_shared/telegram.ts';
 
-const STORY_IDS = new Set(['last-online','house-of-black-roses','memory-for-two','midnight-pulse']);
+const STORY_IDS = new Set(['last-online','house-of-black-roses','memory-for-two','midnight-pulse','white-noise']);
 export type NoticeLanguage='ru'|'en'|'ko'|'de';
 const LANGUAGES=new Set(['ru','en','ko','de']);
 export interface ChapterSubscriptionStore {

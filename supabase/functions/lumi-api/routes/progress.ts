@@ -20,6 +20,18 @@ export type ProgressDependencies = {
   hasLegacyPilotEpisodeAccess?(playerId:string,storyId:string):Promise<boolean>;
 };
 
+// Only the registered White Noise premiere is accepted until an actual continuation ships.
+const WHITE_NOISE_SCENES=new Set(["wn_birthday", "wn_candle", "wn_angelina", "wn_c1", "wn_c1a", "wn_c1b", "wn_cake", "wn_school", "wn_father", "wn_ribbon", "wn_bus_stop", "wn_company", "wn_friend_boundary", "wn_shelf", "wn_makeup", "wn_self_image", "wn_c2", "wn_c2a", "wn_c2b", "wn_c2c", "wn_gul", "wn_light", "wn_mark", "wn_photo_talk", "wn_debt", "wn_pressure", "wn_c3", "wn_c3a", "wn_c3b", "wn_c3c", "wn_walk_offer", "wn_c4", "wn_c4a", "wn_c4b", "wn_c4c", "wn_contact", "wn_bus", "wn_warning", "wn_c5", "wn_c5a", "wn_c5b", "wn_c5c", "wn_goodbye", "wn_last_message", "wn_end"]);
+const WHITE_NOISE_FLAGS:Record<string,readonly string[]>={wn_c1:['A','B'],wn_c2:['A','B','C'],wn_c3:['A','B','C'],wn_c4:['A','B','C'],wn_c5:['A','B','C']};
+export function validWhiteNoiseProgress(input:Pick<SaveProgressInput,'storyId'|'seasonId'|'episodeId'|'sceneId'|'flags'|'junhoScore'|'taeyunScore'|'truthScore'|'riskScore'>){
+ if(input.storyId!=='white-noise')return true;
+ if(input.seasonId!=='season-1'||input.episodeId!=='white-noise-s1-e1'||!WHITE_NOISE_SCENES.has(input.sceneId))return false;
+ if([input.junhoScore,input.taeyunScore,input.truthScore,input.riskScore].some(s=>s!==0))return false;
+ if(Object.entries(input.flags).some(([k,v])=>typeof v!=='string'||!Object.hasOwn(WHITE_NOISE_FLAGS,k)||!WHITE_NOISE_FLAGS[k].includes(v)))return false;
+ if(input.sceneId==='wn_end'&&Object.keys(input.flags).length!==5)return false;
+ return true;
+}
+
 const SAVE_KEYS = new Set([
   'storyId',
   'seasonId',
@@ -113,6 +125,7 @@ export async function handleProgress(
 
   // S2 uses only its authoritative transition route; old generic DTOs cannot overwrite it.
   if(input.seasonId!=='season-1'||/-s(?!1-e)\d+-e\d+$/.test(input.episodeId))return jsonResponse({error:'UNSUPPORTED_SEASON'},400);
+  if(!validWhiteNoiseProgress(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
   const pilot=isPilotStory(input.storyId);
   const previous = await dependencies.repository.getProgress(player.id, input.storyId, input.seasonId);
   if(pilot){

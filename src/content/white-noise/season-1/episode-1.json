@@ -1,0 +1,2723 @@
+{
+  "id": "white-noise-s1-e1",
+  "title": "Никто не ждёт",
+  "startSceneId": "wn_birthday",
+  "requiredSceneIds": [
+    "wn_birthday",
+    "wn_c1",
+    "wn_school",
+    "wn_bus_stop",
+    "wn_c2",
+    "wn_mark",
+    "wn_c3",
+    "wn_c4",
+    "wn_c5",
+    "wn_end"
+  ],
+  "scenes": [
+    {
+      "id": "wn_birthday",
+      "kind": "narrative",
+      "text": "Я поставила на стол три тарелки.\n\nПотом убрала одну. Потом вернула.\n\nВсё-таки сегодня они обещали приехать.\n\nНа экране телефона появилось сообщение от мамы.\n\nМама: Никусь, прости, задерживаюсь. Деньги перевела. Купи себе что-нибудь красивое ❤️\n\nЧерез минуту написал отец.\n\nПапа: С днём рождения. В воскресенье созвонимся.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 21:14",
+        "cg": "assets/white-noise/ep1/birthday.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я поставила на стол три тарелки.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Потом убрала одну. Потом вернула.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Всё-таки сегодня они обещали приехать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "На экране телефона появилось сообщение от мамы.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Никусь, прости, задерживаюсь. Деньги перевела. Купи себе что-нибудь красивое ❤️",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Мама"
+        },
+        {
+          "text": "Через минуту написал отец.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "С днём рождения. В воскресенье созвонимся.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Папа"
+        }
+      ],
+      "nextSceneId": "wn_candle"
+    },
+    {
+      "id": "wn_candle",
+      "kind": "narrative",
+      "text": "На торте уже размокла бумажная табличка «18». Я достала свечи из коробки и воткнула одну в самое кривое место.\n\nНика: Хотелось бы, чтобы сегодня мне не пришлось ничего загадывать.\n\nТелефон завибрировал.\n\nАнгелина: Ты где? Я у подъезда. У меня к тебе важное дело.\n\nНика: Какое?\n\nАнгелина: Вытащить именинницу из её квартиры.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кухня",
+        "cg": "assets/white-noise/ep1/birthday.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На торте уже размокла бумажная табличка «18». Я достала свечи из коробки и воткнула одну в самое кривое место.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Хотелось бы, чтобы сегодня мне не пришлось ничего загадывать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Телефон завибрировал.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ты где? Я у подъезда. У меня к тебе важное дело.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Какое?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Вытащить именинницу из её квартиры.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_angelina"
+    },
+    {
+      "id": "wn_angelina",
+      "kind": "narrative",
+      "text": "В дверь позвонили. Ангелина стояла на площадке с мятым пакетом из кондитерской и двумя бумажными коронами.\n\nАнгелина: Ну что, официально можешь самостоятельно подписывать все свои ужасные решения!\n\nОна надела корону мне на голову. Вторая порвалась у неё в пальцах.\n\nЯ неожиданно рассмеялась.\n\nАнгелина заметила три тарелки.\n\nАнгелина: Они опять?\n\nНика: Работа.\n\nАнгелина: Я не спрашивала, в каком они офисе.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/birthday-friend.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "В дверь позвонили. Ангелина стояла на площадке с мятым пакетом из кондитерской и двумя бумажными коронами.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ну что, официально можешь самостоятельно подписывать все свои ужасные решения!",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Она надела корону мне на голову. Вторая порвалась у неё в пальцах.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Я неожиданно рассмеялась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Ангелина заметила три тарелки.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Они опять?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Работа.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я не спрашивала, в каком они офисе.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_c1"
+    },
+    {
+      "id": "wn_c1",
+      "kind": "narrative",
+      "text": "Как ответить Ангелине?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/birthday-friend.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "wn_c1_a",
+          "text": "«Мне правда обидно».",
+          "nextSceneId": "wn_c1a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c1",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "wn_c1_b",
+          "text": "«Всё нормально. Давай не об этом».",
+          "nextSceneId": "wn_c1b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c1",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_c1a",
+      "kind": "narrative",
+      "text": "Ника: Я даже продукты специально купила. Зачем я всё это делаю?\n\nАнгелина: Потому что хочется, чтобы однажды получилось. Это не глупо.\n\nАнгелина убрала две тарелки и поставила рядом свою.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/birthday-friend.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я даже продукты специально купила. Зачем я всё это делаю?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Потому что хочется, чтобы однажды получилось. Это не глупо.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Ангелина убрала две тарелки и поставила рядом свою.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_cake"
+    },
+    {
+      "id": "wn_c1b",
+      "kind": "narrative",
+      "text": "Ника: Я давно привыкла.\n\nАнгелина: Ага. Тогда зачем третья тарелка?\n\nЯ спрятала нож под полотенцем. Ангелина не стала продолжать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/birthday.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я давно привыкла.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ага. Тогда зачем третья тарелка?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я спрятала нож под полотенцем. Ангелина не стала продолжать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_cake"
+    },
+    {
+      "id": "wn_cake",
+      "kind": "narrative",
+      "text": "Ангелина: Давай сначала съедим торт. Потом покажу тебе место.\n\nНика: Какое место?\n\nАнгелина: «Гул». Там концерт. И кое-кто хочет посмотреть твои фотографии.\n\nНика: Мои?\n\nАнгелина: Представляешь, у тебя есть жизнь помимо этого стола.\n\nЯ задула свечу. В углу кухни молчал старый магнитофон отца.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/birthday-friend.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Давай сначала съедим торт. Потом покажу тебе место.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Какое место?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "«Гул». Там концерт. И кое-кто хочет посмотреть твои фотографии.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Мои?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Представляешь, у тебя есть жизнь помимо этого стола.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я задула свечу. В углу кухни молчал старый магнитофон отца.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_school"
+    },
+    {
+      "id": "wn_school",
+      "kind": "narrative",
+      "text": "Я смотрела из-за кулис на шестой ряд. Два стула были пустыми.\n\nМама обещала прийти ещё утром. Я показала ей платье три раза, чтобы она точно не перепутала день.\n\nНа репетиции я знала все слова. На сцене забыла даже первое.\n\nПосле выступления учительница протянула мне грамоту.\n\nУчительница: Молодец, Ника. Тебя кто-нибудь забирает?\n\nНика: Папа уже едет.\n\nЯ придумала это быстрее, чем успела испугаться.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Школа · 11 лет",
+        "cg": "assets/white-noise/ep1/school.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я смотрела из-за кулис на шестой ряд. Два стула были пустыми.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/school.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мама обещала прийти ещё утром. Я показала ей платье три раза, чтобы она точно не перепутала день.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/school.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "На репетиции я знала все слова. На сцене забыла даже первое.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/school.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "После выступления учительница протянула мне грамоту.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/school.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Молодец, Ника. Тебя кто-нибудь забирает?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/school.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Учительница"
+        },
+        {
+          "text": "Папа уже едет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/school.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я придумала это быстрее, чем успела испугаться.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/school.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_father"
+    },
+    {
+      "id": "wn_father",
+      "kind": "narrative",
+      "text": "Позднее дома папа положил передо мной коробку конфет.\n\nПапа: Прости, соня, завал был. На следующем обязательно.\n\nОн устало снял куртку, поцеловал меня в макушку и ушёл отвечать на звонок.\n\nЯ не плакала. Только положила грамоту на дальнюю полку.\n\nСледующее выступление прошло без меня. Я сказала, что у меня болит живот.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Дом · 11 лет",
+        "cg": "assets/white-noise/ep1/father.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Позднее дома папа положил передо мной коробку конфет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/father.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Прости, соня, завал был. На следующем обязательно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/father.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Папа"
+        },
+        {
+          "text": "Он устало снял куртку, поцеловал меня в макушку и ушёл отвечать на звонок.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/father.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Я не плакала. Только положила грамоту на дальнюю полку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/father.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Следующее выступление прошло без меня. Я сказала, что у меня болит живот.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/father.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_ribbon"
+    },
+    {
+      "id": "wn_ribbon",
+      "kind": "narrative",
+      "text": "В настоящем Ангелина достаёт из пакета белую ленту из кружева.\n\nАнгелина: Слушай, тебе уже можно наконец сделать именно то, что хочется. Без объяснительной.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · настоящее",
+        "cg": "assets/white-noise/ep1/birthday-friend.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "В настоящем Ангелина достаёт из пакета белую ленту из кружева.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Слушай, тебе уже можно наконец сделать именно то, что хочется. Без объяснительной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/birthday-friend.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_bus_stop"
+    },
+    {
+      "id": "wn_bus_stop",
+      "kind": "narrative",
+      "text": "В школе я сидела на последней парте и рисовала на полях лица. Не те, которые видела, а те, которые хотела увидеть в зеркале.\n\nОднажды на остановке Ангелина спросила, почему я всегда иду домой в одну сторону и сразу разворачиваюсь обратно.\n\nАнгелина: Тебя там ждут?\n\nНика: Да.\n\nАнгелина: Тогда почему ты здесь уже сорок минут?\n\nЯ не нашлась что ответить.\n\nОна показала на компанию у заброшенного павильона.\n\nАнгелина: Пошли. Мы просто слушаем музыку.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · 16 лет",
+        "cg": "assets/white-noise/ep1/bus-stop.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "В школе я сидела на последней парте и рисовала на полях лица. Не те, которые видела, а те, которые хотела увидеть в зеркале.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Однажды на остановке Ангелина спросила, почему я всегда иду домой в одну сторону и сразу разворачиваюсь обратно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Тебя там ждут?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Да.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Тогда почему ты здесь уже сорок минут?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я не нашлась что ответить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Она показала на компанию у заброшенного павильона.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Пошли. Мы просто слушаем музыку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_company"
+    },
+    {
+      "id": "wn_company",
+      "kind": "narrative",
+      "text": "Там меня впервые спросили, что я думаю о песне, а не почему у меня по геометрии тройка. Даня дал мне наушники, а Оля показала, как делать подводку, чтобы глаза казались больше.\n\nВечер растянулся на часы.\n\nКто-то открыл бутылку; кто-то закурил. Я тоже попробовала. Мне стало плохо, но я сделала вид, что смешно.\n\nКогда я вернулась домой, мать даже не заметила, что я пропустила ужин.\n\nПотом были новые вечера. Пропущенные уроки, от которых становилось неловко. Сигаретный запах, который не удавалось отстирать из толстовки. Утром телефон был полон сообщений. За это я цеплялась.\n\nЯ не стала другой за одну ночь. Просто с каждым днём было легче не возвращаться домой.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "У павильона · 16 лет",
+        "cg": "assets/white-noise/ep1/teen-group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Там меня впервые спросили, что я думаю о песне, а не почему у меня по геометрии тройка. Даня дал мне наушники, а Оля показала, как делать подводку, чтобы глаза казались больше.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/teen-group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Вечер растянулся на часы.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/teen-group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Кто-то открыл бутылку; кто-то закурил. Я тоже попробовала. Мне стало плохо, но я сделала вид, что смешно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/teen-group.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Когда я вернулась домой, мать даже не заметила, что я пропустила ужин.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/teen-group.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Потом были новые вечера. Пропущенные уроки, от которых становилось неловко. Сигаретный запах, который не удавалось отстирать из толстовки. Утром телефон был полон сообщений. За это я цеплялась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/teen-group.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Я не стала другой за одну ночь. Просто с каждым днём было легче не возвращаться домой.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/teen-group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_friend_boundary"
+    },
+    {
+      "id": "wn_friend_boundary",
+      "kind": "narrative",
+      "text": "Однажды Ангелина осталась со мной на остановке, пока не приехал автобус.\n\nАнгелина: Если кто-нибудь говорит, что ты обязана делать всё, что он хочет, чтобы быть своей, пусть идёт к чёрту.\n\nНика: А если все остальные так делают?\n\nАнгелина: Тогда пусть идут компанией.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · 16 лет",
+        "cg": "assets/white-noise/ep1/bus-stop.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Однажды Ангелина осталась со мной на остановке, пока не приехал автобус.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Если кто-нибудь говорит, что ты обязана делать всё, что он хочет, чтобы быть своей, пусть идёт к чёрту.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "А если все остальные так делают?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Тогда пусть идут компанией.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus-stop.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_shelf"
+    },
+    {
+      "id": "wn_shelf",
+      "kind": "narrative",
+      "text": "На моей полке теперь стоят две фотографии: моя первая съёмка и та самая школьная грамота.\n\nЯ не выбросила ни одну.\n\nНе потому, что мне хотелось вернуться. Потому что обе принадлежали мне.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · настоящее",
+        "cg": "assets/white-noise/ep1/camera.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На моей полке теперь стоят две фотографии: моя первая съёмка и та самая школьная грамота.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/camera.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не выбросила ни одну.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/camera.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Не потому, что мне хотелось вернуться. Потому что обе принадлежали мне.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/camera.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_makeup"
+    },
+    {
+      "id": "wn_makeup",
+      "kind": "narrative",
+      "text": "Ангелина включила свет вокруг зеркала.\n\nАнгелина: Ну, покажи мне свою лесную призрачиню.\n\nНика: Не призрачиню. Это проект.\n\nАнгелина: Дай сюда проект.\n\nСине-серые волосы, тонкие серебряные узоры под глазами, белое кружево и маленькая диадема. Эльфийские ушки я купила в театральном магазине ещё летом, для автопортрета. Ангелина помогла закрепить их, чтобы ничего не сваливалось.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 22:02",
+        "cg": "assets/white-noise/ep1/vanity.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ангелина включила свет вокруг зеркала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/vanity.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ну, покажи мне свою лесную призрачиню.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/vanity.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Не призрачиню. Это проект.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/vanity.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Дай сюда проект.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/vanity.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Сине-серые волосы, тонкие серебряные узоры под глазами, белое кружево и маленькая диадема. Эльфийские ушки я купила в театральном магазине ещё летом, для автопортрета. Ангелина помогла закрепить их, чтобы ничего не сваливалось.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/vanity.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_self_image"
+    },
+    {
+      "id": "wn_self_image",
+      "kind": "narrative",
+      "text": "Я смотрела на себя и не могла решить: это маска или наконец лицо, которое я придумала сама.\n\nАнгелина: Ты такая красивая.\n\nНика: Не слишком?\n\nАнгелина: Ты. Не слишком.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/portrait.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я смотрела на себя и не могла решить: это маска или наконец лицо, которое я придумала сама.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/portrait.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ты такая красивая.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/portrait.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Не слишком?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/portrait.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ты. Не слишком.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/portrait.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_c2"
+    },
+    {
+      "id": "wn_c2",
+      "kind": "narrative",
+      "text": "Что Ника решает сделать с автопортретом?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/portrait.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "wn_c2_a",
+          "text": "Выложить его под своим именем.",
+          "nextSceneId": "wn_c2a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c2",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "wn_c2_b",
+          "text": "Оставить снимок личным, под псевдонимом «Шум».",
+          "nextSceneId": "wn_c2b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c2",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "wn_c2_c",
+          "text": "Попросить Ангелину сделать совместный кадр.",
+          "nextSceneId": "wn_c2c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c2",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_c2a",
+      "kind": "narrative",
+      "text": "Я оставила фотографию без фильтра и подписала: «Это тоже я».\n\nВпервые мне хотелось, чтобы увидели именно меня.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/camera.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я оставила фотографию без фильтра и подписала: «Это тоже я».",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/camera.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Впервые мне хотелось, чтобы увидели именно меня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/camera.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_gul"
+    },
+    {
+      "id": "wn_c2b",
+      "kind": "narrative",
+      "text": "Я сохранила кадр в закрытую папку. Может быть, однажды я сама решу, кому его показать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/camera.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я сохранила кадр в закрытую папку. Может быть, однажды я сама решу, кому его показать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/camera.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_gul"
+    },
+    {
+      "id": "wn_c2c",
+      "kind": "narrative",
+      "text": "Ангелина скорчила гримасу, и мы обе попали в зеркало.\n\nЯ не стала переснимать. Вот этой фотографии я бы поверила через десять лет.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/vanity.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ангелина скорчила гримасу, и мы обе попали в зеркало.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/vanity.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не стала переснимать. Вот этой фотографии я бы поверила через десять лет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/vanity.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_gul"
+    },
+    {
+      "id": "wn_gul",
+      "kind": "narrative",
+      "text": "Мне нравилось это место ещё до того, как я в нём оказалась: здесь стены были заклеены афишами, никто не спрашивал возраст моих идей.\n\nАнгелина потянула меня к стене с отпечатками фотографий.\n\nАнгелина: Видишь? У тебя вот эта серия с остановками лучше половины того, что здесь висит.\n\nНика: Ты их показывала кому-то?\n\nАнгелина: Один знакомый помогает ребятам с выставками. Только снимки, которые ты сама выложила. Без твоих личных.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · 22:38",
+        "cg": "assets/white-noise/ep1/venue.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Мне нравилось это место ещё до того, как я в нём оказалась: здесь стены были заклеены афишами, никто не спрашивал возраст моих идей.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ангелина потянула меня к стене с отпечатками фотографий.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Видишь? У тебя вот эта серия с остановками лучше половины того, что здесь висит.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Ты их показывала кому-то?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Один знакомый помогает ребятам с выставками. Только снимки, которые ты сама выложила. Без твоих личных.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_light"
+    },
+    {
+      "id": "wn_light",
+      "kind": "narrative",
+      "text": "На лестнице погас свет.\n\nКто-то в коридоре ругнулся. Затем раздался смех и снова включилась подсветка.\n\nЯ подняла фотоаппарат и поймала узкую полоску света на стене.\n\nМужской голос: Подожди. Не снимай против прожектора, сгорит весь кадр.\n\nЯ обернулась.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · коридор",
+        "cg": "assets/white-noise/ep1/venue.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На лестнице погас свет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Кто-то в коридоре ругнулся. Затем раздался смех и снова включилась подсветка.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Я подняла фотоаппарат и поймала узкую полоску света на стене.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Подожди. Не снимай против прожектора, сгорит весь кадр.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Мужской голос"
+        },
+        {
+          "text": "Я обернулась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/venue.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_mark"
+    },
+    {
+      "id": "wn_mark",
+      "kind": "narrative",
+      "text": "Высокий парень в потёртой чёрной куртке прислонился к стене. Короткая тёмная стрижка открывала лоб с маленьким старым шрамом. На пальце — старое серебряное кольцо с царапиной.\n\nОн не выглядел так, словно собирался понравиться кому-то. Когда улыбнулся, я поняла, что ошиблась.\n\nМарк: Извини. Сам снимаю иногда. Не удержался.\n\nНика: Вмешиваться тоже любишь?\n\nМарк: Только если вижу, что могу помочь.\n\nАнгелина: Марк, это Ника. У неё сегодня день рождения.\n\nМарк: Серьёзно? Сколько?\n\nНика: Восемнадцать.\n\nМарк: Тогда с совершеннолетием. Мне двадцать три. Но благоразумия это не добавило.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул»",
+        "cg": "assets/white-noise/ep1/mark.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Высокий парень в потёртой чёрной куртке прислонился к стене. Короткая тёмная стрижка открывала лоб с маленьким старым шрамом. На пальце — старое серебряное кольцо с царапиной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он не выглядел так, словно собирался понравиться кому-то. Когда улыбнулся, я поняла, что ошиблась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Извини. Сам снимаю иногда. Не удержался.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Вмешиваться тоже любишь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Только если вижу, что могу помочь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Марк, это Ника. У неё сегодня день рождения.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Серьёзно? Сколько?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Восемнадцать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Тогда с совершеннолетием. Мне двадцать три. Но благоразумия это не добавило.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn_photo_talk"
+    },
+    {
+      "id": "wn_photo_talk",
+      "kind": "narrative",
+      "text": "Он спросил, как я сделала снимок пустой остановки, и я рассказала. Впервые за долгое время мне не хотелось сворачивать разговор.\n\nМарк: Я подумал, там кто-то должен появиться.\n\nНика: Там и должна быть пустота.\n\nМарк: Понял. Тогда классный кадр.\n\nАнгелина смотрела на нас, улыбаясь чуть меньше обычного.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул»",
+        "cg": "assets/white-noise/ep1/first-meeting.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Он спросил, как я сделала снимок пустой остановки, и я рассказала. Впервые за долгое время мне не хотелось сворачивать разговор.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/first-meeting.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я подумал, там кто-то должен появиться.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/first-meeting.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Там и должна быть пустота.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/first-meeting.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Понял. Тогда классный кадр.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/first-meeting.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Ангелина смотрела на нас, улыбаясь чуть меньше обычного.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/first-meeting.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_debt"
+    },
+    {
+      "id": "wn_debt",
+      "kind": "narrative",
+      "text": "С лестницы кто-то крикнул:\n\nДаня: Марк, тебя Вадим ищет. Сказал, чтобы до завтра всё было.\n\nМарк перестал улыбаться. Он ответил коротко и отвернулся.\n\nМарк: Я знаю.\n\nНика: Всё в порядке?\n\nМарк: Да так. Не умею вовремя возвращать чужие вещи.\n\nВ этот момент он мог сказать что угодно, и я бы, наверное, поверила. Но Ангелина заметила, как он сжал ключи в ладони.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул»",
+        "cg": "assets/white-noise/ep1/mark-worry.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "С лестницы кто-то крикнул:",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark-worry.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Марк, тебя Вадим ищет. Сказал, чтобы до завтра всё было.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark-worry.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "Марк перестал улыбаться. Он ответил коротко и отвернулся.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark-worry.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Я знаю.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark-worry.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Всё в порядке?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark-worry.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Да так. Не умею вовремя возвращать чужие вещи.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark-worry.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "В этот момент он мог сказать что угодно, и я бы, наверное, поверила. Но Ангелина заметила, как он сжал ключи в ладони.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark-worry.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_pressure"
+    },
+    {
+      "id": "wn_pressure",
+      "kind": "narrative",
+      "text": "Даня предложил выпить за меня.\n\nАнгелина: У Ники ещё торт был.\n\nДаня: Торт — это дома. Здесь по-взрослому.\n\nМарк забрал у него бумажный стаканчик и поставил на парапет.\n\nМарк: Она сама решит.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор · 23:12",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Даня предложил выпить за меня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "У Ники ещё торт был.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Торт — это дома. Здесь по-взрослому.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "Марк забрал у него бумажный стаканчик и поставил на парапет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Она сама решит.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn_c3"
+    },
+    {
+      "id": "wn_c3",
+      "kind": "narrative",
+      "text": "Как Ника реагирует на давление компании?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "wn_c3_a",
+          "text": "«Я не хочу. Не уговаривайте».",
+          "nextSceneId": "wn_c3a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c3",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "wn_c3_b",
+          "text": "«Я сама разберусь», без объяснений.",
+          "nextSceneId": "wn_c3b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c3",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "wn_c3_c",
+          "text": "Согласиться, чтобы не выделяться.",
+          "nextSceneId": "wn_c3c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c3",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_c3a",
+      "kind": "narrative",
+      "text": "Марк отступил на шаг и кивнул. Ангелина улыбнулась.\n\nДаня: Ладно-ладно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Марк отступил на шаг и кивнул. Ангелина улыбнулась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ладно-ладно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Даня"
+        }
+      ],
+      "nextSceneId": "wn_walk_offer"
+    },
+    {
+      "id": "wn_c3b",
+      "kind": "narrative",
+      "text": "Ника: И не надо решать за меня, Марк.\n\nМарк: Ладно. Извини.\n\nДаня пожал плечами. Я почувствовала, как сердце стучит от одного слова.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "И не надо решать за меня, Марк.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ладно. Извини.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Даня пожал плечами. Я почувствовала, как сердце стучит от одного слова.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_walk_offer"
+    },
+    {
+      "id": "wn_c3c",
+      "kind": "narrative",
+      "text": "Мне хотелось, чтобы вечер не закончился на неловкости. Я взяла стаканчик, но радости не прибавилось.\n\nАнгелина тихо спросила, всё ли нормально.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Мне хотелось, чтобы вечер не закончился на неловкости. Я взяла стаканчик, но радости не прибавилось.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ангелина тихо спросила, всё ли нормально.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_walk_offer"
+    },
+    {
+      "id": "wn_walk_offer",
+      "kind": "narrative",
+      "text": "Марк: Соскочим отсюда? Тут всё равно ничего не слышно. Есть нормальный двор рядом.\n\nАнгелина посмотрела на него.\n\nАнгелина: Давай без приключений.\n\nМарк: Я же не ворую людей, Гель.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Соскочим отсюда? Тут всё равно ничего не слышно. Есть нормальный двор рядом.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Ангелина посмотрела на него.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Давай без приключений.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я же не ворую людей, Гель.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn_c4"
+    },
+    {
+      "id": "wn_c4",
+      "kind": "narrative",
+      "text": "С кем выйти на несколько минут?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "wn_c4_a",
+          "text": "Пойти с Марком на освещённую улицу; Ангелина знает, где мы.",
+          "nextSceneId": "wn_c4a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c4",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "wn_c4_b",
+          "text": "Остаться с Ангелиной; предложить Марку присоединиться.",
+          "nextSceneId": "wn_c4b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c4",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "wn_c4_c",
+          "text": "Выйти одной на несколько минут.",
+          "nextSceneId": "wn_c4c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c4",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_c4a",
+      "kind": "narrative",
+      "text": "За воротами мы остановились под фонарём. Марк говорил про работу на складе и про то, что бросил колледж. Когда я спросила о семье, он ответил, что с матерью давно не разговаривает.\n\nМарк: А ты? Ангелина говорит, тебе дома скучно.\n\nНика: Скучно — не то слово.\n\nМарк: Когда некуда возвращаться, начинаешь возвращаться к людям.\n\nОн посмотрел на меня. Я вдруг почувствовала, что он понимает именно то, чего я сама не могла объяснить.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Улица",
+        "cg": "assets/white-noise/ep1/courtyard.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "За воротами мы остановились под фонарём. Марк говорил про работу на складе и про то, что бросил колледж. Когда я спросила о семье, он ответил, что с матерью давно не разговаривает.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/courtyard.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "А ты? Ангелина говорит, тебе дома скучно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/courtyard.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Скучно — не то слово.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/courtyard.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Когда некуда возвращаться, начинаешь возвращаться к людям.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/courtyard.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он посмотрел на меня. Я вдруг почувствовала, что он понимает именно то, чего я сама не могла объяснить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/courtyard.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_contact"
+    },
+    {
+      "id": "wn_c4b",
+      "kind": "narrative",
+      "text": "Ангелина: Вот. Нормально же можно.\n\nВтроём мы стояли под навесом. Марк пошутил про её порванную корону, Ангелина впервые засмеялась при нём за вечер.\n\nПозже он негромко сказал мне: «Не думай, что я обиделся. Ты никому ничего не должна».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Под навесом",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Вот. Нормально же можно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Втроём мы стояли под навесом. Марк пошутил про её порванную корону, Ангелина впервые засмеялась при нём за вечер.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Позже он негромко сказал мне: «Не думай, что я обиделся. Ты никому ничего не должна».",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_contact"
+    },
+    {
+      "id": "wn_c4c",
+      "kind": "narrative",
+      "text": "Я вышла к фонарям и посмотрела, как люди в окнах соседних домов ставят чайники.\n\nКогда вернулась, Марк сидел на подоконнике с телефоном.\n\nМарк: Всё нормально?\n\nНика: Ага. Просто иногда надо побыть одной.\n\nМарк: Понимаю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Улица",
+        "cg": "assets/white-noise/ep1/alone.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я вышла к фонарям и посмотрела, как люди в окнах соседних домов ставят чайники.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/alone.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Когда вернулась, Марк сидел на подоконнике с телефоном.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/mark.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Всё нормально?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/alone.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Ага. Просто иногда надо побыть одной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/alone.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Понимаю.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/alone.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn_contact"
+    },
+    {
+      "id": "wn_contact",
+      "kind": "narrative",
+      "text": "В очередной паузе Марк спросил:\n\nМарк: Ты завтра свободна?\n\nНика: М-м. Не знаю.\n\nМарк: Будет маленькая вечеринка. Не такая. Там ребята, с которыми я делаю музыку.\n\nОн написал номер в мой телефон, после того как я согласилась обменяться контактами.\n\nНа прощание он не стал обнимать меня без спроса. Просто протянул кулак, и я ответила тем же.\n\nМарк: До завтра, шумная.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор",
+        "cg": "assets/white-noise/ep1/group.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "В очередной паузе Марк спросил:",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ты завтра свободна?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "М-м. Не знаю.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Будет маленькая вечеринка. Не такая. Там ребята, с которыми я делаю музыку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он написал номер в мой телефон, после того как я согласилась обменяться контактами.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "На прощание он не стал обнимать меня без спроса. Просто протянул кулак, и я ответила тем же.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "До завтра, шумная.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/group.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn_bus"
+    },
+    {
+      "id": "wn_bus",
+      "kind": "narrative",
+      "text": "Ангелина: Ника.\n\nНика: А?\n\nАнгелина: Только не влюбляйся в него за один вечер.\n\nНика: Да ладно тебе.\n\nАнгелина: Не шучу. Он иногда делает красивый жест. А потом всё остальное приходится исправлять кому-нибудь другому.\n\nНика: Вы… просто знакомые?\n\nАнгелина: Мы были в одной компании. Этого достаточно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Автобус · 00:04",
+        "cg": "assets/white-noise/ep1/bus.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ника.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "А?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Только не влюбляйся в него за один вечер.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Да ладно тебе.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Не шучу. Он иногда делает красивый жест. А потом всё остальное приходится исправлять кому-нибудь другому.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Вы… просто знакомые?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/bus.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Мы были в одной компании. Этого достаточно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_warning"
+    },
+    {
+      "id": "wn_warning",
+      "kind": "narrative",
+      "text": "Мне стало любопытно, о чём она умалчивает. Но одновременно я разозлилась: почему мне нельзя хоть раз просто порадоваться?\n\nОна заметила выражение моего лица.\n\nАнгелина: Я не запрещаю. Просто если что-то тебя смутит, не убеждай себя, будто тебе показалось.\n\nНа экране телефона загорелось новое сообщение.\n\nМарк: Завтра в 23 у старого бассейна. Приходи. Хочу показать тебе кое-что.\n\nЧерез несколько секунд:\n\nМарк: Только не говори Ангелине. Она всё усложняет.\n\nЯ перечитала последнюю строчку.\n\nВ первую секунду почувствовала себя избранной.\n\nВо вторую — вспомнила Ангелину у пустых тарелок.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Автобус",
+        "cg": "assets/white-noise/ep1/nika-bus.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Мне стало любопытно, о чём она умалчивает. Но одновременно я разозлилась: почему мне нельзя хоть раз просто порадоваться?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она заметила выражение моего лица.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Я не запрещаю. Просто если что-то тебя смутит, не убеждай себя, будто тебе показалось.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "На экране телефона загорелось новое сообщение.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Завтра в 23 у старого бассейна. Приходи. Хочу показать тебе кое-что.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Через несколько секунд:",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Только не говори Ангелине. Она всё усложняет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я перечитала последнюю строчку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "В первую секунду почувствовала себя избранной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Во вторую — вспомнила Ангелину у пустых тарелок.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_c5"
+    },
+    {
+      "id": "wn_c5",
+      "kind": "narrative",
+      "text": "Что Ника делает с приглашением?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Автобус",
+        "cg": "assets/white-noise/ep1/bus.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "wn_c5_a",
+          "text": "Показать Ангелине сообщение.",
+          "nextSceneId": "wn_c5a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c5",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "wn_c5_b",
+          "text": "Спросить Марка, почему это секрет.",
+          "nextSceneId": "wn_c5b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c5",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "wn_c5_c",
+          "text": "Убрать телефон, ничего не отвечая.",
+          "nextSceneId": "wn_c5c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c5",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_c5a",
+      "kind": "narrative",
+      "text": "Ангелина прочла дважды.\n\nАнгелина: Господи. Опять бассейн?\n\nНика: Что значит «опять»?\n\nОна не ответила сразу. Автобус резко затормозил.\n\nАнгелина: В прошлый раз после этой вечеринки Даня сутки не отвечал никому. Я не знаю всей правды. Но если поедешь, не исчезай.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Автобус",
+        "cg": "assets/white-noise/ep1/angelina-bus.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ангелина прочла дважды.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Господи. Опять бассейн?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Что значит «опять»?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Она не ответила сразу. Автобус резко затормозил.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "В прошлый раз после этой вечеринки Даня сутки не отвечал никому. Я не знаю всей правды. Но если поедешь, не исчезай.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/angelina-bus.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn_goodbye"
+    },
+    {
+      "id": "wn_c5b",
+      "kind": "narrative",
+      "text": "Ника: Почему не говорить Ангелине?\n\nМарк: Старая история. Она меня не любит. Объясню лично.\n\nНика: Я не обещаю ничего скрывать.\n\nМарк прочитал сообщение, но не ответил.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Автобус",
+        "cg": "assets/white-noise/ep1/nika-bus.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Почему не говорить Ангелине?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Старая история. Она меня не любит. Объясню лично.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я не обещаю ничего скрывать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Марк прочитал сообщение, но не ответил.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_goodbye"
+    },
+    {
+      "id": "wn_c5c",
+      "kind": "narrative",
+      "text": "Я выключила экран прежде, чем Ангелина успела взглянуть.\n\nАнгелина: Кто там?\n\nНика: Позже расскажу.\n\nВ чёрном стекле на секунду отразилось моё лицо. Я вдруг не узнала улыбку.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Автобус",
+        "cg": "assets/white-noise/ep1/nika-bus.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я выключила экран прежде, чем Ангелина успела взглянуть.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Кто там?",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Позже расскажу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "В чёрном стекле на секунду отразилось моё лицо. Я вдруг не узнала улыбку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/nika-bus.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_goodbye"
+    },
+    {
+      "id": "wn_goodbye",
+      "kind": "narrative",
+      "text": "Автобус остановился у моего двора. Ангелина хотела проводить меня до подъезда, но я показала на горящее окно кухни.\n\nНика: Дальше сама.\n\nОна обняла меня и ушла.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор дома",
+        "cg": "assets/white-noise/ep1/alone.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Автобус остановился у моего двора. Ангелина хотела проводить меня до подъезда, но я показала на горящее окно кухни.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/alone.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Дальше сама.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/alone.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Она обняла меня и ушла.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/alone.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_last_message"
+    },
+    {
+      "id": "wn_last_message",
+      "kind": "narrative",
+      "text": "Дома мама прислала голосовое:\n\nМама: Ты спишь? Я тебя люблю. С днём рождения ещё раз.\n\nЯ прослушала его целиком.\n\nПотом открыла переписку с Марком. Приглашение всё ещё было там.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/final-home.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Дома мама прислала голосовое:",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/final-home.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ты спишь? Я тебя люблю. С днём рождения ещё раз.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/final-home.webp",
+            "motion": "drift-left",
+            "camera": "medium",
+            "transition": "fade"
+          },
+          "speaker": "Мама"
+        },
+        {
+          "text": "Я прослушала его целиком.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/final-home.webp",
+            "motion": "push-in",
+            "camera": "close",
+            "transition": "fade"
+          }
+        },
+        {
+          "text": "Потом открыла переписку с Марком. Приглашение всё ещё было там.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/final-home.webp",
+            "motion": "drift-right",
+            "camera": "medium",
+            "transition": "fade"
+          }
+        }
+      ],
+      "nextSceneId": "wn_end"
+    },
+    {
+      "id": "wn_end",
+      "kind": "terminal",
+      "text": "Впервые за долгое время кто-то ждал от меня ответа. И впервые мне было страшно, что именно этот ответ может стоить слишком дорого.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира",
+        "cg": "assets/white-noise/ep1/final-home.webp",
+        "camera": "wide",
+        "motion": "reveal",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Впервые за долгое время кто-то ждал от меня ответа. И впервые мне было страшно, что именно этот ответ может стоить слишком дорого.",
+          "presentation": {
+            "cg": "assets/white-noise/ep1/final-home.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ]
+    }
+  ]
+}

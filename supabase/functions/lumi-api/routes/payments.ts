@@ -372,6 +372,11 @@ export async function handlePaymentStatus(
   try { player = await verifiedPlayer(request, dependencies); }
   catch { return jsonResponse({ error: 'UNAUTHORIZED' }, 401); }
 
+  const query=new URL(request.url).searchParams;
+  if(query.get('storyId')==='white-noise'&&query.get('seasonId')==='season-1'){
+    // Premiere only. Owner may preconfigure a price, but no season checkout exists.
+    return jsonResponse({season1Owned:false,priceStars:0,seasonSaleAvailable:false,episodeRewindPriceStars:player.freeAccess===true?0:dependencies.rewindPriceStars,storyId:'white-noise',seasonId:'season-1'});
+  }
   const target = requestedSeasonFromUrl(request);
   if (!target) return jsonResponse({ error: 'INVALID_SEASON' }, 400);
 

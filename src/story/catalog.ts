@@ -93,6 +93,24 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
       { number: '05', title: 'Последний рассвет' },
     ],
   },
+  {
+    id: 'white-noise',
+    order: 5,
+    title: 'Белый шум',
+    genre: 'Психологическая драма',
+    description: 'Ника мечтала быть нужной. На восемнадцатилетие она встречает Марка, и ей предстоит понять, где заканчивается любовь и начинается зависимость.',
+    coverAsset: 'assets/white-noise/ep1/cover.webp',
+    seasonLabel: 'Сезон 1',
+    available: true,
+    pilot: true,
+    episodes: [
+      { number: '01', id: 'white-noise-s1-e1', title: 'Никто не ждёт' },
+      { number: '02', title: 'Только мы' },
+      { number: '03', title: 'Не говори никому' },
+      { number: '04', title: 'Цена молчания' },
+      { number: '05', title: 'Кем я стала' },
+    ],
+  },
 ];
 
 export function getStoryCatalogEntry(storyId: string): StoryCatalogEntry {

@@ -7,6 +7,7 @@ export type RewindTarget = {
 };
 
 export const EPISODE_REWIND_TARGETS = {
+  'white-noise-s1-e1': { storyId:'white-noise', seasonId:'season-1', index:0, startSceneId:'wn_birthday', terminalSceneIds:['wn_end'] },
   'midnight-pulse-s1-e2': {
     storyId: 'midnight-pulse', seasonId: 'season-1', index: 1,
     startSceneId: 'e2_roof', terminalSceneIds: ['e2_end'],
