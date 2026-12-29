@@ -13,6 +13,7 @@ export type ProgressDto = {
 
 export type BootstrapResponse = {
   continuationAvailable?:boolean;
+  whiteNoiseE3Available?:boolean;
   playerId: string;
   telegramUserId: number;
   adminAnalytics?: boolean;
@@ -35,6 +36,7 @@ export type PaymentStatusResponse = {
   season1Owned: boolean;
   /** Optional staged-release capability for selected continuations. */
   continuationAvailable?:boolean;
+  whiteNoiseE3Available?:boolean;
   seasonSaleAvailable?:boolean;
   priceStars: number;
   episodeRewindPriceStars?: number;

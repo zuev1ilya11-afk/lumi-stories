@@ -29,12 +29,10 @@ export class AudioMixer {
   const previousKey=this.sceneKey,previousEffect=this.effectKey();
   this.cue=cue;this.sceneKey=sceneKey;
   if(!cue){this.halt();return;}
-  if(previousKey!==sceneKey||(!this.effectKey()&&previousEffect)){
-   // Cancel a delayed decode from a previous scene/beat. An already audible
-   // short event can finish naturally in the same scene.
-   if(previousKey!==sceneKey||!this.voices.has('effect'))this.stop('effect');
-   else if(this.requests.get('effect')!==this.voices.get('effect')?.request)this.requests.delete('effect');
-  }
+  // The event belongs to the exact authored beat. Stop the old voice AND
+  // invalidate pending decode on any event/scene boundary, even when the
+  // next beat is in the same scene. Music and real ambience are independent.
+  if(previousKey!==sceneKey||previousEffect!==this.effectKey())this.stop('effect');
   this.refresh();
  }
  setTyping(value:boolean){this.typing=value;this.refresh();}
@@ -79,7 +77,7 @@ export class AudioMixer {
  private gain(voice:Voice,level:number,time=.20){const now=this.context!.currentTime;try{voice.gain.gain.cancelScheduledValues(now);voice.gain.gain.setTargetAtTime(level,now,time);}catch{/* closed context */}}
  private fadeStop(voice:Voice,gentle=false){if(!this.context)return;this.gain(voice,0,gentle ? .18 : .045);try{voice.source.stop(this.context.currentTime+(gentle ? .85 : .2));}catch{/* source already ended */}}
  private stopRetiringMusic(){for(const old of this.retiringMusic)this.fadeStop(old);this.retiringMusic.clear();}
- private stop(channel:Channel){if(channel==='music')this.stopRetiringMusic();this.requests.delete(channel);const voice=this.voices.get(channel);if(voice){this.voices.delete(channel);this.fadeStop(voice);}}
+ private stop(channel:Channel){if(channel==='music')this.stopRetiringMusic();this.requests.delete(channel);const voice=this.voices.get(channel);if(voice){this.voices.delete(channel);if(channel==='effect'||channel==='typing'){this.gain(voice,0,.01);try{voice.source.stop(this.context!.currentTime+.04);}catch{/* already ended */}}else this.fadeStop(voice);}}
  private halt(){this.generation++;for(const channel of ['music','ambient','typing','effect'] as const)this.stop(channel);}
  private refresh(){
   if(!this.ready())return;

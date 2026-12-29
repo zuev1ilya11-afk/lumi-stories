@@ -99,14 +99,14 @@ it('registered production-shaped graph and backend exact IDs share the same sour
 
 import {cueForScene,correctVisualWeather} from '../features/audio/sceneAudio';
 import {getScenePresentation} from '../features/story/presentation';
-it('all E3 beats have location-specific ambience and exact authored event cues',()=>{
- const expected:Record<string,string>={'mem_ep3_01_case3:0':'phone','mem_ep3_01_after:0':'phone','mem_ep3_04:0':'chime','mem_ep3_21:1':'thud','mem_ep3_28:0':'chime','mem_ep3_28:4':'footstep','mem_ep3_29:0':'phone'};
+it('all E3 beats retain the score; only real weather and exact authored event cues',()=>{
+ const expected:Record<string,string>={'mem_ep3_01_case3:0':'phone','mem_ep3_01_after:0':'phone','mem_ep3_04:0':'chime','mem_ep3_17:2':'phone','mem_ep3_21:1':'thud','mem_ep3_28:0':'chime','mem_ep3_28:4':'footstep','mem_ep3_29:0':'phone'};
  let count=0;for(const s of e3.scenes)for(const [i,b] of s.beats!.entries()){
   const p=getScenePresentation(s,b),cue=cueForScene('memory-for-two',s,p,i);
-  expect(cue.ambient).toBeTruthy();expect(cue.effect).toBe(expected[s.id+':'+i]);
+  expect(cue.music).toBeTruthy();expect(cue.effect).toBe(expected[s.id+':'+i]);
   if(p.location?.includes('оранжерея')){expect(cue.ambient).toBe('rain-indoor');expect(correctVisualWeather(p,cue.ambient).ambient).not.toBe('rain');}
   if(p.location?.includes('северный корпус')||p.location?.includes('зимний двор'))expect(cue.ambient).toBe('rain');
-  if(p.location?.includes('комната')||p.location?.includes('холл')||p.location?.includes('резервное хранение'))expect(cue.ambient).not.toBe('rain');
+  if(p.location?.includes('комната')||p.location?.includes('холл')||p.location?.includes('резервное хранение'))expect(cue.ambient).toBeUndefined();
   count++;
  }expect(count).toBe(171);
 });

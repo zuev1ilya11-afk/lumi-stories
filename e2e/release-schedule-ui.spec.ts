@@ -11,8 +11,8 @@ for(const width of [320,390])test('scheduled White Noise chapters remain locked 
  await page.goto('/');await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id','white-noise');
  await expect(page.getByRole('button',{name:'Сезон 2'})).toBeDisabled();
  const rows=page.locator('.lumi-episode[data-state=planned]');
- await expect(rows).toHaveCount(5);await expect(rows.nth(0)).toContainText('12.01.2027');await expect(rows.nth(2)).toContainText('26.01.2027');await expect(rows.nth(4)).toContainText('09.02.2027');
- for(const row of await rows.all()){expect(await row.getAttribute('role')).toBeNull();expect(await row.getAttribute('data-release-at')).toContain('18:00:00+03:00')}
+ await expect(rows).toHaveCount(5);await expect(rows.nth(0)).toContainText('В разработке');await expect(rows.nth(2)).toContainText('26.01.2027');await expect(rows.nth(4)).toContainText('09.02.2027');
+ for(const [i,row] of (await rows.all()).entries()){expect(await row.getAttribute('role')).toBeNull();if(i===0)expect(await row.getAttribute('data-release-at')).toBeNull();else expect(await row.getAttribute('data-release-at')).toContain('18:00:00+03:00')}
  await rows.first().scrollIntoViewIfNeeded();
  await page.screenshot({path:test.info().outputPath('white-noise-dates-'+width+'.png'),animations:'disabled'});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(width);expect(store.saves).toHaveLength(0);

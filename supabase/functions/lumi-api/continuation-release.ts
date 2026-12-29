@@ -1,4 +1,4 @@
-// WN and Memory E3 are already active for this successor release. Pulse E3 is staged separately.
+// WN E2, Memory E3 and Pulse E3 stay active; only WN E3 is staged independently.
 // Explicit env false overrides a true default. No Roses release controls here.
 export const WHITE_NOISE_E2_DEFAULT_ENABLED=true;
 export function configuredContinuations(readEnv:(name:string)=>string|undefined){
@@ -20,8 +20,16 @@ export function memoryE3ReleaseEnabled(readEnv:(name:string)=>string|undefined):
  return (readEnv('LUMI_MEMORY_E3_ENABLED')??String(MEMORY_E3_DEFAULT_ENABLED))==='true';
 }
 
-// Stage API first; do not activate Pulse E3 until the approved frontend is live.
-export const PULSE_E3_DEFAULT_ENABLED=false;
+// Preserve previously released Pulse E3.
+export const PULSE_E3_DEFAULT_ENABLED=true;
 export function pulseE3ReleaseEnabled(readEnv:(name:string)=>string|undefined):boolean{
  return (readEnv('LUMI_PULSE_E3_ENABLED')??String(PULSE_E3_DEFAULT_ENABLED))==='true';
+}
+
+// Separate E3 gate: E2 remains active and its existing readiness marker is unchanged.
+export const WHITE_NOISE_E3_DEFAULT_ENABLED=false;
+export function whiteNoiseE3Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_WHITE_NOISE_E3_ENABLED')??String(WHITE_NOISE_E3_DEFAULT_ENABLED))==='true';}
+export function whiteNoiseE3Effective(configured:boolean,schemaReady:boolean,whiteNoiseE2Enabled:boolean):boolean{return configured&&schemaReady&&whiteNoiseE2Enabled;}
+export async function whiteNoiseE3SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e3_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e3-canonical-v1';}catch{return false;}
 }

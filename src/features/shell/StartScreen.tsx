@@ -27,6 +27,7 @@ type StartScreenProps = {
   season1Owned?: boolean;
   season1PriceStars?: number;
   seasonSaleAvailable?:boolean;
+  whiteNoiseE3Available?:boolean;
   onOpenAdmin?():void;
 };
 
@@ -95,8 +96,8 @@ function countLabel(count: number, forms: [string, string, string]): string {
   return tr(`{0} ${form}`, count);
 }
 
-function publishedCount(story: (typeof STORY_CATALOG)[number]): number {
-  return story.episodes.filter(episode => Boolean(episode.id)).length + (story.additionalPublishedEpisodes ?? 0);
+function publishedCount(story: (typeof STORY_CATALOG)[number],whiteNoiseE3Available:boolean): number {
+  return story.episodes.filter(episode => Boolean(episode.id)&&!(episode.id==='white-noise-s1-e3'&&!whiteNoiseE3Available)).length + (story.additionalPublishedEpisodes ?? 0);
 }
 
 function episodeCount(count: number): string {
@@ -213,6 +214,7 @@ export function StartScreen({
   season1Owned = false,
   season1PriceStars = 149,
   seasonSaleAvailable=true,
+  whiteNoiseE3Available=false,
   onOpenAdmin,
 }: StartScreenProps) {
   const language = useLanguage();
@@ -320,7 +322,7 @@ export function StartScreen({
         <section className="lumi-start__panel lumi-stories-library" aria-label={tr("Истории")}>
           <div className="lumi-library__heading">
             <h1>{tr("Библиотека")}</h1>
-            <p>{countLabel(STORY_CATALOG.filter(story => story.available).length, ['история', 'истории', 'историй'])} · {episodeCount(STORY_CATALOG.filter(story => story.available).reduce((sum, story) => sum + publishedCount(story), 0))}</p>
+            <p>{countLabel(STORY_CATALOG.filter(story => story.available).length, ['история', 'истории', 'историй'])} · {episodeCount(STORY_CATALOG.filter(story => story.available).reduce((sum, story) => sum + publishedCount(story,whiteNoiseE3Available), 0))}</p>
           </div>
           <div className="lumi-story-catalog">
             {STORY_CATALOG.map(source => {
@@ -329,14 +331,14 @@ export function StartScreen({
               const reading = story.available && (Boolean(checkpoint) || (story.id === currentStoryId && hasProgress));
               const readEpisodeId = checkpoint?.episodeId ?? currentEpisodeId;
               const finished = checkpoint ? isCompleted(checkpoint) : currentEpisodeCompleted;
-              const count = story.episodes.filter(episode => Boolean(episode.id)).length;
+              const count = story.episodes.filter(episode => Boolean(episode.id)&&!(episode.id==='white-noise-s1-e3'&&!whiteNoiseE3Available)).length;
               const s2Count = story.additionalPublishedEpisodes ?? 0;
               const s2Available = story.available && s2Count > 0;
               return (
                 <article className="lumi-bookshelf" key={story.id} data-shelf-id={story.id}>
                   <header className="lumi-bookshelf__heading">
                     <div><h2>{story.title} {story.contentRating && <span className="lumi-content-rating" aria-label={`${tr("Возрастная категория")} ${story.contentRating}`}>{story.contentRating}</span>}</h2><p>{story.genre ?? story.seasonLabel}</p></div>
-                    <span>{episodeCount(publishedCount(story))}</span>
+                    <span>{episodeCount(publishedCount(story,whiteNoiseE3Available))}</span>
                   </header>
                   <div className="lumi-bookshelf__books">
                     <button className="lumi-story-card lumi-book"

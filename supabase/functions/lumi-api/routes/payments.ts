@@ -125,6 +125,7 @@ export type PaymentDependencies = {
   seasonFree?: boolean;
   hasReferralReward?(playerId:string,storyId:string):Promise<boolean>;
   whiteNoiseE2Enabled?:boolean;
+  whiteNoiseE3Enabled?:boolean;
   repository: PaymentRepository;
   store: StarPaymentStore;
   telegram: PaymentTelegramGateway;
@@ -386,7 +387,7 @@ export async function handlePaymentStatus(
     season1Owned: access.season1Owned,
     priceStars: access.season1PriceStars,
     seasonSaleAvailable:access.seasonSaleAvailable,
-    ...(target.storyId==='white-noise'&&target.seasonId==='season-1'?{continuationAvailable:dependencies.whiteNoiseE2Enabled===true}:{}),
+    ...(target.storyId==='white-noise'&&target.seasonId==='season-1'?{continuationAvailable:dependencies.whiteNoiseE2Enabled===true,whiteNoiseE3Available:dependencies.whiteNoiseE3Enabled===true&&dependencies.whiteNoiseE2Enabled===true}:{}),
     episodeRewindPriceStars: player.freeAccess === true ? 0 : dependencies.rewindPriceStars,
     storyId: target.storyId,
     seasonId: target.seasonId,

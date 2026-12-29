@@ -1,11 +1,12 @@
 import {test,expect,type Page} from '@playwright/test';
 import {seed,episodeOne} from './fixtures/story';
-import {installTelegram,signTelegramInitData,installMockLumiApi} from './fixtures/telegram';
+import {installTelegram,signTelegramInitData,installMockLumiApi,createMockApiStore} from './fixtures/telegram';
 import {parseEpisode} from '../src/story/schema';
 import memoryRaw from '../src/content/memory-for-two/season-1/episode-1.json' with {type:'json'};
 import rosesRaw from '../src/content/house-of-black-roses/season-1/episode-1.json' with {type:'json'};
 import pulseRaw from '../src/content/midnight-pulse/season-1/episode-1.json' with {type:'json'};
 import {readFileSync} from 'node:fs';
+import {fixtureRuntime,savedRoute,replayStep} from './fixtures/reread';
 
 type Played={path:string;loop:boolean;duration:number;rms:number;gain:number};
 async function traceNativeAudio(page:Page){
@@ -70,7 +71,7 @@ async function open(page:Page,story:string,id:string,episode=episodeOne){
  await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',id);
  return store;
 }
-for(const width of [320,390])test('muffled bus rain starts at the rainy beat, changes to indoor hall, and stops on mute at '+width,async({page})=>{
+for(const width of [320,390])test('muffled bus rain starts at the rainy beat, changes to score-only hall, and stops on mute at '+width,async({page})=>{
  await page.setViewportSize({width,height:844});
  const store=await open(page,'last-online','ep1_arrival');
  expect((await trace(page)).started).toEqual([]);
@@ -86,7 +87,7 @@ for(const width of [320,390])test('muffled bus rain starts at the rainy beat, ch
  expect(r.rms*r.gain).toBeGreaterThan(.005);
  for(let i=0;i<15&&await page.locator('[data-scene-id]').getAttribute('data-scene-id')==='ep1_arrival';i++)await page.getByRole('button',{name:'Продолжить',exact:true}).click();
  await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id','ep1_building');
- await waitSound(page,'/ambience/hall.m4a');
+ expect((await trace(page)).started.filter(x=>x.path.endsWith('/ambience/hall.m4a'))).toHaveLength(0);
  await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/rain-indoor.m4a'))).toBe(true);
  expect((await trace(page)).started.filter(x=>x.path.endsWith('/music/last-online.m4a'))).toHaveLength(1);
  await page.getByRole('button',{name:'Настройки звука'}).click();
@@ -114,7 +115,6 @@ test('rain is muffled inside the car and becomes stronger only when Evelyn exits
 });
 for(const {story,id,episode,expected} of [
  {story:'last-online',id:'ep1_campus_cafe',episode:episodeOne,expected:'/ambience/cafe.m4a'},
- {story:'memory-for-two',id:'mem_ep1_first',episode:parseEpisode(memoryRaw),expected:'/ambience/lab.m4a'},
  {story:'midnight-pulse',id:'inside',episode:parseEpisode(pulseRaw),expected:'/ambience/club.m4a'},
  {story:'house-of-black-roses',id:'gothic_ep1_room',episode:parseEpisode(rosesRaw),expected:'/ambience/fireplace.m4a'},
 ])test('scene-specific native sound '+story+' '+id,async({page})=>{
@@ -202,4 +202,67 @@ test('saved sound preference resumes on a real gesture and page lifecycle withou
  await expect.poll(starts).toBe(2);
  await page.getByRole('button',{name:'Профиль',exact:true}).click();
  expect(await starts()).toBe(2);expect(await stops()).toBe(1);
+});
+
+for(const width of [320,390])test('Memory station has no rail loop, actual footsteps stop at next beat and arrival signal plays once '+width,async({page})=>{
+ await page.setViewportSize({width,height:844});
+ const episode=parseEpisode(memoryRaw);const store=await open(page,'memory-for-two','mem_ep1_station',episode);
+ await enable(page);await waitSound(page,'/music/memory.m4a');
+ const button=page.getByRole('button',{name:'Продолжить',exact:true});
+ const beat=()=>page.locator('[data-beat-index]').getAttribute('data-beat-index');
+ const noRail=async()=>expect((await trace(page)).started.filter(x=>x.path.endsWith('/ambience/tram.m4a')||x.path.includes('/effects/knock'))).toHaveLength(0);
+ await noRail();await button.click();await expect.poll(beat).toBe('1');
+ await expect.poll(async()=> (await trace(page)).started.filter(x=>x.path.endsWith('/effects/footstep.m4a')&&!x.loop).length).toBe(1);
+ await button.click();await expect.poll(beat).toBe('2');
+ await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/effects/footstep.m4a'))).toBe(true);
+ for(let i=3;i<=7;i++){await button.click();await expect.poll(beat).toBe(String(i));await noRail();}
+ await expect.poll(async()=> (await trace(page)).started.filter(x=>x.path.endsWith('/effects/chime.m4a')&&!x.loop).length).toBe(1);
+ expect((await trace(page)).started.filter(x=>x.path.endsWith('/effects/footstep.m4a'))).toHaveLength(1);
+ expect((await trace(page)).started.filter(x=>x.path.endsWith('/music/memory.m4a'))).toHaveLength(1);
+ expect((await trace(page)).stopped.filter(x=>x.endsWith('/music/memory.m4a'))).toHaveLength(0);
+ expect(store.saves).toEqual([]);
+});
+
+test('quiet Memory laboratory is score-only, even after audio opt-in',async({page})=>{
+ await open(page,'memory-for-two','mem_ep1_first',parseEpisode(memoryRaw));await enable(page);
+ await waitSound(page,'/music/mood-warm.m4a');
+ expect((await trace(page)).started.filter(x=>x.path.includes('/ambience/'))).toHaveLength(0);
+});
+
+test('auto-reading does not replay a one-shot or restart score on adjacent Memory station beats',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await open(page,'memory-for-two','mem_ep1_station',parseEpisode(memoryRaw));
+ await enable(page);await waitSound(page,'/music/memory.m4a');
+ const auto=page.getByRole('button',{name:'Автопродолжение'});await auto.click();
+ await expect.poll(async()=> (await trace(page)).started.filter(x=>x.path.endsWith('/effects/footstep.m4a')&&!x.loop).length,{timeout:15000}).toBe(1);
+ await expect.poll(async()=>Number(await page.locator('[data-beat-index]').getAttribute('data-beat-index')),{timeout:20000}).toBeGreaterThanOrEqual(2);
+ await auto.click();
+ const {started,stopped}=await trace(page);
+ expect(started.filter(x=>x.path.endsWith('/effects/footstep.m4a'))).toHaveLength(1);
+ expect(started.filter(x=>x.path.endsWith('/ambience/tram.m4a')||x.path.includes('/effects/knock'))).toHaveLength(0);
+ expect(started.filter(x=>x.path.endsWith('/music/memory.m4a'))).toHaveLength(1);
+ expect(stopped.filter(x=>x.endsWith('/music/memory.m4a'))).toHaveLength(0);
+});
+test('canonical reread keeps station cue localized and silent between authored events without a progress write',async({page})=>{
+ test.setTimeout(180000);await page.setViewportSize({width:320,height:844});await page.emulateMedia({reducedMotion:'reduce'});await traceNativeAudio(page);
+ await page.addInitScript(()=>{localStorage.setItem('lumi:language','ru');localStorage.removeItem('lumi:audio:v1');});
+ const story=fixtureRuntime('memory-for-two');const {saved,chosen,scenePath}=await savedRoute(story,1,{partial:true});expect(scenePath).toContain('mem_ep1_station');
+ const store=createMockApiStore(false);store.season1PriceStars=0;store.progress=null;
+ await installTelegram(page,await signTelegramInitData());await installMockLumiApi(page,store);
+ await page.route('http://lumi.test/progress?**',async route=>{
+  if(route.request().method()!=='GET')return route.fallback();
+  const id=new URL(route.request().url()).searchParams.get('storyId');await route.fulfill({json:{progress:id===story.id?saved:null},headers:{'Access-Control-Allow-Origin':'*'}});
+ });
+ await page.goto('/');await page.getByRole('button',{name:'Истории',exact:true}).click();
+ await page.locator('.lumi-story-card[data-story-id="memory-for-two"]').click();
+ await page.getByRole('button',{name:'Перечитать с начала'}).click();
+ const stage=page.locator('[data-replay="true"][data-scene-id]');
+ await expect(stage).toHaveAttribute('data-scene-id',story.firstEpisode.startSceneId);
+ for(let i=0;i<220&&await stage.getAttribute('data-scene-id')!=='mem_ep1_station';i++)await replayStep(page,story.firstEpisode,chosen);
+ await expect(stage).toHaveAttribute('data-scene-id','mem_ep1_station');await enable(page);await waitSound(page,'/music/memory.m4a');
+ await replayStep(page,story.firstEpisode,chosen);
+ await expect.poll(async()=> (await trace(page)).started.filter(x=>x.path.endsWith('/effects/footstep.m4a')&&!x.loop).length).toBe(1);
+ await replayStep(page,story.firstEpisode,chosen);
+ await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/effects/footstep.m4a'))).toBe(true);
+ expect((await trace(page)).started.filter(x=>x.path.endsWith('/ambience/tram.m4a')||x.path.includes('/effects/knock'))).toHaveLength(0);
+ expect(store.saves).toEqual([]);
 });

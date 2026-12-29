@@ -85,12 +85,26 @@ export function cueForScene(storyId:string,scene:Scene,p:ScenePresentation,beatI
  // Flashbacks, closeups of private notes and choice screens can intentionally
  // remain quiet. Explicitly intense presentation gets more space, not louder music.
  if(focusScenes.has(scene.id)||p.motion==='tension'||p.motion==='reveal'||p.effect==='flash'||p.effect==='dark-pulse')result.focus=true;
- if(effectCues.has(p.sound as EffectCue)) result.effect=p.sound as EffectCue;
+ // Scene presentation is merged into every beat for graphics. Audio events
+ // are not inherited: a scene-level sound is an entry cue only; a beat-level
+ // cue is consumed at its authored index. Never infer one-shots from ID/text.
+ const authoredSound=scene.beats?.[beatIndex]?.presentation?.sound??(beatIndex===0?(scene.presentation?.sound??(!scene.beats?p.sound:undefined)):undefined);
+ if(effectCues.has(authoredSound as EffectCue)){result.effect=authoredSound as EffectCue;result.effectBeat=beatIndex;}
  else if(eventBeats[scene.id]?.[beatIndex]){
   result.effect=eventBeats[scene.id][beatIndex];result.effectBeat=beatIndex;
  }
- else if(/(?:^|_)door_(?:open|opens|close|closes)(?:_|$)/u.test(scene.id)) result.effect='door';
- const corrected=applyAuthoredCorrection(result,correctedAudio.get(storyId)?.[scene.id],beatIndex);
+ const entry=correctedAudio.get(storyId)?.[scene.id];
+ const corrected=applyAuthoredCorrection(result,entry,beatIndex);
+ // Room/hall/lab beds were synthesized as constant loops, not events. A
+ // quiet location by itself is not a reason to run another audio layer.
+ if(corrected.ambient==='room'||corrected.ambient==='hall'||corrected.ambient==='lab'||corrected.ambient==='city'||corrected.ambient==='wind')delete corrected.ambient;
+ // The rail asset has mechanical knocks every ~0.4–0.5 s. A station,
+ // platform, waiting scene or dialogue in a wagon must never imply wheels
+ // in motion. Only an explicit editorial beat override may enable it.
+ if(corrected.ambient==='tram'&&entry?.ambientBeats?.[String(beatIndex)]!=='tram')delete corrected.ambient;
+ // A projector in the auditorium is appropriate, not in the lobby,
+ // cloakroom or street. Leave the score running in these quieter places.
+ if(corrected.ambient==='cinema'&&/фойе|стойка|гардероб|боковой выход|за афишей|перед залом/u.test(location))delete corrected.ambient;
  if(corrected.effect)corrected.focus=true;
  return corrected;
 }

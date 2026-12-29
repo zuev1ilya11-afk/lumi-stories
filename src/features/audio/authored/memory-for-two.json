@@ -77,31 +77,38 @@
       }
     },
     "mem_ep1_station": {
-      "ambient": "tram",
+      "ambient": null,
       "beats": {
-        "1": "footstep"
+        "1": "footstep",
+        "7": "chime"
       }
     },
     "mem_ep1_kael_detail": {
-      "ambient": "tram"
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
     },
     "mem_ep1_kael_choice": {
-      "ambient": "tram"
+      "ambient": null
     },
     "mem_ep1_listen": {
-      "ambient": "tram"
+      "ambient": null
     },
     "mem_ep1_show_proof": {
-      "ambient": "tram"
+      "ambient": null
     },
     "mem_ep1_leave": {
-      "ambient": "tram",
+      "ambient": null,
       "beats": {
         "2": "phone"
+      },
+      "ambientBeats": {
+        "1": "tram"
       }
     },
     "mem_ep1_return_lab": {
-      "ambient": "tram",
+      "ambient": null,
       "ambientBeats": {
         "4": "lab"
       }
@@ -153,7 +160,7 @@
       "ambient": "rain-indoor"
     },
     "mem_ep2_07": {
-      "ambient": "tram",
+      "ambient": null,
       "beats": {
         "2": "phone"
       }
@@ -161,7 +168,7 @@
     "mem_ep2_08": {
       "ambient": "room",
       "beats": {
-        "0": "tick"
+        "0": null
       }
     },
     "mem_ep2_09": {
@@ -205,16 +212,16 @@
       }
     },
     "mem_ep2_16_shared": {
-      "ambient": "tram"
+      "ambient": null
     },
     "mem_ep2_16_copy": {
-      "ambient": "tram"
+      "ambient": null
     },
     "mem_ep2_16_question": {
-      "ambient": "tram"
+      "ambient": null
     },
     "mem_ep2_16": {
-      "ambient": "tram",
+      "ambient": null,
       "beats": {
         "0": "clock-alarm",
         "5": "phone"
@@ -224,7 +231,7 @@
       "ambient": "city"
     },
     "mem_ep2_18": {
-      "ambient": "tram"
+      "ambient": null
     },
     "mem_ep2_19": {
       "ambient": "rain-indoor"
@@ -491,7 +498,7 @@
       "beats": {
         "0": null,
         "1": null,
-        "2": null,
+        "2": "phone",
         "3": null
       }
     },

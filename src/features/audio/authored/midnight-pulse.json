@@ -106,12 +106,14 @@
     "e2_nika_balcony": {
       "beats": {
         "0": "footstep"
-      }
+      },
+      "ambient": null
     },
     "e2_dance_pixie": {
       "beats": {
         "1": "footstep"
-      }
+      },
+      "ambient": null
     },
     "e2_inner": {
       "ambient": "room"
@@ -171,7 +173,7 @@
     "e3_record_room": {
       "ambient": "room",
       "beats": {
-        "1": "clatter"
+        "1": null
       }
     },
     "e3_tape_choice": {
@@ -180,7 +182,7 @@
     "e3_tape_nika": {
       "ambient": "room",
       "beats": {
-        "0": "click"
+        "0": null
       }
     },
     "e3_tape_leya": {
@@ -192,7 +194,7 @@
     "e3_tape_cashier": {
       "ambient": "room",
       "beats": {
-        "0": "click"
+        "0": null
       }
     },
     "e3_mara_shift": {
@@ -222,7 +224,7 @@
     "e3_witness_other": {
       "ambient": "hall",
       "beats": {
-        "0": "click"
+        "0": null
       }
     },
     "e3_witness_crew": {
@@ -236,7 +238,7 @@
       "beats": {
         "0": "creak",
         "3": "footstep",
-        "5": "clatter"
+        "5": "click"
       }
     },
     "sign": {
@@ -264,8 +266,27 @@
     "e3_cassette_part2": {
       "ambient": "room",
       "beats": {
+        "1": null
+      }
+    },
+    "e2_tram": {
+      "ambientBeats": {
+        "1": "tram"
+      }
+    },
+    "e2_tram_part2": {
+      "beats": {
         "1": "click"
       }
+    },
+    "e2_dance_pixie_part1_branch0": {
+      "ambient": null
+    },
+    "e2_dance_pixie_part1_branch1": {
+      "ambient": null
+    },
+    "e2_dance_pixie_part2": {
+      "ambient": null
     }
   }
 }

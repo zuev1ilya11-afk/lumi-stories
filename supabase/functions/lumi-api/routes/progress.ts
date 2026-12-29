@@ -6,7 +6,7 @@ import type {
   SaveProgressInput,
 } from '../../_shared/repository.ts';
 import { verifyTelegramInitData } from '../../_shared/telegram.ts';
-import {WN_E2,validWnE2,whiteNoiseE2Guard} from '../../_shared/whiteNoise/contract.ts';
+import {WN_E2,WN_E3,validWnE2,validWnE3,whiteNoiseE2Guard,whiteNoiseE3Guard} from '../../_shared/whiteNoise/contract.ts';
 import {isPilotStory,pilotEpisodeGuard} from '../pilot-episodes.ts';
 
 export type ProgressRepository = Pick<
@@ -20,6 +20,8 @@ export type ProgressDependencies = {
   repository: ProgressRepository;
   canAccessSeason?(player: Player, storyId: string, seasonId: string): Promise<boolean>;
   whiteNoiseE2Enabled?:boolean;
+  whiteNoiseE3Enabled?:boolean;
+  commitWhiteNoiseE3?(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>;
   memoryE3Enabled?:boolean;
   pulseE3Enabled?:boolean;
   commitWhiteNoiseE2?(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>;
@@ -132,12 +134,26 @@ export async function handleProgress(
   // S2 uses only its authoritative transition route; old generic DTOs cannot overwrite it.
   if(input.seasonId!=='season-1'||/-s(?!1-e)\d+-e\d+$/.test(input.episodeId))return jsonResponse({error:'UNSUPPORTED_SEASON'},400);
   const whiteE2=input.storyId==='white-noise'&&input.episodeId===WN_E2;
-  if(!whiteE2&&!validWhiteNoiseProgress(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
+  const whiteE3=input.storyId==='white-noise'&&input.episodeId===WN_E3;
+  if(input.episodeId===WN_E3&&!whiteE3)return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
+  if(!whiteE2&&!whiteE3&&!validWhiteNoiseProgress(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
   const pilot=isPilotStory(input.storyId);
   if(input.episodeId==='memory-for-two-s1-e3'&&(input.storyId!=='memory-for-two'||dependencies.memoryE3Enabled!==true))return jsonResponse({error:'MEMORY_E3_NOT_RELEASED'},409);
   if(input.episodeId==='midnight-pulse-s1-e3'&&(input.storyId!=='midnight-pulse'||dependencies.pulseE3Enabled!==true))return jsonResponse({error:'PULSE_E3_NOT_RELEASED'},409);
   const previous = await dependencies.repository.getProgress(player.id, input.storyId, input.seasonId);
-  if(input.storyId==='white-noise'&&previous?.episodeId===WN_E2&&!whiteE2)return jsonResponse({error:'STALE_PROGRESS'},409);
+  if(input.storyId==='white-noise'&&((previous?.episodeId===WN_E2&&!whiteE2&&!whiteE3)||(previous?.episodeId===WN_E3&&!whiteE3)))return jsonResponse({error:'STALE_PROGRESS'},409);
+  if(whiteE3){
+    if(dependencies.whiteNoiseE3Enabled!==true||dependencies.whiteNoiseE2Enabled!==true)return jsonResponse({error:'WHITE_NOISE_E3_NOT_RELEASED'},409);
+    if(!dependencies.commitWhiteNoiseE3||!dependencies.canAccessSeason||!validWnE3(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
+    try{
+      if(!await dependencies.canAccessSeason(player,input.storyId,input.seasonId))return jsonResponse({error:'SEASON_REQUIRED'},403);
+      const verdict=whiteNoiseE3Guard(previous,input);
+      if(!verdict||!previous)return jsonResponse({error:'STALE_PROGRESS'},409);
+      if(verdict==='same')return jsonResponse({progress:previous});
+      const saved=await dependencies.commitWhiteNoiseE3(player.id,previous,input);
+      return saved?jsonResponse({progress:saved}):jsonResponse({error:'STALE_PROGRESS_OR_ACCESS_CHANGED'},409);
+    }catch{return jsonResponse({error:'ACCESS_UNAVAILABLE'},503);}
+  }
   if(whiteE2){
     if(dependencies.whiteNoiseE2Enabled!==true||!dependencies.commitWhiteNoiseE2||!dependencies.canAccessSeason||!validWnE2(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
     try{
@@ -186,6 +202,16 @@ export function createWhiteNoiseE2Commit(url:string,key:string,fetcher:typeof fe
  const row=await response.json();
  if(row===null)return null;
  if(row.playerId!==playerId||!validWnE2(row)||row.sceneId!==next.sceneId||Object.keys(row.flags).length!==Object.keys(next.flags).length||Object.keys(row.flags).some(k=>row.flags[k]!==next.flags[k])||typeof row.updatedAt!=='string')throw Error('INVALID_WHITE_NOISE_CAS_RESPONSE');
+ return row as Progress;
+ };
+}
+
+export function createWhiteNoiseE3Commit(url:string,key:string,fetcher:typeof fetch=fetch){
+ return async(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>=>{
+ const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_white_noise_e3_commit',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:JSON.stringify({p_player_id:playerId,p_previous:previous,p_next:next})});
+ if(!response.ok)throw Error('WHITE_NOISE_E3_CAS_UNAVAILABLE');
+ const row=await response.json();if(row===null)return null;
+ if(row.playerId!==playerId||!validWnE3(row)||row.episodeId!==next.episodeId||row.sceneId!==next.sceneId||Object.keys(row.flags).length!==Object.keys(next.flags).length||Object.keys(row.flags).some(k=>row.flags[k]!==next.flags[k])||typeof row.updatedAt!=='string')throw Error('INVALID_WHITE_NOISE_E3_CAS_RESPONSE');
  return row as Progress;
  };
 }

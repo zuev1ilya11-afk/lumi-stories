@@ -3,9 +3,9 @@ import {RELEASE_SCHEDULE,upcomingRelease,plannedEpisodeLabel,formatReleaseDate} 
 const NOW=Date.parse('2026-12-29T12:00:00+03:00');
 describe('planned release labels',()=>{
  it('reflects all approved weekly slots with one chapter per story each week',()=>{
-  expect(RELEASE_SCHEDULE).toHaveLength(17);
+  expect(RELEASE_SCHEDULE).toHaveLength(16);
   expect(upcomingRelease('white-noise',1,2,NOW)).toBeUndefined();
-  expect(upcomingRelease('white-noise',1,3,NOW)?.at).toBe('2027-01-12T18:00:00+03:00');
+  expect(upcomingRelease('white-noise',1,3,NOW)).toBeUndefined();
   expect(upcomingRelease('white-noise',1,5,NOW)?.at).toBe('2027-01-26T18:00:00+03:00');
   expect(upcomingRelease('white-noise',1,6,NOW)?.at).toBe('2027-02-02T18:00:00+03:00');
   expect(upcomingRelease('white-noise',1,7,NOW)?.at).toBe('2027-02-09T18:00:00+03:00');
@@ -16,8 +16,8 @@ describe('planned release labels',()=>{
   expect(new Set(RELEASE_SCHEDULE.map(x=>x.storyId+':'+x.season+':'+x.episode)).size).toBe(RELEASE_SCHEDULE.length);
  });
  it('never promotes an elapsed date or unknown future season to a published chapter',()=>{
-  expect(upcomingRelease('white-noise',1,3,Date.parse('2027-01-12T23:59:00+03:00'))?.at).toBe('2027-01-12T18:00:00+03:00');
-  expect(upcomingRelease('white-noise',1,3,Date.parse('2027-01-13T00:00:00+03:00'))).toBeUndefined();
+  expect(upcomingRelease('white-noise',1,4,Date.parse('2027-01-19T23:59:00+03:00'))?.at).toBe('2027-01-19T18:00:00+03:00');
+  expect(upcomingRelease('white-noise',1,4,Date.parse('2027-01-20T00:00:00+03:00'))).toBeUndefined();
   expect(upcomingRelease('white-noise',2,1,NOW)).toBeUndefined();
   expect(plannedEpisodeLabel('white-noise',2,1,'ru',NOW)).toBe('В разработке');
  });

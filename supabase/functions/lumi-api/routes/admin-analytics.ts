@@ -14,6 +14,7 @@ const EPISODES = [
   'midnight-pulse-s1-e3',
   'white-noise-s1-e1',
   'white-noise-s1-e2',
+  'white-noise-s1-e3',
 ];
 const FIRST = new Set(EPISODES.filter(id => id.endsWith('-s1-e1')));
 const KNOWN = new Set(EPISODES);

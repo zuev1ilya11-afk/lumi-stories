@@ -648,9 +648,10 @@
       "ambient": "hall"
     },
     "gothic_ep5_end_lucian": {
-      "ambient": "tram",
+      "ambient": null,
       "ambientBeats": {
-        "1": null
+        "1": null,
+        "0": "tram"
       }
     },
     "gothic_ep5_house_release": {
@@ -675,10 +676,13 @@
       "ambient": "room"
     },
     "br2e1_intro_lucian": {
-      "ambient": "tram"
+      "ambient": null,
+      "ambientBeats": {
+        "2": "tram"
+      }
     },
     "br2e1_letter_lucian": {
-      "ambient": "tram"
+      "ambient": null
     },
     "br2e1_intro_self": {
       "ambient": "room"
@@ -699,7 +703,7 @@
       "ambient": "room"
     },
     "br2e1_letter_shared_lucian": {
-      "ambient": "tram"
+      "ambient": null
     },
     "br2e1_letter_shared_house": {
       "ambient": "hall"

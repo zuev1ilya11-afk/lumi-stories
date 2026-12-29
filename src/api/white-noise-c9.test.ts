@@ -33,7 +33,7 @@ function terminals(ep:{id:string;startSceneId:string;scenes:Scene[]},flags:Recor
  walk(origin(ep.id,ep.startSceneId,flags),new Set());return result;
 }
 it('backend contract projects exact E1/updated E2 source, no unrelated episode registrations',()=>{
- expect(contract.episodes.map(g=>g.id)).toEqual(['white-noise-s1-e1','white-noise-s1-e2']);
+ expect(contract.episodes.map(g=>g.id)).toEqual(['white-noise-s1-e1','white-noise-s1-e2','white-noise-s1-e3']);
  expect(g1).toEqual(project(e1));expect(g2).toEqual(project(e2));
  expect(g1.scenes).toHaveLength(45);expect(g2.scenes).toHaveLength(62);
 });

@@ -214,3 +214,5 @@ it('performs one short book-opening animation, cancels navigation on tab change,
     expect(onOpenStory.mock.calls).toEqual([['last-online'],['house-of-black-roses',2]]);
   } finally {vi.useRealTimers();}
 });
+
+it('counts White Noise chapter three only after the explicit release capability',()=>{render(<StartScreen onStart={vi.fn()} whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 21 эпизод');expect(screen.getByRole('button',{name:'Открыть историю «Белый шум»'})).toHaveTextContent('3 эпизода');});

@@ -22,7 +22,7 @@ it('preserves the live WN default while still requiring exact migration readines
  for(const wrong of ['lumi-wn-paid-continuation-v1','lumi-two-paid-continuations-v2',null])expect(await continuationSchemaReady('https://example.test','test',async()=>new Response(JSON.stringify(wrong)))).toBe(false);
 });
 it('only enables WN paid continuation and 7 planned chapters, no Roses E2 entitlement or generic rewind',()=>{
- expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='white-noise')).toEqual({storyId:'white-noise',seasonId:'season-1',publishedEpisodes:2,totalEpisodes:7});
+ expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='white-noise')).toEqual({storyId:'white-noise',seasonId:'season-1',publishedEpisodes:3,totalEpisodes:7});
  expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='house-of-black-roses'&&x.seasonId==='season-2')).toEqual({storyId:'house-of-black-roses',seasonId:'season-2',publishedEpisodes:1,totalEpisodes:5});
  expect(saleReady('white-noise','season-1')).toBe(true);
  expect(saleReady('house-of-black-roses','season-2')).toBe(false);
@@ -65,11 +65,11 @@ it('WN E2 analytics sees starts/finishes without adding Roses S2E2 or first chap
  expect(report.total.startedFirst).toBe(0);
 });
 
-it('stages only Pulse E3 closed, with active Memory E3 and WN preserved',()=>{
+it('preserves active Pulse and Memory E3 and WN E2 while E3 stages independently',()=>{
  expect(memoryE3ReleaseEnabled(()=>undefined)).toBe(true);
- expect(pulseE3ReleaseEnabled(()=>undefined)).toBe(false);
+ expect(pulseE3ReleaseEnabled(()=>undefined)).toBe(true);
  expect(pulseE3ReleaseEnabled(key=>key==='LUMI_PULSE_E3_ENABLED'?'true':undefined)).toBe(true);
- expect(pulseE3ReleaseEnabled(key=>key==='LUMI_MEMORY_E3_ENABLED'?'true':undefined)).toBe(false);
+ expect(pulseE3ReleaseEnabled(key=>key==='LUMI_MEMORY_E3_ENABLED'?'true':undefined)).toBe(true);
  expect(memoryE3ReleaseEnabled(key=>key==='LUMI_PULSE_E3_ENABLED'?'false':undefined)).toBe(true);
  expect(memoryE3ReleaseEnabled(key=>key==='LUMI_MEMORY_E3_ENABLED'?'true':undefined)).toBe(true);
  expect(memoryE3ReleaseEnabled(()=> 'false')).toBe(false);

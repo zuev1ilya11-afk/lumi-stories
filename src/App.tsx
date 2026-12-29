@@ -33,6 +33,7 @@ type StoryFrameProps = {
   season1PriceStars: number;
   seasonSaleAvailable?:boolean;
   continuationAvailable?:boolean;
+  whiteNoiseE3Available?:boolean;
   rewindPending?:boolean;
   onReloadContinuation?():Promise<void>;
   episodeRewindPriceStars: number;
@@ -62,7 +63,9 @@ function StoryFrame(props: StoryFrameProps) {
   const hasProgress = Boolean(props.storyProgress?.[props.storyId]) || episode.id !== story.firstEpisode.id || sceneId !== story.firstEpisode.startSceneId;
   const episodeCompleted = getScene(episode, sceneId).kind === 'terminal';
   const continuationClosed=props.storyId==='white-noise'&&props.continuationAvailable===false;
-  const savedContinuationClosed=continuationClosed&&episode.id==='white-noise-s1-e2';
+  const e3Closed=props.storyId==='white-noise'&&props.whiteNoiseE3Available!==true;
+  const e3EntitlementMissing=props.storyId==='white-noise'&&episode.id==='white-noise-s1-e3'&&!props.season1Owned;
+  const savedContinuationClosed=(continuationClosed&&episode.id!=='white-noise-s1-e1')||(e3Closed&&episode.id==='white-noise-s1-e3')||e3EntitlementMissing;
   const directResume = !savedContinuationClosed && props.storyProgress !== undefined && hasProgress && !episodeCompleted;
   const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread' | 'admin' | 'season2'>(
     props.initialScreen === 'story' && !directResume ? 'season' : props.initialScreen ?? 'start'
@@ -133,6 +136,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1Owned={props.season1Owned}
     season1PriceStars={props.season1PriceStars}
     seasonSaleAvailable={props.seasonSaleAvailable}
+    whiteNoiseE3Available={props.whiteNoiseE3Available}
   />;
   if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
@@ -145,6 +149,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1PriceStars={props.season1PriceStars}
     seasonSaleAvailable={props.seasonSaleAvailable}
     continuationAvailable={props.continuationAvailable}
+    whiteNoiseE3Available={props.whiteNoiseE3Available}
     onPlay={openSavedEpisode}
     onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
@@ -156,15 +161,15 @@ function StoryFrame(props: StoryFrameProps) {
     episodeId={recapEpisodeId}
     rewindPriceStars={props.episodeRewindPriceStars}
     onReread={canReread ? openReread : undefined}
-    rewindUnavailable={props.storyId==='white-noise'&&episode.id==='white-noise-s1-e2'}
-    onRewindComplete={props.onRewindComplete && !(props.storyId==='white-noise'&&episode.id==='white-noise-s1-e2') ? async (episodeId) => {
+    rewindUnavailable={props.storyId==='white-noise'&&episode.id!=='white-noise-s1-e1'}
+    onRewindComplete={props.onRewindComplete && !(props.storyId==='white-noise'&&episode.id!=='white-noise-s1-e1') ? async (episodeId) => {
       await props.onRewindComplete?.(episodeId);
       setRecapEpisodeId(undefined);
       setScreen('story');
     } : undefined}
     onBack={() => setScreen('season')}
   />;
-  if(savedContinuationClosed)return <main className="lumi-shell lumi-shell--error"><p role="status">{tr('Продолжение временно недоступно. Ваш прогресс сохранён.')}</p><button className="lumi-primary" type="button" onClick={()=>void props.onReloadContinuation?.().catch(()=>undefined)}>{tr('Проверить доступ')}</button><button type="button" className="lumi-primary" onClick={()=>setScreen('season')}>{tr('К сезону')}</button></main>;
+  if(savedContinuationClosed)return <main className="lumi-shell lumi-shell--error"><p role="status">{tr(e3EntitlementMissing?'Доступ к сезону не подтверждён. Ваш прогресс сохранён.':'Продолжение временно недоступно. Ваш прогресс сохранён.')}</p><button className="lumi-primary" type="button" onClick={()=>void props.onReloadContinuation?.().catch(()=>undefined)}>{tr('Проверить доступ')}</button><button type="button" className="lumi-primary" onClick={()=>setScreen('season')}>{tr('К сезону')}</button></main>;
   return (
     <>
       <StoryScreen
@@ -175,7 +180,7 @@ function StoryFrame(props: StoryFrameProps) {
         state={storyState}
         onChoose={props.onChoose}
         onAdvance={props.onAdvance}
-        nextEpisode={continuationClosed?undefined:getNextStoryEpisode(props.storyId, episode.id)}
+        nextEpisode={continuationClosed||(e3Closed&&episode.id==='white-noise-s1-e2')?undefined:getNextStoryEpisode(props.storyId, episode.id)}
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
         season2InitData={props.readerInitData}
@@ -250,6 +255,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     season1PriceStars={progress.season1PriceStars}
     seasonSaleAvailable={progress.seasonSaleAvailable}
     continuationAvailable={progress.continuationAvailable}
+    whiteNoiseE3Available={progress.whiteNoiseE3Available}
     rewindPending={progress.rewindPending}
     onReloadContinuation={progress.reload}
     episodeRewindPriceStars={progress.episodeRewindPriceStars}
@@ -285,6 +291,7 @@ function LocalStoryPrototype({ storyId, initialScreen, onOpenStory }: { storyId:
     storyId={storyId}
     initialScreen={initialScreen}
     progress={progress}
+    whiteNoiseE3Available={true}
     season1Owned
     season1PriceStars={story.free ? 0 : story.id === 'house-of-black-roses' ? 249 : 149}
     episodeRewindPriceStars={49}

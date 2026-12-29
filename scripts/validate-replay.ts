@@ -46,7 +46,7 @@ for (const file of episodeFiles) {
   }
   // WN E2 uses canonical local reread and a scoped CAS checkpoint. The
   // generic paid rewind RPC must never be enabled before atomic settlement.
-  if(storyId==='white-noise'&&seasonId==='season-1'&&episode.id==='white-noise-s1-e2'){
+  if(storyId==='white-noise'&&seasonId==='season-1'&&['white-noise-s1-e2','white-noise-s1-e3'].includes(episode.id)){
     if(episode.id in EPISODE_REWIND_TARGETS)throw new Error('White Noise E2 must not offer generic paid rewind');
     if(!(episode.id in EPISODE_RECAPS))throw new Error('White Noise E2: missing canonical recap');
     seen.add(episode.id);

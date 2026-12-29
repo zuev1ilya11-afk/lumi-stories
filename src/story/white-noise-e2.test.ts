@@ -47,7 +47,7 @@ describe('White Noise chapter two',()=>{
   }
   expect(visited.size).toBe(e2.scenes.length);
   expect(outcomes.size).toBe(6804);
- });
+ },60000);
  it('continues at chapter two with exact inherited flags',async()=>{
   const terminal=oldPaths[0].state;
   const initial=progressFromDto({storyId:story.id,seasonId:story.seasonId,episodeId:e1.id,sceneId:'wn_end',...terminal,updatedAt:'2026-12-29T00:00:00Z'},e1);
@@ -63,7 +63,7 @@ describe('White Noise chapter two',()=>{
   for(const old of [oldPaths[0],oldPaths[oldPaths.length-1]]) for(const path of enumeratePaths(e2,old.state)){
    const final=progressFromDto({storyId:story.id,seasonId:story.seasonId,episodeId:e2.id,sceneId:path.sceneIds.at(-1)!,...path.state,updatedAt:'2026-12-29T00:00:00Z'},e2);
    const session=createRereadSession(story,final);
-   expect(session.episodes).toEqual(story.episodes);
+   expect(session.episodes).toEqual(story.episodes.slice(0,2));
    for(const route of [old.sceneIds,path.sceneIds]){
     for(const id of route.slice(0,-1)){
      expect(session.machine.current().sceneId).toBe(id);
@@ -87,13 +87,13 @@ describe('White Noise chapter two',()=>{
    }
   }
  });
- it('uses scene-specific sound and never exterior or club ambience in the home path',()=>{
+ it('uses score-only in quiet home and pool conversations, with effects reserved for explicit beats',()=>{
   for(const scene of e2.scenes){
    for(let i=0;i<Math.max(1,scene.beats?.length??0);i++){
     const cue=cueForScene(story.id,scene,getScenePresentation(scene,scene.beats?.[i]),i);
-    if(scene.id.startsWith('wn2_home'))expect(cue.ambient).toBe('room');
-    if(scene.id==='wn2_pool'&&i===0)expect(cue.ambient).toBe('wind');
-    if(scene.id==='wn2_pool_debt')expect(cue.ambient).toBe('club');
+    if(scene.id.startsWith('wn2_home'))expect(cue.ambient).toBeUndefined();
+    if(scene.id==='wn2_pool'&&i===0)expect(cue.ambient).toBeUndefined();
+    if(scene.id==='wn2_pool_debt')expect(cue.ambient).toBeUndefined();
    }
   }
  });

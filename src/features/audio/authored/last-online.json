@@ -1005,22 +1005,25 @@
       }
     },
     "s2e1_25": {
-      "ambient": "tram"
+      "ambient": null,
+      "ambientBeats": {
+        "0": "tram"
+      }
     },
     "s2e1_25_solo": {
-      "ambient": "tram"
+      "ambient": null
     },
     "s2e1_25_notes": {
-      "ambient": "tram"
+      "ambient": null
     },
     "s2e1_25_junho": {
-      "ambient": "tram"
+      "ambient": null
     },
     "s2e1_25_taeyun": {
-      "ambient": "tram"
+      "ambient": null
     },
     "s2e1_25_self": {
-      "ambient": "tram"
+      "ambient": null
     },
     "s2e2_01": {
       "ambient": "room",

@@ -10,6 +10,7 @@ export type BootstrapPayload = {
   playerId: string;
   telegramUserId: number;
   adminAnalytics?: boolean;
+  whiteNoiseE3Available?:boolean;
   season1Owned: boolean;
   season1PriceStars: number;
   seasonSaleAvailable?:boolean;

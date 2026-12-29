@@ -108,7 +108,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
     episodes: [
       { number: '01', id: 'white-noise-s1-e1', title: 'Никто не ждёт' },
       { number: '02', id: 'white-noise-s1-e2', title: 'Только мы' },
-      { number: '03', title: 'Не говори никому' },
+      { number: '03', id: 'white-noise-s1-e3', title: 'Не говори никому' },
       { number: '04', title: 'Цена молчания' },
       { number: '05', title: 'Точка невозврата' },
       { number: '06', title: 'Пока не поздно' },

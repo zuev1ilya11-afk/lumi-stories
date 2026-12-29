@@ -7,7 +7,7 @@ afterEach(()=>{cleanup();vi.useRealTimers();});
 it('renders scheduled dates in locked White Noise S1 rows without unlocking them',()=>{
  render(<SeasonScreen storyId="white-noise" hasProgress={false} onPlay={vi.fn()} onBack={vi.fn()}/>);
  const rows=[...document.querySelectorAll('.lumi-episode[data-state=planned]')];
- expect(rows).toHaveLength(5);expect(rows[0]).toHaveTextContent('Выход 12.01.2027');
+ expect(rows).toHaveLength(5);expect(rows[0]).toHaveTextContent('В разработке');
  expect(rows[2]).toHaveTextContent('Выход 26.01.2027');
  expect(rows[4]).toHaveTextContent('Выход 09.02.2027');
  expect(rows.every(r=>!r.hasAttribute('role')&&!r.hasAttribute('tabindex')&&!r.hasAttribute('data-episode-id'))).toBe(true);

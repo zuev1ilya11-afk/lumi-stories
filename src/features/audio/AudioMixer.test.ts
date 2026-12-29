@@ -106,3 +106,44 @@ it('crosses indoor/outdoor rain without overlapping permanent loops and plays di
  expect(load).toHaveBeenCalledWith(expect.stringContaining('/effects/creak.m4a'));
  expect(sources.filter(x=>!x.loop)).toHaveLength(count+1);
 });
+
+it('stops audible one-shot when leaving its beat within a scene, without restarting music',async()=>{
+ const {mixer,sources}=fixture();mixer.setPreferences({...DEFAULT_AUDIO_PREFS,enabled:true});
+ mixer.setCue({music:'memory',effect:'knock',effectBeat:0},'scene');await mixer.unlock();await flush();
+ expect(sources).toHaveLength(2);expect(sources[1].loop).toBe(false);
+ mixer.setCue({music:'memory'},'scene');await flush();
+ expect(sources[1].stop).toHaveBeenCalledTimes(1);expect(sources[1].stop.mock.calls[0][0]).toBeCloseTo(.04);
+ expect(sources[0].stop).not.toHaveBeenCalled();expect(sources).toHaveLength(2);
+ await mixer.unlock();mixer.setCue({music:'memory'},'another-scene');await flush();
+ expect(sources).toHaveLength(2);expect(sources[0].stop).not.toHaveBeenCalled();
+});
+it('same effect on two genuinely authored adjacent beats plays once per event and never carries over',async()=>{
+ const {mixer,sources}=fixture();mixer.setPreferences({...DEFAULT_AUDIO_PREFS,enabled:true});
+ mixer.setCue({music:'memory',effect:'chime',effectBeat:1},'scene');await mixer.unlock();await flush();
+ mixer.setCue({music:'memory',effect:'chime',effectBeat:1},'scene');await flush();expect(sources).toHaveLength(2);
+ mixer.setCue({music:'memory',effect:'chime',effectBeat:2},'scene');await flush();
+ expect(sources[1].stop).toHaveBeenCalledTimes(1);expect(sources.filter(x=>!x.loop)).toHaveLength(2);
+ mixer.setCue({music:'memory'},'scene');await flush();expect(sources[2].stop).toHaveBeenCalledTimes(1);
+ expect(sources[0].stop).not.toHaveBeenCalled();
+});
+it('rapid navigation cancels prior decode even when adjacent event names match',async()=>{
+ const {mixer,context,sources}=fixture();let release!:()=>void;
+ context.decodeAudioData.mockResolvedValueOnce({}).mockImplementationOnce(()=>new Promise(resolve=>{release=()=>resolve({});}));
+ mixer.setPreferences({...DEFAULT_AUDIO_PREFS,enabled:true});
+ mixer.setCue({music:'memory',effect:'knock',effectBeat:1},'scene');await mixer.unlock();await flush();
+ mixer.setCue({music:'memory',effect:'knock',effectBeat:2},'scene');
+ mixer.setCue({music:'memory'},'scene');release();await flush();
+ expect(sources).toHaveLength(1);expect(sources[0].loop).toBe(true);expect(sources[0].stop).not.toHaveBeenCalled();
+});
+it('page interruption or mute cannot retrigger a consumed event on return; canonical screen reread gets a new event once',async()=>{
+ const {mixer,sources}=fixture();mixer.setPreferences({...DEFAULT_AUDIO_PREFS,enabled:true});
+ const cue={music:'memory',effect:'phone',effectBeat:0} as const;
+ mixer.setCue(cue,'e:scene');await mixer.unlock();await flush();
+ mixer.setVisible(false);mixer.setVisible(true);await flush();
+ expect(sources.filter(x=>!x.loop)).toHaveLength(1);
+ mixer.setPreferences(DEFAULT_AUDIO_PREFS);mixer.setPreferences({...DEFAULT_AUDIO_PREFS,enabled:true});await mixer.unlock();await flush();
+ expect(sources.filter(x=>!x.loop)).toHaveLength(1);
+ mixer.clearScreen();mixer.setCue(cue,'e:scene');await mixer.unlock();await flush();
+ expect(sources.filter(x=>!x.loop)).toHaveLength(2);
+ mixer.setCue(cue,'e:scene');await flush();expect(sources.filter(x=>!x.loop)).toHaveLength(2);
+});
