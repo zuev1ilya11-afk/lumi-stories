@@ -328,35 +328,51 @@
         {
           "text": "Она показывает приглашение.",
           "presentation": {
-            "transition": "crossfade",
-            "motion": "drift-right",
-            "camera": "medium"
+            "transition": "cut",
+            "motion": "reveal",
+            "camera": "wide",
+            "cg": "assets/last-online/visual-qa/piano-invitation.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center"
           }
         },
         {
           "text": "Похоже, я невольно поучаствовала в кино.",
           "speaker": "Лера",
           "presentation": {
-            "transition": "crossfade",
-            "motion": "none",
-            "camera": "medium"
+            "transition": "cut",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "cg": "assets/last-online/visual-qa/junho-invitation-reaction.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center"
           }
         },
         {
           "text": "Он прочитывает имя студии дважды. Не забирает конверт.",
           "presentation": {
-            "transition": "crossfade",
-            "motion": "drift-left",
-            "camera": "medium"
+            "transition": "cut",
+            "motion": "none",
+            "camera": "wide",
+            "cg": "assets/last-online/visual-qa/junho-invitation-reaction.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center"
           }
         },
         {
           "text": "Хочешь, пойду с тобой? Или перенесём встречу, и ты сама разберёшься?",
           "speaker": "Джунхо",
           "presentation": {
-            "transition": "crossfade",
-            "motion": "push-in",
-            "camera": "medium"
+            "transition": "cut",
+            "motion": "none",
+            "camera": "wide",
+            "cg": "assets/last-online/visual-qa/junho-invitation-reaction.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center"
           }
         },
         {
@@ -404,27 +420,39 @@
         {
           "text": "Лера показывает конверт. Он узнаёт студию: агентство рассылало уведомление, но ничего не сообщало участникам о составе фильма.",
           "presentation": {
-            "transition": "crossfade",
-            "motion": "pull-out",
-            "camera": "medium"
+            "transition": "cut",
+            "motion": "none",
+            "camera": "wide",
+            "cg": "assets/last-online/visual-qa/taeyun-cafe-invitation.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center"
           }
         },
         {
           "text": "Если тебя внесли в список без разрешения, я могу спросить через своего адвоката. Только если ты хочешь.",
           "speaker": "Тэюн",
           "presentation": {
-            "transition": "crossfade",
+            "transition": "cut",
             "motion": "none",
-            "camera": "medium"
+            "camera": "wide",
+            "cg": "assets/last-online/visual-qa/taeyun-cafe-invitation.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center"
           }
         },
         {
           "text": "Пока я хочу понять, что это за фильм.",
           "speaker": "Лера",
           "presentation": {
-            "transition": "crossfade",
-            "motion": "push-in",
-            "camera": "medium"
+            "transition": "cut",
+            "motion": "none",
+            "camera": "wide",
+            "cg": "assets/last-online/visual-qa/taeyun-cafe-invitation.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center"
           }
         },
         {

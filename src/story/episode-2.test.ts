@@ -192,7 +192,7 @@ describe('Episode 2 visual and continuity contract', () => {
     expect(beatCount).toBe(225);
   });
 
-  it('uses all seven Taeyun poses, five separate CGs, and supported original asset paths', () => {
+  it('uses all seven Taeyun poses, eighteen distinct verified CGs, and supported approved asset paths', () => {
     const states = new Set<string>();
     const cgs = new Set<string>();
     const assets = new Set<string>();
@@ -200,7 +200,7 @@ describe('Episode 2 visual and continuity contract', () => {
       if (scene.background) assets.add(scene.background);
       if (scene.attachment) assets.add(scene.attachment);
       for (const direction of [scene.presentation, ...scene.beats!.map(beat => beat.presentation)]) {
-        if (direction?.cg) {
+        if (direction?.cg && direction.cg !== "none") {
           cgs.add(direction.cg);
           assets.add(direction.cg);
           expect(direction.characters, scene.id).toEqual([]);
@@ -214,11 +214,11 @@ describe('Episode 2 visual and continuity contract', () => {
       }
     }
     expect(states).toEqual(new Set(['neutral', 'stage', 'amused', 'guarded', 'serious', 'surprised', 'vulnerable']));
-    expect([...cgs].map(path => path.split('/').at(-1)).sort()).toEqual(['archive-0226.webp', 'elevator-cliffhanger.webp', 'elevator-hand.webp', 'night-access-v2.webp', 'recognized-number-v2.webp']);
+    expect([...cgs].map(path => path.split('/').at(-1)).sort()).toEqual(['archive-0226.webp', 'cafe-badge.webp', 'cafe-lera-reading.webp', 'cafe-mina-react.webp', 'cafe-mina-talk.webp', 'elevator-cliffhanger.webp', 'elevator-hand.webp', 'event-han-call-sheet.webp', 'han-archive-wide.webp', 'han-archive.webp', 'junho-car-call.webp', 'night-access-v2.webp', 'practice-coat-chair.webp', 'practice-distance-chair.webp', 'recognized-number-v2.webp', 'room-morning-reading.webp', 'room-morning-reflect.webp', 'room-morning-seated.webp']);
     for (const path of assets) {
-      expect(path).toMatch(/^assets\/last-online\/(?:v2|ep2)\/(?:backgrounds|characters|cg)\/[a-z0-9/-]+\.webp$/);
+      expect(path).toMatch(/^assets\/last-online\/(?:(?:v2|ep2|ep5)\/(?:backgrounds|characters|cg)\/|visual-qa\/)[a-z0-9/-]+\.webp$/);
       // Episode 2 art is produced independently; its delivery is asserted by the asset manifest suite.
-      if (path.includes('/v2/')) expect(existsSync(new URL(`../../public/${path}`, import.meta.url)), path).toBe(true);
+      expect(existsSync(new URL(`../../public/${path}`, import.meta.url)), path).toBe(true);
     }
   });
 

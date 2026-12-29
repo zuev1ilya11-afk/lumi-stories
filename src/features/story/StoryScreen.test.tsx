@@ -279,10 +279,19 @@ it('labels the transition from episode 4 to the finale as the final chapter, not
   expect(screen.getByRole('button', {name:'Продолжить — Эпизод 5'})).toBeVisible();
 });
 
-it('uses a distinct three-person framing for Han, Lera and Mina in episode five', () => {
+it('uses an authored three-person testimony CG for Han, Lera and Mina, without overlaid sprites', () => {
+  const scene=getStoryRuntime('last-online').episodes[4].scenes.find(s=>s.id==='ep5_sender_reveal')!;
+  const b=scene.beats![0], presentation=getScenePresentation(scene,b);
+  expect(presentation.cg).toContain('e5-archive-han');
+  const {container}=render(<CinematicStage scene={scene} beat={b} presentation={presentation} />);
+  expect(container.querySelector('.lumi-stage-layers')).toHaveAttribute('data-cg','true');
+  expect(container.querySelectorAll('.lumi-actor')).toHaveLength(0);
+});
+it('retains the three-person layered renderer fallback when a scene actually needs separate actors', () => {
   const scene=getStoryRuntime('last-online').episodes[4].scenes.find(s=>s.id==='ep5_sender_reveal')!;
   const b=scene.beats![0];
-  const {container}=render(<CinematicStage scene={scene} beat={b} presentation={getScenePresentation(scene,b)} />);
+  const presentation=getScenePresentation(scene, {...b,presentation:{cg:'none'}});
+  const {container}=render(<CinematicStage scene={scene} beat={b} presentation={presentation} />);
   expect(container.querySelector('.lumi-stage-layers')).toHaveAttribute('data-three-person-frame','true');
   expect(container.querySelectorAll('.lumi-actor')).toHaveLength(3);
 });

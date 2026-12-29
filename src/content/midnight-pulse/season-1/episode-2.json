@@ -113,7 +113,7 @@
           "text": "Если я туда вернусь, ты не только на плечо сядешь. Ты покажешь мне дорогу, договорились?",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep1/roof.webp",
+            "cg": "assets/midnight-pulse/ep1/rework-roof-pixie.webp",
             "camera": "close",
             "motion": "none"
           }
@@ -121,7 +121,7 @@
         {
           "text": "Пикси пищит. Она решает считать это согласием.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep1/roof.webp",
+            "cg": "assets/midnight-pulse/ep1/rework-roof-pixie.webp",
             "camera": "wide",
             "motion": "pull-out"
           }
@@ -154,7 +154,7 @@
         {
           "text": "Лея прикладывает карту к терминалу. На мгновение экран показывает 05:12. Кассир стучит по корпусу, а Лея отдёргивает руку: она привносит эту ночь даже в чужое утро.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/cafe.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/cafe.webp",
             "camera": "close",
             "motion": "push-in"
           }
@@ -163,7 +163,7 @@
           "text": "Опять завис. Наличными можно?",
           "speaker": "Кассир",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/cafe.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/cafe.webp",
             "camera": "medium",
             "motion": "none"
           }
@@ -321,7 +321,7 @@
         {
           "text": "Лея открывает переписку с Никой: пусто. Зато вспоминает, как Ника однажды украла у неё картошку и убедила официанта принести ещё одну порцию.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/bridge.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/bridge.webp",
             "camera": "close",
             "motion": "push-in"
           }
@@ -330,7 +330,7 @@
           "text": "Я помню, как ты смеялась из-за той картошки, Ник. Мне страшно забыть даже это. Поэтому я не позволю им решить, была ты или нет.",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/bridge.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/bridge.webp",
             "camera": "medium",
             "motion": "none"
           }
@@ -498,7 +498,7 @@
         {
           "text": "Кого искать первым?",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/bridge.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/bridge.webp",
             "camera": "medium",
             "motion": "none"
           }
@@ -663,7 +663,7 @@
           "text": "А если музыка остановится сама?",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/recordshop.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/record-leya.webp",
             "camera": "medium",
             "motion": "none"
           }
@@ -788,7 +788,7 @@
           "text": "Семь. Это номер двери? Или остановки?",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/drama/pixie-tram.webp",
+            "cg": "assets/midnight-pulse/ep2/tram.webp",
             "camera": "close",
             "motion": "none"
           }
@@ -898,7 +898,7 @@
           "text": "Я сама. По крайней мере, звучало именно так.",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/studio.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/studio-leya.webp",
             "camera": "medium",
             "motion": "none"
           }
@@ -924,7 +924,7 @@
           "text": "Почему ты не сказал мне этого вчера?",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/studio.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/studio-leya.webp",
             "camera": "close",
             "motion": "tension"
           }
@@ -1312,7 +1312,7 @@
           "text": "Не смотри долго на одного человека. Они думают, что это приглашение.",
           "speaker": "Ноэль",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/ballroom.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/ballroom.webp",
             "camera": "close",
             "motion": "none"
           }
@@ -1392,7 +1392,7 @@
         {
           "text": "Лея ловит знакомый взгляд Ноэля, но не принимает его спокойствие за доказательство безопасности.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/ballroom.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/ballroom.webp",
             "camera": "medium",
             "motion": "none"
           }
@@ -1416,7 +1416,7 @@
         {
           "text": "На пропуске ещё заметна тёплая полоска от вчерашнего вопроса. Ноэль поднимает руку, показывая, что сейчас не будет произносить её имя.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/ballroom.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/ballroom.webp",
             "camera": "close",
             "motion": "tension"
           }
@@ -1660,7 +1660,7 @@
           "text": "Я помню твои движения.",
           "speaker": "Ноэль",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/white-floor.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/white-dance-fixed.webp",
             "camera": "close",
             "motion": "none"
           }
@@ -1669,7 +1669,7 @@
           "text": "Ты знаешь их от другой меня?",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/white-floor.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/white-dance-fixed.webp",
             "camera": "close",
             "motion": "tension"
           }
@@ -1717,7 +1717,7 @@
         {
           "text": "Мара меняет направление пластинки. На секунду музыка звучит, как дождь по крыше трамвая.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/dance-mara.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/mara-white.webp",
             "camera": "wide",
             "motion": "drift-left"
           }
@@ -1725,7 +1725,7 @@
         {
           "text": "Стена сдвигается. На секунду Мара делает движение к открытому проходу, но огонь на её пульте не гаснет. Она остаётся: смена не закончилась. Показывает Лее пройти первой и пытается улыбнуться.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/dance-mara.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/mara-white.webp",
             "camera": "medium",
             "motion": "push-in"
           }
@@ -1733,7 +1733,7 @@
         {
           "text": "Лея улыбкой благодарит её. Это не победа над всем клубом, только один открытый проход.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/dance-mara.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/mara-white.webp",
             "camera": "medium",
             "motion": "pull-out"
           }
@@ -1916,7 +1916,7 @@
         {
           "text": "Лея достаёт серебряный браслет. Витрина отзывается тонким звоном, и Ника на мгновение перестаёт искать глазами ярлыки. Она узнаёт подарок.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp",
+            "cg": "assets/midnight-pulse/ep2/drama/nika-evidence-relief.webp",
             "camera": "close",
             "motion": "push-in"
           }
@@ -2210,7 +2210,7 @@
           "text": "Значит, у нас есть запись желания и цены, но нет доказательства, что ты согласилась на обе вещи.",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/label-copy.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/ledger.webp",
             "camera": "close",
             "motion": "none"
           }
@@ -2308,7 +2308,7 @@
         {
           "text": "Она переписывает три номера. В одном договоре желание уже сбывается, но рассвет взыскивают снова каждый день. Лея закрывает рот ладонью: по этой записи, долг не прекращается, даже если его однажды выплатили.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/labels-table.webp",
+            "cg": "assets/midnight-pulse/ep2/label-copy.webp",
             "camera": "close",
             "motion": "push-in"
           }
@@ -2316,7 +2316,7 @@
         {
           "text": "Ника замечает, что её номер расположен рядом с вырезанной лентой Ноэля.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/labels-table.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/ledger.webp",
             "camera": "close",
             "motion": "tension"
           }
@@ -2325,7 +2325,7 @@
           "text": "Ты его знаешь?",
           "speaker": "Ника",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/labels-table.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/ledger.webp",
             "camera": "medium",
             "motion": "none"
           }
@@ -2334,7 +2334,7 @@
           "text": "Пока не знаю. Но у меня есть вопрос, который невозможно будет обойти.",
           "speaker": "Лея",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/labels-table.webp",
+            "cg": "assets/midnight-pulse/ep2/continuity/ledger.webp",
             "camera": "close",
             "motion": "none"
           }
@@ -2342,7 +2342,7 @@
         {
           "text": "Она успевает скопировать также номер Ники, прежде чем полка втягивается в стену.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep2/labels-table.webp",
+            "cg": "assets/midnight-pulse/ep2/label-copy.webp",
             "camera": "medium",
             "motion": "pull-out"
           }

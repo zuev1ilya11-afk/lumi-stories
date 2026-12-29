@@ -1,12 +1,12 @@
 import {test,expect} from '@playwright/test';
-import {enterStory,seed,inheritedState} from './fixtures/story';
+import {enterStory,seed,inheritedState,episodeTwo} from './fixtures/story';
 import {parseEpisode} from '../src/story/schema';
 import raw from '../src/content/last-online/season-1/episode-5.json' with {type:'json'};
 
 const episode=parseEpisode(raw);
 for(const width of [320,390]) test(`sprite stage starts below controls, with shared floor and headroom on ${width}px`,async({page})=>{
  await page.setViewportSize({width,height:width===320?568:844});
- await enterStory(page,seed('ep5_junho_music',episode,inheritedState('trust')),false);
+ await enterStory(page,seed('ep2_call',episodeTwo,inheritedState('trust')),false);
  await page.addStyleTag({content:':root {--tg-safe-area-inset-top:40px;}'});
  await expect(page.locator('.lumi-stage-layers')).toHaveAttribute('data-depth-stage','true');
  await page.locator('.lumi-actor img.is-loaded').last().waitFor();
@@ -24,9 +24,9 @@ for(const width of [320,390]) test(`sprite stage starts below controls, with sha
  await expect.poll(()=>page.locator('.lumi-camera').evaluate(n=>getComputedStyle(n).animationName)).toBe('none');
 });
 
-for(const width of [320,390]) test(`cinematic close-ups leave safe header space through the camera move on ${width}px`,async({page})=>{
+for(const width of [320,390]) for(const scene of ['ep1_first_meet','ep5_junho_music']) test(`cinematic art ${scene} leaves safe header space through the camera move on ${width}px`,async({page})=>{
  await page.setViewportSize({width,height:width===320?568:844});
- await enterStory(page,seed('ep1_first_meet'),false);
+ await enterStory(page,scene==='ep5_junho_music'?seed(scene,episode,inheritedState('trust')):seed(scene),false);
  await page.addStyleTag({content:':root {--tg-safe-area-inset-top:40px;}'});
  await expect(page.locator('.lumi-stage-layers')).toHaveAttribute('data-cg','true');
  await page.locator('.lumi-story__backdrop.is-loaded').last().waitFor();
@@ -39,5 +39,5 @@ for(const width of [320,390]) test(`cinematic close-ups leave safe header space 
  console.log('CG safe headroom',width,geometry);
  expect(geometry.top).toBeGreaterThanOrEqual(geometry.header-2);
  expect(geometry.overflow).toBe(false);
- await page.screenshot({path:test.info().outputPath(`cg-headroom-${width}.png`),animations:'disabled'});
+ await page.screenshot({path:test.info().outputPath(`cg-headroom-${scene}-${width}.png`),animations:'disabled'});
 });

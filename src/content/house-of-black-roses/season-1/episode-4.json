@@ -67,7 +67,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/bedroom.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/isabel-worried-archive.webp"
           },
           "speaker": "Изабель"
         },
@@ -158,7 +158,8 @@
             "camera": "wide",
             "motion": "reveal",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-guests.webp"
           }
         },
         {
@@ -177,7 +178,7 @@
             "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep3/ball-1901.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-modern-evelyn.webp"
           }
         },
         {
@@ -186,7 +187,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-guests.webp"
           }
         },
         {
@@ -537,7 +539,7 @@
             "motion": "reveal",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-first-evelyn.webp"
           }
         },
         {
@@ -547,7 +549,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-pair.webp"
           }
         },
         {
@@ -557,7 +559,7 @@
             "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-first-evelyn-close.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -568,7 +570,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -578,7 +580,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-modern-evelyn.webp"
           }
         }
       ],
@@ -777,7 +780,8 @@
             "camera": "medium",
             "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-pair.webp"
           }
         },
         {
@@ -787,7 +791,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -798,7 +802,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep3/first-evelyn-ball.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-first-evelyn-close.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -809,7 +813,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-ball-adrian.webp"
           }
         }
       ],

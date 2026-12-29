@@ -308,3 +308,13 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 
 /* Hold the authored composition at a decision; no extra camera reset. */
 .lumi-camera[data-choice-hold="true"] {animation-play-state:paused!important;}
+
+/* Last Online visual QA, inspected portrait CGs only: preserve the entire established composition. */
+.lumi-story[data-story-id="last-online"] .lumi-story__backdrop[src*="/last-online/visual-qa/"] { object-fit: contain; object-position: center top; background-color: #17141e; }
+/* The wheel on the elevator threshold is narrative evidence; keep it above the compact dialogue card. */
+@media (max-height:650px){ .lumi-story[data-scene-id="ep1_building"]:has(.lumi-story__backdrop[src*="suitcase-threshold.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing {bottom:calc(152px + var(--lumi-safe-bottom));} }
+/* The invitation is a plot clue, not background decoration: preserve it above short-screen dialogue. */
+@media (max-height:650px){ .lumi-story[data-scene-id="s2e1_05"]:has(.lumi-story__backdrop[src*="taeyun-cafe-invitation.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing {bottom:calc(174px + var(--lumi-safe-bottom));} }
+/* True wide compositions include feet, chairs, and floor; the whole shot has to fit above compact phone text. */
+.lumi-story[data-story-id="last-online"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src*="/last-online/visual-qa/"]:not(.lumi-art-previous)) .lumi-framing {bottom:calc(152px + var(--lumi-safe-bottom));}
+@media(min-height:651px){.lumi-story[data-story-id="last-online"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src*="/last-online/visual-qa/"]:not(.lumi-art-previous)) .lumi-framing {bottom:calc(142px + var(--lumi-safe-bottom));}}

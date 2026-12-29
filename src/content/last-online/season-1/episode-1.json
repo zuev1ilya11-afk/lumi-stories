@@ -108,19 +108,13 @@
         {
           "text": "Восьмой этаж. Двери лифта открылись, и колесо чемодана зацепилось за металлический порог.",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/shocked.webp",
-                "emotion": "shocked",
-                "pose": "shocked",
-                "position": "left",
-                "framing": "medium",
-                "depth": "foreground"
-              }
-            ]
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/suitcase-threshold.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -690,33 +684,37 @@
         {
           "text": "Разбирая вещи, Лера нашла конверт от оператора связи. Университетская программа заранее заказала ей местную SIM-карту.",
           "presentation": {
-            "camera": "medium",
-            "motion": "push-in"
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/last-online/visual-qa/room-unpack-sim.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Новый номер выглядел почти как случайный набор цифр — ещё одна деталь новой жизни, которую пока никто не знал.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-sim-message.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Она переставила SIM в телефон и написала маме, что добралась.",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
-                "emotion": "phone-reading",
-                "pose": "phone-reading",
-                "position": "left",
-                "framing": "medium",
-                "depth": "foreground"
-              }
-            ]
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/room-sim-message.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -751,22 +749,37 @@
         {
           "text": "Около полуночи за стеной заиграла музыка. Не громко — несколько аккордов фортепиано, затем мужской голос. Профессиональный.",
           "presentation": {
-            "camera": "medium",
-            "motion": "drift-left"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-listen-wall.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Слишком профессиональный для человека, который просто напевает дома. Лера подошла к стене и невольно прислушалась.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-listen-wall.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Через минуту музыка оборвалась, будто сосед почувствовал чужое внимание. На экране телефона мигнуло уведомление: «Номер активирован».",
           "presentation": {
-            "camera": "medium",
-            "motion": "push-in"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-sim-message.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
@@ -993,67 +1006,75 @@
         {
           "text": "В кафе Мина листала телефон, показывая группы, которые «невозможно не знать».",
           "presentation": {
-            "camera": "medium",
-            "motion": "drift-right"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/cafe-mina-show-phone.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Лера уже собиралась сменить тему, когда на экране мелькнуло знакомое лицо. Тот же шрам у брови. Те же тёмные глаза.",
           "presentation": {
-            "camera": "medium",
-            "motion": "push-in"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-show-phone.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Только на фотографии он улыбался под светом сцены, а вокруг его имени стояли тысячи комментариев.",
           "presentation": {
-            "camera": "medium",
-            "motion": "push-in"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Стой. Кто это?",
           "speaker": "Лера",
           "presentation": {
-            "camera": "close",
-            "motion": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/curious.webp",
-                "emotion": "curious",
-                "pose": "curious",
-                "position": "left",
-                "framing": "medium",
-                "depth": "foreground"
-              }
-            ]
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/cafe-mina-react.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Мина замерла.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-react.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Ты серьёзно?",
           "speaker": "Мина",
           "presentation": {
-            "camera": "close",
+            "camera": "wide",
             "motion": "none",
-            "characters": [
-              {
-                "id": "mina",
-                "src": "assets/last-online/v2/characters/mina/surprised.webp",
-                "emotion": "surprised",
-                "pose": "surprised",
-                "position": "right",
-                "framing": "medium",
-                "depth": "foreground"
-              }
-            ]
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -1107,20 +1128,13 @@
         {
           "text": "«Никто не знает, что случилось на самом деле», — тихо сказала Мина. — «Но фанаты до сих пор спорят».",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none",
-            "cg": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/shocked.webp",
-                "emotion": "shocked",
-                "pose": "shocked",
-                "position": "left",
-                "framing": "medium",
-                "depth": "foreground"
-              }
-            ]
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -1212,8 +1226,13 @@
         {
           "text": "Что сделать после рассказа Мины?",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -1248,36 +1267,61 @@
         {
           "text": "Лера провалилась в старые архивы. Посты фанатов, удалённые фотографии, пересказы анонимных сотрудников.",
           "presentation": {
-            "camera": "close",
-            "motion": "tension"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Чем больше она читала, тем меньше история складывалась. Одни утверждали, что Джунхо ревновал Соа.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Другие — что он пытался вывести её из здания через служебный вход.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/cafe-mina-show-phone.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "В одном старом комментарии кто-то написал: «Ищите не того, кто был рядом с ней, а того, кому было выгодно, чтобы она исчезла».",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Через минуту страница с комментарием перестала открываться.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/cafe-mina-react.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -1312,22 +1356,37 @@
         {
           "text": "Официальные материалы были короткими и почти бесполезными: заявление VANTA, что Соа самовольно прекратила стажировку; сообщение полиции о розыске;",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "объявление ECLIPSE о паузе по «личным причинам». Имя Джунхо нигде не стояло рядом со словом «виновен». Это сделали заголовки и комментарии.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Лера закрыла браузер с неприятным ощущением: все знали версию истории, но почти никто — факты.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -1362,33 +1421,37 @@
         {
           "text": "Лера вернула телефон Мине. «Если полиция ничего не доказала, я не хочу знакомиться с человеком через чужие слухи».",
           "presentation": {
-            "camera": "medium",
-            "motion": "pull-out"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/cafe-mina-show-phone.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Мина удивлённо подняла брови, затем улыбнулась. «Справедливо. Только будь осторожна.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/cafe-mina-react.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Истории про айдолов редко заканчиваются там, где заканчиваются статьи». Лера решила, что это звучит слишком драматично. До вечера.",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none",
-            "characters": [
-              {
-                "id": "mina",
-                "src": "assets/last-online/v2/characters/mina/friendly.webp",
-                "emotion": "friendly",
-                "pose": "friendly",
-                "position": "right",
-                "framing": "medium",
-                "depth": "foreground"
-              }
-            ]
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -1424,39 +1487,48 @@
           "text": "На последней паре Лера почти не слушала преподавателя. Теперь каждое движение соседа из вчерашнего вечера казалось другим.",
           "presentation": {
             "camera": "wide",
-            "motion": "drift-left"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/classroom-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Его пауза, когда он увидел номер квартиры. Слишком долгий взгляд. Музыка за стеной.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/classroom-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Она несколько раз убеждала себя, что всё это совпадения, а затем поймала себя на том, что снова открывает фотографию ECLIPSE.",
           "presentation": {
-            "camera": "medium",
-            "motion": "push-in"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/classroom-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "На сцене Джунхо выглядел человеком, которому нечего скрывать.",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
-                "emotion": "phone-reading",
-                "pose": "phone-reading",
-                "position": "left",
-                "framing": "medium",
-                "depth": "foreground"
-              }
-            ]
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/classroom-seated.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -1900,22 +1972,37 @@
         {
           "text": "Лера уже поднялась с дивана, чтобы постучать к Джунхо, но остановилась у двери.",
           "presentation": {
-            "camera": "medium",
-            "motion": "drift-right"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-door-phone.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Сообщения исчезли из уведомлений, хотя сама переписка осталась. Она сделала скриншот. Если это розыгрыш, он быстро закончится.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-door-phone.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Если нет — сосед должен знать. В этот момент из коридора донёсся звук закрывающегося лифта.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-door-phone.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -1950,22 +2037,37 @@
         {
           "text": "Лера заблокировала экран и положила телефон рядом, будто это могло сделать сообщения менее реальными. Не говорить Джунхо — пока.",
           "presentation": {
-            "camera": "medium",
-            "motion": "tension"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-phone-rest.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Сначала понять, кто пишет. Возможно, кто-то из фанатов узнал её адрес. Но откуда этот человек знает, что она живёт именно напротив него?",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-phone-rest.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "За дверью послышались шаги.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-door-phone.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -2703,40 +2805,49 @@
         {
           "text": "Вернувшись в комнату, Лера снова открыла старые статьи. Теперь её интересовало не обвинение Джунхо, а символ.",
           "presentation": {
-            "camera": "medium",
-            "motion": "push-in"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "На одной фотографии с закрытой репетиции VANTA у Соа на шее висела серебряная звезда. Та же форма.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Букву S Лера видела на самой подвеске, а на снимке узнала форму. Это ещё не доказательство, но Джунхо сам узнал вещь.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Но как она оказалась сегодня у двери Джунхо?",
           "presentation": {
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
-                "emotion": "suspicious",
-                "pose": "suspicious",
-                "position": "left",
-                "framing": "medium",
-                "depth": "foreground"
-              }
-            ]
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -2779,22 +2890,37 @@
         {
           "text": "В комментариях под архивной фотографией кто-то утверждал, что Соа часто бывала в доме неподалёку от университета — у знакомого из ECLIPSE.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Адрес давно удалили, но на снимке из окна за спиной девушки виднелась башня и мост. Лера подняла взгляд на собственное окно. Та же башня.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-look-window-night.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Тот же мост. Угол почти совпадал.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-look-window-night.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ]
@@ -3072,8 +3198,13 @@
         {
           "text": "Палец Леры уже нажимает имя Джунхо. За стеной в ту же секунду начинается музыка — один короткий аккорд и тишина.",
           "presentation": {
-            "camera": "medium",
-            "motion": "tension"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
@@ -3118,15 +3249,25 @@
         {
           "text": "Лера сохраняет фотографию в отдельную папку и отключает экран. Через секунду телефон вибрирует снова. SOA: «Хорошо.",
           "presentation": {
-            "camera": "medium",
-            "motion": "tension"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Пока не показывай её никому». За стеной Джунхо начинает играть ту же мелодию, которую Лера слышала прошлой ночью.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {

@@ -16,12 +16,13 @@ import raw from '../../content/last-online/season-2/episode-1.json';
 const premiere=parseEpisode(raw);
 const premiereRuntime:StoryRuntime={id:'last-online',seasonId:'season-2',firstEpisode:premiere,episodes:[premiere],free:true};
 const endingLabels={junho:'Музыка без страха',taeyun:'Право на будущее',self:'Своя история'};
-export function Season2Screen({initData,onBack,onOpenLibrary}:{initData:string;onBack():void;onOpenLibrary():void}){
+export function Season2Screen({initData,onBack,onOpenLibrary,onInitialReady}:{initData:string;onBack():void;onOpenLibrary():void;onInitialReady?():void}){
  const language=useLanguage(),episodeTitle=episodeTextVariant(premiere,language).episode.title;
  const [snapshot,setSnapshot]=useState<S2Snapshot|null>(null);
  const [error,setError]=useState(false),[busy,setBusy]=useState(false),[reader,setReader]=useState(false);
  const [replay,setReplay]=useState(false);
  const lock=useRef(false),mounted=useRef(true);
+ useEffect(()=>{if(snapshot||error)onInitialReady?.();},[snapshot,error,onInitialReady]);
  function validated(data:S2Snapshot){
   if(data.status==='ready'){
    progressFromDto(data.origin,premiere);progressFromDto(data.current,premiere);

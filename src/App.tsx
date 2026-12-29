@@ -1,5 +1,5 @@
 import { tr, useLanguage } from './i18n/language';
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { trackEvent } from './analytics/events';
 import { EpisodeRecap } from './features/shell/EpisodeRecap';
 import { Season2Screen } from './features/shell/Season2Screen';
@@ -8,7 +8,7 @@ import rosesDraft from './content/house-of-black-roses/season-2/episode-1.json';
 import { parseEpisode } from './story/schema';
 const rosesPremiereEpisode=parseEpisode(rosesDraft);
 import { SeasonScreen } from './features/shell/SeasonScreen';
-import { StartScreen } from './features/shell/StartScreen';
+import { BookOpening, bookOpenDuration, StartScreen, type OpeningBook } from './features/shell/StartScreen';
 import { AdminAnalyticsScreen } from './features/shell/AdminAnalyticsScreen';
 import { StoryScreen } from './features/story/StoryScreen';
 import { RereadScreen } from './features/story/RereadScreen';
@@ -36,6 +36,8 @@ type StoryFrameProps = {
   initialScreen?: 'start' | 'season' | 'story' | 'season2';
   storyProgress?: ReaderProgress;
   onOpenStory?(storyId: string, season?:2): void;
+  onBeginBook?(book:OpeningBook,animate:boolean):void;
+  onSeason2Ready?():void;
   onRewindComplete?(episodeId: string): Promise<void>;
   onChoose(id: string): Promise<void>;
   onAdvance(): Promise<void>;
@@ -115,6 +117,7 @@ function StoryFrame(props: StoryFrameProps) {
     onHomeStart={openHomeStory}
     storyProgress={props.storyProgress}
     onOpenStory={openStory}
+    onOpenBook={props.onBeginBook?(book,animate)=>{props.onBeginBook?.(book,animate);openStory(book.storyId,book.season===2?2:undefined);}:undefined}
     userDisplayName={props.userDisplayName}
     onOpenAdmin={props.adminInitData ? ()=>setScreen('admin') : undefined}
     hasProgress={hasProgress}
@@ -125,8 +128,8 @@ function StoryFrame(props: StoryFrameProps) {
     season1PriceStars={props.season1PriceStars}
     seasonSaleAvailable={props.seasonSaleAvailable}
   />;
-  if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
-  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
+  if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
+  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
     storyId={props.storyId}
     hasProgress={hasProgress}
@@ -190,6 +193,30 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
   const [initialScreen, setInitialScreen] = useState<'start' | 'season' | 'story' | 'season2'>(sharedStoryId ? 'season' : 'start');
   const progress = useProgress(context.initData, selectedStoryId);
   const storyId = progress.activeStoryId;
+  const [opening,setOpening]=useState<{book:OpeningBook;animate:boolean;elapsed:boolean;seasonReady:boolean;exiting:boolean}>();
+  const openingBook=opening?.book;
+  const beginBook=useCallback((book:OpeningBook,animate:boolean)=>{
+    setOpening({book,animate,elapsed:!animate,seasonReady:false,exiting:false});
+  },[]);
+  const seasonReady=useCallback(()=>setOpening(current=>current&&!current.seasonReady?{...current,seasonReady:true}:current),[]);
+  useEffect(()=>{
+    if(!openingBook||!opening?.animate)return;
+    const timer=setTimeout(()=>setOpening(current=>current?.book===openingBook?{...current,elapsed:true}:current),bookOpenDuration);
+    return ()=>clearTimeout(timer);
+  },[openingBook,opening?.animate]);
+  const loadFailed=progress.status==='error'&&!progress.state;
+  const loaded=Boolean(progress.state&&storyId===openingBook?.storyId&&progress.status==='ready');
+  const ready=loadFailed||(loaded&&(openingBook?.season!==2||opening?.seasonReady));
+  useEffect(()=>{
+    if(!opening||!opening.elapsed||!ready||opening.exiting)return;
+    if(!opening.animate){setOpening(undefined);return;}
+    setOpening(current=>current?.book===opening.book?{...current,exiting:true}:current);
+  },[opening,ready]);
+  useEffect(()=>{
+    if(!opening?.exiting)return;
+    const timer=setTimeout(()=>setOpening(current=>current?.book===opening.book?undefined:current),180);
+    return ()=>clearTimeout(timer);
+  },[opening]);
 
   useEffect(() => {
     readyTelegramApp();
@@ -203,9 +230,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     setSelectionRevision(revision => revision + 1);
   }
 
-  if (progress.status === 'error' && !progress.state) return <main className="lumi-shell lumi-shell--error"><p role="alert">{tr("Не удалось загрузить историю.")}</p><button className="lumi-primary" type="button" onClick={() => void progress.retry().catch(() => undefined)}>{tr("Повторить")}</button></main>;
-  if (!progress.state || !storyId) return <main className="lumi-shell"><p>{tr("Загружаем историю…")}</p></main>;
-  return <StoryFrame
+  const content=loadFailed?<main className="lumi-shell lumi-shell--error"><p role="alert">{tr("Не удалось загрузить историю.")}</p><button className="lumi-primary" type="button" onClick={() => void progress.retry().catch(() => undefined)}>{tr("Повторить")}</button></main> :!progress.state||!storyId ? <main className="lumi-shell">{!opening&&<p>{tr("Загружаем историю…")}</p>}</main> : <StoryFrame
     key={`${storyId}:${selectionRevision}`}
     storyId={storyId}
     initialScreen={initialScreen}
@@ -220,6 +245,8 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     adminInitData={progress.adminAnalytics ? context.initData : undefined}
     readerInitData={context.initData}
     onOpenStory={selectStory}
+    onBeginBook={beginBook}
+    onSeason2Ready={seasonReady}
     onRewindComplete={async () => { await progress.reload(); }}
     onChoose={progress.choose}
     onAdvance={progress.advance}
@@ -228,6 +255,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     onRetry={progress.retry}
     analytics
   />;
+  return <>{content}{opening&&<BookOpening book={opening.book} persistent animate={opening.animate} exiting={opening.exiting}/>}</>;
 }
 
 function LocalStoryPrototype({ storyId, initialScreen, onOpenStory }: { storyId: string; initialScreen: 'start' | 'season'; onOpenStory(storyId: string): void }) {

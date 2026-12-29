@@ -10,7 +10,7 @@ it('delivers every authored Episode 2 image as a real optimized asset', () => {
   for (const scene of episode.scenes) {
     for (const shot of [scene, ...(scene.beats ?? [])]) {
       if (shot.background) assets.add(shot.background);
-      if (shot.presentation?.cg) assets.add(shot.presentation.cg);
+      if (shot.presentation?.cg && shot.presentation.cg !== "none") assets.add(shot.presentation.cg);
       shot.presentation?.characters?.forEach(c => assets.add(c.src));
     }
     if (scene.attachment) assets.add(scene.attachment);

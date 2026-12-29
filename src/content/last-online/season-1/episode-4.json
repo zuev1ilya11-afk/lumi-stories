@@ -86,28 +86,48 @@
           "text": "Утром фраза «Ты уже выбрала не того» всё ещё последняя в переписке. Новых сообщений нет.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Лера открывает заметку с тремя отметками: 02:17, 02:19, 02:26. Между ними — чужое молчание.",
           "presentation": {
-            "camera": "medium",
-            "motion": "push-in"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Джунхо пишет: «Я дома. Можешь прийти сейчас». Тэюн назначает встречу после полудня, в пустой репетиционной.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Оба обещали говорить. Сегодня Лера намерена дослушать до конца.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reflect.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -165,22 +185,37 @@
           "text": "Просьба доказать, что с аккаунта пишет Соа, осталась без ответа.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Знать прошлое — ещё не значит быть ею.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reflect.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "Она сохраняет переписку рядом с записью. Одно не подтверждает другое.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -216,21 +251,36 @@
           "text": "Вчера Лера сказала, что её решения не принадлежат SOA. SOA ответила обвинением.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Теперь Лера выключает уведомления на время встреч.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Я прочитаю, когда сама решу.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reflect.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         }
@@ -267,21 +317,36 @@
           "text": "Вчера Лера не ответила. Это не помешало SOA вынести свой приговор.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Она сохраняет последнее сообщение и закрывает чат.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Молчание больше не кажется ей согласием.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reflect.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],

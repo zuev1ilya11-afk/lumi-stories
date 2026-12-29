@@ -47,6 +47,9 @@ test('read all scenes on a complete choice route, reload and no invoice',async({
   if(await page.locator('.lumi-choice').count()){
     await page.locator('.lumi-choice').nth(n++===0?1:0).click();
     await expect.poll(()=>s.progress?.sceneId).not.toBe(id);
+    // The progress save can resolve before the scene transition finishes.
+    await expect(page.locator('[data-scene-id]')).not.toHaveAttribute('data-scene-id',id!);
+    await expect(page.locator('.lumi-choice')).toHaveCount(0);
     if(n===1){const before=s.saves.length;await open(page);expect(s.saves.length).toBe(before);}
   }else{
     await step(page,[],ep);

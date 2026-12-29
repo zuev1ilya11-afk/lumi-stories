@@ -88,14 +88,24 @@
           "text": "Будильник звонит второй раз. На телефоне та же комната, улыбка Соа и рука Джунхо на её запястье.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "За стеной тихо. Утро ничего не отменило.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reflect.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -162,26 +172,25 @@
         {
           "text": "Ноль секунд в журнале ночного вызова: SOA остановила её до первого гудка. Лера снова открывает контакт Джунхо.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Сегодня я хотя бы дослушаю ответ.",
           "presentation": {
-            "camera": "close",
+            "camera": "wide",
             "motion": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
-                "position": "left",
-                "depth": "foreground",
-                "framing": "medium"
-              }
-            ]
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/room-morning-reflect.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         }
@@ -217,15 +226,25 @@
         {
           "text": "Фотография сохранена. На пианино за спиной Соа — ноты. Вчерашняя мелодия будто звучит с этого снимка.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Лера увеличивает серебряную звезду и оставляет фрагмент открытым.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -260,26 +279,25 @@
         {
           "text": "Под вчерашним «Ты была здесь?» всё ещё два ответа: «Да» и «И он знает почему». Последний вопрос так и не отправился.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-morning-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "У тебя было имя. Я хочу услышать твой голос.",
           "presentation": {
-            "camera": "close",
+            "camera": "wide",
             "motion": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
-                "position": "left",
-                "depth": "foreground",
-                "framing": "medium"
-              }
-            ]
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/room-morning-seated.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         }
@@ -876,57 +894,62 @@
           "text": "Мина кладёт бейдж «Студенческий эфир — волонтёр». «Нам нужен человек у служебного телефона».",
           "presentation": {
             "camera": "wide",
-            "motion": "reveal"
+            "motion": "reveal",
+            "cg": "assets/last-online/visual-qa/cafe-badge.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Смотря кого ждут.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "Ли Тэюна. Двадцать пять лет, действующий участник ECLIPSE. Тот, которого все знают.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Мина"
         },
         {
           "text": "Лера узнаёт безупречную улыбку на афише.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Снимают в VANTA. ECLIPSE снова выступают, но про Соа молчат. Сегодня мы работаем. Держись рядом, ладно?",
           "presentation": {
-            "camera": "medium",
-            "motion": "none",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/curious.webp",
-                "emotion": "curious",
-                "pose": "curious",
-                "position": "left",
-                "depth": "foreground",
-                "framing": "medium"
-              },
-              {
-                "id": "mina",
-                "src": "assets/last-online/v2/characters/mina/friendly.webp",
-                "emotion": "friendly",
-                "pose": "friendly",
-                "position": "right",
-                "depth": "foreground",
-                "framing": "medium"
-              }
-            ]
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [],
+            "cg": "assets/last-online/visual-qa/cafe-mina-react.webp",
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Мина"
         }
@@ -1033,8 +1056,13 @@
         {
           "text": "Хан вручает Лере лист вызовов с номером Тэюна: «Позвони со своего. Рации заняты; проверим, услышит ли он звонок в гримёрке».",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/event-han-call-sheet.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
@@ -2199,23 +2227,38 @@
         {
           "text": "Он убирает со стула свою куртку, предлагая Лере сесть, но остаётся у двери.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/practice-coat-chair.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Тогда я покажу тебе то, что есть у меня. Ты ничего не обязана давать взамен.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/practice-distance-chair.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Тэюн"
         },
         {
           "text": "Между ними остаётся свободный стул. Лере почему-то легче от этой дистанции.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/practice-distance-chair.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -2651,7 +2694,31 @@
           "text": "Я записана помощницей Хан по архивным титрам эфира. На закрытые записи это не пропуск. Спросим отдельно.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Мина"
         },
@@ -2659,21 +2726,15 @@
           "text": "Спасибо, что не сказала «тебе показалось».",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
-          },
-          "speaker": "Лера"
-        },
-        {
-          "text": "Я могу испугаться потом. Сейчас пойдём вместе.",
-          "presentation": {
-            "camera": "close",
             "motion": "none",
+            "cg": "none",
+            "mode": "standard",
             "characters": [
               {
                 "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
+                "src": "assets/last-online/v2/characters/lera/neutral.webp",
+                "emotion": "neutral",
+                "pose": "neutral",
                 "position": "left",
                 "depth": "foreground",
                 "framing": "medium"
@@ -2687,7 +2748,41 @@
                 "depth": "foreground",
                 "framing": "medium"
               }
-            ]
+            ],
+            "position": "center",
+            "transition": "crossfade"
+          },
+          "speaker": "Лера"
+        },
+        {
+          "text": "Я могу испугаться потом. Сейчас пойдём вместе.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/neutral.webp",
+                "emotion": "neutral",
+                "pose": "neutral",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "mina",
+                "src": "assets/last-online/v2/characters/mina/friendly.webp",
+                "emotion": "friendly",
+                "pose": "friendly",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "cg": "none",
+            "mode": "standard",
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Мина"
         }
@@ -2808,37 +2903,95 @@
           "text": "Хан встречает их у поста хранения. Тэюн подтвердил согласие на просмотр; Мина вернулась с листом архивных титров.",
           "presentation": {
             "camera": "wide",
-            "motion": "reveal"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/han-archive-wide.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Я была координатором ECLIPSE и тогда. Это копия переданного следствию фрагмента, не общий доступ к камерам.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Хан"
         },
         {
           "text": "Хан проверяет разрешение хранителя на совместный просмотр и сама вводит служебный пароль.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/han-archive.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Без съёмки экрана. Можете записать время и номер комнаты. Остальные лица здесь скрыты.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Хан"
         },
         {
           "text": "Она открывает файл с датой исчезновения. Тэюн остаётся у двери, Мина — рядом с Лерой.",
           "presentation": {
-            "camera": "close",
-            "motion": "push-in",
+            "camera": "medium",
+            "motion": "none",
             "characters": [
               {
                 "id": "lera",
@@ -2851,14 +3004,18 @@
               },
               {
                 "id": "mina",
-                "src": "assets/last-online/v2/characters/mina/friendly.webp",
-                "emotion": "friendly",
-                "pose": "friendly",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
                 "position": "right",
                 "depth": "foreground",
                 "framing": "medium"
               }
-            ]
+            ],
+            "cg": "none",
+            "mode": "standard",
+            "position": "center",
+            "transition": "crossfade"
           }
         }
       ],
@@ -3045,15 +3202,63 @@
           "text": "Стилисты, танцоры, менеджеры. Да. Но на этой копии мы никого не опознаем.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Хан"
         },
         {
           "text": "Раньше Лера собирала версии. Сейчас записывает только то, что действительно видно: 02:26, B17, трое в коридоре.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "medium",
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/curious.webp",
+                "emotion": "curious",
+                "pose": "curious",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           }
         }
       ],
@@ -3806,8 +4011,32 @@
         {
           "text": "Лера? Ты в порядке?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "medium",
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/guarded.webp",
+                "emotion": "guarded",
+                "pose": "guarded",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Джунхо · по телефону"
         },
@@ -3815,22 +4044,56 @@
           "text": "Я в VANTA. С Тэюном. Видела запись: Соа у B17 в 02:26.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/guarded.webp",
+                "emotion": "guarded",
+                "pose": "guarded",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Лера"
         },
         {
           "text": "Джунхо выдыхает. Лера слышит, как захлопывается дверца машины.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/junho-car-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Спасибо, что сказала сама. Я еду. Скинь служебный вход.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/junho-car-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Джунхо · по телефону"
         },
@@ -3838,15 +4101,44 @@
           "text": "Не приезжай решать за меня. Мне нужны ответы.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/serious.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Лера"
         },
         {
           "text": "Знаю. И я уже слишком долго заставлял тебя ждать.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/junho-car-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Джунхо · по телефону"
         },
@@ -3854,7 +4146,31 @@
           "text": "Лера отправляет геометку. Тэюн стоит близко, но теперь расстояние между ними будто занято другим человеком.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/serious.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           }
         }
       ],
@@ -3898,38 +4214,16 @@
         {
           "text": "Ты всё-таки в VANTA.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
-          },
-          "speaker": "Джунхо · по телефону"
-        },
-        {
-          "text": "С Тэюном. Мы видели запись Соа у B17. В 02:26.",
-          "presentation": {
-            "camera": "medium",
-            "motion": "none"
-          },
-          "speaker": "Лера"
-        },
-        {
-          "text": "Не заходи туда.",
-          "presentation": {
-            "camera": "medium",
-            "motion": "none"
-          },
-          "speaker": "Джунхо · по телефону"
-        },
-        {
-          "text": "Если ты опять ограничишься запретом, я положу трубку.",
-          "presentation": {
             "camera": "medium",
             "motion": "none",
+            "cg": "none",
+            "mode": "standard",
             "characters": [
               {
                 "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/defensive.webp",
-                "emotion": "defensive",
-                "pose": "defensive",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
                 "position": "left",
                 "depth": "foreground",
                 "framing": "medium"
@@ -3943,22 +4237,130 @@
                 "depth": "foreground",
                 "framing": "medium"
               }
-            ]
+            ],
+            "position": "center",
+            "transition": "crossfade"
+          },
+          "speaker": "Джунхо · по телефону"
+        },
+        {
+          "text": "С Тэюном. Мы видели запись Соа у B17. В 02:26.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/guarded.webp",
+                "emotion": "guarded",
+                "pose": "guarded",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
+          },
+          "speaker": "Лера"
+        },
+        {
+          "text": "Не заходи туда.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/guarded.webp",
+                "emotion": "guarded",
+                "pose": "guarded",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
+          },
+          "speaker": "Джунхо · по телефону"
+        },
+        {
+          "text": "Если ты опять ограничишься запретом, я положу трубку.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/guarded.webp",
+                "emotion": "guarded",
+                "pose": "guarded",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "cg": "none",
+            "mode": "standard",
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Лера"
         },
         {
           "text": "Пауза. Потом в динамике щёлкает ремень безопасности.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/junho-car-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "B17 открывается через служебный лифт. Пришли вход. Я объясню лично.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/junho-car-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Джунхо · по телефону"
         },
@@ -3966,7 +4368,31 @@
           "text": "Лера отправляет геометку. Доверия от этого не прибавилось, но впервые он хотя бы едет к её вопросу.",
           "presentation": {
             "camera": "medium",
-            "motion": "push-in"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/serious.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           }
         }
       ],
@@ -4081,7 +4507,31 @@
           "text": "Ночной пропуск ECLIPSE. B17 была репетиционной и служебной комнатой. Оттуда можно выйти к погрузочному коридору.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/curious.webp",
+                "emotion": "curious",
+                "pose": "curious",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/serious.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Тэюн"
         },
@@ -4089,7 +4539,31 @@
           "text": "0217. Как время звонка.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/serious.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Лера"
         },
@@ -4097,7 +4571,31 @@
           "text": "Этот код был на карте раньше. Я не знаю, совпало время или она выбрала его.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/curious.webp",
+                "emotion": "curious",
+                "pose": "curious",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/serious.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Тэюн"
         },
@@ -4158,14 +4656,62 @@
           "text": "Хан подтверждает по рации: «Ждите у лифта внизу. Я подойду с дежурным». Мина слышит это рядом.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           }
         },
         {
           "text": "Я останусь наверху с Хан. Если вы не вернётесь — знаю, где искать.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "none",
+            "mode": "standard",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ],
+            "position": "center",
+            "transition": "crossfade"
           },
           "speaker": "Мина"
         },

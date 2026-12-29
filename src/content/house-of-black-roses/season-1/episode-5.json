@@ -1445,7 +1445,8 @@
             "camera": "medium",
             "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-isabelle.webp"
           }
         },
         {
@@ -1463,7 +1464,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-self.webp"
           }
         },
         {
@@ -1472,7 +1474,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-self.webp"
           }
         }
       ],
@@ -1616,7 +1619,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-adrian.webp"
           }
         },
         {
@@ -1625,7 +1629,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -1635,7 +1640,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-evelyn-adrian.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1645,7 +1651,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-isabelle.webp"
           }
         }
       ],
@@ -1769,7 +1776,8 @@
             "camera": "medium",
             "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-station-pair.webp"
           }
         },
         {
@@ -1778,7 +1786,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-lucian.webp"
           },
           "speaker": "Люциан"
         },
@@ -1788,7 +1797,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-station-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1798,7 +1808,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-lucian.webp"
           }
         },
         {
@@ -1807,7 +1818,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-station-pair.webp"
           }
         }
       ],
@@ -1831,7 +1843,8 @@
             "camera": "medium",
             "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-train-pair.webp"
           }
         },
         {
@@ -1952,7 +1965,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-house-adrian.webp"
           }
         },
         {
@@ -1962,7 +1975,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-house-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -1973,7 +1986,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep5/ending-house.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-house-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1984,7 +1997,7 @@
             "motion": "tension",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep5/ending-house.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s1-end-house-evelyn.webp"
           }
         },
         {

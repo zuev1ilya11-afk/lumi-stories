@@ -573,8 +573,13 @@
         {
           "text": "Тэюн отступает от панели. Джунхо кивает, сжав челюсть.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/lift-trio.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
@@ -588,8 +593,13 @@
         {
           "text": "Теперь между ними помещается не только старая ссора, но и её голос.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/lift-trio.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -1126,45 +1136,75 @@
           "text": "Скажи им. Меня они не слышат.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/ep3/cg/crowd.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "Тэюн разворачивается к камерам. Улыбки нет.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/ep3/cg/crowd-taeyun.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Она помогала на университетском эфире. Пожалуйста, не публикуйте её лицо и не идите за ней.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/ep3/cg/crowd-taeyun.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Тэюн"
         },
         {
           "text": "Он не называет её имени. Охранник освобождает боковой проход.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/ep3/cg/crowd-taeyun.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Спасибо.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/ep3/cg/crowd.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "За это не надо.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/ep3/cg/crowd-taeyun.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Тэюн"
         }
@@ -1258,61 +1298,62 @@
           "text": "На следующее утро Мина встречает Леру в дальнем углу кафе. Телефон уже лежит экраном вниз.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Я пожаловалась на публикацию. Ещё несколько человек попросили удалить фото.",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "mina",
-                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "none",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Мина"
         },
         {
           "text": "На снимке Лера и Тэюн у выхода. Подпись превращает четыре случайные секунды в тайное свидание.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Они даже не знают, как меня зовут.",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "slow-zoom",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/cafe-mina-react.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "И я не собираюсь им подсказывать.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Мина"
         }
@@ -1361,7 +1402,12 @@
           "text": "Хорошо, что вчера ты позвала меня в архив. Я видела ту же запись.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Мина"
         },
@@ -1369,19 +1415,12 @@
           "text": "Иногда уже кажется, что я додумала половину.",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "slow-zoom",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/cafe-mina-react.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
@@ -1389,27 +1428,25 @@
           "text": "Нет. Время 02:26. Отражение Тэюна. Дальше пробел. У меня записано.",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "mina",
-                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "none",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/cafe-notebook.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Мина"
         },
         {
           "text": "Она передвигает блокнот к Лере. Рядом с цифрами нет ни одного предположения.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-notebook.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -1445,7 +1482,12 @@
           "text": "Вчера я была рядом с Хан. Если захочешь вернуться к записи — пойдём вместе.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Мина"
         },
@@ -1453,19 +1495,12 @@
           "text": "Ты не устала от чужих секретов?",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "slow-zoom",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/cafe-mina-react.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
@@ -1473,27 +1508,25 @@
           "text": "От секретов — да. От тебя — нет.",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "mina",
-                "src": "assets/last-online/v2/characters/mina/friendly.webp",
-                "emotion": "friendly",
-                "pose": "friendly",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "none",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/cafe-mina-talk.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Мина"
         },
         {
           "text": "Лера обхватывает чашку обеими руками. Кофе наконец успевает остыть, прежде чем она о нём забывает.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-cup.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -1529,38 +1562,63 @@
           "text": "Звонит Хан. В кафе вдруг становится слишком шумно.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Один участок прочитался. С 02:19. Не вся ночь, только несколько секунд.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Хан · по телефону"
         },
         {
           "text": "Тэюн знает?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "Да. Он согласился на просмотр и копию этого короткого фрагмента с его лицом; остальные лица скрыты. Приходите с Миной. Оригинал у хранителя.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Хан · по телефону"
         },
         {
           "text": "Сразу после звонка приходит сообщение Тэюна: «Сначала посмотри сама. Потом спроси меня».",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/cafe-lera-reading.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -1605,34 +1663,37 @@
           "text": "Хан показывает две дорожки: старую копию и фрагмент, считанный с исходного носителя.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/han-archive-wide.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Вчера у нас было 02:26. Сегодня читается кусок раньше. Пропуск между ними никуда не делся.",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "han",
-                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
-                "emotion": "serious",
-                "pose": "serious",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "none",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/han-archive.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Хан"
         },
         {
           "text": "Мина убирает телефон в сумку. Лера придвигается к экрану.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/han-archive-wide.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
@@ -2195,8 +2256,13 @@
         {
           "text": "Мина садится рядом. Лера пишет Тэюну: «Что ты делал у двери в 02:19?»",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/archive-mina-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -2232,37 +2298,62 @@
           "text": "Позже Лера набирает Тэюна из квартиры. Она спрашивает только о времени и двери; файл остаётся там, где она решила его хранить.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-call-wide.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "02:19. Ты стоишь у B17 и не входишь.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/lera-home-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "На другом конце становится тихо.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-call-wide.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Я понял, какой фрагмент восстановили.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/lera-home-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Тэюн · по телефону"
         },
         {
           "text": "Я хочу понять не фрагмент. Тебя.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/lera-home-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         }
@@ -2411,46 +2502,76 @@
           "text": "Я дошёл до двери после звонка. Услышал голоса. Один был её.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-call-wide.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Тэюн · по телефону"
         },
         {
           "text": "Почему ты не сказал об этом вчера?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/lera-home-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "Потому что дальше вопрос, на который я до сих пор отвечаю себе по-разному.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-call-wide.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Тэюн · по телефону"
         },
         {
           "text": "Ты вошёл?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/visual-qa/lera-home-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
         {
           "text": "В динамике слышно только его дыхание.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/lera-home-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Я не хочу снова назвать полуправду заботой о тебе. Дай мне до завтра. Я расскажу по порядку.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/lera-home-call.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           },
           "speaker": "Тэюн · по телефону"
         }
@@ -2487,21 +2608,36 @@
           "text": "Дома, после разговора, Лера записывает его слова дословно. «Услышал голоса». Не «увидел её».",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Обещание рассказать завтра ещё не становится ответом сегодня.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-phone-rest.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "На телефоне всплывает уведомление от SOA.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -2622,21 +2758,36 @@
           "text": "Лера кладёт телефон на стол. Ей хочется услышать голос, который не требует немедленно встать на чью-то сторону.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-phone-rest.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Джунхо предлагает выйти под навес у дома. Тэюн написал, что после репетиции может приехать в кафе у кампуса.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Мина оставила самое короткое сообщение: «Чай или тишина?»",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-night-seated.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -2672,14 +2823,24 @@
           "text": "Расследование не делает Леру неуязвимой. Она устала быть чужой фотографией, чужим вопросом и чужим поводом для страха.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-phone-rest.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Сегодня ей можно выбрать, рядом с кем выдохнуть. Это не обещание верить всему.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-phone-rest.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         }
       ],
@@ -3304,26 +3465,24 @@
           "text": "Мина приходит с чаем и пакетом мандаринов. Первые десять минут они обсуждают сломанный автомат в университете.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-mina-talk.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "Я всё время думаю: если мне нравится кто-то из них, я перестану замечать очевидное.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/shy.webp",
-                "emotion": "shy",
-                "pose": "shy",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "none",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/room-mina-talk.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
@@ -3331,46 +3490,37 @@
           "text": "Тогда проверяй факты. Нравиться тебе никто не запрещает.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom",
-            "characters": [
-              {
-                "id": "mina",
-                "src": "assets/last-online/v2/characters/mina/friendly.webp",
-                "emotion": "friendly",
-                "pose": "friendly",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "none",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/room-mina-talk.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Мина"
         },
         {
           "text": "Мина делит мандарин пополам и отдаёт большую часть Лере.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/last-online/visual-qa/room-mina-mandarin.webp",
+            "characters": [],
+            "mode": "cinematic",
+            "position": "center",
+            "transition": "cut"
           }
         },
         {
           "text": "А если не захочу выбирать?",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "lera",
-                "src": "assets/last-online/v2/characters/lera/concerned.webp",
-                "emotion": "concerned",
-                "pose": "concerned",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "none",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/room-mina-after.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Лера"
         },
@@ -3378,19 +3528,12 @@
           "text": "Значит, сегодня не выберешь.",
           "presentation": {
             "camera": "wide",
-            "motion": "push-in",
-            "characters": [
-              {
-                "id": "mina",
-                "src": "assets/last-online/v2/characters/mina/friendly.webp",
-                "emotion": "friendly",
-                "pose": "friendly",
-                "position": "center",
-                "depth": "foreground",
-                "framing": "full-body"
-              }
-            ],
-            "position": "center"
+            "motion": "none",
+            "characters": [],
+            "position": "center",
+            "cg": "assets/last-online/visual-qa/room-mina-after.webp",
+            "mode": "cinematic",
+            "transition": "cut"
           },
           "speaker": "Мина"
         }

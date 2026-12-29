@@ -1,7 +1,8 @@
 import {SoundSettings} from '../audio/SoundControl';
 import {useReaderAudio} from '../audio/useReaderAudio';
 import { HomeWaterSurface } from './homeArt/HomeWaterSurface';
-import { useEffect, useId, useRef, useState } from 'react';
+import { PaperCurl } from './PaperCurl';
+import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
 import { LANGUAGES, getLanguage, setLanguage, tr, useLanguage } from '../../i18n/language';
 import { localizedStory } from '../../i18n/catalog';
 import { useReducedMotion } from '../story/useReducedMotion';
@@ -16,6 +17,7 @@ type StartScreenProps = {
   onHomeStart?(): void;
   initialTab?: StartTab;
   onOpenStory?(storyId: string, season?: 2): void;
+  onOpenBook?(book: OpeningBook, animate: boolean): void;
   userDisplayName?: string;
   hasProgress?: boolean;
   currentStoryId?: string;
@@ -106,8 +108,8 @@ const season2Covers: Record<string, string> = {
   'last-online': 'assets/last-online/season-2/ep1/screening.webp',
   'house-of-black-roses': 'assets/house-of-black-roses/season-2/ep1/ash-rose.webp',
 };
-const bookOpenDuration = 580;
-type OpeningBook = { storyId: string; season: 1 | 2; title: string; cover?: string };
+export const bookOpenDuration = 580;
+export type OpeningBook = { storyId: string; season: 1 | 2; title: string; cover?: string };
 
 function BookCover({ title, season, cover }: { title: string; season: 1 | 2; cover?: string }) {
   return <span className="lumi-book__cover" aria-hidden="true">
@@ -116,17 +118,19 @@ function BookCover({ title, season, cover }: { title: string; season: 1 | 2; cov
   </span>;
 }
 
-function BookOpening({ book }: { book: OpeningBook }) {
-  return <div className="lumi-book-opening" aria-hidden="true">
+export function BookOpening({book,persistent=false,animate=true,exiting=false}: {book: OpeningBook;persistent?:boolean;animate?:boolean;exiting?:boolean}) {
+  return <div className={`lumi-book-opening${persistent?" lumi-book-opening--persistent":""}${!animate?" is-static":""}${exiting?" is-exiting":""}`} style={persistent?{'--book-photo':`url("${publicAsset("assets/ui/lumi-antique-book.webp")}")`} as CSSProperties:undefined} role={persistent?"status":undefined} aria-label={persistent?tr("Загружаем историю…"):undefined} aria-hidden={persistent?undefined:true}>
     <div className="lumi-book-opening__halo" />
     <div className="lumi-book-opening__glints" />
     <div className="lumi-book-opening__volume">
-      <div className="lumi-book-opening__paper"><span><Icon name="spark" /><strong>{book.title}</strong><small>{book.season === 1 ? "I" : "II"}</small></span></div>
+      <div className="lumi-book-opening__paper">{!persistent&&<span><Icon name="spark" /><strong>{book.title}</strong><small>{book.season === 1 ? "I" : "II"}</small></span>}</div>
+      {persistent&&<PaperCurl animate={animate}/>}
       <div className="lumi-book-opening__front">
         <BookCover title={book.title} season={book.season} cover={book.cover} />
         <span className="lumi-book-opening__inside" />
       </div>
     </div>
+    {persistent&&<div className="lumi-book-opening__caption" aria-hidden="true"><strong>{book.title}</strong><small>{book.season===1?"I":"II"}</small></div>}
   </div>;
 }
 
@@ -199,6 +203,7 @@ export function StartScreen({
   onHomeStart = onStart,
   initialTab = 'home',
   onOpenStory,
+  onOpenBook,
   userDisplayName = tr("Игрок LUMI"),
   hasProgress = false,
   currentStoryId = 'last-online',
@@ -220,6 +225,7 @@ export function StartScreen({
     menuAudio.setCue({music: 'home'});
     return () => menuAudio.setCue(undefined);
   }, [menuAudio]);
+  useEffect(()=>{if(tab==='stories'){const preload=new Image();preload.src=publicAsset('assets/ui/lumi-antique-book.webp');}},[tab]);
   const [motionEnabled, toggleMotion] = useInterfacePreference('motion');
   const systemReduced = useReducedMotion();
   const [hapticsEnabled, toggleHaptics] = useInterfacePreference('haptics');
@@ -250,6 +256,7 @@ export function StartScreen({
 
   function openVolume(book: OpeningBook) {
     if (openTimer.current !== null) return;
+    if(onOpenBook){onOpenBook(book,motionEnabled&&!systemReduced);return;}
     if (!motionEnabled || systemReduced) {
       openStory(book.storyId,book.season===2?2:undefined);
       return;

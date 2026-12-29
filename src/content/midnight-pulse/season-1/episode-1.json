@@ -89,7 +89,7 @@
             "effect": "none",
             "camera": "wide",
             "transition": "crossfade",
-            "cg": "assets/midnight-pulse/ep1/thrift.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp"
           }
         },
         {
@@ -98,7 +98,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-laugh.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp",
             "transition": "crossfade"
           }
         },
@@ -108,7 +108,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-laugh.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp",
             "transition": "crossfade"
           }
         },
@@ -117,7 +117,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-worry.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
             "transition": "crossfade"
           }
         }
@@ -145,7 +145,7 @@
             "effect": "none",
             "camera": "close",
             "transition": "crossfade",
-            "cg": "assets/midnight-pulse/ep1/ticket.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/ticket.webp"
           }
         },
         {
@@ -153,7 +153,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-worry.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
             "transition": "crossfade"
           }
         },
@@ -163,7 +163,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-worry.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
             "transition": "crossfade"
           }
         },
@@ -173,7 +173,7 @@
           "presentation": {
             "camera": "medium",
             "motion": "none",
-            "cg": "assets/midnight-pulse/ep1/thrift.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp"
           }
         }
       ],
@@ -200,7 +200,7 @@
             "effect": "none",
             "camera": "medium",
             "transition": "crossfade",
-            "cg": "assets/midnight-pulse/ep1/ticket.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/ticket.webp"
           }
         },
         {
@@ -208,7 +208,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-worry.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
             "transition": "crossfade"
           }
         }
@@ -273,7 +273,7 @@
             "effect": "none",
             "camera": "close",
             "transition": "crossfade",
-            "cg": "assets/midnight-pulse/ep1/ticket.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/ticket-back.webp"
           }
         },
         {
@@ -282,7 +282,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-worry.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
             "transition": "crossfade"
           }
         },
@@ -291,7 +291,7 @@
           "presentation": {
             "camera": "close",
             "motion": "pull-out",
-            "cg": "assets/midnight-pulse/ep1/ticket.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/ticket-back.webp"
           }
         }
       ],
@@ -319,7 +319,7 @@
             "effect": "none",
             "camera": "wide",
             "transition": "crossfade",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-laugh.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp"
           }
         },
         {
@@ -327,7 +327,7 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "cg": "assets/midnight-pulse/ep1/thrift.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp"
           }
         },
         {
@@ -336,7 +336,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-laugh.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp",
             "transition": "crossfade"
           }
         }
@@ -365,7 +365,7 @@
             "effect": "none",
             "camera": "wide",
             "transition": "crossfade",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-worry.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp"
           }
         },
         {
@@ -373,7 +373,7 @@
           "presentation": {
             "camera": "close",
             "motion": "tension",
-            "cg": "assets/midnight-pulse/ep1/thrift.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp"
           }
         },
         {
@@ -382,7 +382,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "cg": "assets/midnight-pulse/ep1/rework-thrift-worry.webp",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
             "transition": "crossfade"
           }
         }
@@ -416,7 +416,8 @@
           "text": "В витрине над её плечом мелькает белая фигурка с ушами и розовыми крыльями. Лея оборачивается — никого. На подоконнике лежит тонкий белый волосок.",
           "presentation": {
             "camera": "close",
-            "motion": "tension"
+            "motion": "tension",
+            "cg": "assets/midnight-pulse/ep1/continuity/window.webp"
           }
         },
         {
@@ -450,7 +451,7 @@
             "effect": "none",
             "camera": "wide",
             "transition": "crossfade",
-            "cg": "assets/midnight-pulse/ep1/room.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/room.webp"
           }
         },
         {
@@ -614,7 +615,7 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "cg": "assets/midnight-pulse/ep1/room.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/room.webp"
           }
         }
       ],
@@ -1872,7 +1873,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "pull-out",
-            "cg": "assets/midnight-pulse/ep1/alley.webp"
+            "cg": "assets/midnight-pulse/ep1/continuity/alley-pixie.webp"
           }
         }
       ],

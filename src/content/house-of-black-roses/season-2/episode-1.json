@@ -144,7 +144,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-kitchen-evelyn-smile.webp"
           },
           "speaker": "Эвелин"
         },
@@ -153,7 +154,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-kitchen-adrian-smile.webp"
           },
           "speaker": "Адриан"
         },
@@ -170,7 +172,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-kitchen-evelyn-worried.webp"
           }
         }
       ],
@@ -202,7 +205,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-kitchen-adrian-worried.webp"
           }
         },
         {
@@ -210,7 +214,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-kitchen-adrian-worried.webp"
           },
           "speaker": "Адриан"
         }
@@ -235,7 +240,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-train-lucian-smile.webp"
           },
           "speaker": "Люциан"
         },
@@ -244,7 +250,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-train-evelyn-smile.webp"
           },
           "speaker": "Эвелин"
         },
@@ -261,7 +268,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-train-evelyn-worried.webp"
           }
         }
       ],
@@ -293,7 +301,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-train-lucian-worried.webp"
           },
           "speaker": "Люциан"
         },
@@ -302,7 +311,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-train-evelyn-worried.webp"
           },
           "speaker": "Эвелин"
         },
@@ -311,7 +321,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-train-lucian-worried.webp"
           },
           "speaker": "Люциан"
         }
@@ -344,7 +355,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep1/letter-petal.webp"
           }
         },
         {
@@ -352,7 +364,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-self-phone.webp"
           }
         },
         {
@@ -360,7 +373,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-self-phone.webp"
           },
           "speaker": "Эвелин"
         }
@@ -393,7 +407,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep1/letter-petal.webp"
           }
         },
         {
@@ -401,7 +416,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-house-pair.webp"
           }
         },
         {
@@ -409,7 +425,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-house-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -418,7 +435,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-house-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -427,7 +445,8 @@
           "presentation": {
             "camera": "close",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-house-evelyn.webp"
           }
         }
       ],
@@ -610,7 +629,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-kitchen-evelyn-worried.webp"
           },
           "speaker": "Эвелин"
         },
@@ -619,7 +639,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-kitchen-adrian-worried.webp"
           },
           "speaker": "Адриан"
         }
@@ -644,7 +665,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-train-evelyn-worried.webp"
           },
           "speaker": "Эвелин"
         },
@@ -653,7 +675,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-train-lucian-worried.webp"
           },
           "speaker": "Люциан"
         }
@@ -678,7 +701,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-house-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -687,7 +711,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-house-adrian.webp"
           },
           "speaker": "Адриан"
         }
@@ -712,7 +737,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-self-phone.webp"
           },
           "speaker": "Эвелин"
         },
@@ -721,7 +747,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-isabelle.webp"
           },
           "speaker": "Изабель"
         }
@@ -794,7 +821,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-pair.webp"
           }
         },
         {
@@ -802,7 +830,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-isabelle.webp"
           },
           "speaker": "Изабель"
         },
@@ -811,7 +840,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep1/archive-dates.webp"
           }
         }
       ],
@@ -835,7 +865,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -844,7 +875,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-isabelle.webp"
           },
           "speaker": "Изабель"
         },
@@ -861,7 +893,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-evelyn.webp"
           }
         }
       ],
@@ -885,7 +918,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -894,7 +928,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-evelyn-alone.webp"
           }
         },
         {
@@ -902,7 +937,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-isabelle.webp"
           },
           "speaker": "Изабель"
         }
@@ -1010,7 +1046,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1019,7 +1056,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep1/adrian-reaction.webp"
           }
         },
         {
@@ -1037,7 +1075,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1046,7 +1085,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -1099,7 +1139,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-adrian.webp"
           }
         }
       ],
@@ -1178,7 +1219,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -1187,7 +1229,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn-smile.webp"
           }
         }
       ],
@@ -1235,7 +1278,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1244,7 +1288,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -1277,7 +1322,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1286,7 +1332,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep1/adrian-reaction.webp"
           },
           "speaker": "Адриан"
         }
@@ -1311,7 +1358,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1330,7 +1378,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1339,7 +1388,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-lucian.webp"
           },
           "speaker": "Люциан"
         },
@@ -1384,7 +1434,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-lucian.webp"
           },
           "speaker": "Люциан"
         }
@@ -1464,7 +1515,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-lucian.webp"
           },
           "speaker": "Люциан"
         },
@@ -1473,7 +1525,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn-smile.webp"
           }
         }
       ],
@@ -1521,7 +1574,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1530,7 +1584,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-lucian.webp"
           },
           "speaker": "Люциан"
         },
@@ -1563,7 +1618,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-conservatory-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1572,7 +1628,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep1/lucian-reaction.webp"
           },
           "speaker": "Люциан"
         }
@@ -1597,7 +1654,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-pair.webp"
           }
         },
         {
@@ -1605,7 +1663,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-isabelle.webp"
           },
           "speaker": "Изабель"
         },
@@ -1614,7 +1673,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep1/archive-dates.webp"
           }
         }
       ],
@@ -1638,7 +1698,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-archive-evelyn-alone.webp"
           }
         },
         {
@@ -1670,7 +1731,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-museum-isabelle.webp"
           }
         },
         {
@@ -1703,7 +1765,7 @@
             "camera": "wide",
             "motion": "reveal",
             "transition": "crossfade",
-            "cg": "assets/house-of-black-roses/season-2/ep1/reading-room.webp",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-evelyn-door.webp",
             "sound": "door"
           }
         },
@@ -1737,7 +1799,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-evelyn-door.webp"
           }
         }
       ],
@@ -1793,7 +1856,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-adrian-pair.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1802,7 +1866,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-adrian.webp"
           },
           "speaker": "Адриан"
         }
@@ -1827,7 +1892,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-lucian-pair.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1836,7 +1902,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-lucian.webp"
           },
           "speaker": "Люциан"
         }
@@ -1861,7 +1928,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-isabelle-pair.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1870,7 +1938,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-isabelle.webp"
           },
           "speaker": "Изабель"
         }
@@ -1903,7 +1972,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-evelyn.webp"
           }
         },
         {
@@ -1935,7 +2005,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-evelyn.webp"
           }
         }
       ],
@@ -2060,7 +2131,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-ledger-evelyn.webp"
           }
         }
       ],
@@ -2084,7 +2156,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-museum-isabelle.webp"
           }
         },
         {
@@ -2182,7 +2255,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-cafe-adrian.webp"
           },
           "speaker": "Адриан"
         }
@@ -2232,7 +2306,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-cafe-adrian.webp"
           },
           "speaker": "Адриан"
         },
@@ -2241,7 +2316,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-cafe-adrian-pair.webp"
           }
         }
       ],
@@ -2265,7 +2341,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-cafe-lucian.webp"
           },
           "speaker": "Люциан"
         }
@@ -2315,7 +2392,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-cafe-lucian.webp"
           },
           "speaker": "Люциан"
         },
@@ -2324,7 +2402,8 @@
           "presentation": {
             "camera": "medium",
             "motion": "push-in",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-cafe-lucian-pair.webp"
           }
         }
       ],
@@ -2348,7 +2427,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "reveal",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-cafe-self.webp"
           }
         }
       ],
@@ -2413,7 +2493,8 @@
           "presentation": {
             "camera": "close",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-night-evelyn.webp"
           }
         }
       ],
@@ -2447,7 +2528,7 @@
             "camera": "medium",
             "motion": "push-in",
             "transition": "crossfade",
-            "cg": "assets/house-of-black-roses/season-2/ep1/phone-warning.webp"
+            "cg": "assets/house-of-black-roses/retention-r3/s2-night-evelyn.webp"
           },
           "speaker": "Эвелин"
         },
@@ -2465,7 +2546,8 @@
           "presentation": {
             "camera": "wide",
             "motion": "drift-left",
-            "transition": "crossfade"
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/retention-r3/s2-cafe-window.webp"
           }
         }
       ],
