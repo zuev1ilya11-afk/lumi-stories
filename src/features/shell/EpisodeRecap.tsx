@@ -8,6 +8,7 @@ import { EPISODE_RECAPS } from './episodeRecaps';
 type EpisodeRecapProps = {
   episodeId: string;
   rewindPriceStars?: number;
+  rewindUnavailable?: boolean;
   onRewindComplete?(episodeId: string): Promise<void> | void;
   onReread?(): void;
   onBack(): void;
@@ -33,6 +34,7 @@ async function waitForRewind(initData: string, episodeId: string): Promise<boole
 export function EpisodeRecap({
   episodeId,
   rewindPriceStars = 49,
+  rewindUnavailable = false,
   onRewindComplete,
   onReread,
   onBack,
@@ -65,7 +67,7 @@ export function EpisodeRecap({
   }
 
   async function handleRewindPurchase() {
-    if (pending || checking || needsCheck) return;
+    if (rewindUnavailable || !onRewindComplete || pending || checking || needsCheck) return;
     setPending(true);
     setNotice(undefined);
     setNeedsCheck(false);
@@ -135,7 +137,7 @@ export function EpisodeRecap({
           <button className="lumi-reread-action" type="button" disabled={pending || checking || needsCheck || confirming} onClick={onReread}>{tr("Перечитать с начала")}<span aria-hidden="true">→</span></button>
         </section>}
 
-        {onRewindComplete ? (
+        {rewindUnavailable ? <p className="lumi-recap__note" role="status">{tr("Изменение сюжета временно недоступно. Сохранённый маршрут можно перечитать бесплатно.")}</p> : onRewindComplete ? (
           <section className="lumi-recap__rewind" aria-label={tr("Изменить события эпизода")}>
             {!confirming ? (
               <>

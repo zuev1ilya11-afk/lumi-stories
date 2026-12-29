@@ -25,8 +25,9 @@ import { createChapterDispatchStore, handleChapterDispatch, sendChapterTelegramM
 import { createChapterSubscriptionStore, handleChapterSubscription } from './routes/chapter-subscriptions.ts';
 import { createSeason2Store, handleSeason2 } from './routes/season2.ts';
 import { createRosesSeason2Store, handleRosesSeason2 } from './routes/roses-season2-draft.ts';
-import { handleProgress } from './routes/progress.ts';
-import { handleTelegramWebhook } from './routes/telegram-webhook.ts';
+import {configuredContinuations,continuationSchemaReady,effectiveContinuations} from './continuation-release.ts';
+import { handleProgress,createWhiteNoiseE2Commit } from './routes/progress.ts';
+import { handleTelegramWebhook,createWhiteNoiseE1RewindPreapproval } from './routes/telegram-webhook.ts';
 
 const STORY_ID = 'last-online';
 const SEASON_ID = 'season-1';
@@ -71,6 +72,7 @@ function runtimePaymentStore(): StarPaymentStore {
   return cachedPaymentStore;
 }
 
+let continuationMigrationReady=false;
 Deno.serve(async (request: Request) => {
   if (request.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: corsHeaders });
@@ -80,11 +82,13 @@ Deno.serve(async (request: Request) => {
   const botToken = Deno.env.get('TELEGRAM_BOT_TOKEN');
   const supabaseUrl = Deno.env.get('SUPABASE_URL');
 
+  const configuredEarly=configuredContinuations(name=>Deno.env.get(name));
   if (url.pathname.endsWith('/health')) {
     let configuredPrice:number|null=null;
-    try{const c=runtimeCredentials();configuredPrice=await createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID);}catch{/* health remains responsive when pricing is unavailable */}
+    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
     return jsonResponse({
       ok: true,
+      earlyContinuations:{migrationReady:continuationMigrationReady,configured:configuredEarly,enabled:effectiveContinuations(configuredEarly,continuationMigrationReady)},
       telegramConfigured: Boolean(botToken),
       databaseConfigured: Boolean(
         supabaseUrl &&
@@ -128,11 +132,17 @@ Deno.serve(async (request: Request) => {
   const prices=createSeasonPriceStore(credentials.supabaseUrl,credentials.secretKey);
   const readSeasonPrice=prices.readPrice;
   const referrals=createReferralStore(credentials.supabaseUrl,credentials.secretKey);
+  if(!continuationMigrationReady&&configuredEarly.whiteNoiseS1E2)continuationMigrationReady=await continuationSchemaReady(credentials.supabaseUrl,credentials.secretKey);
+  const whiteNoiseE2Enabled=effectiveContinuations(configuredEarly,continuationMigrationReady).whiteNoiseS1E2;
+  const releaseEnabled=(story:string,season:string)=>story==='white-noise'&&season==='season-1'?whiteNoiseE2Enabled:true;
+
   if (url.pathname.endsWith('/telegram/webhook')) {
     const webhookSecret = await deriveTelegramWebhookSecret(botToken);
     return handleTelegramWebhook(request, {
       webhookSecret,
       ...ACCESS_POLICY,
+      whiteNoiseE2Enabled,
+      approveWhiteNoiseE1Rewind:createWhiteNoiseE1RewindPreapproval(credentials.supabaseUrl,credentials.secretKey),
       readSeasonPrice,
       hasReferralReward:referrals.hasReward,
       repository,
@@ -159,7 +169,7 @@ Deno.serve(async (request: Request) => {
   }
   const authorizeAnalytics=async (id:number)=>{const {supabaseUrl,secretKey}=runtimeCredentials();return isAnalyticsAdmin(supabaseUrl,secretKey,id);};
 
-  if(url.pathname.endsWith('/admin/prices'))return handleAdminPrices(request,{botToken,nowSeconds,authorize:authorizeAnalytics,store:prices});
+  if(url.pathname.endsWith('/admin/prices'))return handleAdminPrices(request,{botToken,nowSeconds,authorize:authorizeAnalytics,store:prices,releaseEnabled});
 
   if (url.pathname.endsWith('/bootstrap')) {
     return handleBootstrap(request, {
@@ -199,6 +209,7 @@ Deno.serve(async (request: Request) => {
     botToken,
     nowSeconds,
     ...ACCESS_POLICY,
+    whiteNoiseE2Enabled,
     readSeasonPrice,
     repository,
     store: paymentStore,
@@ -235,6 +246,7 @@ Deno.serve(async (request: Request) => {
       botToken,
       nowSeconds,
       repository,
+      whiteNoiseE2Enabled,commitWhiteNoiseE2:createWhiteNoiseE2Commit(credentials.supabaseUrl,credentials.secretKey),
       hasLegacyPilotEpisodeAccess:async(playerId,storyId)=>Boolean(await prices.hasLegacyPilotEpisodeAccess?.(playerId,storyId)),
       canAccessSeason: async (player, storyId, seasonId) => (
         await seasonEntitlement(player, storyId, seasonId, {

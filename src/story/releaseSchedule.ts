@@ -7,7 +7,7 @@ const PLAN:readonly [string,1|2,number,string][]=[
  ['house-of-black-roses',2,2,'2027-01-06'],['house-of-black-roses',2,3,'2027-01-13'],['house-of-black-roses',2,4,'2027-01-20'],['house-of-black-roses',2,5,'2027-01-27'],
  ['memory-for-two',1,3,'2027-01-08'],['memory-for-two',1,4,'2027-01-15'],['memory-for-two',1,5,'2027-01-22'],
  ['midnight-pulse',1,3,'2027-01-10'],['midnight-pulse',1,4,'2027-01-17'],['midnight-pulse',1,5,'2027-01-24'],
- ['white-noise',1,2,'2027-01-05'],['white-noise',1,3,'2027-01-12'],['white-noise',1,4,'2027-01-19'],['white-noise',1,5,'2027-01-26'],
+ ['white-noise',1,3,'2027-01-12'],['white-noise',1,4,'2027-01-19'],['white-noise',1,5,'2027-01-26'],['white-noise',1,6,'2027-02-02'],['white-noise',1,7,'2027-02-09'],
 ];
 export const RELEASE_SCHEDULE:readonly ScheduleEntry[]=PLAN.map(([storyId,season,episode,date])=>({storyId,season,episode,at:date+'T18:00:00+03:00'}));
 /** A release window is editorial metadata, never a proof of publication/access.

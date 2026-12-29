@@ -23,7 +23,7 @@ it.each(stories)('shows a locked planned second season in %s even without a sess
   expect(planned).toBeDisabled();
   expect(planned).toHaveAccessibleDescription(plannedNote);
   expect(screen.getByText(plannedNote)).toBeVisible();
-  expect(document.querySelectorAll('.lumi-episode')).toHaveLength(5);
+  expect(document.querySelectorAll('.lumi-episode')).toHaveLength(storyId==='white-noise'?7:5);
   fireEvent.click(planned);
   expect(onPlay).not.toHaveBeenCalled();
   fireEvent.click(screen.getByRole('button',{name:'Начать'}));

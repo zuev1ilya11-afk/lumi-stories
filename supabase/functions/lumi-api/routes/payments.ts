@@ -3,6 +3,7 @@ import { playerAccess } from '../../_shared/access.ts';
 import type { StarPaymentStore } from '../../_shared/payments.ts';
 import type { LumiRepository, Player, Progress, SaveProgressInput } from '../../_shared/repository.ts';
 import { verifyTelegramInitData } from '../../_shared/telegram.ts';
+import {canPurchaseWhiteNoise} from '../../_shared/whiteNoise/contract.ts';
 import { isPilotStory,pilotPurchaseEligible } from '../pilot-episodes.ts';
 import { SEASON_PRICE_CATALOG, saleReady } from '../season-pricing-catalog.ts';
 import { EPISODE_REWIND_TARGETS, isRewindEpisodeId, type RewindEpisodeId } from '../rewind-targets.ts';
@@ -21,7 +22,7 @@ export function seasonPriceStarsFor(storyId: string, seasonId: string, defaultPr
 }
 
 export async function currentSeasonPrice(storyId:string,seasonId:string,dependencies:Pick<PaymentDependencies,'seasonPriceStars'|'readSeasonPrice'>):Promise<number|null>{
-  const price=dependencies.readSeasonPrice ? await dependencies.readSeasonPrice(storyId,seasonId) : isPilotStory(storyId)?null:seasonPriceStarsFor(storyId,seasonId,dependencies.seasonPriceStars);
+  const price=dependencies.readSeasonPrice ? await dependencies.readSeasonPrice(storyId,seasonId) : (isPilotStory(storyId)||storyId==='white-noise')?null:seasonPriceStarsFor(storyId,seasonId,dependencies.seasonPriceStars);
   if(price===null)return null;
   if(!Number.isSafeInteger(price)||price<1||price>10000)throw new Error('SEASON_PRICE_UNAVAILABLE');
   return price;
@@ -81,23 +82,25 @@ export async function seasonEntitlement(player:Player,storyId:string,seasonId:st
   const legacyOwned=storyId==='last-online'&&seasonId==='season-1'&&player.season1Owned;
   const paid=legacyOwned||await dependencies.store.hasPaidProduct(player.id,productId);
   if(paid)return {owned:true,free:false};
-  const gift=Boolean(await dependencies.hasReferralReward?.(player.id,storyId));
+  // Existing referral grants cover only original awarded stories, never WN.
+  const gift=storyId!=='white-noise'&&Boolean(await dependencies.hasReferralReward?.(player.id,storyId));
   return {owned:gift,free:gift};
 }
 export async function seasonAccess(
   player: Player,
   storyId: string,
   seasonId: string,
-  dependencies: Pick<PaymentDependencies, 'seasonPriceStars' | 'seasonFree' | 'store' | 'hasReferralReward' | 'readSeasonPrice'>,
+  dependencies: Pick<PaymentDependencies, 'seasonPriceStars' | 'seasonFree' | 'store' | 'hasReferralReward' | 'readSeasonPrice' | 'whiteNoiseE2Enabled'>,
 ): Promise<{ season1Owned: boolean; season1PriceStars: number; seasonSaleAvailable:boolean }> {
   const entitlement=await seasonEntitlement(player,storyId,seasonId,dependencies);
+  if(storyId==='white-noise'&&seasonId==='season-1'&&dependencies.whiteNoiseE2Enabled!==true)return {season1Owned:entitlement.owned,season1PriceStars:0,seasonSaleAvailable:false};
   let price:number|null=0;
   if(!entitlement.free){
     try{price=await currentSeasonPrice(storyId,seasonId,dependencies);}
     catch(error){
       if(!entitlement.owned)throw error;
       // The legacy default is display-only for an owned season. No invoice can be created.
-      price=seasonPriceStarsFor(storyId,seasonId,dependencies.seasonPriceStars);
+      price=storyId==='white-noise'?null:seasonPriceStarsFor(storyId,seasonId,dependencies.seasonPriceStars);
     }
   }
   return {season1Owned:entitlement.owned,season1PriceStars:price??0,seasonSaleAvailable:price!==null};
@@ -121,6 +124,7 @@ export type PaymentDependencies = {
   rewindPriceStars: number;
   seasonFree?: boolean;
   hasReferralReward?(playerId:string,storyId:string):Promise<boolean>;
+  whiteNoiseE2Enabled?:boolean;
   repository: PaymentRepository;
   store: StarPaymentStore;
   telegram: PaymentTelegramGateway;
@@ -157,6 +161,7 @@ function targetCompleted(progress: Progress | null, episodeId: RewindEpisodeId):
 
 export function seasonPurchaseEligible(storyId:string,seasonId:string,progress:Progress|null):boolean{
   if(seasonId!=='season-1')return false;
+  if(storyId==='white-noise')return canPurchaseWhiteNoise(progress);
   if(isPilotStory(storyId))return pilotPurchaseEligible(storyId,progress);
   const target=storyId+'-s1-e1';
   return isRewindEpisodeId(target)&&targetCompleted(progress,target);
@@ -372,11 +377,6 @@ export async function handlePaymentStatus(
   try { player = await verifiedPlayer(request, dependencies); }
   catch { return jsonResponse({ error: 'UNAUTHORIZED' }, 401); }
 
-  const query=new URL(request.url).searchParams;
-  if(query.get('storyId')==='white-noise'&&query.get('seasonId')==='season-1'){
-    // Premiere only. Owner may preconfigure a price, but no season checkout exists.
-    return jsonResponse({season1Owned:false,priceStars:0,seasonSaleAvailable:false,episodeRewindPriceStars:player.freeAccess===true?0:dependencies.rewindPriceStars,storyId:'white-noise',seasonId:'season-1'});
-  }
   const target = requestedSeasonFromUrl(request);
   if (!target) return jsonResponse({ error: 'INVALID_SEASON' }, 400);
 
@@ -386,6 +386,7 @@ export async function handlePaymentStatus(
     season1Owned: access.season1Owned,
     priceStars: access.season1PriceStars,
     seasonSaleAvailable:access.seasonSaleAvailable,
+    ...(target.storyId==='white-noise'&&target.seasonId==='season-1'?{continuationAvailable:dependencies.whiteNoiseE2Enabled===true}:{}),
     episodeRewindPriceStars: player.freeAccess === true ? 0 : dependencies.rewindPriceStars,
     storyId: target.storyId,
     seasonId: target.seasonId,

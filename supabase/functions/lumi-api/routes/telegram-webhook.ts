@@ -54,6 +54,8 @@ export type TelegramWebhookDependencies = {
   seasonPriceStars: number;
   readSeasonPrice?(storyId:string,seasonId:string):Promise<number|null>;
   hasReferralReward?(playerId:string,storyId:string):Promise<boolean>;
+  whiteNoiseE2Enabled?:boolean;
+  approveWhiteNoiseE1Rewind?(order:StarPaymentOrder,queryId:string):Promise<boolean>;
   rewindPriceStars: number;
   seasonFree?: boolean;
   repository: TelegramWebhookRepository;
@@ -116,14 +118,14 @@ async function handlePreCheckout(
       const storyId=scopedSeason ? order.productId.slice(SEASON_PRODUCT_PREFIX.length).split(':')[0] : order?.productId==='season-1'?'last-online':null;
       const alreadyOwned=order&&storyId ? (storyId==='last-online'&&player.season1Owned)||
         await dependencies.store.hasPaidProduct(player.id,order.productId)||
-        Boolean(await dependencies.hasReferralReward?.(player.id,storyId)) : false;
+        Boolean(storyId!=='white-noise'&&await dependencies.hasReferralReward?.(player.id,storyId)) : false;
       // A pending invoice must match today's quote. An already approved query
       // is idempotent and a subsequent successful payment uses the stored amount.
       const quoteMatches=order?.status==='approved'&&order.preCheckoutQueryId===queryId ||
         Boolean(order&&order.amount===await productPrice(order.productId,dependencies));
       const eligible=!storyId||
         (order?.status==='approved'&&order.preCheckoutQueryId===queryId)||
-        seasonPurchaseEligible(storyId,'season-1',await dependencies.repository.getProgress(player.id,storyId,'season-1'));
+        ((storyId!=='white-noise'||dependencies.whiteNoiseE2Enabled===true)&&seasonPurchaseEligible(storyId,'season-1',await dependencies.repository.getProgress(player.id,storyId,'season-1')));
       if (
         eligible &&
         validOrder(order, player.id, query.currency, query.total_amount, dependencies) &&
@@ -133,8 +135,9 @@ async function handlePreCheckout(
         !(dependencies.seasonFree === true && (order.productId === 'season-1' || isSeasonProductId(order.productId))) &&
         !(order.productId === 'season-1' && player.season1Owned)
       ) {
-        const approved = await dependencies.store.approveOrder(order, queryId);
-        ok = Boolean(approved);
+        // WN E1 legacy rewind approval must serialize with E2 entry.
+        if(order.productId==='episode-rewind:white-noise-s1-e1')ok=Boolean(await dependencies.approveWhiteNoiseE1Rewind?.(order,queryId));
+        else ok=Boolean(await dependencies.store.approveOrder(order,queryId));
       }
     }
   } catch {
@@ -293,4 +296,13 @@ export async function handleTelegramWebhook(
   }
 
   return jsonResponse({ ok: true });
+}
+
+export function createWhiteNoiseE1RewindPreapproval(url:string,key:string,fetcher:typeof fetch=fetch){
+ return async(order:StarPaymentOrder,queryId:string):Promise<boolean>=>{
+  if(order.productId!=='episode-rewind:white-noise-s1-e1'||order.amount!==49)return false;
+  const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_white_noise_e1_rewind_preapprove',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:JSON.stringify({p_payment_id:order.id,p_player_id:order.playerId,p_query_id:queryId})});
+  if(!response.ok)throw Error('WHITE_NOISE_E1_PREAPPROVAL_UNAVAILABLE');
+  return (await response.json())===true;
+ };
 }

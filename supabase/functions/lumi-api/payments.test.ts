@@ -839,3 +839,54 @@ Deno.test('configured pilot purchase settles the scoped product after E1 and sur
   const result=await status.json();assert(result.season1Owned===true&&result.priceStars===299,'paid access persists after price update');
  }
 });
+
+Deno.test('staged paid continuation rejects pending checkout but settles already approved order without enabling release',async()=>{
+ for(const storyId of ['white-noise']){
+  const seasonId='season-1',productId='season:'+storyId+':'+seasonId;
+  const existing=order({productId,amount:199,invoicePayload:'qa-'+storyId}),store=storeMock(existing);
+  let approved:boolean|undefined;
+  const deps={...paymentDependencies(store),webhookSecret:'secret',readSeasonPrice:async()=>199,whiteNoiseE2Enabled:false,answerPreCheckout:async(_id:string,ok:boolean)=>{approved=ok;},sendMessage:async()=>{}};
+  const headers={'X-Telegram-Bot-Api-Secret-Token':'secret'};
+  const query={id:'q',from:{id:555111},currency:'XTR',total_amount:199,invoice_payload:existing.invoicePayload};
+  const checkout=()=>handleTelegramWebhook(new Request('https://example.test/webhook',{method:'POST',headers,body:JSON.stringify({pre_checkout_query:query})}),deps);
+  await checkout();
+  assert(approved===false,'staged pending invoice denied');
+  const paidStore=storeMock({...existing,status:'approved',preCheckoutQueryId:'q'});
+  const settled=await handleTelegramWebhook(new Request('https://example.test/webhook',{method:'POST',headers,body:JSON.stringify({message:{from:{id:555111},successful_payment:{currency:'XTR',total_amount:199,invoice_payload:existing.invoicePayload,telegram_payment_charge_id:'valid-charge'}}})}),{...deps,store:paidStore,readSeasonPrice:async()=>999});
+  assert(settled.status===200&&paidStore.paidCalls===1&&await paidStore.hasPaidProduct(existing.playerId,productId),'approved amount settles after disable');
+  assert(!paidStore.ownership,'scoped purchase never grants legacy ownership');
+  const status=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId='+storyId+'&seasonId='+seasonId,{headers:{'X-Telegram-Init-Data':await validInitData()}}),{...deps,store:paidStore});
+  const body=await status.json();assert(body.season1Owned===true&&body.continuationAvailable===false&&body.seasonSaleAvailable===false,'ownership remains visible when gate disabled');
+ }
+});
+
+Deno.test('existing WN E1 rewind must use atomic scoped preapproval, never generic fallback',async()=>{
+ const existing=order({productId:'episode-rewind:white-noise-s1-e1',amount:49,invoicePayload:'qa-wn-e1-rewind'});
+ const store=storeMock(existing);let generic=0;store.approveOrder=async()=>{generic++;throw Error('GENERIC_REWIND_APPROVAL_FORBIDDEN');};
+ let approved:boolean|undefined,scoped=0;
+ const deps={...paymentDependencies(store),webhookSecret:'secret',answerPreCheckout:async(_id:string,ok:boolean)=>{approved=ok;},sendMessage:async()=>{}};
+ const query={id:'q',from:{id:555111},currency:'XTR',total_amount:49,invoice_payload:existing.invoicePayload};
+ const req=()=>new Request('https://example.test/webhook',{method:'POST',headers:{'X-Telegram-Bot-Api-Secret-Token':'secret'},body:JSON.stringify({pre_checkout_query:query})});
+ await handleTelegramWebhook(req(),deps);assert(approved===false&&generic===0,'missing scoped callback fails closed');
+ await handleTelegramWebhook(req(),{...deps,approveWhiteNoiseE1Rewind:async(o,id)=>{scoped++;assert(o.id===existing.id&&id==='q','exact order and query');return false;}});
+ assert(approved===false&&scoped===1&&generic===0,'stale callback denies');
+ await handleTelegramWebhook(req(),{...deps,approveWhiteNoiseE1Rewind:async()=>true});
+ assert(Boolean(approved)&&generic===0,'only scoped RPC can approve');
+});
+
+Deno.test('WN-only invoice requires verified E1 final and release gate; Roses S2 remains unsupported',async()=>{
+ const store=storeMock(order({productId:'season:white-noise:season-1',amount:199}));let created=0;
+ const deps=paymentDependencies(store);
+ deps.repository.getProgress=async(playerId,storyId,seasonId)=>({playerId,storyId,seasonId,episodeId:'white-noise-s1-e1',sceneId:'wn_end',junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{wn_c1:'A',wn_c2:'A',wn_c3:'A',wn_c4:'A',wn_c5:'A'},updatedAt:'now'});
+ deps.telegram.createInvoiceLink=async(_payload,amount)=>{created++;assert(amount===199,'owner price');return 'https://t.me/$test';};
+ const headers={'X-Telegram-Init-Data':await validInitData()};
+ const req=(storyId='white-noise',seasonId='season-1')=>new Request('https://example.test/payments/invoice',{method:'POST',headers,body:JSON.stringify({storyId,seasonId})});
+ const staged=await handleCreateSeasonInvoice(req(),{...deps,readSeasonPrice:async()=>199,whiteNoiseE2Enabled:false});
+ assert(staged.status===409&&created===0,'staged off cannot charge');
+ const roses=await handleCreateSeasonInvoice(req('house-of-black-roses','season-2'),{...deps,readSeasonPrice:async()=>199,whiteNoiseE2Enabled:true});
+ assert(roses.status===400&&created===0,'Roses S2 remains API30 unsupported');
+ const unpriced=await handleCreateSeasonInvoice(req(),{...deps,readSeasonPrice:async()=>null,whiteNoiseE2Enabled:true});
+ assert(unpriced.status===409&&created===0,'unconfigured WN price stays unavailable');
+ const good=await handleCreateSeasonInvoice(req(),{...deps,readSeasonPrice:async()=>199,whiteNoiseE2Enabled:true});
+ assert(good.status===200&&Number(created)===1,'only verified WN E1 finale opens paid season');
+});

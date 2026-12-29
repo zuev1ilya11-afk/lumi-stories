@@ -1133,3 +1133,6 @@ button { color: inherit; }
 .lumi-prices__summary-price strong{font:600 1rem system-ui;color:#ecd6fa}
 .lumi-prices__summary-price small{font-size:.62rem;color:#cbb6df}
 .lumi-prices__edit{border-top:1px solid #dcb4e325;padding:10px 4px 4px;display:grid;gap:10px}
+
+/* Mature content metadata, not age verification. */
+.lumi-content-rating {display:inline-flex;vertical-align:middle;align-items:center;justify-content:center;min-height:20px;padding:2px 6px;border:1px solid #b98e8d88;border-radius:6px;color:#edc2bc;background:#58333855;font:650 .67rem/1.1 system-ui;white-space:nowrap;margin-left:4px;letter-spacing:0;}

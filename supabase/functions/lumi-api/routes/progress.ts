@@ -2,9 +2,11 @@ import { jsonResponse } from '../../_shared/http.ts';
 import type {
   LumiRepository,
   Player,
+  Progress,
   SaveProgressInput,
 } from '../../_shared/repository.ts';
 import { verifyTelegramInitData } from '../../_shared/telegram.ts';
+import {WN_E2,validWnE2,whiteNoiseE2Guard} from '../../_shared/whiteNoise/contract.ts';
 import {isPilotStory,pilotEpisodeGuard} from '../pilot-episodes.ts';
 
 export type ProgressRepository = Pick<
@@ -17,6 +19,8 @@ export type ProgressDependencies = {
   nowSeconds: number;
   repository: ProgressRepository;
   canAccessSeason?(player: Player, storyId: string, seasonId: string): Promise<boolean>;
+  whiteNoiseE2Enabled?:boolean;
+  commitWhiteNoiseE2?(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>;
   hasLegacyPilotEpisodeAccess?(playerId:string,storyId:string):Promise<boolean>;
 };
 
@@ -125,9 +129,22 @@ export async function handleProgress(
 
   // S2 uses only its authoritative transition route; old generic DTOs cannot overwrite it.
   if(input.seasonId!=='season-1'||/-s(?!1-e)\d+-e\d+$/.test(input.episodeId))return jsonResponse({error:'UNSUPPORTED_SEASON'},400);
-  if(!validWhiteNoiseProgress(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
+  const whiteE2=input.storyId==='white-noise'&&input.episodeId===WN_E2;
+  if(!whiteE2&&!validWhiteNoiseProgress(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
   const pilot=isPilotStory(input.storyId);
   const previous = await dependencies.repository.getProgress(player.id, input.storyId, input.seasonId);
+  if(input.storyId==='white-noise'&&previous?.episodeId===WN_E2&&!whiteE2)return jsonResponse({error:'STALE_PROGRESS'},409);
+  if(whiteE2){
+    if(dependencies.whiteNoiseE2Enabled!==true||!dependencies.commitWhiteNoiseE2||!dependencies.canAccessSeason||!validWnE2(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
+    try{
+      if(!await dependencies.canAccessSeason(player,input.storyId,input.seasonId))return jsonResponse({error:'SEASON_REQUIRED'},403);
+      const verdict=whiteNoiseE2Guard(previous,input);
+      if(!verdict||!previous)return jsonResponse({error:'STALE_PROGRESS'},409);
+      if(verdict==='same')return jsonResponse({progress:previous});
+      const saved=await dependencies.commitWhiteNoiseE2(player.id,previous,input);
+      return saved?jsonResponse({progress:saved}):jsonResponse({error:'STALE_PROGRESS_OR_ACCESS_CHANGED'},409);
+    }catch(e){if(e instanceof Error&&e.message==='WHITE_NOISE_E1_REWIND_PENDING')return jsonResponse({error:'WHITE_NOISE_E1_REWIND_PENDING'},409);return jsonResponse({error:'ACCESS_UNAVAILABLE'},503);}
+  }
   if(pilot){
     const result=pilotEpisodeGuard(input,previous);
     if(!result.allowed)return jsonResponse({error:result.error},result.status??400);
@@ -152,4 +169,19 @@ export async function handleProgress(
 
   const progress = await dependencies.repository.saveProgress(player.id, input);
   return jsonResponse({ progress });
+}
+
+export function createWhiteNoiseE2Commit(url:string,key:string,fetcher:typeof fetch=fetch){
+ return async(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>=>{
+ const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_white_noise_e2_commit',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:JSON.stringify({p_player_id:playerId,p_previous:previous,p_next:next})});
+ if(!response.ok){
+  const payload=await response.json().catch(()=>null);
+  if(payload?.message==='WHITE_NOISE_E1_REWIND_PENDING')throw Error('WHITE_NOISE_E1_REWIND_PENDING');
+  throw Error('WHITE_NOISE_CAS_UNAVAILABLE');
+ }
+ const row=await response.json();
+ if(row===null)return null;
+ if(row.playerId!==playerId||!validWnE2(row)||row.sceneId!==next.sceneId||Object.keys(row.flags).length!==Object.keys(next.flags).length||Object.keys(row.flags).some(k=>row.flags[k]!==next.flags[k])||typeof row.updatedAt!=='string')throw Error('INVALID_WHITE_NOISE_CAS_RESPONSE');
+ return row as Progress;
+ };
 }

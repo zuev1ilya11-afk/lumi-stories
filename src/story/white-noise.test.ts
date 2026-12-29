@@ -14,9 +14,9 @@ import ko from '../i18n/approved/white-noise-s1-e1.ko.json';
 const story=getStoryRuntime('white-noise'),e=story.firstEpisode;
 const zero={junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{}};
 describe('White Noise premiere',()=>{
- it('exposes only the first chapter and no season checkout',()=>{
-  expect(story.episodes).toEqual([e]);expect(getStoryCatalogEntry(story.id).episodes.filter(x=>x.id)).toHaveLength(1);
-  expect(getStoryCatalogEntry(story.id).episodes).toHaveLength(5);expect(saleReady(story.id,'season-1')).toBe(false);
+ it('exposes two published chapters and a season checkout contract',()=>{
+  expect(story.episodes.map(episode=>episode.id)).toEqual(['white-noise-s1-e1','white-noise-s1-e2']);expect(getStoryCatalogEntry(story.id).episodes.filter(x=>x.id)).toHaveLength(2);
+  expect(getStoryCatalogEntry(story.id).episodes).toHaveLength(7);expect(saleReady(story.id,'season-1')).toBe(true);
  });
  it('all 162 distinct routes reach terminal and carry five exact decisions',()=>{
   expect(validateEpisode(e)).toEqual([]);

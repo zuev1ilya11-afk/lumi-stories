@@ -7,8 +7,9 @@ afterEach(()=>{cleanup();vi.useRealTimers();});
 it('renders scheduled dates in locked White Noise S1 rows without unlocking them',()=>{
  render(<SeasonScreen storyId="white-noise" hasProgress={false} onPlay={vi.fn()} onBack={vi.fn()}/>);
  const rows=[...document.querySelectorAll('.lumi-episode[data-state=planned]')];
- expect(rows).toHaveLength(4);expect(rows[0]).toHaveTextContent('Выход 05.01.2027');
- expect(rows[3]).toHaveTextContent('Выход 26.01.2027');
+ expect(rows).toHaveLength(5);expect(rows[0]).toHaveTextContent('Выход 12.01.2027');
+ expect(rows[2]).toHaveTextContent('Выход 26.01.2027');
+ expect(rows[4]).toHaveTextContent('Выход 09.02.2027');
  expect(rows.every(r=>!r.hasAttribute('role')&&!r.hasAttribute('tabindex')&&!r.hasAttribute('data-episode-id'))).toBe(true);
  expect(screen.getByRole('button',{name:'Сезон 2'})).toBeDisabled();
 });
@@ -27,8 +28,16 @@ it('labels unscheduled season 2 as in development, no fake dates',()=>{
  expect(document.querySelectorAll('[data-release-at]')).toHaveLength(0);
 });
 it('keeps elapsed unpublished releases in development instead of asserting they launched',()=>{
- vi.setSystemTime(new Date('2027-01-06T00:01:00+03:00'));
+ vi.setSystemTime(new Date('2027-01-13T00:01:00+03:00'));
  render(<SeasonScreen storyId="white-noise" hasProgress={false} onPlay={vi.fn()} onBack={vi.fn()}/>);
  const first=document.querySelectorAll('.lumi-episode[data-state=planned]')[0];
  expect(first).toHaveTextContent('В разработке');expect(first).not.toHaveAttribute('data-release-at');
+});
+
+it('shows only White Noise mature rating without standalone warning or age verification',()=>{
+ const view=render(<SeasonScreen storyId="white-noise" hasProgress={false} onPlay={vi.fn()} onBack={vi.fn()}/>);
+ expect(screen.getByText('18+')).toBeVisible();
+ expect(screen.queryByText('Предупреждение о содержании')).toBeNull();
+ view.rerender(<SeasonScreen storyId="memory-for-two" hasProgress={false} onPlay={vi.fn()} onBack={vi.fn()}/>);
+ expect(screen.queryByText('18+')).toBeNull();
 });

@@ -6,12 +6,12 @@ for(const width of [320,390])test('scheduled White Noise chapters remain locked 
  await page.clock.setFixedTime(new Date('2026-12-29T14:00:00Z'));await page.setViewportSize({width,height:width===320?568:844});await page.emulateMedia({reducedMotion:'reduce'});
  await installTelegram(page,await signTelegramInitData(555111,1_800_000_000,'story_white-noise'));
  const store=createMockApiStore(false);await installMockLumiApi(page,store);
- await page.route('http://lumi.test/payments/status**',async r=>r.fulfill({headers:h,json:{season1Owned:false,priceStars:0,episodeRewindPriceStars:49,seasonSaleAvailable:false,storyId:'white-noise',seasonId:'season-1'}}));
+ await page.route('http://lumi.test/payments/status**',async r=>r.fulfill({headers:h,json:{season1Owned:false,priceStars:0,episodeRewindPriceStars:49,seasonSaleAvailable:false,continuationAvailable:true,storyId:'white-noise',seasonId:'season-1'}}));
  await page.route('http://lumi.test/chapter-subscription**',async r=>r.fulfill({headers:h,json:{subscribed:false}}));
  await page.goto('/');await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id','white-noise');
  await expect(page.getByRole('button',{name:'Сезон 2'})).toBeDisabled();
  const rows=page.locator('.lumi-episode[data-state=planned]');
- await expect(rows).toHaveCount(4);await expect(rows.nth(0)).toContainText('05.01.2027');await expect(rows.nth(3)).toContainText('26.01.2027');
+ await expect(rows).toHaveCount(5);await expect(rows.nth(0)).toContainText('12.01.2027');await expect(rows.nth(2)).toContainText('26.01.2027');await expect(rows.nth(4)).toContainText('09.02.2027');
  for(const row of await rows.all()){expect(await row.getAttribute('role')).toBeNull();expect(await row.getAttribute('data-release-at')).toContain('18:00:00+03:00')}
  await rows.first().scrollIntoViewIfNeeded();
  await page.screenshot({path:test.info().outputPath('white-noise-dates-'+width+'.png'),animations:'disabled'});

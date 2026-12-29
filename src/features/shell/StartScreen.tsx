@@ -335,7 +335,7 @@ export function StartScreen({
               return (
                 <article className="lumi-bookshelf" key={story.id} data-shelf-id={story.id}>
                   <header className="lumi-bookshelf__heading">
-                    <div><h2>{story.title}</h2><p>{story.genre ?? story.seasonLabel}</p></div>
+                    <div><h2>{story.title} {story.contentRating && <span className="lumi-content-rating" aria-label={`${tr("Возрастная категория")} ${story.contentRating}`}>{story.contentRating}</span>}</h2><p>{story.genre ?? story.seasonLabel}</p></div>
                     <span>{episodeCount(publishedCount(story))}</span>
                   </header>
                   <div className="lumi-bookshelf__books">

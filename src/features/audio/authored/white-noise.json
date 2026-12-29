@@ -50,11 +50,22 @@
     },
     "wn_bus_stop": {
       "ambient": "city",
-      "beats": {}
+      "beats": {},
+      "ambientBeats": {
+        "0": "hall"
+      }
     },
     "wn_company": {
       "ambient": "city",
-      "beats": {}
+      "beats": {
+        "3": null,
+        "4": null
+      },
+      "ambientBeats": {
+        "3": "room",
+        "4": "hall",
+        "5": "room"
+      }
     },
     "wn_friend_boundary": {
       "ambient": "city",
@@ -198,6 +209,496 @@
     "wn_end": {
       "ambient": "room",
       "beats": {}
+    },
+    "wn2_morning": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": "typing",
+        "3": "phone",
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      }
+    },
+    "wn2_morning_a": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "wn2_morning_b": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "wn2_morning_c": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_call_friend": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "wn2_friend_c1a": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_friend_c1b": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_friend_c5a": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_friend_c5n": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_plate": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_lab": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "wn2_lab_arrival": {
+      "ambient": "room",
+      "beats": {
+        "0": "door",
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "wn2_lab_mark": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "wn2_lab_portrait": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "wn2_lab_public": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "1": null
+      }
+    },
+    "wn2_lab_private": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_lab_shared": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_lab_thought": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_lab_memory1": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_lab_memory2": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_choice6": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn2_c6a": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "wn2_c6b": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "wn2_c6c": {
+      "ambient": "room",
+      "beats": {
+        "0": "click",
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      }
+    },
+    "wn2_studio": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      }
+    },
+    "wn2_studio_old": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_studio_q": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_studio_confession": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "wn2_studio_c4a": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_studio_c4b": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_studio_c4c": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_studio_close": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "wn2_choice7": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn2_c7a": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "wn2_c7b": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_c7c": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "wn2_c7stay": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_c7leave": {
+      "ambient": "room",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "wn2_evening": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "1": "phone",
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      }
+    },
+    "wn2_evening_known": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_evening_new": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_evening_mark": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": "phone",
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null,
+        "9": null,
+        "10": null
+      }
+    },
+    "wn2_decision": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "1": null,
+        "2": null
+      }
+    },
+    "wn2_choice8": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn2_c8a": {
+      "ambient": "room",
+      "beats": {
+        "0": "typing",
+        "1": "phone",
+        "2": "typing",
+        "3": "phone"
+      }
+    },
+    "wn2_c8b": {
+      "ambient": "room",
+      "beats": {
+        "0": "typing",
+        "1": "phone",
+        "2": "phone",
+        "3": "typing",
+        "4": "phone"
+      }
+    },
+    "wn2_pool": {
+      "ambient": "club",
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "ambientBeats": {
+        "0": "wind"
+      }
+    },
+    "wn2_pool_debt": {
+      "ambient": "club",
+      "beats": {
+        "0": "phone",
+        "1": null,
+        "2": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null,
+        "9": null
+      }
+    },
+    "wn2_home": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": "phone",
+        "2": null,
+        "3": null
+      }
+    },
+    "wn2_home_call": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null,
+        "9": null
+      }
+    },
+    "wn2_pool_end": {
+      "ambient": "club",
+      "beats": {
+        "0": null
+      }
+    },
+    "wn2_home_end": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "wn2_pool_final": {
+      "ambient": "club",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_home_final": {
+      "ambient": "room",
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "wn2_apartment": {
+      "ambient": "room",
+      "ambientBeats": {
+        "0": "hall",
+        "1": "hall"
+      },
+      "beats": {
+        "0": "door"
+      }
+    },
+    "wn2_choice9": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn2_c9a": {
+      "ambient": "room",
+      "ambientBeats": {
+        "6": "city"
+      },
+      "beats": {}
+    },
+    "wn2_c9b": {
+      "ambient": "room",
+      "ambientBeats": {
+        "5": "hall"
+      },
+      "beats": {
+        "5": "door"
+      }
+    },
+    "wn2_reflect_accept": {
+      "ambient": "room",
+      "beats": {}
+    },
+    "wn2_reflect_refuse": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "wn2_c9c": {
+      "ambient": "room",
+      "ambientBeats": {
+        "7": "city"
+      },
+      "beats": {
+        "5": "phone",
+        "7": "door"
+      }
+    },
+    "wn2_reflect_stay": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone"
+      }
     }
   }
 }

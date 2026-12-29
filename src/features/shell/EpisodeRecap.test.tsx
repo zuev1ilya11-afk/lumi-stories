@@ -80,3 +80,15 @@ it.each(['ru','en','ko','de'] as Language[])('keeps a paid but unconfirmed rewin
     expect(mocks.invoice).toHaveBeenCalledTimes(1);
   } finally {view.unmount();setLanguage('ru');vi.useRealTimers();}
 });
+
+
+it('keeps canonical rereading available and creates no paid rewind when temporary rewind is disabled', () => {
+  mocks.invoice.mockClear();
+  const reread=vi.fn();
+  render(<EpisodeRecap episodeId="white-noise-s1-e2" rewindUnavailable rewindPriceStars={49} onRewindComplete={vi.fn()} onReread={reread} onBack={vi.fn()}/>);
+  expect(screen.getByText('Изменение сюжета временно недоступно. Сохранённый маршрут можно перечитать бесплатно.')).toBeVisible();
+  expect(screen.queryByRole('button',{name:'Изменить события — 49 ⭐'})).toBeNull();
+  fireEvent.click(screen.getByRole('button',{name:'Перечитать с начала'}));
+  expect(reread).toHaveBeenCalledOnce();
+  expect(mocks.invoice).not.toHaveBeenCalled();
+});

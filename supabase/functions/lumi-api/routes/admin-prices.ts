@@ -12,13 +12,13 @@ export type SeasonPriceStore={
 };
 export function validSeasonPrice(value:unknown):value is number{return typeof value==='number'&&Number.isSafeInteger(value)&&value>=1&&value<=10000;}
 
-function toPublicRow(row:SeasonPriceRow){
+function toPublicRow(row:SeasonPriceRow,enabled:(story:string,season:string)=>boolean=()=>true){
  const target=SEASON_PRICE_CATALOG.find(x=>x.storyId===row.storyId&&x.seasonId===row.seasonId);
  if(!target||!Number.isSafeInteger(row.version)||row.version<1||(row.priceStars!==null&&!validSeasonPrice(row.priceStars)))throw new Error('INVALID_PRICE_DATA');
- return {...row,publishedEpisodes:target.publishedEpisodes,totalEpisodes:target.totalEpisodes,saleReady:saleReady(row.storyId,row.seasonId)&&row.priceStars!==null};
+ return {...row,publishedEpisodes:target.publishedEpisodes,totalEpisodes:target.totalEpisodes,saleReady:saleReady(row.storyId,row.seasonId)&&enabled(row.storyId,row.seasonId)&&row.priceStars!==null};
 }
 function reply(value:unknown,status=200){return new Response(JSON.stringify(value),{status,headers:{...corsHeaders,'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}});}
-export async function handleAdminPrices(request:Request,deps:{botToken:string;nowSeconds:number;authorize(id:number):Promise<boolean>;store:SeasonPriceStore}):Promise<Response>{
+export async function handleAdminPrices(request:Request,deps:{botToken:string;nowSeconds:number;authorize(id:number):Promise<boolean>;store:SeasonPriceStore;releaseEnabled?(story:string,season:string):boolean}):Promise<Response>{
  if(request.method!=='GET'&&request.method!=='PUT')return jsonResponse({error:'METHOD_NOT_ALLOWED'},405);
  let id:number;
  try{id=(await verifyTelegramInitData(request.headers.get('X-Telegram-Init-Data')??'',deps.botToken,deps.nowSeconds)).id;}catch{return jsonResponse({error:'UNAUTHORIZED'},401);}
@@ -31,7 +31,7 @@ export async function handleAdminPrices(request:Request,deps:{botToken:string;no
    const optionalUntilMigrated=(row:{storyId:string;seasonId:string})=>(row.storyId==='house-of-black-roses'&&row.seasonId==='season-2')||(row.storyId==='white-noise'&&row.seasonId==='season-1');
    const targets=SEASON_PRICE_CATALOG.filter(row=>!optionalUntilMigrated(row)||rows.some(r=>r.storyId===row.storyId&&r.seasonId===row.seasonId));
    if(rows.length!==targets.length)throw new Error('MISSING_PRICE_ROWS');
-   const seasons=targets.map(target=>{const matches=rows.filter(r=>r.storyId===target.storyId&&r.seasonId===target.seasonId);if(matches.length!==1)throw new Error('MISSING_PRICE_ROW');return toPublicRow(matches[0]);});
+   const seasons=targets.map(target=>{const matches=rows.filter(r=>r.storyId===target.storyId&&r.seasonId===target.seasonId);if(matches.length!==1)throw new Error('MISSING_PRICE_ROW');return toPublicRow(matches[0],deps.releaseEnabled);});
    return reply({seasons});
   }catch{return reply({error:'PRICES_UNAVAILABLE'},503);}
  }
@@ -45,7 +45,7 @@ export async function handleAdminPrices(request:Request,deps:{botToken:string;no
  try{
   const updated=await deps.store.update(v.storyId,v.seasonId,v.priceStars,v.version,id);
   if(!updated)return reply({error:'PRICE_CONFLICT'},409);
-  return reply({season:toPublicRow(updated)});
+  return reply({season:toPublicRow(updated,deps.releaseEnabled)});
  }catch{return reply({error:'PRICES_UNAVAILABLE'},503);}
 }
 

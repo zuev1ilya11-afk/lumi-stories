@@ -19,6 +19,7 @@ type SeasonScreenProps = {
   season1Owned?: boolean;
   season1PriceStars?: number;
   seasonSaleAvailable?:boolean;
+  continuationAvailable?:boolean;
   onPlay(): void;
   onOpenSeason2?():void;
   season2InitData?:string;
@@ -39,7 +40,7 @@ function EpisodeIcon({ state, selectable }: { state: EpisodeState; selectable: b
   </svg>;
 }
 
-export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
+export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, continuationAvailable=true, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
   const language = useLanguage();
   const story = localizedStory(getStoryCatalogEntry(storyId), language);
   const runtime = getStoryRuntime(storyId);
@@ -48,10 +49,13 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
   const activeRuntime=runtime.episodes.find(e=>e.id===activeEpisodeId)??runtime.firstEpisode;
   const textStatus=episodeTextVariant(activeRuntime,language).status;
   const completed = story.episodes.filter(({number,id}) => id && (Number(number) < currentEpisode || (Number(number) === currentEpisode && episodeCompleted))).length;
-  const published = story.episodes.filter(({id}) => id && runtime.episodes.some(episode=>episode.id===id)).length;
+  const continuationClosed=storyId==='white-noise'&&!continuationAvailable;
+  const hiddenContinuation=continuationClosed&&currentEpisode<2;
+  const published = story.episodes.filter(({id}) => id && !(hiddenContinuation&&id==='white-noise-s1-e2') && runtime.episodes.some(episode=>episode.id===id)).length;
   const access = season1Owned || (season1PriceStars === 0 && seasonSaleAvailable);
 
   function episodeStatus(number: number, episodeId?: string): { state: EpisodeState; label: string } {
+    if(continuationClosed&&episodeId==='white-noise-s1-e2')return hiddenContinuation?{state:'planned',label:tr('В разработке')}:{state:'locked',label:tr('Продолжение временно недоступно')};
     const published = Boolean(episodeId && runtime.episodes.some(episode => episode.id === episodeId));
     if (!published) return {state:'planned',label:plannedEpisodeLabel(storyId,1,number,language)};
     if (number < currentEpisode || (number === currentEpisode && episodeCompleted)) return {state:'completed',label:tr("Завершён")};
@@ -73,7 +77,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
           {story.coverAsset && <img className="lumi-season__cover" alt="" src={publicAsset(story.coverAsset)} />}
           <div className="lumi-season__identity">
             <p className="lumi-eyebrow">{tr("История {0}",String(story.order).padStart(2,"0"))}</p>
-            <h1>{story.title}</h1>
+            <h1>{story.title} {story.contentRating && <span className="lumi-content-rating" aria-label={`${tr("Возрастная категория")} ${story.contentRating}`}>{story.contentRating}</span>}</h1>
             {story.genre && <p className="lumi-season__genre">{story.genre}</p>}
             <p className="lumi-season__meta">{story.seasonLabel} · {tr(published%100>=11&&published%100<=14?"{0} эпизодов":published%10===1?"{0} эпизод":published%10>=2&&published%10<=4?"{0} эпизода":"{0} эпизодов", published)}</p>
           </div>
@@ -84,7 +88,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
           {!access && <span>{seasonSaleAvailable?tr("Полный сезон · {0} ⭐",season1PriceStars):tr("Покупка скоро")}</span>}
         </div>
         <button className="lumi-primary lumi-season__play" type="button" onClick={onPlay}>
-          <span>{hasProgress ? tr("Продолжить") : tr("Начать")}</span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="m9 5 10 7-10 7z"/></svg>
+          <span>{continuationClosed&&currentEpisode>=2?tr("Проверить доступ"):hasProgress ? tr("Продолжить") : tr("Начать")}</span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="m9 5 10 7-10 7z"/></svg>
         </button>
         <StoryShareControl storyId={storyId} promoOnly />
         {onReread && <section className="lumi-reread-entry" aria-label={tr("Повторное чтение")}>
@@ -114,7 +118,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
             className={`lumi-episode${locked ? ' lumi-episode--locked' : ''}`}
             key={number}
             data-state={state}
-            data-episode-id={episodeId}
+            data-episode-id={hiddenContinuation&&episodeId==='white-noise-s1-e2'?undefined:episodeId}
             data-release-at={state==='planned'?upcomingRelease(storyId,1,episodeNumber)?.at:undefined}
             role={selectable ? 'button' : undefined}
             tabIndex={selectable ? 0 : undefined}

@@ -1,0 +1,3354 @@
+{
+  "id": "white-noise-s1-e2",
+  "title": "Только мы",
+  "startSceneId": "wn2_morning",
+  "requiredSceneIds": [
+    "wn2_morning",
+    "wn2_morning_a",
+    "wn2_morning_b",
+    "wn2_morning_c",
+    "wn2_call_friend",
+    "wn2_friend_c1a",
+    "wn2_friend_c1b",
+    "wn2_friend_c5a",
+    "wn2_friend_c5n",
+    "wn2_plate",
+    "wn2_lab",
+    "wn2_lab_arrival",
+    "wn2_lab_mark",
+    "wn2_lab_portrait",
+    "wn2_lab_public",
+    "wn2_lab_private",
+    "wn2_lab_shared",
+    "wn2_lab_thought",
+    "wn2_lab_memory1",
+    "wn2_lab_memory2",
+    "wn2_choice6",
+    "wn2_c6a",
+    "wn2_c6b",
+    "wn2_c6c",
+    "wn2_studio",
+    "wn2_studio_old",
+    "wn2_studio_q",
+    "wn2_studio_confession",
+    "wn2_studio_c4a",
+    "wn2_studio_c4b",
+    "wn2_studio_c4c",
+    "wn2_studio_close",
+    "wn2_choice7",
+    "wn2_c7a",
+    "wn2_c7b",
+    "wn2_c7c",
+    "wn2_c7stay",
+    "wn2_apartment",
+    "wn2_choice9",
+    "wn2_c9a",
+    "wn2_c9b",
+    "wn2_c9c",
+    "wn2_c7leave",
+    "wn2_evening",
+    "wn2_evening_known",
+    "wn2_evening_new",
+    "wn2_evening_mark",
+    "wn2_reflect_accept",
+    "wn2_reflect_refuse",
+    "wn2_reflect_stay",
+    "wn2_decision",
+    "wn2_choice8",
+    "wn2_c8a",
+    "wn2_c8b",
+    "wn2_pool",
+    "wn2_pool_debt",
+    "wn2_home",
+    "wn2_home_call",
+    "wn2_pool_end",
+    "wn2_home_end",
+    "wn2_pool_final",
+    "wn2_home_final"
+  ],
+  "scenes": [
+    {
+      "id": "wn2_morning",
+      "kind": "narrative",
+      "text": "Вчера мне было восемнадцать всего несколько часов. В шестнадцать я оставалась на вечеринках только из страха быть одной. Сегодня хочется понять, на что я соглашаюсь сама.\n\nМама ушла раньше, чем я проснулась. На столе лежала записка: «Торт замечательный. Вечером попробую пораньше». Рядом — завернутый в салфетку кусок, которого она не коснулась.\n\nЯ набрала «Хорошо». Удалила. Написала «Ладно». Отправила.\n\nОт Марка пришла фотография пустого подземного перехода. Внизу подпись: «Твоя тема?»\n\nНика: Слишком чисто. Чего-то не хватает.\n\nМарк: Моего таланта.\n\nНика: О, его особенно.\n\nЯ улыбнулась в экран.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-table.webp",
+        "camera": "wide",
+        "motion": "slow-zoom",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Вчера мне было восемнадцать всего несколько часов. В шестнадцать я оставалась на вечеринках только из страха быть одной. Сегодня хочется понять, на что я соглашаюсь сама.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-table.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мама ушла раньше, чем я проснулась. На столе лежала записка: «Торт замечательный. Вечером попробую пораньше». Рядом — завернутый в салфетку кусок, которого она не коснулась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-table.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я набрала «Хорошо». Удалила. Написала «Ладно». Отправила.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "От Марка пришла фотография пустого подземного перехода. Внизу подпись: «Твоя тема?»",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-underpass.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Слишком чисто. Чего-то не хватает.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Моего таланта.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "О, его особенно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я улыбнулась в экран.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_morning_c",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_morning_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c5",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn2_morning_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c5",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_morning_a",
+      "kind": "narrative",
+      "text": "Я снова открыла сообщение, которое показала вчера Ангелине. Бассейн. Даня, пропавший после прошлой вечеринки.\n\nНика: Там вчера ты говорил про бассейн. Что было с Даней в прошлый раз?\n\nМарк: История дурацкая. Давай встретимся днём, расскажу?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-nika.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я снова открыла сообщение, которое показала вчера Ангелине. Бассейн. Даня, пропавший после прошлой вечеринки.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Там вчера ты говорил про бассейн. Что было с Даней в прошлый раз?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "История дурацкая. Давай встретимся днём, расскажу?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_call_friend"
+    },
+    {
+      "id": "wn2_morning_b",
+      "kind": "narrative",
+      "text": "В переписке висел мой вчерашний вопрос о секрете. Он так и не ответил после моих слов, что ничего не обещаю скрывать.\n\nНика: Ты хотел объяснить, почему Ангелине нельзя говорить.\n\nМарк: Да. Давай увидимся днём, не в переписке.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-nika.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "В переписке висел мой вчерашний вопрос о секрете. Он так и не ответил после моих слов, что ничего не обещаю скрывать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ты хотел объяснить, почему Ангелине нельзя говорить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Да. Давай увидимся днём, не в переписке.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_call_friend"
+    },
+    {
+      "id": "wn2_morning_c",
+      "kind": "narrative",
+      "text": "Сообщение про бассейн всё ещё было там. Ангелина о нём не знала.\n\nМарк: До вечера далеко. У тебя есть полчаса днём?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-nika.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Сообщение про бассейн всё ещё было там. Ангелина о нём не знала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "До вечера далеко. У тебя есть полчаса днём?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-nika.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_call_friend"
+    },
+    {
+      "id": "wn2_call_friend",
+      "kind": "narrative",
+      "text": "Телефон позвонил ещё раз. Ангелина.\n\nАнгелина: Я на смене. Вот угадай, кто опять сделал заказ «без сахара, но чтоб сладко».\n\nНика: Твой любимый человек?\n\nАнгелина: Отец двоих детей, которому явно не хватает сна. Слушай, вечером не знаю, смогу ли отвечать. Даня вчера что-то нёс про аппаратуру, хочу спросить, что у них вообще происходит.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-call.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Телефон позвонил ещё раз. Ангелина.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я на смене. Вот угадай, кто опять сделал заказ «без сахара, но чтоб сладко».",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Твой любимый человек?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Отец двоих детей, которому явно не хватает сна. Слушай, вечером не знаю, смогу ли отвечать. Даня вчера что-то нёс про аппаратуру, хочу спросить, что у них вообще происходит.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_friend_c1b",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_friend_c1a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c1",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_friend_c1a",
+      "kind": "narrative",
+      "text": "Ангелина: И ещё. Вчера у тебя дома… если станет опять тяжело, не обязательно делать вид, что всё нормально.\n\nНика: Слышу тебя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-call.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "И ещё. Вчера у тебя дома… если станет опять тяжело, не обязательно делать вид, что всё нормально.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Слышу тебя.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_friend_c5n",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_friend_c5a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c5",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_friend_c1b",
+      "kind": "narrative",
+      "text": "Ангелина: Если освободишься, напиши. Пойдём за кофе в другой раз.\n\nНика: Договорились.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-call.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Если освободишься, напиши. Пойдём за кофе в другой раз.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Договорились.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_friend_c5n",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_friend_c5a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c5",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_friend_c5a",
+      "kind": "narrative",
+      "text": "Ангелина: Если поедешь к бассейну, напиши как решишь.\n\nНика: Пока не решила.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-call.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Если поедешь к бассейну, напиши как решишь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Пока не решила.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_plate"
+    },
+    {
+      "id": "wn2_friend_c5n",
+      "kind": "narrative",
+      "text": "Ангелина: Береги себя. Мне работать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-call.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Береги себя. Мне работать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_plate"
+    },
+    {
+      "id": "wn2_plate",
+      "kind": "narrative",
+      "text": "Я поставила на место третью тарелку. Даже пустая, она уже не казалась смешной.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 11:36",
+        "cg": "assets/white-noise/ep2/morning-plate.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я поставила на место третью тарелку. Даже пустая, она уже не казалась смешной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/morning-plate.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_lab"
+    },
+    {
+      "id": "wn2_lab",
+      "kind": "narrative",
+      "text": "На встречу я пришла с фотоаппаратом. Владелица лаборатории Лера показала мне три пробных отпечатка моих городских кадров.\n\nЛера: Андрей из «Гула» собирает выставку. Скинь три пробных кадра сегодня, а подборку принеси к концу недели. Не обещаю отдельную стену, но почему нет?\n\nНика: Это… правда?\n\nЛера: Нет, школьная контрольная по вере в себя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-lera.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На встречу я пришла с фотоаппаратом. Владелица лаборатории Лера показала мне три пробных отпечатка моих городских кадров.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-lera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Андрей из «Гула» собирает выставку. Скинь три пробных кадра сегодня, а подборку принеси к концу недели. Не обещаю отдельную стену, но почему нет?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-lera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Лера"
+        },
+        {
+          "text": "Это… правда?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-lera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Нет, школьная контрольная по вере в себя.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-lera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Лера"
+        }
+      ],
+      "nextSceneId": "wn2_lab_arrival"
+    },
+    {
+      "id": "wn2_lab_arrival",
+      "kind": "narrative",
+      "text": "Марк вошёл, стряхивая с плеч снег. Опоздал на двадцать минут. Принёс два кофе, от его куртки всё ещё пахло вчерашним дымом.\n\nМарк: Извини, уснул поздно. Думал, успею.\n\nЛера: Успел. Ника, смотри, бумага матовая или глянцевая?\n\nЯ в первый раз за долгое время выбирала что-то не по принципу «лишь бы не мешать».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-arrival.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Марк вошёл, стряхивая с плеч снег. Опоздал на двадцать минут. Принёс два кофе, от его куртки всё ещё пахло вчерашним дымом.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-arrival.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Извини, уснул поздно. Думал, успею.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-arrival.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Успел. Ника, смотри, бумага матовая или глянцевая?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-lera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Лера"
+        },
+        {
+          "text": "Я в первый раз за долгое время выбирала что-то не по принципу «лишь бы не мешать».",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-prints.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_lab_mark"
+    },
+    {
+      "id": "wn2_lab_mark",
+      "kind": "narrative",
+      "text": "Лера ушла за листами. Марк наконец убрал телефон и посмотрел на отпечаток.\n\nМарк: Серьёзно, тебя хотят выставить?\n\nНика: Пока только предлагают.\n\nМарк: Неплохо. За рамки дорого возьмут? Я бы свои деньги сюда не тащил.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-prints.webp",
+        "camera": "wide",
+        "motion": "slow-zoom",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Лера ушла за листами. Марк наконец убрал телефон и посмотрел на отпечаток.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-prints.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Серьёзно, тебя хотят выставить?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-two.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Пока только предлагают.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-two.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Неплохо. За рамки дорого возьмут? Я бы свои деньги сюда не тащил.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-two.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_lab_public",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_lab_portrait",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c2",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_lab_portrait",
+      "kind": "narrative",
+      "text": "На телефоне завибрировало уведомление. Под моим вчерашним автопортретом Андрей написал, что хочет обсудить подборку.\n\nМарк: Это твой вчерашний снимок? Я видел у тебя.\n\nНика: Да. Он сам нашёл мой профиль.\n\nМарк: Слушай… может, скроешь пока эту фотографию? Пусть пишет по делу. Как-то неприятно, когда чужие парни оценивают тебя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На телефоне завибрировало уведомление. Под моим вчерашним автопортретом Андрей написал, что хочет обсудить подборку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Это твой вчерашний снимок? Я видел у тебя.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Да. Он сам нашёл мой профиль.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Слушай… может, скроешь пока эту фотографию? Пусть пишет по делу. Как-то неприятно, когда чужие парни оценивают тебя.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_lab_thought"
+    },
+    {
+      "id": "wn2_lab_public",
+      "kind": "narrative",
+      "text": "Под публичным снимком остановки появился новый комментарий Андрея: «Посмотрел всю серию. Давай созвонимся».\n\nМарк: А он всегда так пишет незнакомым девушкам? Может, скроешь пока этот пост? Чтобы не липли.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Под публичным снимком остановки появился новый комментарий Андрея: «Посмотрел всю серию. Давай созвонимся».",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "А он всегда так пишет незнакомым девушкам? Может, скроешь пока этот пост? Чтобы не липли.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_lab_shared",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_lab_private",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c2",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_lab_private",
+      "kind": "narrative",
+      "text": "Ника: Мой автопортрет оставался в закрытой папке. О нём Марк ничего не знал.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Мой автопортрет оставался в закрытой папке. О нём Марк ничего не знал.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_lab_thought"
+    },
+    {
+      "id": "wn2_lab_shared",
+      "kind": "narrative",
+      "text": "Ника: Другую фотографию — ту, где мы с Ангелиной в зеркале, — я не стала даже открывать. Она была нашей.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Другую фотографию — ту, где мы с Ангелиной в зеркале, — я не стала даже открывать. Она была нашей.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_lab_thought"
+    },
+    {
+      "id": "wn2_lab_thought",
+      "kind": "narrative",
+      "text": "Я смотрела на него. Он сказал это почти ласково, как будто речь шла о том, убрать ли чашку с края стола.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я смотрела на него. Он сказал это почти ласково, как будто речь шла о том, убрать ли чашку с края стола.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_lab_memory1",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_lab_memory2",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c3",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_lab_memory1",
+      "kind": "narrative",
+      "text": "Вчера после отказа он отвернулся, а через минуту опять улыбался. Я пока не понимала, когда с ним можно говорить всерьёз.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Вчера после отказа он отвернулся, а через минуту опять улыбался. Я пока не понимала, когда с ним можно говорить всерьёз.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_choice6"
+    },
+    {
+      "id": "wn2_lab_memory2",
+      "kind": "narrative",
+      "text": "Вчера мне хватило смешка Дани и взгляда Марка, чтобы выпить, хотя я не хотела. Сейчас я снова почувствовала тот же укол.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Вчера мне хватило смешка Дани и взгляда Марка, чтобы выпить, хотя я не хотела. Сейчас я снова почувствовала тот же укол.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_choice6"
+    },
+    {
+      "id": "wn2_choice6",
+      "kind": "narrative",
+      "text": "Как поступить со своими работами?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c6_a",
+          "text": "Не скрывать пост и передать Андрею свою подборку.",
+          "nextSceneId": "wn2_c6a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c6",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c6_b",
+          "text": "Оставить пост, но пока выбрать подборку без Марка и не показывать свой альбом.",
+          "nextSceneId": "wn2_c6b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c6",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c6_c",
+          "text": "Скрыть именно публичную фотографию ради спокойствия.",
+          "nextSceneId": "wn2_c6c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c6",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_c6a",
+      "kind": "narrative",
+      "text": "Ника: Это не объявление о знакомстве. Это моя работа. Не хочу прятать её из-за чужого сомнения.\n\nМарк: Ага, работа. Только он зачем тебе лично пишет?\n\nНика: Я услышала. Но решение моё.\n\nМарк повертел кольцо. Он посмотрел на отпечаток, а не на меня.\n\nМарк: Ладно. Сама разбирайся.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-firm.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Это не объявление о знакомстве. Это моя работа. Не хочу прятать её из-за чужого сомнения.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ага, работа. Только он зачем тебе лично пишет?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я услышала. Но решение моё.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Марк повертел кольцо. Он посмотрел на отпечаток, а не на меня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ладно. Сама разбирайся.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_studio"
+    },
+    {
+      "id": "wn2_c6b",
+      "kind": "narrative",
+      "text": "Ника: Я не готова обсуждать это вместе. Подборку сделаю сама.\n\nМарк: Ну и делай. Я вообще-то помочь хотел.\n\nНика: Мне нужно время.\n\nОн замолчал. Я поймала себя на том, что уже думаю, как бы не испортить оставшийся день.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-firm.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я не готова обсуждать это вместе. Подборку сделаю сама.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ну и делай. Я вообще-то помочь хотел.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Мне нужно время.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Он замолчал. Я поймала себя на том, что уже думаю, как бы не испортить оставшийся день.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-firm.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_studio"
+    },
+    {
+      "id": "wn2_c6c",
+      "kind": "narrative",
+      "text": "Я нажала на экран, и снимок исчез из профиля.\n\nМарк: Ну вот. А я что говорил?\n\nОн улыбнулся, будто это была мелочь. Я вдруг заметила, что мой снимок исчез не потому, что я передумала.\n\nЛера вновь принесла пробные отпечатки.\n\nЛера: Подборку-то всё равно собираешь?\n\nНика: Позже, ладно?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория",
+        "cg": "assets/white-noise/ep2/lab-tense.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я нажала на экран, и снимок исчез из профиля.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-tense.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ну вот. А я что говорил?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-withdrawn.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он улыбнулся, будто это была мелочь. Я вдруг заметила, что мой снимок исчез не потому, что я передумала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-withdrawn.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера вновь принесла пробные отпечатки.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-lera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Подборку-то всё равно собираешь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-lera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Лера"
+        },
+        {
+          "text": "Позже, ладно?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/lab-lera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_studio"
+    },
+    {
+      "id": "wn2_studio",
+      "kind": "narrative",
+      "text": "Марк: Слышишь?\n\nИз динамика шёл короткий тёплый гул, почти без ритма.\n\nНика: Как будто кто-то в соседней квартире включил радио и уснул.\n\nМарк: Неплохая рецензия.\n\nОн снял куртку, повесил её на спинку стула. Показал на старую фотографию с группой: пять человек, все улыбаются не в камеру.\n\nМарк: Тогда мы ночами тусили, днём я учился. Потом стал пропускать пары, задолжал. Решил, что колледж мне всё равно ничего не даст.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-arrival.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Слышишь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-arrival.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Из динамика шёл короткий тёплый гул, почти без ритма.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-arrival.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Как будто кто-то в соседней квартире включил радио и уснул.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-arrival.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Неплохая рецензия.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-arrival.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он снял куртку, повесил её на спинку стула. Показал на старую фотографию с группой: пять человек, все улыбаются не в камеру.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-band.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Тогда мы ночами тусили, днём я учился. Потом стал пропускать пары, задолжал. Решил, что колледж мне всё равно ничего не даст.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-detail.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_studio_q",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_studio_old",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c4",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_studio_old",
+      "kind": "narrative",
+      "text": "Ника: Ты вчера говорил про колледж. Я думала, тебе просто надоело.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-band.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ты вчера говорил про колледж. Я думала, тебе просто надоело.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-band.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_studio_confession"
+    },
+    {
+      "id": "wn2_studio_q",
+      "kind": "narrative",
+      "text": "Ника: Ты вообще учился на кого-то другого?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-band.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ты вообще учился на кого-то другого?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-band.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_studio_confession"
+    },
+    {
+      "id": "wn2_studio_confession",
+      "kind": "narrative",
+      "text": "Марк: На техника. Бросил. Сейчас на складе. Вчера после смены опять завис с ребятами. Начальник за опоздания премию урезал.\n\nОн сказал это почти с гордостью, но потом сам замолчал. В кармане звякнули ключи.\n\nМарк: Музыку всё равно люблю. Когда играем, я хотя бы не думаю, сколько кому должен.\n\nНика: А завтра что будешь делать?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-duo.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На техника. Бросил. Сейчас на складе. Вчера после смены опять завис с ребятами. Начальник за опоздания премию урезал.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он сказал это почти с гордостью, но потом сам замолчал. В кармане звякнули ключи.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Музыку всё равно люблю. Когда играем, я хотя бы не думаю, сколько кому должен.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "А завтра что будешь делать?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_studio_c4a",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_studio_c4b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c4",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn2_studio_c4c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c4",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_studio_c4a",
+      "kind": "narrative",
+      "text": "Я вспомнила тот фонарь и слова про мать. Хотелось сказать, что можно начать сначала, но он не просил моего совета.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-duo.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я вспомнила тот фонарь и слова про мать. Хотелось сказать, что можно начать сначала, но он не просил моего совета.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_studio_close"
+    },
+    {
+      "id": "wn2_studio_c4b",
+      "kind": "narrative",
+      "text": "Ника: Вчера ты ещё рассказал Ангелине про её корону. Я думала, вы с ней почти не разговариваете.\n\nМарк: Геля нормальная, пока не начинает учить, как жить.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-duo.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Вчера ты ещё рассказал Ангелине про её корону. Я думала, вы с ней почти не разговариваете.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Геля нормальная, пока не начинает учить, как жить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        }
+      ],
+      "nextSceneId": "wn2_studio_close"
+    },
+    {
+      "id": "wn2_studio_c4c",
+      "kind": "narrative",
+      "text": "Марк: Вчера одна вышла, сегодня с выставкой. У тебя всегда всё по плану?\n\nНика: Не всё.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-duo.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Вчера одна вышла, сегодня с выставкой. У тебя всегда всё по плану?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Не всё.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-duo.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_studio_close"
+    },
+    {
+      "id": "wn2_studio_close",
+      "kind": "narrative",
+      "text": "Он на секунду убрал телефон и подошёл ближе. Впервые с утра смотрел только на меня.\n\nМарк: Можно тебя поцеловать?\n\nЯ не ожидала, что он спросит. Ещё полчаса назад он решал за меня, что выкладывать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-close.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Он на секунду убрал телефон и подошёл ближе. Впервые с утра смотрел только на меня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-close.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Можно тебя поцеловать?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-close.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я не ожидала, что он спросит. Ещё полчаса назад он решал за меня, что выкладывать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-close.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_choice7"
+    },
+    {
+      "id": "wn2_choice7",
+      "kind": "narrative",
+      "text": "Как ответить Марку?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-close.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c7_a",
+          "text": "«Можно».",
+          "nextSceneId": "wn2_c7a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c7",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c7_b",
+          "text": "«Не сейчас. Мне хочется побыть рядом».",
+          "nextSceneId": "wn2_c7b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c7",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c7_c",
+          "text": "«Сегодня мне пора домой».",
+          "nextSceneId": "wn2_c7c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c7",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_c7a",
+      "kind": "narrative",
+      "text": "Я согласилась. Короткий поцелуй, потом мы оба отодвинулись. Он улыбнулся так, как вчера в зале.\n\nМарк: Ну вот. А то я думал, ещё обиделась.\n\nНика: Не всё так просто.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-kiss.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я согласилась. Короткий поцелуй, потом мы оба отодвинулись. Он улыбнулся так, как вчера в зале.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-kiss.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ну вот. А то я думал, ещё обиделась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-close.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Не всё так просто.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-close.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_c7stay"
+    },
+    {
+      "id": "wn2_c7b",
+      "kind": "narrative",
+      "text": "Марк: Ну ладно. Садись.\n\nОн снова сел за трек. Некоторое время я слушала и думала, зачем мне так хотелось, чтобы он посмотрел в мою сторону.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-close.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ну ладно. Садись.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-close.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он снова сел за трек. Некоторое время я слушала и думала, зачем мне так хотелось, чтобы он посмотрел в мою сторону.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-seated.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_c7stay"
+    },
+    {
+      "id": "wn2_c7c",
+      "kind": "narrative",
+      "text": "Марк: Ладно. Напишешь.\n\nУ двери я повернулась. Он так и остался у своего стула.\n\nНика: До встречи.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-close.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ладно. Напишешь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-close.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "У двери я повернулась. Он так и остался у своего стула.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-door.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "До встречи.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-door.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn2_c7leave"
+    },
+    {
+      "id": "wn2_c7stay",
+      "kind": "narrative",
+      "text": "Марк сказал, что дома есть альбом со снимками группы. «Пойдём, покажу». Я хотела ещё побыть с ним и согласилась ненадолго.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-seated.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Марк сказал, что дома есть альбом со снимками группы. «Пойдём, покажу». Я хотела ещё побыть с ним и согласилась ненадолго.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-seated.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_apartment"
+    },
+    {
+      "id": "wn2_apartment",
+      "kind": "narrative",
+      "text": "На третьем этаже пахло батареями и старым дымом. Марк открыл дверь. Я предупредила: хочу успеть разобрать отпечатки к вечеру.\n\nМарк: Да успеешь. Заходи.\n\nНа столе лежал альбом, возле него стояли пустые бутылки и грязная кружка. На подоконнике была полная пепельница. В комнате душно, хотя окно приоткрыто.\n\nНика: Ты сегодня пил?\n\nМарк: Нет. Вчера хватило. С утра кофе, больше ничего.\n\nЯ закрыла альбом. Он придвинулся и без разрешения попытался расстегнуть мою одежду. Я резко отодвинулась.\n\nМарк: Ты чего? Думал, сама хотела.\n\nНика: Стой. То, что я пришла, ничего не значит.\n\nОн убрал руки и пересел на другой край дивана. Я встала, у двери лежала моя куртка. Выход был свободен.\n\nМарк: Ладно. Я не трогаю.\n\nМне стало неловко за нас обоих. Потом я разозлилась: почему опять думаю о том, что чувствует он, а не я?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Марка · 16:40",
+        "cg": "assets/white-noise/ep2/apartment-real-entry.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На третьем этаже пахло батареями и старым дымом. Марк открыл дверь. Я предупредила: хочу успеть разобрать отпечатки к вечеру.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-entry.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Да успеешь. Заходи.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-entry.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "На столе лежал альбом, возле него стояли пустые бутылки и грязная кружка. На подоконнике была полная пепельница. В комнате душно, хотя окно приоткрыто.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-album.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ты сегодня пил?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-album.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Нет. Вчера хватило. С утра кофе, больше ничего.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-album.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я закрыла альбом. Он придвинулся и без разрешения попытался расстегнуть мою одежду. Я резко отодвинулась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-boundary.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ты чего? Думал, сама хотела.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-boundary.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Стой. То, что я пришла, ничего не значит.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-boundary.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Он убрал руки и пересел на другой край дивана. Я встала, у двери лежала моя куртка. Выход был свободен.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ладно. Я не трогаю.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Мне стало неловко за нас обоих. Потом я разозлилась: почему опять думаю о том, что чувствует он, а не я?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_choice9"
+    },
+    {
+      "id": "wn2_choice9",
+      "kind": "narrative",
+      "text": "Как ответить Марку?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Марка · 16:40",
+        "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c9_a",
+          "text": "«Я сама хочу остаться с тобой. Но только если ты меня услышишь».",
+          "nextSceneId": "wn2_c9a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c9",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c9_b",
+          "text": "«Нет. Я ухожу».",
+          "nextSceneId": "wn2_c9b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c9",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c9_c",
+          "text": "«Я останусь, но без прикосновений».",
+          "nextSceneId": "wn2_c9c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c9",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_c9a",
+      "kind": "narrative",
+      "text": "Ника: Я сама хочу остаться с тобой. Но только если ты меня услышишь.\n\nМарк: Ты точно этого хочешь? Можешь уйти. Я не стану лезть.\n\nНика: Да. Сейчас хочу. И если скажу остановиться — остановишься.\n\nОн ответил: «Да». Мы ещё немного говорили, пока я сама не решила остаться с ним.\n\nНика: Мне пора.\n\nМарк: Уже? Ладно. Вечером у бассейна, да?\n\nНа улице уже темно. Я задержалась дольше, чем собиралась. Лера в чате спрашивала, пришлю ли сегодня три пробных кадра. Я даже не открыла папку.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Марка · 16:40",
+        "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я сама хочу остаться с тобой. Но только если ты меня услышишь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ты точно этого хочешь? Можешь уйти. Я не стану лезть.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Да. Сейчас хочу. И если скажу остановиться — остановишься.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Он ответил: «Да». Мы ещё немного говорили, пока я сама не решила остаться с ним.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-window.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "fade",
+            "location": "Квартира Марка · ближе к вечеру"
+          }
+        },
+        {
+          "text": "Мне пора.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-exit.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "location": "Квартира Марка · ближе к вечеру"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Уже? Ладно. Вечером у бассейна, да?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-exit.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut",
+            "location": "Квартира Марка · ближе к вечеру"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "На улице уже темно. Я задержалась дольше, чем собиралась. Лера в чате спрашивала, пришлю ли сегодня три пробных кадра. Я даже не открыла папку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-outside.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "location": "Улица · вечер"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_evening"
+    },
+    {
+      "id": "wn2_c9b",
+      "kind": "narrative",
+      "text": "Ника: Нет. Я ухожу.\n\nОн отодвинулся ещё дальше. На столе лежал закрытый альбом.\n\nМарк: Ну иди. Я тебя не держу.\n\nЯ взяла куртку.\n\nМарк: Ник… Ладно, напишу.\n\nЯ вышла. Он не пошёл за мной. Уже на улице я дважды достала телефон и убрала его обратно. Мне было легче дышать, но хотелось, чтобы он написал.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Марка · 16:40",
+        "cg": "assets/white-noise/ep2/apartment-real-refusal.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Нет. Я ухожу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Он отодвинулся ещё дальше. На столе лежал закрытый альбом.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-refusal.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ну иди. Я тебя не держу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-refusal.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я взяла куртку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-exit.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ник… Ладно, напишу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-exit.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я вышла. Он не пошёл за мной. Уже на улице я дважды достала телефон и убрала его обратно. Мне было легче дышать, но хотелось, чтобы он написал.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-outside.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "location": "Улица · после встречи"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_evening"
+    },
+    {
+      "id": "wn2_c9c",
+      "kind": "narrative",
+      "text": "Ника: Я останусь, но без прикосновений.\n\nМарк: Как хочешь.\n\nОн отодвинулся к правому краю дивана. Я села с другой стороны и снова раскрыла альбом. Разглядывать фотографии оказалось проще, чем смотреть на него.\n\nНика: Это вы где снимали?\n\nМарк: У знакомого в гараже. Давно было.\n\nОн начал рассказывать о группе. Потом зазвонил телефон, и он снова замолчал. Я закрыла альбом: уже пора было домой.\n\nНика: Увидимся.\n\nЯ ушла, пока не возникло ещё одно «погоди». Дорога домой заняла двадцать минут. Я успела разобрать часть снимков.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Марка · 16:40",
+        "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я останусь, но без прикосновений.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-space.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Как хочешь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-refusal.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он отодвинулся к правому краю дивана. Я села с другой стороны и снова раскрыла альбом. Разглядывать фотографии оказалось проще, чем смотреть на него.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-stay.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Это вы где снимали?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-stay.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "У знакомого в гараже. Давно было.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-stay.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он начал рассказывать о группе. Потом зазвонил телефон, и он снова замолчал. Я закрыла альбом: уже пора было домой.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-stay.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Увидимся.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-exit.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я ушла, пока не возникло ещё одно «погоди». Дорога домой заняла двадцать минут. Я успела разобрать часть снимков.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/apartment-real-outside.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "location": "Улица · после встречи"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_evening"
+    },
+    {
+      "id": "wn2_c7leave",
+      "kind": "narrative",
+      "text": "Я застегнула куртку и вышла. Его мелодия осталась в голове.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Репетиционная комната · 15:10",
+        "cg": "assets/white-noise/ep2/studio-door.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я застегнула куртку и вышла. Его мелодия осталась в голове.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/studio-door.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_evening"
+    },
+    {
+      "id": "wn2_evening",
+      "kind": "narrative",
+      "text": "В 19:20 мама прислала, что опять не успевает. Я уже начала отвечать привычным «нормально».\n\nАнгелина прислала голосовое:\n\nАнгелина: Даня всё-таки собирается к бассейну.\n\nАнгелина: Сказал, Марк попросил помочь с техникой.\n\nАнгелина: Я хочу спокойно спросить у него, зачем они снова тащат туда оборудование.\n\nАнгелина: В прошлый раз было неприятно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 19:20",
+        "cg": "assets/white-noise/ep2/evening-phone.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "В 19:20 мама прислала, что опять не успевает. Я уже начала отвечать привычным «нормально».",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-phone.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ангелина прислала голосовое:",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Даня всё-таки собирается к бассейну.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Сказал, Марк попросил помочь с техникой.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я хочу спокойно спросить у него, зачем они снова тащат туда оборудование.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "В прошлый раз было неприятно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_evening_new",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_evening_known",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c5",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_evening_known",
+      "kind": "narrative",
+      "text": "Ника: Это про те сутки, когда он не отвечал?\n\nАнгелина: Ага. Он потом отшутился, а я так и не поняла, что случилось.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 19:20",
+        "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Это про те сутки, когда он не отвечал?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ага. Он потом отшутился, а я так и не поняла, что случилось.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_evening_mark"
+    },
+    {
+      "id": "wn2_evening_new",
+      "kind": "narrative",
+      "text": "Ника: Что было?\n\nАнгелина: Я не всё знаю. Даня тогда пропал на сутки после вечеринки, потом отшутился, как будто это нормально. Вот хочу понять, а не гадать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 19:20",
+        "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Что было?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я не всё знаю. Даня тогда пропал на сутки после вечеринки, потом отшутился, как будто это нормально. Вот хочу понять, а не гадать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_evening_mark"
+    },
+    {
+      "id": "wn2_evening_mark",
+      "kind": "narrative",
+      "text": "Ангелина говорила о том, сколько тогда выпили ребята и как исчез Даня. Я вспомнила вчерашний запах от куртки Марка.\n\nУ него были и смешные шутки, и музыка, и эта привычка отмахиваться, стоило кому-нибудь напомнить об обещании.\n\nОн позвонил сам.\n\nМарк: Сегодня ребята взяли выпить, там звук ставим. В двадцать три у бассейна. Приедешь?\n\nНика: А Даня?\n\nМарк: Он там по делу.\n\nНика: Ангелина тоже хочет приехать и поговорить с ним.\n\nМарк: Опять Геля с разборками. Ну пусть, только не выносите мне мозг.\n\nНика: Мне никто толком не рассказал, что там было.\n\nМарк: Потом. Вадим звонит опять. Чёрт, он вообще умеет ждать?\n\nОн отключился. Я поймала себя на мысли, что уже открываю чат, чтобы проверить, не написал ли снова.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 19:20",
+        "cg": "assets/white-noise/ep2/evening-phone.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ангелина говорила о том, сколько тогда выпили ребята и как исчез Даня. Я вспомнила вчерашний запах от куртки Марка.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-phone.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "У него были и смешные шутки, и музыка, и эта привычка отмахиваться, стоило кому-нибудь напомнить об обещании.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-phone.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он позвонил сам.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сегодня ребята взяли выпить, там звук ставим. В двадцать три у бассейна. Приедешь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "А Даня?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Он там по делу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Ангелина тоже хочет приехать и поговорить с ним.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Опять Геля с разборками. Ну пусть, только не выносите мне мозг.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Мне никто толком не рассказал, что там было.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Потом. Вадим звонит опять. Чёрт, он вообще умеет ждать?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-kitchen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Он отключился. Я поймала себя на мысли, что уже открываю чат, чтобы проверить, не написал ли снова.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-phone.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_decision",
+      "transitions": [
+        {
+          "nextSceneId": "wn2_reflect_accept",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn2_reflect_refuse",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn2_reflect_stay",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_reflect_accept",
+      "kind": "narrative",
+      "text": "Я всё ещё вспоминала квартиру. То, что я сама решила остаться, не означало, что мне было легко забыть его первую попытку. Лера ждала ответ, а я ждала Марка.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 19:20",
+        "cg": "assets/white-noise/ep2/evening-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я всё ещё вспоминала квартиру. То, что я сама решила остаться, не означало, что мне было легко забыть его первую попытку. Лера ждала ответ, а я ждала Марка.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_decision"
+    },
+    {
+      "id": "wn2_reflect_refuse",
+      "kind": "narrative",
+      "text": "Он написал: «Ну ты чего, обиделась?» Я набрала «нет», удалила. Не хотела снова извиняться за то, что ушла.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 19:20",
+        "cg": "assets/white-noise/ep2/evening-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Он написал: «Ну ты чего, обиделась?» Я набрала «нет», удалила. Не хотела снова извиняться за то, что ушла.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_decision"
+    },
+    {
+      "id": "wn2_reflect_stay",
+      "kind": "narrative",
+      "text": "Мы разошлись без близости. В квартире он больше не трогал меня. На экране уже мигал его новый вызов, а мне ещё хотелось выбрать фотографии для выставки.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 19:20",
+        "cg": "assets/white-noise/ep2/evening-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Мы разошлись без близости. В квартире он больше не трогал меня. На экране уже мигал его новый вызов, а мне ещё хотелось выбрать фотографии для выставки.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/evening-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_decision"
+    },
+    {
+      "id": "wn2_decision",
+      "kind": "narrative",
+      "text": "Марк: Ну что, едем?\n\nЯ вспомнила пустые кресла в школьном зале, вчерашние тарелки, лицо Ангелины в автобусе. И то, как слушал меня Марк.\n\nНезнакомый звук: моё собственное дыхание, когда я остановилась.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 22:16",
+        "cg": "assets/white-noise/ep2/night-choice.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ну что, едем?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я вспомнила пустые кресла в школьном зале, вчерашние тарелки, лицо Ангелины в автобусе. И то, как слушал меня Марк.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Незнакомый звук: моё собственное дыхание, когда я остановилась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_choice8"
+    },
+    {
+      "id": "wn2_choice8",
+      "kind": "narrative",
+      "text": "Поехать к бассейну?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 22:16",
+        "cg": "assets/white-noise/ep2/night-choice.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c8_a",
+          "text": "Поехать, не скрывая этого. Поставить условие, что Ника сама решает когда уйти.",
+          "nextSceneId": "wn2_c8a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c8_b",
+          "text": "Не поехать. Предложить другую встречу.",
+          "nextSceneId": "wn2_c8b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c8",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn2_c8a",
+      "kind": "narrative",
+      "text": "Ника: Поеду. Но если захочу домой, уеду. И не буду скрывать, где я.\n\nМарк: Ну не начинай. Хочешь — приезжай.\n\nНика: Я тоже буду у бассейна. Давай держаться друг друга, если что.\n\nАнгелина: Хорошо. Я скоро туда.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 22:16",
+        "cg": "assets/white-noise/ep2/night-choice.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Поеду. Но если захочу домой, уеду. И не буду скрывать, где я.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ну не начинай. Хочешь — приезжай.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я тоже буду у бассейна. Давай держаться друг друга, если что.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Хорошо. Я скоро туда.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_pool"
+    },
+    {
+      "id": "wn2_c8b",
+      "kind": "narrative",
+      "text": "Ника: Сегодня не хочу. Давай в другой день, без компании.\n\nМарк: Ну как хочешь.\n\nПотом ещё одно сообщение: «Сама решай, я всё равно там». Я не стала отвечать сразу.\n\nНика: Я сегодня дома. Как договорились с Даней?\n\nАнгелина: Еду туда. Если что, напишу.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 22:16",
+        "cg": "assets/white-noise/ep2/night-choice.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Сегодня не хочу. Давай в другой день, без компании.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ну как хочешь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Потом ещё одно сообщение: «Сама решай, я всё равно там». Я не стала отвечать сразу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я сегодня дома. Как договорились с Даней?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Еду туда. Если что, напишу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/night-choice.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_home"
+    },
+    {
+      "id": "wn2_pool",
+      "kind": "narrative",
+      "text": "Марк ждал возле двери с бутылкой пива. Поздоровался и кивнул в сторону входа. Внутри пахло мокрой одеждой, табаком и сырой плиткой.\n\nАнгелина: Ника! Смотри, что нашла.\n\nОна показала плакат прошлой выставки, забытый на стене.\n\nАнгелина: Твоя работа здесь смотрелась бы лучше.\n\nНика: Меня ещё никто не выбрал.\n\nАнгелина: Выбрать себя тоже считается.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый бассейн · 23:04",
+        "cg": "assets/white-noise/ep2/pool-real-entry.webp",
+        "camera": "wide",
+        "motion": "slow-zoom",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Марк ждал возле двери с бутылкой пива. Поздоровался и кивнул в сторону входа. Внутри пахло мокрой одеждой, табаком и сырой плиткой.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-real-entry.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника! Смотри, что нашла.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-poster.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Она показала плакат прошлой выставки, забытый на стене.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-poster.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Твоя работа здесь смотрелась бы лучше.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-poster.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Меня ещё никто не выбрал.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-poster.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Выбрать себя тоже считается.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-poster.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_pool_debt"
+    },
+    {
+      "id": "wn2_pool_debt",
+      "kind": "narrative",
+      "text": "Даня пытался перетащить стойку ближе к сцене. Телефон Марка зазвонил.\n\nВадим (по телефону): К девяти утра пульт должен быть у меня. Ты обещал. Без новых разговоров.\n\nМарк: Помню.\n\nМарк отпил из бутылки, глядя не на экран, а на людей, которые уже собрались в зале.\n\nМарк: Да завтра отдам. Десять минут, Вадим, не начинай.\n\nНика: Тебе правда надо вернуть? Ты же пьёшь.\n\nМарк: Да не мешай, Ник. Я помню.\n\nДаня: Марк, ещё разок сыграем. Ребята только подошли!\n\nМарк: Разок. Вадим до утра успеет перебеситься.\n\nЯ посмотрела на телефон. Уже 23:12. Он пообещал десять минут, хотя всё только начиналось.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый бассейн · 23:04",
+        "cg": "assets/white-noise/ep2/pool-debt.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Даня пытался перетащить стойку ближе к сцене. Телефон Марка зазвонил.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-debt.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "К девяти утра пульт должен быть у меня. Ты обещал. Без новых разговоров.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-debt.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Вадим (по телефону)"
+        },
+        {
+          "text": "Помню.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-debt.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Марк отпил из бутылки, глядя не на экран, а на людей, которые уже собрались в зале.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-real-drinking.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Да завтра отдам. Десять минут, Вадим, не начинай.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-real-drinking.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Тебе правда надо вернуть? Ты же пьёшь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-real-debt.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Да не мешай, Ник. Я помню.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-real-debt.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Марк, ещё разок сыграем. Ребята только подошли!",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-real-stage.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "Разок. Вадим до утра успеет перебеситься.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-real-stage.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Я посмотрела на телефон. Уже 23:12. Он пообещал десять минут, хотя всё только начиналось.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-real-stage.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "location": "Бассейн · 23:12"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_pool_end"
+    },
+    {
+      "id": "wn2_home",
+      "kind": "narrative",
+      "text": "Я достала из пакета отпечатки. Они были чуть тяжелее обычной бумаги. Я не знала, станет ли из них выставка, но один снимок уже положила на видное место.\n\nАнгелина: Смотри, какая стена. Твои кадры сюда бы зашли.\n\nНика: Ты приехала?\n\nАнгелина: Да. Даня возится с техникой. Сейчас спрошу.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:04",
+        "cg": "assets/white-noise/ep2/home-prints.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я достала из пакета отпечатки. Они были чуть тяжелее обычной бумаги. Я не знала, станет ли из них выставка, но один снимок уже положила на видное место.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-prints.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Смотри, какая стена. Твои кадры сюда бы зашли.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-after.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Ты приехала?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-after.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Да. Даня возится с техникой. Сейчас спрошу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-after.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn2_home_call"
+    },
+    {
+      "id": "wn2_home_call",
+      "kind": "narrative",
+      "text": "Через пять минут позвонил Марк.\n\nМарк: Ты точно не передумаешь?\n\nНика: Точно.\n\nМарк: Я не просто так хотел тебя позвать. Вадим требует аппаратуру к девяти. Мы выпили, сейчас ребята хотят ещё сыграть.\n\nНика: А когда возвращать будешь?\n\nМарк: Да завтра, Ник. Ну что ты тоже начинаешь?\n\nНа заднем плане прозвучал голос: «Марк, пойдём!» Я не разглядела ничего, конечно. Только услышала.\n\nМарк: Потом расскажу.\n\nРазговор оборвался.\n\nЯ не видела, где он стоял и насколько был пьян. Знала только его слова: обещал вернуть аппаратуру, но снова отложил.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:04",
+        "cg": "assets/white-noise/ep2/home-call.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Через пять минут позвонил Марк.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ты точно не передумаешь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Точно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я не просто так хотел тебя позвать. Вадим требует аппаратуру к девяти. Мы выпили, сейчас ребята хотят ещё сыграть.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "А когда возвращать будешь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Да завтра, Ник. Ну что ты тоже начинаешь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "На заднем плане прозвучал голос: «Марк, пойдём!» Я не разглядела ничего, конечно. Только услышала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Потом расскажу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Разговор оборвался.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-after.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не видела, где он стоял и насколько был пьян. Знала только его слова: обещал вернуть аппаратуру, но снова отложил.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-after.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_home_end"
+    },
+    {
+      "id": "wn2_pool_end",
+      "kind": "narrative",
+      "text": "Ангелина улыбнулась мне и пошла к Дане.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый бассейн · 23:19",
+        "cg": "assets/white-noise/ep2/pool-final.webp",
+        "camera": "wide",
+        "motion": "slow-zoom",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ангелина улыбнулась мне и пошла к Дане.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-final.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_pool_final"
+    },
+    {
+      "id": "wn2_home_end",
+      "kind": "narrative",
+      "text": "Ангелина прислала ещё одну строчку: «Пойду поговорю с Даней. Потом отпишусь».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:19",
+        "cg": "assets/white-noise/ep2/home-after.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ангелина прислала ещё одну строчку: «Пойду поговорю с Даней. Потом отпишусь».",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-after.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn2_home_final"
+    },
+    {
+      "id": "wn2_pool_final",
+      "kind": "terminal",
+      "text": "На часах 23:19.\n\nЯ тогда не знала, насколько короткими могут быть следующие несколько минут.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый бассейн · 23:19",
+        "cg": "assets/white-noise/ep2/pool-final.webp",
+        "camera": "wide",
+        "motion": "slow-zoom",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На часах 23:19.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-final.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я тогда не знала, насколько короткими могут быть следующие несколько минут.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/pool-final.webp",
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn2_home_final",
+      "kind": "terminal",
+      "text": "На часах 23:19.\n\nЯ тогда не знала, насколько короткими могут быть следующие несколько минут.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:19",
+        "cg": "assets/white-noise/ep2/home-after.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "На часах 23:19.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-after.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я тогда не знала, насколько короткими могут быть следующие несколько минут.",
+          "presentation": {
+            "cg": "assets/white-noise/ep2/home-after.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    }
+  ]
+}

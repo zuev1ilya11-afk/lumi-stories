@@ -10,6 +10,7 @@ export type StoryCatalogEntry = {
   title: string;
   description: string;
   genre?: string;
+  contentRating?: '18+';
   coverAsset?: string;
   seasonLabel: string;
   available: boolean;
@@ -98,6 +99,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
     order: 5,
     title: 'Белый шум',
     genre: 'Психологическая драма',
+    contentRating: '18+',
     description: 'Ника мечтала быть нужной. На восемнадцатилетие она встречает Марка, и ей предстоит понять, где заканчивается любовь и начинается зависимость.',
     coverAsset: 'assets/white-noise/ep1/cover.webp',
     seasonLabel: 'Сезон 1',
@@ -105,10 +107,12 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
     pilot: true,
     episodes: [
       { number: '01', id: 'white-noise-s1-e1', title: 'Никто не ждёт' },
-      { number: '02', title: 'Только мы' },
+      { number: '02', id: 'white-noise-s1-e2', title: 'Только мы' },
       { number: '03', title: 'Не говори никому' },
       { number: '04', title: 'Цена молчания' },
-      { number: '05', title: 'Кем я стала' },
+      { number: '05', title: 'Точка невозврата' },
+      { number: '06', title: 'Пока не поздно' },
+      { number: '07', title: 'Кем я стала' },
     ],
   },
 ];

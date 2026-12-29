@@ -46,7 +46,7 @@ for(const {storyId,width,lang} of cases) test(`planned S2 ${storyId} ${width}px 
   await expect(season2).toHaveAccessibleDescription(locales[lang].note);
   await expect(page.getByText(locales[lang].note,{exact:true})).toBeVisible();
   await expect(page.locator('.lumi-season__play')).toBeEnabled();
-  await expect(page.locator('.lumi-episode')).toHaveCount(5);
+  await expect(page.locator('.lumi-episode')).toHaveCount(storyId==='white-noise'?7:5);
   await page.locator('.lumi-season__cover').evaluate((el:HTMLImageElement)=>el.decode());
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(width);
   expect(await season2.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);

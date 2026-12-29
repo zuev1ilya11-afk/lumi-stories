@@ -32,6 +32,9 @@ type StoryFrameProps = {
   season1Owned: boolean;
   season1PriceStars: number;
   seasonSaleAvailable?:boolean;
+  continuationAvailable?:boolean;
+  rewindPending?:boolean;
+  onReloadContinuation?():Promise<void>;
   episodeRewindPriceStars: number;
   initialScreen?: 'start' | 'season' | 'story' | 'season2';
   storyProgress?: ReaderProgress;
@@ -58,16 +61,19 @@ function StoryFrame(props: StoryFrameProps) {
   const episode = getStoryEpisode(props.storyId, props.progress.episodeId);
   const hasProgress = Boolean(props.storyProgress?.[props.storyId]) || episode.id !== story.firstEpisode.id || sceneId !== story.firstEpisode.startSceneId;
   const episodeCompleted = getScene(episode, sceneId).kind === 'terminal';
-  const directResume = props.storyProgress !== undefined && hasProgress && !episodeCompleted;
+  const continuationClosed=props.storyId==='white-noise'&&props.continuationAvailable===false;
+  const savedContinuationClosed=continuationClosed&&episode.id==='white-noise-s1-e2';
+  const directResume = !savedContinuationClosed && props.storyProgress !== undefined && hasProgress && !episodeCompleted;
   const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread' | 'admin' | 'season2'>(
     props.initialScreen === 'story' && !directResume ? 'season' : props.initialScreen ?? 'start'
   );
 
-  const canReread = (props.status === undefined || props.status === 'ready') && completedEpisodes(story, props.progress).length > 0;
+  const canReread = !savedContinuationClosed && (props.status === undefined || props.status === 'ready') && completedEpisodes(story, props.progress).length > 0;
   function openReread() { if (canReread) setScreen('reread'); }
 
   function openSavedEpisode() {
     setScreen('story');
+    if (savedContinuationClosed) return;
     if (props.analytics) void trackEvent('episode_started', { episodeId: episode.id, sceneId });
   }
 
@@ -138,6 +144,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1Owned={props.season1Owned}
     season1PriceStars={props.season1PriceStars}
     seasonSaleAvailable={props.seasonSaleAvailable}
+    continuationAvailable={props.continuationAvailable}
     onPlay={openSavedEpisode}
     onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
@@ -149,13 +156,15 @@ function StoryFrame(props: StoryFrameProps) {
     episodeId={recapEpisodeId}
     rewindPriceStars={props.episodeRewindPriceStars}
     onReread={canReread ? openReread : undefined}
-    onRewindComplete={props.onRewindComplete ? async (episodeId) => {
+    rewindUnavailable={props.storyId==='white-noise'&&episode.id==='white-noise-s1-e2'}
+    onRewindComplete={props.onRewindComplete && !(props.storyId==='white-noise'&&episode.id==='white-noise-s1-e2') ? async (episodeId) => {
       await props.onRewindComplete?.(episodeId);
       setRecapEpisodeId(undefined);
       setScreen('story');
     } : undefined}
     onBack={() => setScreen('season')}
   />;
+  if(savedContinuationClosed)return <main className="lumi-shell lumi-shell--error"><p role="status">{tr('Продолжение временно недоступно. Ваш прогресс сохранён.')}</p><button className="lumi-primary" type="button" onClick={()=>void props.onReloadContinuation?.().catch(()=>undefined)}>{tr('Проверить доступ')}</button><button type="button" className="lumi-primary" onClick={()=>setScreen('season')}>{tr('К сезону')}</button></main>;
   return (
     <>
       <StoryScreen
@@ -166,7 +175,7 @@ function StoryFrame(props: StoryFrameProps) {
         state={storyState}
         onChoose={props.onChoose}
         onAdvance={props.onAdvance}
-        nextEpisode={getNextStoryEpisode(props.storyId, episode.id)}
+        nextEpisode={continuationClosed?undefined:getNextStoryEpisode(props.storyId, episode.id)}
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
         season2InitData={props.readerInitData}
@@ -180,7 +189,7 @@ function StoryFrame(props: StoryFrameProps) {
         onRefreshOwnership={props.onRefreshOwnership}
       />
       {props.status === 'error' && props.onRetry ? (
-        <aside className="lumi-save-error" role="alert">{tr("Не удалось сохранить.")}<button type="button" onClick={() => void props.onRetry?.().catch(() => undefined)}>{tr("Повторить")}</button></aside>
+        <aside className="lumi-save-error" role="alert">{props.rewindPending ? <>{tr("Дождитесь подтверждения изменения первой главы, затем обновите историю.")}<button type="button" onClick={()=>void props.onReloadContinuation?.().catch(()=>undefined)}>{tr("Проверить")}</button></> : <>{tr("Не удалось сохранить.")}<button type="button" onClick={() => void props.onRetry?.().catch(() => undefined)}>{tr("Повторить")}</button></>}</aside>
       ) : null}
     </>
   );
@@ -240,6 +249,9 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     season1Owned={progress.season1Owned}
     season1PriceStars={progress.season1PriceStars}
     seasonSaleAvailable={progress.seasonSaleAvailable}
+    continuationAvailable={progress.continuationAvailable}
+    rewindPending={progress.rewindPending}
+    onReloadContinuation={progress.reload}
     episodeRewindPriceStars={progress.episodeRewindPriceStars}
     userDisplayName={context.userDisplayName}
     adminInitData={progress.adminAnalytics ? context.initData : undefined}

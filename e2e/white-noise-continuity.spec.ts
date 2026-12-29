@@ -73,9 +73,9 @@ for (const width of [320,390]) {
       ['wn_c5c',{...seedFlags,wn_c5:'C'},[[0,'bus-dialogue-continuity'],[3,'bus-dialogue-continuity']]],
       ['wn_goodbye',{...seedFlags,wn_c5:'A'},[[0,'goodbye-continuity'],[2,'goodbye-continuity']]],
       ['wn_debt',{wn_c1:'A',wn_c2:'A'},[[0,'danya-stairs-continuity'],[1,'danya-stairs-continuity'],[2,'mark-worry']]],
-      ['wn_pressure',{wn_c1:'A',wn_c2:'A'},[[0,'pressure-offer-continuity'],[2,'pressure-offer-continuity'],[3,'pressure-after-continuity'],[4,'pressure-after-continuity']]],
+      ['wn_pressure',{wn_c1:'A',wn_c2:'A'},[[0,'pressure-offer-continuity'],[2,'pressure-offer-continuity'],[3,'mark-cigarette-pressure'],[4,'mark-cigarette-pressure']]],
       ['wn_c3c',{wn_c1:'A',wn_c2:'A',wn_c3:'C'},[[0,'pressure-comply-continuity'],[1,'pressure-comply-continuity']]],
-      ['wn_company',{wn_c1:'A'},[[0,'teen-company-continuity'],[3,'teen-home-continuity']]],
+      ['wn_company',{wn_c1:'A'},[[0,'teen-company-continuity'],[1,'teen-first-cigarette'],[2,'teen-late-walk'],[3,'teen-mother-phone'],[4,'teen-absence']]],
       ['wn_c4c',{...seedFlags,wn_c4:'C'},[[0,'alone'],[1,'mark-window-continuity']]],
     ];
     for(const [scene,flags,beats] of targets){

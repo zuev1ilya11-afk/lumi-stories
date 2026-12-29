@@ -15,7 +15,7 @@ async function setup(page:Page,s:ReturnType<typeof store>,lang='ru'){
   if(r.method()==='OPTIONS')return route.fulfill({status:204,headers,body:''});
   let data:unknown;
   if(u.pathname.endsWith('/bootstrap'))data={playerId:'p1',telegramUserId:555111,season1Owned:false,season1PriceStars:149,progress:null,storyProgress:s.progress?[s.progress]:[]};
-  else if(u.pathname.endsWith('/payments/status'))data={season1Owned:false,priceStars:0,seasonSaleAvailable:false,episodeRewindPriceStars:49,storyId,seasonId};
+  else if(u.pathname.endsWith('/payments/status'))data={season1Owned:false,priceStars:0,seasonSaleAvailable:false,continuationAvailable:true,episodeRewindPriceStars:49,storyId,seasonId};
   else if(u.pathname.endsWith('/progress')){
    if(r.method()==='PUT'){const dto=r.postDataJSON() as ProgressDto;expect(dto.storyId).toBe(storyId);expect(dto.episodeId).toBe(ep.id);s.saves.push(dto);s.progress=structuredClone(dto);}
    data={progress:u.searchParams.get('storyId')==='last-online'?null:s.progress};
@@ -26,10 +26,10 @@ async function setup(page:Page,s:ReturnType<typeof store>,lang='ru'){
   return route.fulfill({status:200,headers,json:data});
  });
 }
-async function open(page:Page){await page.goto('/');await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',storyId);await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(4);await page.locator('.lumi-season__play').click();await expect(page.locator('[data-scene-id]')).toBeVisible();}
+async function open(page:Page){await page.goto('/');await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',storyId);await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(5);await page.locator('.lumi-season__play').click();await expect(page.locator('[data-scene-id]')).toBeVisible();}
 for(const [lang,title] of [['ru','Белый шум'],['en','White Noise'],['de','Weißes Rauschen'],['ko','백색 소음']])test('premiere catalog and choice '+lang,async({page})=>{
  await page.setViewportSize({width:320,height:568});const s=store({...initial,sceneId:'wn_c2',flags:{wn_c1:'A'}});
- await setup(page,s,lang);await page.goto('/');await expect(page.locator('.lumi-season h1')).toHaveText(title);await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(4);await page.locator('.lumi-season__play').click();
+ await setup(page,s,lang);await page.goto('/');await expect(page.locator('.lumi-season h1')).toHaveText(title+' 18+');await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(5);await page.locator('.lumi-season__play').click();
  await expect(page.locator('[data-testid=story-stage]')).toHaveAttribute('data-translation',lang==='ru'?'original':'reviewed');
  await expect(page.locator('.lumi-choice')).toHaveCount(3);
  expect(await page.locator('.lumi-dialogue__copy').evaluate(el=>el.scrollHeight<=el.clientHeight+1)).toBe(true);

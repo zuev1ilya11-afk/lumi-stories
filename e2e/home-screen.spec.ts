@@ -310,7 +310,7 @@ test('library shows actual published counts and opens all five stories without c
   await page.goto('/');
   await page.getByRole('button',{name:'Истории',exact:true}).click();
   const library=page.getByRole('region',{name:'Истории'});
-  await expect(library).toContainText('5 историй · 17 эпизодов');
+  await expect(library).toContainText('5 историй · 18 эпизодов');
   const current=page.getByRole('button',{name:'Открыть историю «Последний онлайн»'});
   await expect(current).toHaveAttribute('data-reading','true');
   await expect(current).toContainText('Эпизод 2');
@@ -352,7 +352,7 @@ test('cold library never assumes other stories unread; Roses resumes and an unpr
   await page.goto('/');
   const library=page.getByRole('region',{name:'Истории'});
   await page.getByRole('button',{name:'Истории',exact:true}).click();
-  await expect(library).toContainText('5 историй · 17 эпизодов');
+  await expect(library).toContainText('5 историй · 18 эпизодов');
   await expect(library).not.toContainText('Не начато');
   await expect(library.locator('[data-reading="true"]')).toHaveCount(0);
   await page.getByRole('button',{name:'Открыть историю «Дом чёрных роз»'}).click();

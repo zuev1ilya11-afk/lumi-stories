@@ -5,7 +5,7 @@ import { getStoryEpisode, getStoryRuntime } from '../story/stories';
 import { createProgressMachine, progressFromDto, type ProgressState } from './model';
 import { normalizeEpisode2Progress } from './legacyEpisode2';
 import { recentStory, toReaderProgress, type ReaderProgress } from './readerProgress';
-import type { ProgressDto } from '../api/types';
+import { LumiApiError, type ProgressDto } from '../api/types';
 
 type ProgressStatus = 'loading' | 'ready' | 'saving' | 'error';
 type Operation = 'advance' | 'choose' | 'nextEpisode';
@@ -18,6 +18,8 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   season1Owned: boolean;
   season1PriceStars: number;
   seasonSaleAvailable:boolean;
+  continuationAvailable:boolean;
+  rewindPending:boolean;
   episodeRewindPriceStars: number;
   adminAnalytics:boolean;
   reload(): Promise<void>;
@@ -36,6 +38,10 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const [season1Owned, setSeason1Owned] = useState(false);
   const [season1PriceStars, setSeason1PriceStars] = useState(149);
   const [seasonSaleAvailable,setSeasonSaleAvailable]=useState(true);
+  const [continuationAvailable,setContinuationAvailable]=useState(false);
+  const [rewindPending,setRewindPending]=useState(false);
+  const rewindPendingRef=useRef(false);
+  const continuationReadyRef=useRef(false);
   const [episodeRewindPriceStars, setEpisodeRewindPriceStars] = useState(49);
   const [adminAnalytics,setAdminAnalytics]=useState(false);
   const [bootstrapAttempt, setBootstrapAttempt] = useState(0);
@@ -45,10 +51,12 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const inFlight = useRef<Promise<void> | null>(null);
   const pendingAnalyticsRef = useRef<{ operation: Operation; episodeId: string; sceneId: string; choiceId?: string } | null>(null);
 
-  function configureAccess(payload: { season1Owned: boolean; season1PriceStars?: number; priceStars?: number; seasonSaleAvailable?:boolean; episodeRewindPriceStars?: number }) {
+  function configureAccess(payload: { season1Owned: boolean; season1PriceStars?: number; priceStars?: number; seasonSaleAvailable?:boolean; continuationAvailable?:boolean; episodeRewindPriceStars?: number }, id:string) {
     setSeason1Owned(payload.season1Owned);
     setSeason1PriceStars(payload.season1PriceStars ?? payload.priceStars ?? 149);
     setSeasonSaleAvailable(payload.seasonSaleAvailable!==false);
+    const ready=id!=='white-noise'||payload.continuationAvailable===true;
+    continuationReadyRef.current=ready;setContinuationAvailable(ready);
     setEpisodeRewindPriceStars(payload.episodeRewindPriceStars ?? 49);
   }
 
@@ -86,6 +94,8 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     setStoryProgress(undefined);
     setState(null);
     setStatus('loading');
+    continuationReadyRef.current=false;setContinuationAvailable(false);
+    rewindPendingRef.current=false;setRewindPending(false);
 
     void (async () => {
       try {
@@ -113,7 +123,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
           initial,
           save: saveCheckpoint,
         });
-        configureAccess(access);
+        configureAccess(access,story.id);
         setAdminAnalytics(payload.adminAnalytics===true);
         setState(initial);
         setStoryProgress(updateSummary(summary, story.id, rawProgress));
@@ -137,8 +147,10 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     setSeason1Owned(payment.season1Owned);
     setSeason1PriceStars(payment.priceStars);
     setSeasonSaleAvailable(payment.seasonSaleAvailable!==false);
+    const ready=story.id!=='white-noise'||payment.continuationAvailable===true;
+    continuationReadyRef.current=ready;setContinuationAvailable(ready);
     setEpisodeRewindPriceStars(payment.episodeRewindPriceStars ?? 49);
-    return payment.season1Owned;
+    return payment.season1Owned&&ready;
   }, [initData, story.id]);
 
   const run = useCallback((operation: Operation | 'retry', choiceId?: string): Promise<void> => {
@@ -151,6 +163,8 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
       }
       return Promise.resolve();
     }
+    if(rewindPendingRef.current)return Promise.reject(new Error('WHITE_NOISE_E1_REWIND_PENDING'));
+    if(story.id==='white-noise'&&!continuationReadyRef.current&&(operation==='nextEpisode'||machine.current().episodeId==='white-noise-s1-e2'||machine.pending()?.episodeId==='white-noise-s1-e2'))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
     if (operation !== 'retry' && machine.pending()) return Promise.reject(new Error('Retry the pending save before continuing'));
     if (operation === 'retry' && !machine.pending()) return Promise.resolve();
     if (operation !== 'retry') {
@@ -181,6 +195,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
         pendingAnalyticsRef.current = null;
       } catch (error) {
         if (machineRef.current === machine) {
+          if(story.id==='white-noise'&&error instanceof LumiApiError&&error.status===409&&error.message==='WHITE_NOISE_E1_REWIND_PENDING'){rewindPendingRef.current=true;setRewindPending(true);}
           setStatus(machine.pending() ? 'error' : 'ready');
           if (!machine.pending()) pendingAnalyticsRef.current = null;
         }
@@ -218,7 +233,8 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
         save: saveCheckpoint,
       });
       pendingAnalyticsRef.current = null;
-      configureAccess(access);
+      rewindPendingRef.current=false;setRewindPending(false);
+      configureAccess(access,story.id);
       setAdminAnalytics(payload.adminAnalytics===true);
       setState(initial);
       setStoryProgress(updateSummary(summary, story.id, rawProgress));
@@ -241,6 +257,8 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     adminAnalytics,
     season1PriceStars,
     seasonSaleAvailable,
+    continuationAvailable,
+    rewindPending,
     episodeRewindPriceStars,
     reload,
     choose: choiceId => run('choose', choiceId),
