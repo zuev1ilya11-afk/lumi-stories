@@ -318,3 +318,10 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 /* True wide compositions include feet, chairs, and floor; the whole shot has to fit above compact phone text. */
 .lumi-story[data-story-id="last-online"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src*="/last-online/visual-qa/"]:not(.lumi-art-previous)) .lumi-framing {bottom:calc(152px + var(--lumi-safe-bottom));}
 @media(min-height:651px){.lumi-story[data-story-id="last-online"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src*="/last-online/visual-qa/"]:not(.lumi-art-previous)) .lumi-framing {bottom:calc(142px + var(--lumi-safe-bottom));}}
+
+/* Optional silent cutaway sits on the existing approved still; it cannot
+   capture taps, change the reader layout or become a loading screen. */
+.lumi-cutaway {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;z-index:0;pointer-events:none;opacity:0;transition:opacity .15s ease;}
+.lumi-cutaway.is-playing {opacity:1;}
+.lumi-story[data-calm="true"] .lumi-cutaway {display:none!important;}
+@media(prefers-reduced-motion:reduce){.lumi-cutaway{display:none!important;}}

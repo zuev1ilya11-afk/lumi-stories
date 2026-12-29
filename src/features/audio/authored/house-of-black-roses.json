@@ -956,7 +956,10 @@
       "ambient": "rain-indoor"
     },
     "br2e2_vault": {
-      "ambient": "rain-indoor"
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": "tick"
+      }
     },
     "br2e2_vow_choice": {
       "ambient": "rain-indoor"
@@ -974,13 +977,16 @@
       }
     },
     "br2e2_break_result": {
-      "ambient": "rain-indoor"
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": "click"
+      }
     },
     "br2e2_deadline": {
       "ambient": "rain-indoor",
       "beats": {
         "0": "phone",
-        "1": "phone"
+        "1": null
       }
     },
     "br2e2_escape_gate": {
@@ -1001,11 +1007,11 @@
     "br2e2_cliff": {
       "ambient": "rain",
       "beats": {
-        "1": "phone"
+        "2": "phone"
       }
     },
     "br2e2_end": {
-      "ambient": "rain"
+      "ambient": "room"
     },
     "br2e3_morning": {
       "ambient": "room"
@@ -1235,6 +1241,39 @@
     },
     "br2e3_end": {
       "ambient": "hall"
+    },
+    "br2e2_adrian_room": {
+      "ambient": "room"
+    },
+    "br2e2_adrian_room_yes": {
+      "ambient": "room",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "br2e2_adrian_wake": {
+      "ambient": "room"
+    },
+    "br2e2_adrian_room_decline": {
+      "ambient": "room"
+    },
+    "br2e2_lucian_room": {
+      "ambient": "rain-indoor"
+    },
+    "br2e2_lucian_room_yes": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "br2e2_lucian_morning": {
+      "ambient": "room"
+    },
+    "br2e2_lucian_room_decline": {
+      "ambient": "rain-indoor"
+    },
+    "br2e2_morning_alone": {
+      "ambient": "room"
     }
   }
 }

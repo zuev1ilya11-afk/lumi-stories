@@ -184,7 +184,7 @@ for(const width of [320,390])test('White Noise 18+ category without separate war
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(width);
  await page.getByRole('button',{name:'Назад'}).click();
  await expect(page.locator('[data-shelf-id=white-noise] .lumi-content-rating')).toHaveText('18+');
- await expect(page.locator('.lumi-bookshelf .lumi-content-rating')).toHaveCount(1);
+ await expect(page.locator('.lumi-bookshelf .lumi-content-rating')).toHaveCount(2);
  await page.locator('[data-shelf-id=white-noise]').scrollIntoViewIfNeeded();
  await page.screenshot({path:info.outputPath('white-noise-library-rating-'+width+'.png'),animations:'disabled'});
  expect(s.saves).toHaveLength(0);

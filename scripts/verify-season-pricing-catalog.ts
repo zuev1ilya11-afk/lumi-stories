@@ -7,7 +7,7 @@ for(const entry of STORY_CATALOG){
 const premieres=STORY_CATALOG.filter(x=>x.additionalPublishedEpisodes);
 for(const story of premieres){
  const s2=SEASON_PRICE_CATALOG.find(x=>x.storyId===story.id&&x.seasonId==='season-2');
- if(!s2||s2.publishedEpisodes!==story.additionalPublishedEpisodes||saleReady(story.id,'season-2'))throw new Error('Second season pricing mismatch: '+story.id);
+ if(!s2||s2.publishedEpisodes!==story.additionalPublishedEpisodes||saleReady(story.id,'season-2')!==(story.additionalPublishedEpisodes>=2))throw new Error('Second season pricing mismatch: '+story.id);
 }
 if(SEASON_PRICE_CATALOG.length!==STORY_CATALOG.length+premieres.length)throw new Error('Pricing catalog count mismatch');
 console.log('Pricing readiness: '+SEASON_PRICE_CATALOG.length+' seasons match published catalog');

@@ -38,7 +38,7 @@ for (const file of episodeFiles) {
   // The explicitly published S2 premiere has a separate authoritative origin
   // and a free local reread machine, never a paid generic rewind target.
   // Its graph-to-server contract and replay isolation are tested separately.
-  if(seasonId==='season-2'&&((storyId==='last-online'&&episode.id==='last-online-s2-e1')||(storyId==='house-of-black-roses'&&episode.id==='house-of-black-roses-s2-e1'))){
+  if(seasonId==='season-2'&&((storyId==='last-online'&&episode.id==='last-online-s2-e1')||(storyId==='house-of-black-roses'&&['house-of-black-roses-s2-e1','house-of-black-roses-s2-e2'].includes(episode.id)))){
     if(episode.id in EPISODE_REWIND_TARGETS || episode.id in EPISODE_RECAPS)
       throw new Error('S2 must not use generic rewind or recap purchase');
     console.log('Dedicated S2 free local replay: '+episode.id);

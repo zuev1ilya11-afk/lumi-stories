@@ -14,12 +14,12 @@ it('renders scheduled dates in locked White Noise S1 rows without unlocking them
  expect(screen.getByRole('button',{name:'Сезон 2'})).toBeDisabled();
 });
 it('shows dates on real second-season plans without fabricating published episode IDs or titles',()=>{
- render(<UpcomingSeasonEpisodes storyId="house-of-black-roses"/>);
- expect(screen.getByText('Ночь без масок')).toBeInTheDocument();
- expect(screen.getByText('Выход 06.01.2027')).toBeInTheDocument();
+ render(<UpcomingSeasonEpisodes storyId="house-of-black-roses" published={2}/>);
+ expect(screen.queryByText('Ночь без масок')).toBeNull();
+ expect(screen.queryByText('Выход 06.01.2027')).toBeNull();
  expect(screen.getByText('Цена близости')).toBeInTheDocument();
  expect(screen.getByText('Выход 13.01.2027')).toBeInTheDocument();
- expect(document.querySelectorAll('.lumi-episode[data-state=planned]')).toHaveLength(4);
+ expect(document.querySelectorAll('.lumi-episode[data-state=planned]')).toHaveLength(3);
  expect(document.querySelectorAll('[data-episode-id]')).toHaveLength(0);
 });
 it('labels unscheduled season 2 as in development, no fake dates',()=>{
@@ -34,8 +34,11 @@ it('keeps elapsed unpublished releases in development instead of asserting they 
  expect(first).toHaveTextContent('В разработке');expect(first).not.toHaveAttribute('data-release-at');
 });
 
-it('shows only White Noise mature rating without standalone warning or age verification',()=>{
+it('shows White Noise and Roses mature ratings without standalone warning or age verification',()=>{
  const view=render(<SeasonScreen storyId="white-noise" hasProgress={false} onPlay={vi.fn()} onBack={vi.fn()}/>);
+ expect(screen.getByText('18+')).toBeVisible();
+ expect(screen.queryByText('Предупреждение о содержании')).toBeNull();
+ view.rerender(<SeasonScreen storyId="house-of-black-roses" hasProgress={false} onPlay={vi.fn()} onBack={vi.fn()}/>);
  expect(screen.getByText('18+')).toBeVisible();
  expect(screen.queryByText('Предупреждение о содержании')).toBeNull();
  view.rerender(<SeasonScreen storyId="memory-for-two" hasProgress={false} onPlay={vi.fn()} onBack={vi.fn()}/>);

@@ -749,7 +749,7 @@ Deno.test('admin stores early sale price and keeps season two locked before chap
   if(!current||current.version!==version)return null;
   updates++;const next={...current,priceStars,version:version+1};rows=rows.map(r=>r===current?next:r);return next;
  }};
- const deps={botToken:BOT_TOKEN,nowSeconds:NOW,authorize:async()=>true,store};
+ const deps={botToken:BOT_TOKEN,nowSeconds:NOW,authorize:async()=>true,store,releaseEnabled:(storyId:string,seasonId:string)=>!(storyId==='house-of-black-roses'&&seasonId==='season-2')};
  const headers={'X-Telegram-Init-Data':await validInitData()};
  const get=await handleAdminPrices(new Request('https://example.test/admin/prices',{headers}),deps);
  const body=await get.json();assert(body.seasons.length===5&&body.seasons.find((r:{storyId:string})=>r.storyId==='memory-for-two').saleReady===false,'draft must not be sellable');
@@ -874,7 +874,7 @@ Deno.test('existing WN E1 rewind must use atomic scoped preapproval, never gener
  assert(Boolean(approved)&&generic===0,'only scoped RPC can approve');
 });
 
-Deno.test('WN-only invoice requires verified E1 final and release gate; Roses S2 remains unsupported',async()=>{
+Deno.test('WN invoice requires verified E1 final and release gate; Roses S2 staged independently',async()=>{
  const store=storeMock(order({productId:'season:white-noise:season-1',amount:199}));let created=0;
  const deps=paymentDependencies(store);
  deps.repository.getProgress=async(playerId,storyId,seasonId)=>({playerId,storyId,seasonId,episodeId:'white-noise-s1-e1',sceneId:'wn_end',junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{wn_c1:'A',wn_c2:'A',wn_c3:'A',wn_c4:'A',wn_c5:'A'},updatedAt:'now'});
@@ -884,7 +884,7 @@ Deno.test('WN-only invoice requires verified E1 final and release gate; Roses S2
  const staged=await handleCreateSeasonInvoice(req(),{...deps,readSeasonPrice:async()=>199,whiteNoiseE2Enabled:false});
  assert(staged.status===409&&created===0,'staged off cannot charge');
  const roses=await handleCreateSeasonInvoice(req('house-of-black-roses','season-2'),{...deps,readSeasonPrice:async()=>199,whiteNoiseE2Enabled:true});
- assert(roses.status===400&&created===0,'Roses S2 remains API30 unsupported');
+ assert(roses.status===409&&created===0,'staged Roses S2 cannot charge');
  const unpriced=await handleCreateSeasonInvoice(req(),{...deps,readSeasonPrice:async()=>null,whiteNoiseE2Enabled:true});
  assert(unpriced.status===409&&created===0,'unconfigured WN price stays unavailable');
  const good=await handleCreateSeasonInvoice(req(),{...deps,readSeasonPrice:async()=>199,whiteNoiseE2Enabled:true});
@@ -907,4 +907,39 @@ Deno.test('Memory E3 rewind keeps existing 49 Stars contract, requires completio
  const data=await quote.json();assert(data.priceStars===49&&data.invoiceUrl&&!data.applied&&saves===0,'separate paid rewind, no mutation on invoice creation');
  const restored=await episodeRewindInput('player-555111',episodeId,deps.repository);
  assert(restored.sceneId==='mem_ep3_01'&&restored.episodeId===episodeId&&JSON.stringify(restored.flags)===JSON.stringify(flags)&&restored.junhoScore===3,'trusted checkpoint restored exactly');
+});
+
+Deno.test('Roses S2 invoice/status require independent release and exact E1 completion; no default price or S1 referral/free grant',async()=>{
+ const existing=order({productId:'season:house-of-black-roses:season-2',amount:199});const store=storeMock(existing);let created=0,complete=false;
+ const deps=paymentDependencies(store);deps.repository.getOrCreatePlayer=async(id)=>({id:'player-'+id,telegramUserId:id,season1Owned:true,createdAt:''});
+ const headers={'X-Telegram-Init-Data':await validInitData()};const req=()=>new Request('https://test/payments/invoice',{method:'POST',headers,body:JSON.stringify({storyId:'house-of-black-roses',seasonId:'season-2'})});
+ const status=()=>new Request('https://test/payments/status?storyId=house-of-black-roses&seasonId=season-2',{headers});
+ deps.telegram.createInvoiceLink=async(_payload,price)=>{created++;assert(price===199,'exact owner quote');return 'https://t.me/$test';};
+ const base={...deps,seasonFree:true,hasReferralReward:async()=>true,readSeasonPrice:async()=>199,hasCompletedRosesS2Preview:async()=>complete};
+ const stage=await handlePaymentStatus(status(),base);assert(stage.status===200,'status request');const stageBody=await stage.json();assert(stageBody.seasonSaleAvailable===false&&!stageBody.season1Owned&&!stageBody.continuationAvailable,'stage false or S1 entitlement leak');
+ assert((await handleCreateSeasonInvoice(req(),base)).status===409,'stage off');
+ const enabled={...base,rosesS2E2Enabled:true};assert((await handleCreateSeasonInvoice(req(),enabled)).status===409,'incomplete E1');
+ const incomplete=await(await handlePaymentStatus(status(),enabled)).json();assert(incomplete.seasonSaleAvailable===false&&incomplete.continuationAvailable===true,'E1 incomplete no sale');
+ complete=true;assert((await handleCreateSeasonInvoice(req(),{...enabled,readSeasonPrice:async()=>null})).status===409,'unset price');
+ assert((await handleCreateSeasonInvoice(req(),{...enabled,readSeasonPrice:undefined})).status===409,'no legacy 149 fallback');
+ assert(created===0,'no invoice from blocked situations');
+ const good=await handleCreateSeasonInvoice(req(),enabled);assert(good.status===200&&Number(created)===1,'exact verified E1 opens scoped paid order');
+ const body=await good.json();assert(body.storyId==='house-of-black-roses'&&body.seasonId==='season-2'&&body.priceStars===199,'exact product and quote');
+});
+Deno.test('Roses S2 preapproval uses atomic scoped callback, preserves approved quote after stage/price change, rejects pending success',async()=>{
+ const existing=order({productId:'season:house-of-black-roses:season-2',amount:199});
+ const store=storeMock(existing);let approval=false,scoped=0;const actualApprove=store.approveOrder.bind(store);store.approveOrder=async()=>{throw Error('generic approval forbidden');};
+ const deps:TelegramWebhookDependencies={webhookSecret:'s',seasonPriceStars:149,rewindPriceStars:49,repository:paymentDependencies(store).repository,store,readSeasonPrice:async()=>199,seasonFree:true,hasReferralReward:async()=>true,answerPreCheckout:async(_id,ok)=>{approval=ok;},sendMessage:async()=>{}};
+ const req=(body:unknown)=>new Request('https://test/telegram/webhook',{method:'POST',headers:{'X-Telegram-Bot-Api-Secret-Token':'s'},body:JSON.stringify(body)});
+ const pre=()=>req({pre_checkout_query:{id:'q',from:{id:555111},currency:'XTR',total_amount:199,invoice_payload:existing.invoicePayload}});
+ const success=(id='charge')=>req({message:{from:{id:555111},successful_payment:{currency:'XTR',total_amount:199,invoice_payload:existing.invoicePayload,telegram_payment_charge_id:id,provider_payment_charge_id:''}}});
+ await handleTelegramWebhook(pre(),deps);assert(!approval&&scoped===0,'stage off');
+ const pending=await handleTelegramWebhook(success(),deps);assert(pending.status===409&&store.paidCalls===0,'pending cannot settle');
+ const on={...deps,rosesS2E2Enabled:true,approveRosesS2Season:async(o:StarPaymentOrder,q:string)=>{scoped++;assert(o.id===existing.id&&q==='q','exact scoped callback');await actualApprove(o,q);return true;}};
+ await handleTelegramWebhook(pre(),{...on,readSeasonPrice:async()=>200});assert(!approval&&scoped===0,'stale quote');
+ await handleTelegramWebhook(pre(),on);assert(Boolean(approval)&&Number(scoped)===1,'one scoped approval');
+ await handleTelegramWebhook(pre(),{...deps,readSeasonPrice:async()=>200});assert(Boolean(approval)&&Number(scoped)===1,'approved same query idempotent even stage off/new price');
+ const paid=await handleTelegramWebhook(success(),deps);assert(paid.status===200&&Number(store.paidCalls)===1&&!store.ownership,'honor approved stored quote, no legacy S1 ownership');
+ assert((await handleTelegramWebhook(success(),deps)).status===200&&Number(store.paidCalls)===1,'idempotent paid replay');
+ assert((await handleTelegramWebhook(success('wrong-charge'),deps)).status===409&&Number(store.paidCalls)===1,'wrong charge conflict');
 });

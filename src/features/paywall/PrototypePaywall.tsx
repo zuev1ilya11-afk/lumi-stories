@@ -128,10 +128,10 @@ export function PrototypePaywall({
   return <section className="lumi-paywall" aria-label={tr("Покупка продолжения")}>
     {imageSrc ? <img src={imageSrc} alt={tr("Финал эпизода")} /> : null}
     <div className="lumi-paywall__body">
-      <p className="lumi-eyebrow">{tr("Эпизод {0} завершён",episodeNumber)}</p>
+      <p className="lumi-eyebrow">{seasonId==='season-2'?`${tr('Сезон 2')} · `:null}{tr("Эпизод {0} завершён",episodeNumber)}</p>
       <h2>{tr("Продолжить: {0}",tr(nextEpisodeTitle))}</h2>
       <p>{tr("Эпизод 1 — бесплатно. Купи сезон «{0}», чтобы открыть все опубликованные эпизоды после первого и будущие эпизоды этого сезона.",tr(storyTitle))}</p>
-      <div className="lumi-paywall__offer"><strong>{tr("Полный сезон")}</strong><span>{quotedPrice} ⭐</span></div>
+      <div className="lumi-paywall__offer"><strong>{seasonId==='season-2'?tr('Сезон 2'):tr("Полный сезон")}</strong><span>{quotedPrice} ⭐</span></div>
       <small>{tr("Оплата проходит внутри Telegram через Telegram Stars. Доступ выдаётся только после подтверждения платежа Telegram.")}</small>
       {!awaitingConfirmation && <button className="lumi-primary" type="button" disabled={pending || checking} onClick={() => void handlePurchase()}>
         {pending ? tr("Открываем оплату…") : tr("Купить за {0} ⭐",quotedPrice)}

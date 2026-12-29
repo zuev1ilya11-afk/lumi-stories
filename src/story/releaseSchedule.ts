@@ -4,7 +4,7 @@ type ScheduleEntry={storyId:string;season:1|2;episode:number;at:string};
 const PLAN:readonly [string,1|2,number,string][]=[
  // Once a week, one episode per story; these are the user's agreed Moscow slots.
  ['last-online',2,2,'2027-01-04'],['last-online',2,3,'2027-01-11'],['last-online',2,4,'2027-01-18'],['last-online',2,5,'2027-01-25'],
- ['house-of-black-roses',2,2,'2027-01-06'],['house-of-black-roses',2,3,'2027-01-13'],['house-of-black-roses',2,4,'2027-01-20'],['house-of-black-roses',2,5,'2027-01-27'],
+ ['house-of-black-roses',2,3,'2027-01-13'],['house-of-black-roses',2,4,'2027-01-20'],['house-of-black-roses',2,5,'2027-01-27'],
  ['memory-for-two',1,4,'2027-01-15'],['memory-for-two',1,5,'2027-01-22'],
  ['midnight-pulse',1,4,'2027-01-17'],['midnight-pulse',1,5,'2027-01-24'],
  ['white-noise',1,4,'2027-01-19'],['white-noise',1,5,'2027-01-26'],['white-noise',1,6,'2027-02-02'],['white-noise',1,7,'2027-02-09'],

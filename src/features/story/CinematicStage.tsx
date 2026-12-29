@@ -4,6 +4,8 @@ import type { Beat, Scene, ScenePresentation } from '../../story/schema';
 import { sceneAsset } from './presentation';
 import { stageDepth } from './stageDepth';
 import { stageAtmosphere } from './stageAtmosphere';
+import { cutawayUrl, videoCutaway } from './videoCutaways';
+import { CutawayVideo } from './CutawayVideo';
 
 function CrossfadeImage({ src, previous, className, onReady }: { src: string; previous?: string; className: string; onReady?(src:string):void }) {
   const [last, setLast] = useState(previous ?? src);
@@ -19,11 +21,14 @@ function CrossfadeImage({ src, previous, className, onReady }: { src: string; pr
   </>;
 }
 
-export function CinematicStage({ scene, beat, presentation: p, previous, beatIndex = 0, holdMotion = false }: { scene: Scene; beat: Beat; presentation: ScenePresentation; previous?: string; beatIndex?: number; holdMotion?:boolean }) {
+export function CinematicStage({ scene, beat, presentation: p, previous, beatIndex = 0, holdMotion = false, episodeId, calm = false }: { scene: Scene; beat: Beat; presentation: ScenePresentation; previous?: string; beatIndex?: number; holdMotion?:boolean; episodeId?:string; calm?:boolean }) {
   const background = sceneAsset(p.cg ?? beat.background ?? scene.background);
   const camera = useRef<HTMLDivElement>(null);
+  const [decodedBackground,setDecodedBackground]=useState<string|undefined>();
+  const cutaway=!calm&&!holdMotion?videoCutaway(episodeId,scene.id,beatIndex,p.cg):undefined;
   const loadedShot=useRef<{src:string;motion:ScenePresentation['motion']}|null>(null);
   function restartOnNewArt(src:string){
+    setDecodedBackground(src);
     const previous=loadedShot.current;
     loadedShot.current={src,motion:p.motion};
     // A changed CSS motion name starts by itself. A new decoded illustration
@@ -47,6 +52,7 @@ export function CinematicStage({ scene, beat, presentation: p, previous, beatInd
   return <div className="lumi-stage-layers" data-cg={Boolean(p.cg)} data-depth-stage={Boolean(depth)} data-actor-count={depth?.count} data-scene-light={depth?.light} data-campus-ground={depth?.campus} data-foreground-object={Boolean(depth?.foreground)} data-three-person-frame={scene.id.startsWith('ep5_') && characters.length === 3} aria-hidden="true">
     <div className="lumi-framing" data-camera={p.camera}><div ref={camera} className="lumi-camera" data-motion={p.motion} data-authored-hold={beat.presentation?.motion==='none'} data-choice-hold={holdMotion} data-position={p.position ?? 'center'}>
       {background ? <CrossfadeImage src={background} previous={previous} className="lumi-story__backdrop" onReady={restartOnNewArt} /> : null}
+      {cutaway&&background&&decodedBackground===background ? <CutawayVideo key={`${episodeId}:${scene.id}:${beatIndex}:${cutaway.video}`} src={cutawayUrl(cutaway)} poster={background} /> : null}
       <div className="lumi-ambient" data-ambient={p.ambient ?? 'none'} />
       {atmosphere!=='none' ? <div className="lumi-scene-particles" data-atmosphere={atmosphere} aria-hidden="true">
         {Array.from({length:10},(_,i)=><i key={i}/>)}

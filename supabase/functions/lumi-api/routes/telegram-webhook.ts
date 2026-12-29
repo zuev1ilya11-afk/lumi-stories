@@ -55,6 +55,8 @@ export type TelegramWebhookDependencies = {
   readSeasonPrice?(storyId:string,seasonId:string):Promise<number|null>;
   hasReferralReward?(playerId:string,storyId:string):Promise<boolean>;
   whiteNoiseE2Enabled?:boolean;
+  rosesS2E2Enabled?:boolean;
+  approveRosesS2Season?(order:StarPaymentOrder,queryId:string):Promise<boolean>;
   approveWhiteNoiseE1Rewind?(order:StarPaymentOrder,queryId:string):Promise<boolean>;
   rewindPriceStars: number;
   seasonFree?: boolean;
@@ -114,6 +116,14 @@ async function handlePreCheckout(
     if (queryId && Number.isSafeInteger(telegramUserId) && telegramUserId > 0 && payload) {
       const player = await dependencies.repository.getOrCreatePlayer(telegramUserId);
       const order = await dependencies.store.findByPayload(payload);
+      if(order?.productId==='season:house-of-black-roses:season-2'){
+        if(validOrder(order,player.id,query.currency,query.total_amount,dependencies)){
+          if(order.status==='approved'&&order.preCheckoutQueryId===queryId)ok=true;
+          else if(order.status==='pending'&&dependencies.rosesS2E2Enabled===true&&player.freeAccess!==true&&!(await dependencies.store.hasPaidProduct(player.id,order.productId))&&order.amount===await productPrice(order.productId,dependencies)){
+            ok=Boolean(await dependencies.approveRosesS2Season?.(order,queryId));
+          }
+        }
+      }else{
       const scopedSeason=order&&isSeasonProductId(order.productId);
       const storyId=scopedSeason ? order.productId.slice(SEASON_PRODUCT_PREFIX.length).split(':')[0] : order?.productId==='season-1'?'last-online':null;
       const alreadyOwned=order&&storyId ? (storyId==='last-online'&&player.season1Owned)||
@@ -138,6 +148,7 @@ async function handlePreCheckout(
         // WN E1 legacy rewind approval must serialize with E2 entry.
         if(order.productId==='episode-rewind:white-noise-s1-e1')ok=Boolean(await dependencies.approveWhiteNoiseE1Rewind?.(order,queryId));
         else ok=Boolean(await dependencies.store.approveOrder(order,queryId));
+      }
       }
     }
   } catch {
@@ -176,6 +187,13 @@ async function handleSuccessfulPayment(
     return jsonResponse({ error: 'PAYMENT_MISMATCH' }, 400);
   }
 
+  if(order.productId==='season:house-of-black-roses:season-2'){
+    if(order.status!=='approved'&&order.status!=='paid')return jsonResponse({error:'PAYMENT_NOT_APPROVED'},409);
+    if(order.status==='paid'){
+      if(order.telegramPaymentChargeId!==telegramChargeId)return jsonResponse({error:'PAYMENT_STATE_CONFLICT'},409);
+      if(order.fulfilledAt)return jsonResponse({ok:true});
+    }
+  }
   await dependencies.store.markPaid(order, telegramChargeId, providerChargeId);
   const paidOrder = await dependencies.store.findByPayload(payload);
   if (!paidOrder || paidOrder.status !== 'paid') {

@@ -21,13 +21,13 @@ it('preserves the live WN default while still requiring exact migration readines
  expect(await continuationSchemaReady('https://example.test','test',async input=>{expect(String(input)).toMatch(/lumi_wn_continuation_readiness$/);return new Response(JSON.stringify('lumi-wn-paid-continuation-v2'));})).toBe(true);
  for(const wrong of ['lumi-wn-paid-continuation-v1','lumi-two-paid-continuations-v2',null])expect(await continuationSchemaReady('https://example.test','test',async()=>new Response(JSON.stringify(wrong)))).toBe(false);
 });
-it('only enables WN paid continuation and 7 planned chapters, no Roses E2 entitlement or generic rewind',()=>{
+it('preserves WN paid continuation and 7 planned chapters; Roses E2 product registered but separate gate, no generic rewind',()=>{
  expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='white-noise')).toEqual({storyId:'white-noise',seasonId:'season-1',publishedEpisodes:3,totalEpisodes:7});
- expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='house-of-black-roses'&&x.seasonId==='season-2')).toEqual({storyId:'house-of-black-roses',seasonId:'season-2',publishedEpisodes:1,totalEpisodes:5});
+ expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='house-of-black-roses'&&x.seasonId==='season-2')).toEqual({storyId:'house-of-black-roses',seasonId:'season-2',publishedEpisodes:2,totalEpisodes:5});
  expect(saleReady('white-noise','season-1')).toBe(true);
- expect(saleReady('house-of-black-roses','season-2')).toBe(false);
+ expect(saleReady('house-of-black-roses','season-2')).toBe(true);
  expect(saleReady('last-online','season-2')).toBe(false);
- expect(seasonProductId('house-of-black-roses','season-2')).toBe(null);
+ expect(seasonProductId('house-of-black-roses','season-2')).toBe('season:house-of-black-roses:season-2');
  expect(seasonProductId('white-noise','season-2')).toBe(null);
  expect(isRewindEpisodeId('white-noise-s1-e2')).toBe(false);
  expect(isRewindEpisodeId('white-noise-s1-e1')).toBe(true);
@@ -57,11 +57,11 @@ it('recognizes recoverable WN E1 payment conflict',async()=>{
  const rpc=createWhiteNoiseE2Commit('https://example.test','test',async()=>new Response(JSON.stringify({message:'WHITE_NOISE_E1_REWIND_PENDING'}),{status:400}));
  await expect(rpc('p',first,next)).rejects.toThrow('WHITE_NOISE_E1_REWIND_PENDING');
 });
-it('WN E2 analytics sees starts/finishes without adding Roses S2E2 or first chapter conversion',()=>{
+it('WN and Roses E2 analytics see starts/finishes without first chapter conversion',()=>{
  const now='2026-12-29T01:00:00Z';
  const report=summarizeAnalytics({players:[{id:'p',created_at:now}],events:[{player_id:'p',event_name:'episode_finished',episode_id:'white-noise-s1-e2',timestamp:now},{player_id:'p',event_name:'episode_finished',episode_id:'house-of-black-roses-s2-e2',timestamp:now}],payments:[],testIds:new Set(),now});
  expect(report.episodes.find(e=>e.episodeId==='white-noise-s1-e2')).toMatchObject({started:1,finished:1});
- expect(report.episodes.find(e=>e.episodeId==='house-of-black-roses-s2-e2')).toBeUndefined();
+ expect(report.episodes.find(e=>e.episodeId==='house-of-black-roses-s2-e2')).toMatchObject({started:1,finished:1});
  expect(report.total.startedFirst).toBe(0);
 });
 

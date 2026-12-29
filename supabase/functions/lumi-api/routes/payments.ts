@@ -11,6 +11,7 @@ import { EPISODE_REWIND_TARGETS, isRewindEpisodeId, type RewindEpisodeId } from 
 export const REWIND_PRODUCT_PREFIX = 'episode-rewind:';
 export const SEASON_PRODUCT_PREFIX = 'season:';
 
+export const isRosesS2=(storyId:string,seasonId:string)=>storyId==='house-of-black-roses'&&seasonId==='season-2';
 const SUPPORTED_SEASONS=new Set(SEASON_PRICE_CATALOG.filter(s=>saleReady(s.storyId,s.seasonId)).map(s=>s.storyId+':'+s.seasonId));
 
 const SEASON_PRICE_OVERRIDES = new Map<string, number>([
@@ -22,7 +23,7 @@ export function seasonPriceStarsFor(storyId: string, seasonId: string, defaultPr
 }
 
 export async function currentSeasonPrice(storyId:string,seasonId:string,dependencies:Pick<PaymentDependencies,'seasonPriceStars'|'readSeasonPrice'>):Promise<number|null>{
-  const price=dependencies.readSeasonPrice ? await dependencies.readSeasonPrice(storyId,seasonId) : (isPilotStory(storyId)||storyId==='white-noise')?null:seasonPriceStarsFor(storyId,seasonId,dependencies.seasonPriceStars);
+  const price=dependencies.readSeasonPrice ? await dependencies.readSeasonPrice(storyId,seasonId) : (isPilotStory(storyId)||storyId==='white-noise'||seasonId==='season-2')?null:seasonPriceStarsFor(storyId,seasonId,dependencies.seasonPriceStars);
   if(price===null)return null;
   if(!Number.isSafeInteger(price)||price<1||price>10000)throw new Error('SEASON_PRICE_UNAVAILABLE');
   return price;
@@ -78,29 +79,29 @@ type EntitlementDependencies=Pick<PaymentDependencies,'seasonFree'|'store'|'hasR
 export async function seasonEntitlement(player:Player,storyId:string,seasonId:string,dependencies:EntitlementDependencies):Promise<{owned:boolean;free:boolean}>{
   const productId=seasonProductId(storyId,seasonId);
   if(!productId)throw new Error('UNSUPPORTED_SEASON');
-  if(dependencies.seasonFree===true||player.freeAccess===true)return {owned:true,free:true};
+  if((seasonId==='season-1'&&dependencies.seasonFree===true)||player.freeAccess===true)return {owned:true,free:true};
   const legacyOwned=storyId==='last-online'&&seasonId==='season-1'&&player.season1Owned;
   const paid=legacyOwned||await dependencies.store.hasPaidProduct(player.id,productId);
   if(paid)return {owned:true,free:false};
   // Existing referral grants cover only original awarded stories, never WN.
-  const gift=storyId!=='white-noise'&&Boolean(await dependencies.hasReferralReward?.(player.id,storyId));
+  const gift=seasonId==='season-1'&&storyId!=='white-noise'&&Boolean(await dependencies.hasReferralReward?.(player.id,storyId));
   return {owned:gift,free:gift};
 }
 export async function seasonAccess(
   player: Player,
   storyId: string,
   seasonId: string,
-  dependencies: Pick<PaymentDependencies, 'seasonPriceStars' | 'seasonFree' | 'store' | 'hasReferralReward' | 'readSeasonPrice' | 'whiteNoiseE2Enabled'>,
+  dependencies: Pick<PaymentDependencies, 'seasonPriceStars' | 'seasonFree' | 'store' | 'hasReferralReward' | 'readSeasonPrice' | 'whiteNoiseE2Enabled' | 'rosesS2E2Enabled'>,
 ): Promise<{ season1Owned: boolean; season1PriceStars: number; seasonSaleAvailable:boolean }> {
   const entitlement=await seasonEntitlement(player,storyId,seasonId,dependencies);
-  if(storyId==='white-noise'&&seasonId==='season-1'&&dependencies.whiteNoiseE2Enabled!==true)return {season1Owned:entitlement.owned,season1PriceStars:0,seasonSaleAvailable:false};
+  if((storyId==='white-noise'&&seasonId==='season-1'&&dependencies.whiteNoiseE2Enabled!==true)||(isRosesS2(storyId,seasonId)&&dependencies.rosesS2E2Enabled!==true))return {season1Owned:entitlement.owned,season1PriceStars:0,seasonSaleAvailable:false};
   let price:number|null=0;
   if(!entitlement.free){
     try{price=await currentSeasonPrice(storyId,seasonId,dependencies);}
     catch(error){
       if(!entitlement.owned)throw error;
       // The legacy default is display-only for an owned season. No invoice can be created.
-      price=storyId==='white-noise'?null:seasonPriceStarsFor(storyId,seasonId,dependencies.seasonPriceStars);
+      price=storyId==='white-noise'||seasonId==='season-2'?null:seasonPriceStarsFor(storyId,seasonId,dependencies.seasonPriceStars);
     }
   }
   return {season1Owned:entitlement.owned,season1PriceStars:price??0,seasonSaleAvailable:price!==null};
@@ -126,6 +127,8 @@ export type PaymentDependencies = {
   hasReferralReward?(playerId:string,storyId:string):Promise<boolean>;
   whiteNoiseE2Enabled?:boolean;
   whiteNoiseE3Enabled?:boolean;
+  rosesS2E2Enabled?:boolean;
+  hasCompletedRosesS2Preview?(playerId:string):Promise<boolean>;
   repository: PaymentRepository;
   store: StarPaymentStore;
   telegram: PaymentTelegramGateway;
@@ -226,6 +229,12 @@ export async function handleCreateSeasonInvoice(
 
   const target = await requestedSeasonFromInvoice(request);
   if (!target) return jsonResponse({ error: 'INVALID_SEASON' }, 400);
+  const rosesS2=isRosesS2(target.storyId,target.seasonId);
+  if(rosesS2){
+    if(dependencies.rosesS2E2Enabled!==true)return jsonResponse({error:'CONTINUATION_NOT_RELEASED'},409);
+    try{if(!await dependencies.hasCompletedRosesS2Preview?.(player.id))return jsonResponse({error:'FIRST_EPISODE_REQUIRED'},409);}
+    catch{return jsonResponse({error:'PAYMENTS_UNAVAILABLE'},503);}
+  }
 
   let access;
   try { access=await seasonAccess(player, target.storyId, target.seasonId, dependencies); }
@@ -240,7 +249,7 @@ export async function handleCreateSeasonInvoice(
   }
 
   if(!access.seasonSaleAvailable)return jsonResponse({error:'PRICE_NOT_SET'},409);
-  try{if(!seasonPurchaseEligible(target.storyId,target.seasonId,await dependencies.repository.getProgress(player.id,target.storyId,target.seasonId)))return jsonResponse({error:'FIRST_EPISODE_REQUIRED'},409);}
+  try{if(!rosesS2&&!seasonPurchaseEligible(target.storyId,target.seasonId,await dependencies.repository.getProgress(player.id,target.storyId,target.seasonId)))return jsonResponse({error:'FIRST_EPISODE_REQUIRED'},409);}
   catch{return jsonResponse({error:'PAYMENTS_UNAVAILABLE'},503);}
   try {
     await dependencies.telegram.ensureWebhook();
@@ -383,10 +392,15 @@ export async function handlePaymentStatus(
 
   let access;
   try {access=await seasonAccess(player,target.storyId,target.seasonId,dependencies);}catch{return jsonResponse({error:'PAYMENTS_UNAVAILABLE'},503);}
+  const rosesS2=isRosesS2(target.storyId,target.seasonId);
+  let rosesEligible=false;
+  if(rosesS2&&dependencies.rosesS2E2Enabled===true)try{rosesEligible=Boolean(await dependencies.hasCompletedRosesS2Preview?.(player.id));}catch{return jsonResponse({error:'PAYMENTS_UNAVAILABLE'},503);}
+
   return jsonResponse({
     season1Owned: access.season1Owned,
     priceStars: access.season1PriceStars,
-    seasonSaleAvailable:access.seasonSaleAvailable,
+    seasonSaleAvailable:access.seasonSaleAvailable&&(!rosesS2||rosesEligible),
+    ...(rosesS2?{continuationAvailable:dependencies.rosesS2E2Enabled===true}:{}),
     ...(target.storyId==='white-noise'&&target.seasonId==='season-1'?{continuationAvailable:dependencies.whiteNoiseE2Enabled===true,whiteNoiseE3Available:dependencies.whiteNoiseE3Enabled===true&&dependencies.whiteNoiseE2Enabled===true}:{}),
     episodeRewindPriceStars: player.freeAccess === true ? 0 : dependencies.rewindPriceStars,
     storyId: target.storyId,

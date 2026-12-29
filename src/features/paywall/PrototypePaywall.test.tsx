@@ -80,3 +80,20 @@ it('requires a new reader confirmation if the server quote changed',async()=>{
  await screen.findByRole('button',{name:'Купить за 299 ⭐'});
  expect(mocks.openTelegramInvoice).not.toHaveBeenCalled();
 });
+
+import {setLanguage,type Language} from '../../i18n/language';
+it.each<[Language,string]>([['ru','Сезон 2'],['en','Season 2'],['ko','시즌 2'],['de','Staffel 2']])('explicitly identifies paid season 2 in %s without modifying amount', (language,label)=>{
+ setLanguage(language);
+ const view=render(<PrototypePaywall storyId="house-of-black-roses" seasonId="season-2" priceStars={237}/>);
+ try{
+  expect(view.container.querySelector('.lumi-eyebrow')).toHaveTextContent(label);
+  expect(view.container.querySelector('.lumi-paywall__offer strong')).toHaveTextContent(label);
+  expect(view.container.querySelector('.lumi-paywall__offer span')).toHaveTextContent('237 ⭐');
+ }finally{view.unmount();setLanguage('ru');}
+});
+it('keeps the existing ordinary season 1 offer wording and configured amount',()=>{
+ setLanguage('ru');const view=render(<PrototypePaywall storyId="last-online" seasonId="season-1" priceStars={173}/>);
+ expect(view.container.querySelector('.lumi-eyebrow')).not.toHaveTextContent('Сезон 2');
+ expect(view.container.querySelector('.lumi-paywall__offer strong')).toHaveTextContent('Полный сезон');
+ expect(screen.getByRole('button',{name:'Купить за 173 ⭐'})).toBeVisible();
+});

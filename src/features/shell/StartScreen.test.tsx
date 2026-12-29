@@ -129,15 +129,17 @@ it('shows published episode counts, genres and only the active story progress in
   render(<StartScreen onStart={vi.fn()} onOpenStory={vi.fn()} hasProgress currentStoryId="house-of-black-roses" currentEpisodeId="house-of-black-roses-s1-e3" />);
   fireEvent.click(screen.getByRole('button', { name: 'Истории' }));
   const library = screen.getByRole('region', { name: 'Истории' });
-  expect(library).toHaveTextContent('5 историй · 20 эпизодов');
+  expect(library).toHaveTextContent('5 историй · 21 эпизод');
   const whiteNoise = screen.getByRole('button', { name: 'Открыть историю «Белый шум»' });
   expect(whiteNoise.closest('.lumi-bookshelf')).toHaveTextContent('18+');
   expect(whiteNoise).toHaveTextContent('2 эпизода');
   const current = screen.getByRole('button', { name: 'Открыть историю «Дом чёрных роз»' });
   expect(current.closest('.lumi-bookshelf')).toHaveTextContent('Готическая мистика');
+  expect(current.closest('.lumi-bookshelf')).toHaveTextContent('18+');
+  expect(library.querySelectorAll('.lumi-content-rating')).toHaveLength(2);
   expect(current).toHaveTextContent('Эпизод 3');
   expect(current).toHaveTextContent('Продолжить');
-  expect(current.closest('.lumi-bookshelf')).toHaveTextContent('6 эпизодов');
+  expect(current.closest('.lumi-bookshelf')).toHaveTextContent('7 эпизодов');
   expect(current).toHaveTextContent('5 эпизодов');
   expect(current).toHaveAttribute('data-reading','true');
   const pilot = screen.getByRole('button', {name:'Открыть историю «Память на двоих»'});
@@ -215,4 +217,4 @@ it('performs one short book-opening animation, cancels navigation on tab change,
   } finally {vi.useRealTimers();}
 });
 
-it('counts White Noise chapter three only after the explicit release capability',()=>{render(<StartScreen onStart={vi.fn()} whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 21 эпизод');expect(screen.getByRole('button',{name:'Открыть историю «Белый шум»'})).toHaveTextContent('3 эпизода');});
+it('counts White Noise chapter three only after the explicit release capability',()=>{render(<StartScreen onStart={vi.fn()} whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 22 эпизода');expect(screen.getByRole('button',{name:'Открыть историю «Белый шум»'})).toHaveTextContent('3 эпизода');});

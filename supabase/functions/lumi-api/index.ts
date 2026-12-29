@@ -25,6 +25,8 @@ import { createChapterDispatchStore, handleChapterDispatch, sendChapterTelegramM
 import { createChapterSubscriptionStore, handleChapterSubscription } from './routes/chapter-subscriptions.ts';
 import { createSeason2Store, handleSeason2 } from './routes/season2.ts';
 import { createRosesSeason2Store, handleRosesSeason2 } from './routes/roses-season2-draft.ts';
+import { createRosesContinuationStore,handleRosesContinuation,verifiedRosesPremiere,createRosesS2Preapproval } from './routes/roses-season2-continuation.ts';
+import {configuredRosesE2,rosesE2SchemaReady} from './roses-continuation-release.ts';
 import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled,pulseE3ReleaseEnabled,whiteNoiseE3Configured,whiteNoiseE3Effective,whiteNoiseE3SchemaReady} from './continuation-release.ts';
 import { handleProgress,createWhiteNoiseE2Commit,createWhiteNoiseE3Commit } from './routes/progress.ts';
 import { handleTelegramWebhook,createWhiteNoiseE1RewindPreapproval } from './routes/telegram-webhook.ts';
@@ -74,6 +76,7 @@ function runtimePaymentStore(): StarPaymentStore {
 
 let continuationMigrationReady=false;
 let wnE3SchemaReady=false;
+let rosesMigrationReady=false;
 Deno.serve(async (request: Request) => {
   if (request.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: corsHeaders });
@@ -87,13 +90,15 @@ Deno.serve(async (request: Request) => {
   const memoryE3Enabled=memoryE3ReleaseEnabled(name=>Deno.env.get(name));
   const pulseE3Enabled=pulseE3ReleaseEnabled(name=>Deno.env.get(name));
   const wnE3Configured=whiteNoiseE3Configured(name=>Deno.env.get(name));
+  const configuredRoses=configuredRosesE2(name=>Deno.env.get(name));
   if (url.pathname.endsWith('/health')) {
     let configuredPrice:number|null=null;
-    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
+    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,rosesMigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
     return jsonResponse({
       ok: true,
       memoryE3Enabled,pulseE3Enabled,
       whiteNoiseE3:{configured:wnE3Configured,migrationReady:wnE3SchemaReady,enabled:whiteNoiseE3Effective(wnE3Configured,wnE3SchemaReady,effectiveContinuations(configuredEarly,continuationMigrationReady).whiteNoiseS1E2)},
+      rosesContinuation:{migrationReady:rosesMigrationReady,configured:configuredRoses,enabled:configuredRoses&&rosesMigrationReady},
       earlyContinuations:{migrationReady:continuationMigrationReady,configured:configuredEarly,enabled:effectiveContinuations(configuredEarly,continuationMigrationReady)},
       telegramConfigured: Boolean(botToken),
       databaseConfigured: Boolean(
@@ -142,7 +147,12 @@ Deno.serve(async (request: Request) => {
   const whiteNoiseE2Enabled=effectiveContinuations(configuredEarly,continuationMigrationReady).whiteNoiseS1E2;
   if(!wnE3SchemaReady&&wnE3Configured)wnE3SchemaReady=await whiteNoiseE3SchemaReady(credentials.supabaseUrl,credentials.secretKey);
   const whiteNoiseE3Enabled=whiteNoiseE3Effective(wnE3Configured,wnE3SchemaReady,whiteNoiseE2Enabled);
-  const releaseEnabled=(story:string,season:string)=>story==='white-noise'&&season==='season-1'?whiteNoiseE2Enabled:true;
+  if(!rosesMigrationReady&&configuredRoses)rosesMigrationReady=await rosesE2SchemaReady(credentials.supabaseUrl,credentials.secretKey);
+  const rosesS2E2Enabled=configuredRoses&&rosesMigrationReady;
+  const readRosesPreview=createRosesSeason2Store(credentials.supabaseUrl,credentials.secretKey).get;
+  const hasCompletedRosesS2Preview=async(playerId:string)=>verifiedRosesPremiere(await readRosesPreview(playerId));
+  const rosesPreapprove=createRosesS2Preapproval(credentials.supabaseUrl,credentials.secretKey);
+  const releaseEnabled=(story:string,season:string)=>story==='white-noise'&&season==='season-1'?whiteNoiseE2Enabled:story==='house-of-black-roses'&&season==='season-2'?rosesS2E2Enabled:true;
 
   if (url.pathname.endsWith('/telegram/webhook')) {
     const webhookSecret = await deriveTelegramWebhookSecret(botToken);
@@ -150,6 +160,14 @@ Deno.serve(async (request: Request) => {
       webhookSecret,
       ...ACCESS_POLICY,
       whiteNoiseE2Enabled,
+      rosesS2E2Enabled,
+      approveRosesS2Season:async(order,queryId)=>{
+        if(!rosesS2E2Enabled)return false;
+        const preview=await readRosesPreview(order.playerId);
+        if(!verifiedRosesPremiere(preview))return false;
+        const price=await readSeasonPrice('house-of-black-roses','season-2');
+        return price!==null&&await rosesPreapprove(order,queryId,preview,price);
+      },
       approveWhiteNoiseE1Rewind:createWhiteNoiseE1RewindPreapproval(credentials.supabaseUrl,credentials.secretKey),
       readSeasonPrice,
       hasReferralReward:referrals.hasReward,
@@ -162,6 +180,11 @@ Deno.serve(async (request: Request) => {
   }
 
   const nowSeconds = Math.floor(Date.now() / 1000);
+  if(url.pathname.endsWith('/roses-season2-continuation')) {
+    return handleRosesContinuation(request,{enabled:rosesS2E2Enabled,botToken,nowSeconds,repository,readPreview:readRosesPreview,
+      canAccess:async(player)=>(await seasonEntitlement(player,'house-of-black-roses','season-2',{store:paymentStore})).owned,
+      store:createRosesContinuationStore(credentials.supabaseUrl,credentials.secretKey)});
+  }
   if(url.pathname.endsWith('/roses-season2-premiere')) {
     return handleRosesSeason2(request,{enabled:ROSES_S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_ROSES_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createRosesSeason2Store(credentials.supabaseUrl,credentials.secretKey)});
   }
@@ -219,6 +242,8 @@ Deno.serve(async (request: Request) => {
     nowSeconds,
     ...ACCESS_POLICY,
     whiteNoiseE2Enabled,whiteNoiseE3Enabled,
+    rosesS2E2Enabled,
+    hasCompletedRosesS2Preview,
     readSeasonPrice,
     repository,
     store: paymentStore,

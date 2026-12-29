@@ -1,4 +1,4 @@
-// WN E2, Memory E3 and Pulse E3 stay active; only WN E3 is staged independently.
+// Previously verified WN E2/E3, Memory E3 and Pulse E3 remain active in successor releases.
 // Explicit env false overrides a true default. No Roses release controls here.
 export const WHITE_NOISE_E2_DEFAULT_ENABLED=true;
 export function configuredContinuations(readEnv:(name:string)=>string|undefined){
@@ -27,7 +27,7 @@ export function pulseE3ReleaseEnabled(readEnv:(name:string)=>string|undefined):b
 }
 
 // Separate E3 gate: E2 remains active and its existing readiness marker is unchanged.
-export const WHITE_NOISE_E3_DEFAULT_ENABLED=false;
+export const WHITE_NOISE_E3_DEFAULT_ENABLED=true;
 export function whiteNoiseE3Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_WHITE_NOISE_E3_ENABLED')??String(WHITE_NOISE_E3_DEFAULT_ENABLED))==='true';}
 export function whiteNoiseE3Effective(configured:boolean,schemaReady:boolean,whiteNoiseE2Enabled:boolean):boolean{return configured&&schemaReady&&whiteNoiseE2Enabled;}
 export async function whiteNoiseE3SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
