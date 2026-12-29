@@ -335,7 +335,7 @@ test('library shows actual published counts and opens all four stories without c
   expect(store.saves).toEqual([]);
 });
 
-test('cold library never assumes other stories unread; Roses resumes and completed pilot does not restart or offer the season', async ({page})=>{
+test('cold library never assumes other stories unread; Roses resumes and an unpriced completed pilot cannot open E2', async ({page})=>{
   await page.emulateMedia({reducedMotion:'reduce'});
   await installTelegram(page,await signTelegramInitData());
   const store=createMockApiStore(false);
@@ -376,7 +376,11 @@ test('cold library never assumes other stories unread; Roses resumes and complet
   await page.locator('.lumi-season').getByRole('button',{name:'Продолжить',exact:true}).click();
   await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',pilot.sceneId);
   for(let i=0;i<2;i++)await page.getByRole('button',{name:'Продолжить',exact:true}).click();
-  await expect(page.getByRole('button',{name:'Продолжить — Эпизод 2'})).toBeVisible();
+  // The owner sets pilot prices; a completed free E1 does not unlock unpriced E2.
+  await expect(page.getByRole('heading',{name:'Покупка продолжения пока недоступна'})).toBeVisible();
+  await expect(page.getByRole('button',{name:'Продолжить — Эпизод 2'})).toHaveCount(0);
+  await expect(page.getByRole('button',{name:/Купить за/})).toHaveCount(0);
+  await expect(page.getByRole('button',{name:'Проверить доступ'})).toBeVisible();
   expect(invoices).toBe(0);
   expect(store.saves).toEqual([]);
 });
