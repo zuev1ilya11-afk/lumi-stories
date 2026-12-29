@@ -1,14 +1,14 @@
 import {tr} from '../../i18n/language';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState,type ReactNode } from 'react';
 import type { ChatMessage, Choice, Scene } from '../../story/schema';
 import { sceneAsset } from '../story/presentation';
 import { useReducedMotion } from '../story/useReducedMotion';
 import { AttachmentViewer } from './AttachmentViewer';
 
 export type ChatTimelineEvent = { type: 'message'; message: ChatMessage } | { type: 'attachment'; src: string; label?: string };
-type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean; replay?: boolean };
+type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean; replay?: boolean; soundControl?:ReactNode; onTypingChange?(typing:boolean):void };
 function messageKey(m: ChatMessage) { return `${m.from}:${m.text}`; }
-export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = tr("Сегодня · 23:46"), calm = false, replay = false }: Props) {
+export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = tr("Сегодня · 23:46"), calm = false, replay = false, soundControl, onTypingChange }: Props) {
   const systemReduced = useReducedMotion();
   const reduced = systemReduced || calm;
   const [timeline] = useState<ChatTimelineEvent[]>(() => {
@@ -33,6 +33,8 @@ export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, di
   const complete = (allEvents && tailDone) || reduced;
   const next = timeline[visible];
   const typing = !reduced && ((!allEvents && next?.type === 'message' && next.message.from === 'soa') || (allEvents && !tailDone));
+  const typingCallback=useRef(onTypingChange);typingCallback.current=onTypingChange;
+  useEffect(()=>{typingCallback.current?.(typing);return()=>typingCallback.current?.(false);},[typing]);
   useEffect(() => {
     if (reduced) { setVisible(timeline.length); setReadUntil(timeline.length); setTailDone(true); return; }
     if (allEvents) return;
@@ -62,7 +64,7 @@ export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, di
     <header className="lumi-soa__header">
       <button className="lumi-soa__back" type="button" aria-label={replay ? tr("Выйти из перечитывания") : tr("Меню")} onClick={onMenu}>‹</button>
       <div className="lumi-soa__avatar" aria-hidden="true">S</div>
-      <div className="lumi-soa__identity"><strong>SOA</strong><small>{replay ? tr("Перечитывание") : typing ? tr("печатает…") : (scene.chat?.status ? tr(scene.chat.status) : tr("была в сети очень давно"))}</small></div><span className="lumi-soa__secure" aria-hidden="true">⋮</span>
+      <div className="lumi-soa__identity"><strong>SOA</strong><small>{replay ? tr("Перечитывание") : typing ? tr("печатает…") : (scene.chat?.status ? tr(scene.chat.status) : tr("была в сети очень давно"))}</small></div>{soundControl??<span className="lumi-soa__secure" aria-hidden="true">⋮</span>}
     </header>
     <div className="lumi-soa__thread" ref={thread} role="log" aria-live="polite" aria-relevant="additions text">
       <div className="lumi-soa__date">{tr(dateLabel)}</div>

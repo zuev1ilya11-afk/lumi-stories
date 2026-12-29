@@ -73,3 +73,41 @@ describe('privacy-preserving owner reader analytics',()=>{
   expect(r.total.finishedFirst).toBe(2);expect(r.excludedTests).toBe(1);
  });
 });
+
+describe('first-opening cohorts, exact Moscow retention days',()=>{
+ const now='2026-12-28T19:00:00Z'; // 22:00 December 28 in Moscow, the current day is unfinished
+ const ids=['owner','d1hit','d7hit','d1miss','d7miss','immature','d1only','returnToday','oldFirst','noOpen','futureOpen'];
+ const users=ids.map(id=>({id,created_at:'2026-12-01T00:00:00Z'}));
+ const open=(id:string,timestamp:string)=>event(id,'app_opened',null,timestamp);
+ const summarize=(rows:ReturnType<typeof event>[])=>summarizeAnalytics({players:users,events:rows,payments:[],testIds:new Set(['owner']),now});
+ it('deduplicates multiple opens, excludes owner, and uses first recorded opening not registration',()=>{
+  const result=summarize([
+   open('owner','2026-12-01T00:00:00Z'),open('owner','2026-12-02T00:00:00Z'),
+   open('d1hit','2026-12-24T05:00:00Z'),open('d1hit','2026-12-24T17:00:00Z'),open('d1hit','2026-12-25T01:00:00Z'),open('d1hit','2026-12-25T02:00:00Z'),
+   event('noOpen','episode_started',chapter[0],'2026-12-01T00:00:00Z'),
+  ]);
+  expect(result.retention).toEqual({d1:{eligible:1,returned:1,rate:100},d7:{eligible:0,returned:0,rate:null}});
+ });
+ it('uses exact Moscow dates at 21:00Z boundary and exact target day, irrespective of open order',()=>{
+  const result=summarize([
+   open('d1hit','2026-12-25T21:00:00Z'),open('d1hit','2026-12-25T20:59:59Z'),
+   open('d1miss','2026-12-23T21:00:00Z'),open('d1miss','2026-12-23T20:59:59Z'), // hit; first date Dec23
+   open('oldFirst','2026-12-25T21:00:00Z'),open('oldFirst','2026-12-24T00:00:00Z'), // first Dec24; Dec26 isn't D1
+   open('d7hit','2026-12-19T21:00:00Z'),open('d7hit','2026-12-26T21:00:00Z'), // Dec20 to Dec27
+   open('d7miss','2026-12-18T21:00:00Z'),open('d7miss','2026-12-24T21:00:00Z'), // Dec19 to Dec25, D6
+  ]);
+  expect(result.retention).toEqual({d1:{eligible:5,returned:2,rate:40},d7:{eligible:2,returned:1,rate:50}});
+ });
+ it('only includes cohorts whose entire D1 or D7 Moscow calendar day has elapsed',()=>{
+  const result=summarize([
+   open('immature','2026-12-27T00:00:00Z'),open('immature','2026-12-28T00:00:00Z'),
+   open('d1only','2026-12-26T00:00:00Z'), // Dec27 D1 complete
+   open('returnToday','2026-12-21T00:00:00Z'),open('returnToday','2026-12-28T00:00:00Z'), // D7 isn't complete despite early return
+   open('futureOpen','2026-12-29T00:00:00Z'),
+  ]);
+  expect(result.retention).toEqual({d1:{eligible:2,returned:0,rate:0},d7:{eligible:0,returned:0,rate:null}});
+ });
+ it('uses null rather than zero percent for empty eligible cohorts',()=>{
+  expect(summarize([]).retention).toEqual({d1:{eligible:0,returned:0,rate:null},d7:{eligible:0,returned:0,rate:null}});
+ });
+});

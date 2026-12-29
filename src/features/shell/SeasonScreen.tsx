@@ -5,6 +5,7 @@ import { publicAsset } from '../../publicAsset';
 import { getStoryCatalogEntry } from '../../story/catalog';
 import { getEpisodeNumber } from '../../story/episodes';
 import { getStoryRuntime } from '../../story/stories';
+import { ChapterSubscription } from '../story/ChapterSubscription';
 import { StoryShareControl } from './StoryShareControl';
 
 type SeasonScreenProps = {
@@ -15,6 +16,7 @@ type SeasonScreenProps = {
   season1Owned?: boolean;
   season1PriceStars?: number;
   onPlay(): void;
+  onOpenSeason2?():void;
   onOpenRecap?(episodeId: string): void;
   onReread?(): void;
   onBack(): void;
@@ -32,7 +34,7 @@ function EpisodeIcon({ state, selectable }: { state: EpisodeState; selectable: b
   </svg>;
 }
 
-export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, onPlay, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
+export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, onPlay, onOpenSeason2, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
   const language = useLanguage();
   const story = localizedStory(getStoryCatalogEntry(storyId), language);
   const runtime = getStoryRuntime(storyId);
@@ -61,18 +63,19 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
         <StoryShareControl storyId={storyId} />
       </header>
       <section className="lumi-season__hero">
+        {onOpenSeason2&&<nav className="lumi-season-tabs" aria-label={tr("Выбор сезона")}><button type="button" aria-pressed="true" disabled>{tr("Сезон 1")}</button><button type="button" aria-pressed="false" onClick={onOpenSeason2}>{tr("Сезон 2")}</button></nav>}
         <div className="lumi-season__feature">
           {story.coverAsset && <img className="lumi-season__cover" alt="" src={publicAsset(story.coverAsset)} />}
           <div className="lumi-season__identity">
             <p className="lumi-eyebrow">{tr("История {0}",String(story.order).padStart(2,"0"))}</p>
             <h1>{story.title}</h1>
             {story.genre && <p className="lumi-season__genre">{story.genre}</p>}
-            <p className="lumi-season__meta">{story.seasonLabel} · {story.pilot ? tr("Пилот") : tr("{0} эпизодов", published)}</p>
+            <p className="lumi-season__meta">{story.seasonLabel} · {tr("{0} эпизодов", published)}</p>
           </div>
         </div>
         <p className="lumi-season__description">{story.description}</p>{(textStatus==="fallback"||textStatus==="preview") && <p className="lumi-settings__note" role="status">{tr(textStatus==="preview"?"Черновой перевод · предпросмотр":"Текст эпизода пока на русском языке.")}</p>}
         <div className="lumi-season__access" aria-label={tr("Доступ к истории")}>
-          <div><small>{tr("Доступ")}</small><strong>{story.pilot ? tr("Эпизод 1 — бесплатно. Следующие эпизоды в разработке.") : access ? tr("Сезон открыт для вашего аккаунта.") : tr("Эпизод 1 — бесплатно")}</strong></div>
+          <div><small>{tr("Доступ")}</small><strong>{story.pilot ? tr("Опубликованные эпизоды бесплатно. Следующие главы в разработке.") : access ? tr("Сезон открыт для вашего аккаунта.") : tr("Эпизод 1 — бесплатно")}</strong></div>
           {!story.pilot && !access && <span>{tr("Полный сезон · {0} ⭐",season1PriceStars)}</span>}
         </div>
         <button className="lumi-primary lumi-season__play" type="button" onClick={onPlay}>
@@ -124,6 +127,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
           );
         })}
       </section>
+      <div className="lumi-season__notice"><ChapterSubscription storyId={storyId}/></div>
     </main>
   );
 }

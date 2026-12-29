@@ -15,6 +15,7 @@ export type StoryCatalogEntry = {
   available: boolean;
   theme?: 'default' | 'gothic';
   pilot?: boolean;
+  additionalPublishedEpisodes?: number;
   episodes: readonly StoryEpisodeCatalogEntry[];
 };
 
@@ -22,6 +23,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
   {
     id: 'last-online',
     order: 1,
+    additionalPublishedEpisodes: 1,
     title: 'Последний онлайн',
     genre: 'Романтика и тайна',
     description: 'Новый город. Загадочный сосед. И сообщения с аккаунта девушки, исчезнувшей три года назад.',
@@ -66,7 +68,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
     pilot: true,
     episodes: [
       { number: '01', id: 'memory-for-two-s1-e1', title: 'Чужое воспоминание' },
-      { number: '02', title: 'Ошибка прошлого' },
+      { number: '02', id: 'memory-for-two-s1-e2', title: 'Ошибка прошлого' },
       { number: '03', title: 'Архив 2086' },
       { number: '04', title: 'Цена правды' },
       { number: '05', title: 'Помнить тебя' },
@@ -84,7 +86,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
     pilot: true,
     episodes: [
       { number: '01', id: 'midnight-pulse-s1-e1', title: 'Приглашение без адреса' },
-      { number: '02', title: 'Танец до рассвета' },
+      { number: '02', id: 'midnight-pulse-s1-e2', title: 'Танец до рассвета' },
       { number: '03', title: 'Те, кто не отражаются в зеркалах' },
       { number: '04', title: 'Цена желания' },
       { number: '05', title: 'Последний рассвет' },

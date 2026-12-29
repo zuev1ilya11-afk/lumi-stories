@@ -286,3 +286,21 @@ it('uses a distinct three-person framing for Han, Lera and Mina in episode five'
   expect(container.querySelector('.lumi-stage-layers')).toHaveAttribute('data-three-person-frame','true');
   expect(container.querySelectorAll('.lumi-actor')).toHaveLength(3);
 });
+
+it.each(['memory-for-two','midnight-pulse'])('free published E2 for %s does not show a season paywall',async storyId=>{
+  const terminal: Episode = {id:storyId+'-s1-e1',title:'One',startSceneId:'end',scenes:[{id:'end',kind:'terminal',text:'Конец'}]};
+  const next = getStoryRuntime(storyId).episodes[1];
+  const advance=vi.fn(async()=>{});
+  render(<StoryScreen storyId={storyId} episode={terminal} nextEpisode={next} sceneId="end" state={state} onChoose={vi.fn()} onAdvance={vi.fn()} onNextEpisode={advance} season1Owned={false} season1PriceStars={0}/>);
+  fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));
+  expect(screen.queryByRole('button',{name:/Купить за/})).not.toBeInTheDocument();
+  await act(async()=>fireEvent.click(screen.getByRole('button',{name:'Продолжить — Эпизод 2'})));
+  expect(advance).toHaveBeenCalledOnce();
+});
+it('does not advertise season-one chapter two as the next chapter of season two',()=>{
+  const terminal:Episode={id:'last-online-s2-e1',title:'Премьера',startSceneId:'end',scenes:[{id:'end',kind:'terminal',text:'Конец'}]};
+  render(<StoryScreen storyId="last-online" seasonId="season-2" episode={terminal} sceneId="end" state={state} onChoose={vi.fn()} onAdvance={vi.fn()}/>);
+  fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));
+  expect(screen.getByText('Эпизод 2 в разработке')).toBeVisible();
+  expect(screen.queryByText('Тот, кого все знают')).not.toBeInTheDocument();
+});

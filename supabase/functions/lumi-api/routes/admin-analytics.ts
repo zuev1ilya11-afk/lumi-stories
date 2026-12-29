@@ -4,10 +4,13 @@ import { verifyTelegramInitData } from '../../_shared/telegram.ts';
 const EPISODES = [
   ...Array.from({ length: 5 }, (_, i) => `last-online-s1-e${i + 1}`),
   ...Array.from({ length: 5 }, (_, i) => `house-of-black-roses-s1-e${i + 1}`),
+  'last-online-s2-e1',
   'memory-for-two-s1-e1',
+  'memory-for-two-s1-e2',
   'midnight-pulse-s1-e1',
+  'midnight-pulse-s1-e2',
 ];
-const FIRST = new Set(EPISODES.filter(id => id.endsWith('-e1')));
+const FIRST = new Set(EPISODES.filter(id => id.endsWith('-s1-e1')));
 const KNOWN = new Set(EPISODES);
 const VALID_ID = /^[1-9]\d{0,15}$/;
 
@@ -39,6 +42,30 @@ export function summarizeAnalytics({players,events,payments,testIds,now}:ReportI
   const today = (e:Event)=>fromToday(e.timestamp);
   const clean=events.filter(e=>live(e.player_id));
   const count = (rows:Event[],pred:(e:Event)=>boolean) => new Set(rows.filter(pred).map(e=>e.player_id)).size;
+  // Calendar-day retention from the first observed opening in the complete event history.
+  // A cohort is eligible only after its target Moscow calendar day has ended.
+  const dayFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Moscow',year:'numeric',month:'2-digit',day:'2-digit'});
+  const ordinal=(time:string)=>Date.parse(dayFormat.format(new Date(time))+'T00:00:00Z')/86_400_000;
+  const todayOrdinal=ordinal(now), nowMs=Date.parse(now);
+  const openingDays=new Map<string,Set<number>>();
+  for(const e of clean) {
+    if(e.event_name!=='app_opened'||!e.player_id)continue;
+    const time=Date.parse(e.timestamp);
+    if(!Number.isFinite(time)||time>nowMs)continue;
+    const dates=openingDays.get(e.player_id)??new Set<number>();
+    dates.add(ordinal(e.timestamp));
+    openingDays.set(e.player_id,dates);
+  }
+  const retentionFor=(offset:number)=>{
+    let eligible=0,returned=0;
+    for(const dates of openingDays.values()){
+      const target=Math.min(...dates)+offset;
+      if(target>=todayOrdinal)continue;
+      eligible++;
+      if(dates.has(target))returned++;
+    }
+    return {eligible,returned,rate:eligible?Math.round(returned/eligible*1000)/10:null};
+  };
   const paymentsLive=payments.filter(p=>live(p.player_id)&&p.paid_at!==null);
   const summarize = (rows:Event[],p:Payment[]) => ({
     opened:count(rows,e=>e.event_name==='app_opened'),
@@ -70,6 +97,7 @@ export function summarizeAnalytics({players,events,payments,testIds,now}:ReportI
     excludedTests:players.filter(p=>testIds.has(p.id)).length,
     today:summarize(clean.filter(today),paymentsLive.filter(p=>fromToday(p.paid_at!))),
     total:summarize(clean,paymentsLive), episodes:episodeStats,
+    retention:{d1:retentionFor(1),d7:retentionFor(7)},
     readers:[...readerMap.values()].sort((a,b)=>Date.parse(b.lastActivity)-Date.parse(a.lastActivity)).slice(0,100)
       .map(r=>({code:r.code,lastActivity:r.lastActivity,started:[...r.started],finished:[...r.finished]})),
     readerCount:readerMap.size,

@@ -208,7 +208,7 @@ test('home introduces a visible shooting star in the first few seconds without d
   await installTelegram(page, await signTelegramInitData());
   await installMockLumiApi(page, createMockApiStore());
   await page.goto('/');
-  const star = page.locator('.lumi-start__shooting-stars i').first();
+  const star = page.locator('.lumi-start__meteor');
   const peakOpacity = await star.evaluate(el => {
     const animation = el.getAnimations()[0];
     animation.pause();
@@ -223,8 +223,8 @@ test('home introduces a visible shooting star in the first few seconds without d
   // Reload in OS calm mode to discard the manually seeked WAAPI animation.
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.reload();
-  await expect(star).toHaveCSS('animation-name', 'none');
-  expect(await star.evaluate(el => el.getAnimations().length)).toBe(0);
+  await expect(star).toHaveCount(0);
+  await expect(page.locator('.lumi-start__water-surface')).toHaveCount(0);
 });
 
 test('settings explain when the OS pauses motion even with the user preference enabled', async ({ page }) => {
@@ -310,13 +310,13 @@ test('library shows actual published counts and opens all four stories without c
   await page.goto('/');
   await page.getByRole('button',{name:'Истории',exact:true}).click();
   const library=page.getByRole('region',{name:'Истории'});
-  await expect(library).toContainText('4 истории · 12 эпизодов');
+  await expect(library).toContainText('4 истории · 15 эпизодов');
   const current=page.getByRole('button',{name:'Открыть историю «Последний онлайн»'});
   await expect(current).toHaveAttribute('data-reading','true');
   await expect(current).toContainText('Эпизод 2');
   await expect(current).toContainText('Продолжить');
   await expect(library.locator('[data-reading="true"]')).toHaveCount(1);
-  await expect(page.getByRole('button',{name:'Открыть историю «Память на двоих»'})).toContainText('1 эпизод');
+  await expect(page.getByRole('button',{name:'Открыть историю «Память на двоих»'})).toContainText('2 эпизода');
   await library.locator('img').evaluateAll(imgs=>Promise.all(imgs.map(img=>(img as HTMLImageElement).decode())));
   const nav=await page.getByRole('navigation').boundingBox();
   for(const card of await library.locator('.lumi-story-card').all()){
@@ -352,7 +352,7 @@ test('cold library never assumes other stories unread; Roses resumes and complet
   await page.goto('/');
   const library=page.getByRole('region',{name:'Истории'});
   await page.getByRole('button',{name:'Истории',exact:true}).click();
-  await expect(library).toContainText('4 истории · 12 эпизодов');
+  await expect(library).toContainText('4 истории · 15 эпизодов');
   await expect(library).not.toContainText('Не начато');
   await expect(library.locator('[data-reading="true"]')).toHaveCount(0);
   await page.getByRole('button',{name:'Открыть историю «Дом чёрных роз»'}).click();
@@ -364,7 +364,7 @@ test('cold library never assumes other stories unread; Roses resumes and complet
   await page.getByRole('button',{name:'Истории',exact:true}).click();
   await page.getByRole('button',{name:'Открыть историю «Память на двоих»'}).click();
   await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',pilot.storyId);
-  await expect(page.getByText('В разработке',{exact:true})).toHaveCount(4);
+  await expect(page.getByText('В разработке',{exact:true})).toHaveCount(3);
   await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
   await expect(page.locator('[data-episode-id="memory-for-two-s1-e1"]')).toContainText('Завершён');
   await page.getByRole('button',{name:'Назад',exact:true}).click();
@@ -376,7 +376,7 @@ test('cold library never assumes other stories unread; Roses resumes and complet
   await page.locator('.lumi-season').getByRole('button',{name:'Продолжить',exact:true}).click();
   await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',pilot.sceneId);
   for(let i=0;i<2;i++)await page.getByRole('button',{name:'Продолжить',exact:true}).click();
-  await expect(page.getByRole('heading',{name:'Эпизод 2 в разработке'})).toBeVisible();
+  await expect(page.getByRole('button',{name:'Продолжить — Эпизод 2'})).toBeVisible();
   expect(invoices).toBe(0);
   expect(store.saves).toEqual([]);
 });

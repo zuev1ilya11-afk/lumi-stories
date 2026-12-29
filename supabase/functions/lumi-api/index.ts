@@ -9,6 +9,7 @@ import {
 } from '../_shared/repository.ts';
 import {
   answerTelegramPreCheckout,
+  constantTimeTextEqual,
   createStarsInvoiceLink,
   deriveTelegramWebhookSecret,
   ensureTelegramPaymentsWebhook,
@@ -19,11 +20,18 @@ import { handleAdminAnalytics,fetchAnalyticsReport,isAnalyticsAdmin } from './ro
 import { handleBootstrap } from './routes/bootstrap.ts';
 import { handleCreateEpisodeRewindInvoice, handleCreateSeasonInvoice, handleEpisodeRewindStatus, handlePaymentStatus, seasonAccess } from './routes/payments.ts';
 import { createReferralStore, handleReferralOffer } from './routes/referral.ts';
+import { createChapterDispatchStore, handleChapterDispatch, sendChapterTelegramMessage, verifyReleasedChapter } from './routes/chapter-dispatch.ts';
+import { createChapterSubscriptionStore, handleChapterSubscription } from './routes/chapter-subscriptions.ts';
+import { createSeason2Store, handleSeason2 } from './routes/season2.ts';
 import { handleProgress } from './routes/progress.ts';
 import { handleTelegramWebhook } from './routes/telegram-webhook.ts';
 
 const STORY_ID = 'last-online';
 const SEASON_ID = 'season-1';
+const PUBLISHED_STORIES = ['last-online','house-of-black-roses','memory-for-two','midnight-pulse'] as const;
+// This release contains exactly the separately verified S2E1 premiere.
+// An explicit false environment value remains an emergency rollback switch.
+const S2_PREMIERE_RELEASED = true;
 const SEASON_1_PRICE_STARS = 149;
 const EPISODE_REWIND_PRICE_STARS = 49;
 const ACCESS_POLICY = {
@@ -83,6 +91,20 @@ Deno.serve(async (request: Request) => {
     });
   }
 
+  if (url.pathname.endsWith('/internal/chapter-dispatch')) {
+    const enabled=Deno.env.get('LUMI_CHAPTER_DISPATCH_ENABLED')==='true';
+    const operatorSecret=Deno.env.get('LUMI_CHAPTER_DISPATCH_SECRET');
+    if(!enabled||!operatorSecret||operatorSecret.length<32)return jsonResponse({error:'NOT_FOUND'},404);
+    if(!constantTimeTextEqual(request.headers.get('Authorization')??'','Bearer '+operatorSecret))return jsonResponse({error:'UNAUTHORIZED'},401);
+    if(!botToken)return jsonResponse({error:'SERVER_NOT_CONFIGURED'},500);
+    try{
+      const credentials=runtimeCredentials();
+      return handleChapterDispatch(request,{
+        enabled,operatorSecret,store:createChapterDispatchStore(credentials.supabaseUrl,credentials.secretKey),
+        verify:verifyReleasedChapter,send:(id,text)=>sendChapterTelegramMessage(botToken,id,text),
+      });
+    }catch{return jsonResponse({error:'SERVER_NOT_CONFIGURED'},500);}
+  }
   if (!botToken) {
     return jsonResponse({ error: 'SERVER_NOT_CONFIGURED' }, 500);
   }
@@ -111,6 +133,12 @@ Deno.serve(async (request: Request) => {
 
   const nowSeconds = Math.floor(Date.now() / 1000);
   const credentials=runtimeCredentials();
+  if(url.pathname.endsWith('/season2-premiere')) {
+    return handleSeason2(request,{enabled:S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createSeason2Store(credentials.supabaseUrl,credentials.secretKey)});
+  }
+  if (url.pathname.endsWith('/chapter-subscription')) {
+    return handleChapterSubscription(request,{botToken,nowSeconds,store:createChapterSubscriptionStore(credentials.supabaseUrl,credentials.secretKey)});
+  }
   const referrals=createReferralStore(credentials.supabaseUrl,credentials.secretKey);
   const hasReferralReward=referrals.hasReward;
   if (url.pathname.endsWith('/referral/offer')) {
@@ -126,7 +154,11 @@ Deno.serve(async (request: Request) => {
       repository: {
         async bootstrapPlayer(user) {
           const player = await repository.getOrCreatePlayer(user.id);
-          const progress = await repository.getProgress(player.id, STORY_ID, SEASON_ID);
+          // A read-only query scoped to the verified player's canonical rows.
+          // Keep the legacy last-online bootstrap available if the optional aggregate fails.
+          const checkpoints = await repository.listStoryProgress(player.id, PUBLISHED_STORIES, SEASON_ID).catch(() => undefined);
+          const progress = checkpoints ? checkpoints.find(row => row.storyId === STORY_ID) ?? null
+            : await repository.getProgress(player.id, STORY_ID, SEASON_ID);
           const access = await seasonAccess(player, STORY_ID, SEASON_ID, {
             seasonFree: SEASON_1_FREE,
             seasonPriceStars: SEASON_1_PRICE_STARS,
@@ -140,6 +172,7 @@ Deno.serve(async (request: Request) => {
             ...access,
             episodeRewindPriceStars: playerAccess(player, ACCESS_POLICY).episodeRewindPriceStars,
             progress,
+            ...(checkpoints ? { storyProgress: checkpoints.map(({playerId: _playerId, ...row}) => row) } : {}),
           };
         },
       },

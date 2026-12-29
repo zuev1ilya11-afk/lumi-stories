@@ -7,6 +7,14 @@ export type RewindTarget = {
 };
 
 export const EPISODE_REWIND_TARGETS = {
+  'midnight-pulse-s1-e2': {
+    storyId: 'midnight-pulse', seasonId: 'season-1', index: 1,
+    startSceneId: 'e2_roof', terminalSceneIds: ['e2_end'],
+  },
+  'memory-for-two-s1-e2': {
+    storyId: 'memory-for-two', seasonId: 'season-1', index: 1,
+    startSceneId: 'mem_ep2_01', terminalSceneIds: ['mem_ep2_29'],
+  },
   'midnight-pulse-s1-e1': {
     storyId: 'midnight-pulse', seasonId: 'season-1', index: 0,
     startSceneId: 'cold_open', terminalSceneIds: ['reveal_end'],

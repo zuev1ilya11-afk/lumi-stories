@@ -1,3 +1,4 @@
+import type { Progress } from '../../_shared/repository.ts';
 import { parseReferralStart, type ReferralBinder } from './referral.ts';
 import { jsonResponse } from '../../_shared/http.ts';
 import {
@@ -13,6 +14,7 @@ export type BootstrapPayload = {
   season1PriceStars: number;
   episodeRewindPriceStars: number;
   progress: unknown | null;
+  storyProgress?: Omit<Progress, 'playerId'>[];
 };
 
 export interface BootstrapRepository {

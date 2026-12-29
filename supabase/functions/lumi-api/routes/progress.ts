@@ -5,6 +5,7 @@ import type {
   SaveProgressInput,
 } from '../../_shared/repository.ts';
 import { verifyTelegramInitData } from '../../_shared/telegram.ts';
+import {isPilotStory,pilotEpisodeGuard} from '../pilot-episodes.ts';
 
 export type ProgressRepository = Pick<
   LumiRepository,
@@ -95,6 +96,7 @@ export async function handleProgress(
     if (!nonEmptyString(storyId) || !nonEmptyString(seasonId)) {
       return jsonResponse({ error: 'INVALID_PROGRESS_QUERY' }, 400);
     }
+    if(seasonId!=='season-1')return jsonResponse({error:'UNSUPPORTED_SEASON'},400);
     const progress = await dependencies.repository.getProgress(player.id, storyId, seasonId);
     return jsonResponse({ progress });
   }
@@ -108,7 +110,15 @@ export async function handleProgress(
   const input = parseSaveProgressInput(body);
   if (!input) return jsonResponse({ error: 'INVALID_PROGRESS' }, 400);
 
-  if (!isFreeFirstEpisode(input.storyId, input.seasonId, input.episodeId) && dependencies.canAccessSeason) {
+  // S2 uses only its authoritative transition route; old generic DTOs cannot overwrite it.
+  if(input.seasonId!=='season-1'||/-s(?!1-e)\d+-e\d+$/.test(input.episodeId))return jsonResponse({error:'UNSUPPORTED_SEASON'},400);
+  const pilot=isPilotStory(input.storyId);
+  const previous = await dependencies.repository.getProgress(player.id, input.storyId, input.seasonId);
+  if(pilot){
+    const result=pilotEpisodeGuard(input,previous);
+    if(!result.allowed)return jsonResponse({error:result.error},result.status??400);
+  }
+  if (!pilot && !isFreeFirstEpisode(input.storyId, input.seasonId, input.episodeId) && dependencies.canAccessSeason) {
     let allowed = false;
     try {
       allowed = await dependencies.canAccessSeason(player, input.storyId, input.seasonId);
@@ -118,7 +128,6 @@ export async function handleProgress(
     if (!allowed) return jsonResponse({ error: 'SEASON_REQUIRED' }, 403);
   }
 
-  const previous = await dependencies.repository.getProgress(player.id, input.storyId, input.seasonId);
   if (previous && previous.episodeId !== input.episodeId) {
     await dependencies.repository.saveEpisodeCheckpoint(player.id, input);
   }

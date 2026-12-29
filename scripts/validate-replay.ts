@@ -35,6 +35,15 @@ for (const file of episodeFiles) {
     throw new Error(episode.id + ': season folder does not match episode id');
   }
 
+  // The explicitly published S2 premiere has a separate authoritative origin
+  // and a free local reread machine, never a paid generic rewind target.
+  // Its graph-to-server contract and replay isolation are tested separately.
+  if(storyId==='last-online'&&seasonId==='season-2'&&episode.id==='last-online-s2-e1'){
+    if(episode.id in EPISODE_REWIND_TARGETS || episode.id in EPISODE_RECAPS)
+      throw new Error('S2 must not use generic rewind or recap purchase');
+    console.log('Dedicated S2 free local replay: '+episode.id);
+    continue;
+  }
   const target = EPISODE_REWIND_TARGETS[episode.id as keyof typeof EPISODE_REWIND_TARGETS];
   if (!target) throw new Error(episode.id + ': missing replay target');
   if (!(episode.id in EPISODE_RECAPS)) throw new Error(episode.id + ': missing episode recap');

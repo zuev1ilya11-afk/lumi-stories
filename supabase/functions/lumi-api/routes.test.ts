@@ -292,3 +292,24 @@ Deno.test('signed referral binding precedes both bootstrap and analytics getOrCr
   const analytics=await handleAnalytics(new Request('https://example.test/analytics',{method:'POST',headers:{'X-Telegram-Init-Data':params.toString()},body:JSON.stringify({eventName:'app_opened'})}),{botToken:BOT_TOKEN,nowSeconds:NOW,bindReferral,repository:{async getOrCreatePlayer(id){events.push('player');return {id:'x',telegramUserId:id,season1Owned:false,createdAt:''};},async recordAnalytics(){events.push('event');}}});
   assert(analytics.status===204&&events.join(',')==='bind,player,event','analytics binds first');
 });
+
+Deno.test('exact two new pilot chapters are free only after a preserved prior ending; later chapter still closed', async () => {
+  for (const [story, start, end] of [
+    ['memory-for-two', 'mem_ep2_01', 'mem_ep1_end'],
+    ['midnight-pulse', 'e2_roof', 'reveal_end'],
+  ] as const) {
+    const repo = createProgressRepository();
+    const initData = await validInitData();
+    const dependencies = { botToken: BOT_TOKEN, nowSeconds: NOW, repository: repo, async canAccessSeason(){ throw new Error('pilot unavailable for full season sale'); } };
+    const common = {storyId:story,seasonId:'season-1',junhoScore:1,taeyunScore:2,truthScore:3,riskScore:0,flags:{choice:'preserved',number:1}};
+    const put = (episodeId:string,sceneId:string,extra={}) => handleProgress(new Request('https://example.test/progress', {method:'PUT',headers:{'Content-Type':'application/json','X-Telegram-Init-Data':initData},body:JSON.stringify({...common,episodeId,sceneId,...extra})}),dependencies);
+    assert((await put(story+'-s1-e2',start)).status===409, 'cannot skip E1');
+    assert((await put(story+'-s1-e1',end)).status===200,'existing free first chapter remains');
+    assert((await put(story+'-s1-e2',start,{flags:{choice:'forged'}})).status===409,'cannot replace inherited flags');
+    assert((await put(story+'-s1-e2','invented-scene')).status===400,'scene must exist');
+    assert((await put(story+'-s1-e2',start)).status===200,'published E2 starts without paid-season ownership');
+    assert((await put(story+'-s1-e2',start)).status===200,'idempotent retry');
+    assert((await put(story+'-s1-e3','any')).status===400,'unpublished E3 stays closed');
+    assert(repo.saves===3,'only valid writes recorded');
+  }
+});

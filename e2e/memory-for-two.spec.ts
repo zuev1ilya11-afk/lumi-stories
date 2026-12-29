@@ -35,8 +35,8 @@ async function open(page:Page,store:ReturnType<typeof createStore>){
  await page.goto('/');await page.getByRole('button',{name:'Истории',exact:true}).click();
  await page.getByRole('button',{name:'Открыть историю «Память на двоих»',exact:true}).click();
  await expect(page.locator('.lumi-episode')).toHaveCount(5);
- await expect(page.getByText('В разработке',{exact:true})).toHaveCount(4);
- await expect(page.getByText('Эпизод 1 — бесплатно. Следующие эпизоды в разработке.')).toBeVisible();
+ await expect(page.getByText('В разработке',{exact:true})).toHaveCount(3);
+ await expect(page.getByText('Опубликованные эпизоды бесплатно. Следующие главы в разработке.')).toBeVisible();
  await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
  await page.locator('.lumi-season').getByRole('button',{name:store.progress&&store.progress.sceneId!==ep.startSceneId?'Продолжить':'Начать',exact:true}).click();
  await expect(page.locator('[data-scene-id]')).toBeVisible();
@@ -71,7 +71,7 @@ for(const [name,route] of [['emotion',[0,0,0,2]],['proof',[1,1,1,0]],['distance'
   }
  }
  expect(decision).toBe(4);expect(store.progress?.sceneId).toBe('mem_ep1_end');
- await expect(page.getByRole('heading',{name:'Эпизод 2 в разработке'})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Продолжить — Эпизод 2'})).toBeVisible();
  expect(store.invoice).toBe(0);
  await page.screenshot({path:'test-results/memory-terminal-'+name+'.png',animations:'disabled'});
  await page.getByRole('button',{name:'К сезону',exact:true}).click();

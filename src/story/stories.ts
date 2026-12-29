@@ -1,3 +1,5 @@
+import pulseEpisodeTwoRaw from '../content/midnight-pulse/season-1/episode-2.json';
+import memoryEpisodeTwoRaw from '../content/memory-for-two/season-1/episode-2.json';
 import pulseEpisodeOneRaw from '../content/midnight-pulse/season-1/episode-1.json';
 import memoryEpisodeOneRaw from '../content/memory-for-two/season-1/episode-1.json';
 import episodeOneRaw from '../content/house-of-black-roses/season-1/episode-1.json';
@@ -19,9 +21,9 @@ export type StoryRuntime = {
 
 const blackRosesEpisodes: readonly Episode[] = [parseEpisode(episodeOneRaw), parseEpisode(episodeTwoBlackRosesRaw), parseEpisode(episodeThreeBlackRosesRaw), parseEpisode(episodeFourBlackRosesRaw), parseEpisode(episodeFiveBlackRosesRaw)];
 
-const memoryEpisodes = [parseEpisode(memoryEpisodeOneRaw)] as const;
+const memoryEpisodes = [parseEpisode(memoryEpisodeOneRaw),parseEpisode(memoryEpisodeTwoRaw)] as const;
 
-const pulseEpisodes = [parseEpisode(pulseEpisodeOneRaw)] as const;
+const pulseEpisodes = [parseEpisode(pulseEpisodeOneRaw),parseEpisode(pulseEpisodeTwoRaw)] as const;
 const RUNTIMES: Record<string, StoryRuntime> = {
   'midnight-pulse': { id: 'midnight-pulse', seasonId: 'season-1', episodes: pulseEpisodes, firstEpisode: pulseEpisodes[0], free: true },
   'memory-for-two': { id: 'memory-for-two', seasonId: 'season-1', episodes: memoryEpisodes, firstEpisode: memoryEpisodes[0], free: false },

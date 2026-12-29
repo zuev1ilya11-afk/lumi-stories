@@ -1236,6 +1236,7 @@
         {
           "text": "Щелчок звучит слишком громко.",
           "presentation": {
+            "sound": "door",
             "camera": "wide",
             "motion": "tension",
             "effect": "none"

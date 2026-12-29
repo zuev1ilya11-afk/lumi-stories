@@ -1155,6 +1155,7 @@
         {
           "text": "Она поворачивает замок, делает шаг назад и открывает дверь. Достаточно широко, чтобы за ней никто не мог спрятаться.",
           "presentation": {
+            "sound": "door",
             "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp",
             "camera": "wide",
             "motion": "slow-zoom"

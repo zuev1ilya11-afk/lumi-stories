@@ -19,6 +19,8 @@ export type BootstrapResponse = {
   season1PriceStars?: number;
   episodeRewindPriceStars?: number;
   progress: ProgressDto | null;
+  /** Optional, read-only canonical checkpoints across published stories. */
+  storyProgress?: ProgressDto[];
 };
 
 export type PaymentInvoiceResponse = {
@@ -62,12 +64,14 @@ export type AnalyticsPayload = {
 
 
 export type ReaderAnalyticsSummary = { opened:number; startedFirst:number; finishedFirst:number; payingReaders:number; purchases:number; stars:number };
+export type RetentionMetric = {eligible:number;returned:number;rate:number|null};
 export type AdminAnalyticsReport = {
   updatedAt:string; registered:number; registeredToday:number; excludedTests:number;
   today:ReaderAnalyticsSummary; total:ReaderAnalyticsSummary;
   episodes:{episodeId:string;started:number;finished:number;todayStarted:number;todayFinished:number}[];
   readers:{code:string;lastActivity:string;started:string[];finished:string[]}[];
   readerCount:number;
+  retention?:{d1:RetentionMetric;d7:RetentionMetric};
 };
 
 export type ReferralOffer = { status:'available'|'rewarded'|'closed'|'ineligible'; remaining?:number; token?:string; rewardStoryId?:string };

@@ -1,0 +1,2633 @@
+{
+  "id": "midnight-pulse-s1-e2",
+  "title": "Танец до рассвета",
+  "startSceneId": "e2_roof",
+  "requiredSceneIds": [
+    "e2_roof",
+    "e2_city",
+    "e2_receipt_part4",
+    "e2_receipt_part3_branch0",
+    "e2_receipt_part3_branch1",
+    "e2_receipt_part3_branch2",
+    "e2_receipt_part2",
+    "e2_receipt_part1_branch0",
+    "e2_receipt_part1_branch1",
+    "e2_receipt_part1_branch2",
+    "e2_receipt",
+    "e2_map_choice",
+    "e2_recordshop_part2",
+    "e2_recordshop_part1_branch0",
+    "e2_recordshop_part1_branch1",
+    "e2_recordshop",
+    "e2_tram_part2",
+    "e2_tram_part1_branch0",
+    "e2_tram_part1_branch1",
+    "e2_tram",
+    "e2_studio_part2",
+    "e2_studio_part1_branch0",
+    "e2_studio",
+    "e2_station",
+    "e2_platform_part3",
+    "e2_platform_part2_branch0",
+    "e2_platform_part2_branch1",
+    "e2_platform_part1_branch0",
+    "e2_platform_part1_branch1",
+    "e2_platform_part1_branch2",
+    "e2_platform",
+    "e2_ballroom_part2",
+    "e2_ballroom_part1_branch0",
+    "e2_ballroom_part1_branch1",
+    "e2_ballroom_part1_branch2",
+    "e2_ballroom",
+    "e2_nika_balcony",
+    "e2_dance_choice",
+    "e2_dance_noel",
+    "e2_dance_mara",
+    "e2_dance_pixie_part2",
+    "e2_dance_pixie_part1_branch0",
+    "e2_dance_pixie_part1_branch1",
+    "e2_dance_pixie",
+    "e2_inner",
+    "e2_labels_part2",
+    "e2_labels_part1_branch0",
+    "e2_labels_part1_branch1",
+    "e2_labels_part1_branch2",
+    "e2_labels",
+    "e2_label_choice",
+    "e2_copy",
+    "e2_cut",
+    "e2_ledger",
+    "e2_pull",
+    "e2_staff",
+    "e2_truth_choice",
+    "e2_noel_truth",
+    "e2_noel_action",
+    "e2_corridor_part2",
+    "e2_corridor_part1_branch0",
+    "e2_corridor_part1_branch1",
+    "e2_corridor",
+    "e2_archive",
+    "e2_mirror_clock",
+    "e2_end"
+  ],
+  "scenes": [
+    {
+      "id": "e2_roof",
+      "kind": "narrative",
+      "text": "Лея ждёт солнца. На противоположной стороне улицы в чужом окне включается свет. Кто-то открывает форточку, выливает воду из блюдца. Мир вроде бы проснулся.\n\nТолько в стекле её собственного телефона всё ещё ночь. Время — 05:12. Секунды меняются, минуты нет.\n\nПикси садится на ладонь, складывает розоватые крылья и касается носом билета. На бумаге проступает второе время: 00:00. Ниже — знакомый символ летучей мыши.\n\nЛея: Если я туда вернусь, ты не только на плечо сядешь. Ты покажешь мне дорогу, договорились?\n\nПикси пищит. Она решает считать это согласием.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Крыши · 05:12",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/midnight-pulse/ep1/roof.webp"
+      },
+      "beats": [
+        {
+          "text": "Лея ждёт солнца. На противоположной стороне улицы в чужом окне включается свет. Кто-то открывает форточку, выливает воду из блюдца. Мир вроде бы проснулся.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep1/roof.webp"
+          }
+        },
+        {
+          "text": "Только в стекле её собственного телефона всё ещё ночь. Время — 05:12. Секунды меняются, минуты нет.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep1/roof.webp"
+          }
+        },
+        {
+          "text": "Пикси садится на ладонь, складывает розоватые крылья и касается носом билета. На бумаге проступает второе время: 00:00. Ниже — знакомый символ летучей мыши.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep1/roof.webp"
+          }
+        },
+        {
+          "text": "Если я туда вернусь, ты не только на плечо сядешь. Ты покажешь мне дорогу, договорились?",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep1/roof.webp"
+          }
+        },
+        {
+          "text": "Пикси пищит. Она решает считать это согласием.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep1/roof.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_city"
+    },
+    {
+      "id": "e2_city",
+      "kind": "narrative",
+      "text": "На улице пахнет горячим хлебом. Владелец кафе поднимает металлическую решётку. На его часах 06:40.\n\nЛея покупает кофе. Она пытается приложить карту к терминалу, и экран на мгновение показывает 05:12. Кассир стучит по корпусу.\n\nКассир: Опять завис. Наличными можно?\n\nСолнце освещает противоположный дом, но когда Лея выходит из-под навеса, ей не становится светлее. Солнечный отблеск словно обходит её фигуру.\n\nТак выглядит повтор: утро других людей продолжается, а Лею удерживает слой ночи. Она видит только его отражение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Уличное кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/midnight-pulse/ep2/cafe.webp"
+      },
+      "beats": [
+        {
+          "text": "На улице пахнет горячим хлебом. Владелец кафе поднимает металлическую решётку. На его часах 06:40.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cafe.webp"
+          }
+        },
+        {
+          "text": "Лея покупает кофе. Она пытается приложить карту к терминалу, и экран на мгновение показывает 05:12. Кассир стучит по корпусу.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cafe.webp"
+          }
+        },
+        {
+          "text": "Опять завис. Наличными можно?",
+          "speaker": "Кассир",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cafe.webp"
+          }
+        },
+        {
+          "text": "Солнце освещает противоположный дом, но когда Лея выходит из-под навеса, ей не становится светлее. Солнечный отблеск словно обходит её фигуру.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cafe.webp"
+          }
+        },
+        {
+          "text": "Так выглядит повтор: утро других людей продолжается, а Лею удерживает слой ночи. Она видит только его отражение.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cafe.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_receipt"
+    },
+    {
+      "id": "e2_receipt",
+      "kind": "narrative",
+      "text": "Лея останавливается на переходе, проверяет запястье и складывает билет пополам.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея останавливается на переходе, проверяет запястье и складывает билет пополам.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-witness",
+              "value": "sign"
+            }
+          ],
+          "nextSceneId": "e2_receipt_part1_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-witness",
+              "value": "refuse"
+            }
+          ],
+          "nextSceneId": "e2_receipt_part1_branch1"
+        }
+      ],
+      "nextSceneId": "e2_receipt_part1_branch2"
+    },
+    {
+      "id": "e2_receipt_part1_branch0",
+      "kind": "narrative",
+      "text": "Серебряная печать на запястье нагревается. Клуб признаёт её свидетелем, но каждый раз, когда она пытается уйти от билета, печать напоминает о долге.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Серебряная печать на запястье нагревается. Клуб признаёт её свидетелем, но каждый раз, когда она пытается уйти от билета, печать напоминает о долге.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_receipt_part2"
+    },
+    {
+      "id": "e2_receipt_part1_branch1",
+      "kind": "narrative",
+      "text": "На полосе бумаги, вырванной из книги договоров, всё ещё есть выпуклый значок замка. Под ногтем она различает номер. Клуб не получил её подписи, так что билет сам по себе ещё не делает её должницей.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На полосе бумаги, вырванной из книги договоров, всё ещё есть выпуклый значок замка. Под ногтем она различает номер. Клуб не получил её подписи, так что билет сам по себе ещё не делает её должницей.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_receipt_part2"
+    },
+    {
+      "id": "e2_receipt_part1_branch2",
+      "kind": "narrative",
+      "text": "Лея ещё раз осматривает билет. Если клуб назовёт её своим должником, она потребует показать доказательство.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея ещё раз осматривает билет. Если клуб назовёт её своим должником, она потребует показать доказательство.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_receipt_part2"
+    },
+    {
+      "id": "e2_receipt_part2",
+      "kind": "narrative",
+      "text": "Лея открывает переписку с Никой: пусто. Зато вспоминает, как Ника однажды украла у неё картошку и убедила официанта принести ещё одну порцию.\n\nЛея: Ты существовала. И мне не нужна их подпись, чтобы это знать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея открывает переписку с Никой: пусто. Зато вспоминает, как Ника однажды украла у неё картошку и убедила официанта принести ещё одну порцию.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        },
+        {
+          "text": "Ты существовала. И мне не нужна их подпись, чтобы это знать.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-ticket",
+              "value": "inspect"
+            }
+          ],
+          "nextSceneId": "e2_receipt_part3_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-ticket",
+              "value": "joke"
+            }
+          ],
+          "nextSceneId": "e2_receipt_part3_branch1"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-ticket",
+              "value": "warn"
+            }
+          ],
+          "nextSceneId": "e2_receipt_part3_branch2"
+        }
+      ],
+      "nextSceneId": "e2_receipt_part4"
+    },
+    {
+      "id": "e2_receipt_part3_branch0",
+      "kind": "narrative",
+      "text": "Лея вспоминает число, которое увидела под чёрным слоем билета. Оно не было временем входа. Это был срок.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея вспоминает число, которое увидела под чёрным слоем билета. Оно не было временем входа. Это был срок.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_receipt_part4"
+    },
+    {
+      "id": "e2_receipt_part3_branch1",
+      "kind": "narrative",
+      "text": "Она поправляет серебряный браслет с половинками звезды, подарок Ники в секонд-хенде. Договориться встретиться у входа — это не значит оставить друг друга.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Она поправляет серебряный браслет с половинками звезды, подарок Ники в секонд-хенде. Договориться встретиться у входа — это не значит оставить друг друга.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_receipt_part4"
+    },
+    {
+      "id": "e2_receipt_part3_branch2",
+      "kind": "narrative",
+      "text": "Она вспоминает договорённость уйти, если кто-то станет требовать обещания. Сегодня не будет исключения даже ради самого красивого предложения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Она вспоминает договорённость уйти, если кто-то станет требовать обещания. Сегодня не будет исключения даже ради самого красивого предложения.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_receipt_part4"
+    },
+    {
+      "id": "e2_receipt_part4",
+      "kind": "narrative",
+      "text": "На обратной стороне билета начинает проявляться маршрут — не тот, что вчера.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Переход над городом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На обратной стороне билета начинает проявляться маршрут — не тот, что вчера.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_map_choice"
+    },
+    {
+      "id": "e2_map_choice",
+      "kind": "narrative",
+      "text": "Вместо адреса — три значка: наушники, луна и треугольник, похожий на кнопку воспроизведения.\n\nОдин путь ведёт к Маре, другой к Пикси, третий, вероятно, к Ноэлю. Лее нужен не только вход. Нужен выход с Никой.\n\nКого искать первым?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Мост над трамвайными путями",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Вместо адреса — три значка: наушники, луна и треугольник, похожий на кнопку воспроизведения.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        },
+        {
+          "text": "Один путь ведёт к Маре, другой к Пикси, третий, вероятно, к Ноэлю. Лее нужен не только вход. Нужен выход с Никой.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        },
+        {
+          "text": "Кого искать первым?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/bridge.webp"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e2_map_choice-mara",
+          "text": "Найти Мару и узнать правила",
+          "nextSceneId": "e2_recordshop",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-entry",
+              "value": "mara"
+            }
+          ]
+        },
+        {
+          "id": "e2_map_choice-pixie",
+          "text": "Довериться Пикси и следовать за ним",
+          "nextSceneId": "e2_tram",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-entry",
+              "value": "pixie"
+            }
+          ]
+        },
+        {
+          "id": "e2_map_choice-noel",
+          "text": "Разыскать Ноэля",
+          "nextSceneId": "e2_studio",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-entry",
+              "value": "noel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2_recordshop",
+      "kind": "narrative",
+      "text": "Мара сидит на полу между коробками пластинок. Без наушников она кажется уставшей, почти домашней.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Магазин винила",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара сидит на полу между коробками пластинок. Без наушников она кажется уставшей, почти домашней.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/recordshop-before.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-guide",
+              "value": "mara_path"
+            }
+          ],
+          "nextSceneId": "e2_recordshop_part1_branch0"
+        }
+      ],
+      "nextSceneId": "e2_recordshop_part1_branch1"
+    },
+    {
+      "id": "e2_recordshop_part1_branch0",
+      "kind": "narrative",
+      "text": "Мара: Помнишь список? Я скопировала ещё несколько строк, пока их не стёрли.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Магазин винила",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Помнишь список? Я скопировала ещё несколько строк, пока их не стёрли.",
+          "speaker": "Мара",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/recordshop-before.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_recordshop_part2"
+    },
+    {
+      "id": "e2_recordshop_part1_branch1",
+      "kind": "narrative",
+      "text": "Мара: Вчера ты нашла другую дорогу. Значит, сегодня знаешь, что я не единственный человек, который здесь может помочь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Магазин винила",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Вчера ты нашла другую дорогу. Значит, сегодня знаешь, что я не единственный человек, который здесь может помочь.",
+          "speaker": "Мара",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/recordshop-before.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_recordshop_part2"
+    },
+    {
+      "id": "e2_recordshop_part2",
+      "kind": "narrative",
+      "text": "Мара показывает старый кассовый чек: дата затёрта, но на нём написано «Смена оплачена: один рассвет». Она работает в клубе не за деньги.\n\nМара: Я попыталась вывести человека через служебный вход. Теперь должна клубу утро за каждую смену. Мне нельзя выключить музыку раньше времени.\n\nЛея: А если музыка остановится сама?\n\nМара медленно достаёт из рукава бумажку с тремя тактами. На третьем надо сменить направление вращения пластинки. В этот момент открывается дверь, которую танцующие не видят.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Магазин винила",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара показывает старый кассовый чек: дата затёрта, но на нём написано «Смена оплачена: один рассвет». Она работает в клубе не за деньги.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/recordshop.webp"
+          }
+        },
+        {
+          "text": "Я попыталась вывести человека через служебный вход. Теперь должна клубу утро за каждую смену. Мне нельзя выключить музыку раньше времени.",
+          "speaker": "Мара",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/recordshop.webp"
+          }
+        },
+        {
+          "text": "А если музыка остановится сама?",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/recordshop.webp"
+          }
+        },
+        {
+          "text": "Мара медленно достаёт из рукава бумажку с тремя тактами. На третьем надо сменить направление вращения пластинки. В этот момент открывается дверь, которую танцующие не видят.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/recordshop-before.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_station"
+    },
+    {
+      "id": "e2_tram",
+      "kind": "narrative",
+      "text": "Пикси вылетает из-под козырька остановки и ныряет в открытые двери пустого трамвая. Лея забегает следом.\n\nВ вагоне нет водителя. Снаружи проплывают рекламные щиты без букв; внутри на каждом сиденье лежит старый клубный браслет.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый трамвай",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Пикси вылетает из-под козырька остановки и ныряет в открытые двери пустого трамвая. Лея забегает следом.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/tram-before.webp"
+          }
+        },
+        {
+          "text": "В вагоне нет водителя. Снаружи проплывают рекламные щиты без букв; внутри на каждом сиденье лежит старый клубный браслет.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/tram-before.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-guide",
+              "value": "pixie_path"
+            }
+          ],
+          "nextSceneId": "e2_tram_part1_branch0"
+        }
+      ],
+      "nextSceneId": "e2_tram_part1_branch1"
+    },
+    {
+      "id": "e2_tram_part1_branch0",
+      "kind": "narrative",
+      "text": "Она вынимает жетон с цифрой 7. Пикси радостно стукается носом о металл.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый трамвай",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Она вынимает жетон с цифрой 7. Пикси радостно стукается носом о металл.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/tram.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_tram_part2"
+    },
+    {
+      "id": "e2_tram_part1_branch1",
+      "kind": "narrative",
+      "text": "Пикси выцарапывает из щели между сиденьями жетон с цифрой 7 и роняет ей на колени.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый трамвай",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Пикси выцарапывает из щели между сиденьями жетон с цифрой 7 и роняет ей на колени.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/tram-before.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_tram_part2"
+    },
+    {
+      "id": "e2_tram_part2",
+      "kind": "narrative",
+      "text": "Лея: Семь. Это номер двери? Или остановки?\n\nНа седьмой остановке трамвай останавливается сам. Пикси хлопает крыльями три раза, а последним взмахом возвращается назад. Из кабины слышится щелчок.\n\nЛея повторяет этот ритм пальцами. Дверь открывается с другой стороны вагона.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый трамвай",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Семь. Это номер двери? Или остановки?",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/tram.webp"
+          }
+        },
+        {
+          "text": "На седьмой остановке трамвай останавливается сам. Пикси хлопает крыльями три раза, а последним взмахом возвращается назад. Из кабины слышится щелчок.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/tram-before.webp"
+          }
+        },
+        {
+          "text": "Лея повторяет этот ритм пальцами. Дверь открывается с другой стороны вагона.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/tram-before.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_station"
+    },
+    {
+      "id": "e2_studio",
+      "kind": "narrative",
+      "text": "За матовым стеклом Ноэль сидит перед выключенным микрофоном. Он записывает собственное дыхание на старую кассету.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Музыкальная студия",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "За матовым стеклом Ноэль сидит перед выключенным микрофоном. Он записывает собственное дыхание на старую кассету.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/studio.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-guide",
+              "value": "noel_path"
+            }
+          ],
+          "nextSceneId": "e2_studio_part1_branch0"
+        }
+      ],
+      "nextSceneId": "e2_studio_part2"
+    },
+    {
+      "id": "e2_studio_part1_branch0",
+      "kind": "narrative",
+      "text": "Лея показывает ключ. Он кивает: ключ открывает служебные двери, но не закрывает договоры.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Музыкальная студия",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея показывает ключ. Он кивает: ключ открывает служебные двери, но не закрывает договоры.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/studio.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_studio_part2"
+    },
+    {
+      "id": "e2_studio_part2",
+      "kind": "narrative",
+      "text": "Ноэль: Вчера с тобой кто-то говорил из телефона?\n\nЛея: Я сама. По крайней мере, звучало именно так.\n\nНоэль не удивляется. Он прокручивает кассету. Сквозь шипение слышны три повторяющихся удара; на третьем один из них идёт в обратную сторону.\n\nНоэль: Их двери слушают не слова. Они слушают движение. В музыке всегда есть место, где можно сменить направление.\n\nЛея: Почему ты не сказал мне этого вчера?\n\nНоэль: Потому что вчера я ещё думал, будто мне разрешат уйти, если я просто хорошо отработаю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Музыкальная студия",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Вчера с тобой кто-то говорил из телефона?",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/studio.webp"
+          }
+        },
+        {
+          "text": "Я сама. По крайней мере, звучало именно так.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/studio.webp"
+          }
+        },
+        {
+          "text": "Ноэль не удивляется. Он прокручивает кассету. Сквозь шипение слышны три повторяющихся удара; на третьем один из них идёт в обратную сторону.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/studio.webp"
+          }
+        },
+        {
+          "text": "Их двери слушают не слова. Они слушают движение. В музыке всегда есть место, где можно сменить направление.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/studio.webp"
+          }
+        },
+        {
+          "text": "Почему ты не сказал мне этого вчера?",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/studio.webp"
+          }
+        },
+        {
+          "text": "Потому что вчера я ещё думал, будто мне разрешат уйти, если я просто хорошо отработаю.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/studio.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_station"
+    },
+    {
+      "id": "e2_station",
+      "kind": "narrative",
+      "text": "Ночь пришла для города, хотя для Леи часы стояли весь день. На старой станции работает одна лампа.\n\nМара уже ждёт у колонны. Протягивает Лее миниатюрный наушник для связи, а Ноэль держит две настоящие чашки кофе.\n\nМара: Не надо пить. На случай, если вам захочется просто держать в руках что-то нормальное.\n\nЛея замечает, что на билете перестало гореть четвёртое имя. Зато на конверте с обратной стороны появился номер 7.\n\nМара: Сегодня заход под платформой. Мы входим вовремя, но выходим только после того, как узнаем, где Ника.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Станция метро · 23:56",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ночь пришла для города, хотя для Леи часы стояли весь день. На старой станции работает одна лампа.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/station.webp"
+          }
+        },
+        {
+          "text": "Мара уже ждёт у колонны. Протягивает Лее миниатюрный наушник для связи, а Ноэль держит две настоящие чашки кофе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/station.webp"
+          }
+        },
+        {
+          "text": "Не надо пить. На случай, если вам захочется просто держать в руках что-то нормальное.",
+          "speaker": "Мара",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/station.webp"
+          }
+        },
+        {
+          "text": "Лея замечает, что на билете перестало гореть четвёртое имя. Зато на конверте с обратной стороны появился номер 7.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/station.webp"
+          }
+        },
+        {
+          "text": "Сегодня заход под платформой. Мы входим вовремя, но выходим только после того, как узнаем, где Ника.",
+          "speaker": "Мара",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/station.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_platform"
+    },
+    {
+      "id": "e2_platform",
+      "kind": "narrative",
+      "text": "У закрытого технического тоннеля звучит музыка, будто кто-то подключил колонки прямо к рельсам. Дежурная лампа загорается ярко-розовым.\n\nНоэль делает шаг вперёд и останавливается, позволяя Лее первой решить, входить ли.\n\nНа билете: «Ночь № 2. Повторный вход».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Подземная платформа",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "У закрытого технического тоннеля звучит музыка, будто кто-то подключил колонки прямо к рельсам. Дежурная лампа загорается ярко-розовым.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-door.webp"
+          }
+        },
+        {
+          "text": "Ноэль делает шаг вперёд и останавливается, позволяя Лее первой решить, входить ли.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-door.webp"
+          }
+        },
+        {
+          "text": "На билете: «Ночь № 2. Повторный вход».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-door.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-witness",
+              "value": "sign"
+            }
+          ],
+          "nextSceneId": "e2_platform_part1_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-witness",
+              "value": "refuse"
+            }
+          ],
+          "nextSceneId": "e2_platform_part1_branch1"
+        }
+      ],
+      "nextSceneId": "e2_platform_part1_branch2"
+    },
+    {
+      "id": "e2_platform_part1_branch0",
+      "kind": "narrative",
+      "text": "Печать открывает дверь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Подземная платформа",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Печать открывает дверь.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-door.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-message",
+              "value": "answer"
+            }
+          ],
+          "nextSceneId": "e2_platform_part2_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-message",
+              "value": "ignore"
+            }
+          ],
+          "nextSceneId": "e2_platform_part2_branch1"
+        }
+      ],
+      "nextSceneId": "e2_platform_part3"
+    },
+    {
+      "id": "e2_platform_part1_branch1",
+      "kind": "narrative",
+      "text": "Она прикладывает к замку полоску бумаги с номером договора, и дверь отвечает.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Подземная платформа",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Она прикладывает к замку полоску бумаги с номером договора, и дверь отвечает.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-door.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-message",
+              "value": "answer"
+            }
+          ],
+          "nextSceneId": "e2_platform_part2_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-message",
+              "value": "ignore"
+            }
+          ],
+          "nextSceneId": "e2_platform_part2_branch1"
+        }
+      ],
+      "nextSceneId": "e2_platform_part3"
+    },
+    {
+      "id": "e2_platform_part1_branch2",
+      "kind": "narrative",
+      "text": "Лея подносит сам билет к замку, и дверь отвечает.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Подземная платформа",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея подносит сам билет к замку, и дверь отвечает.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-door.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-message",
+              "value": "answer"
+            }
+          ],
+          "nextSceneId": "e2_platform_part2_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-message",
+              "value": "ignore"
+            }
+          ],
+          "nextSceneId": "e2_platform_part2_branch1"
+        }
+      ],
+      "nextSceneId": "e2_platform_part3"
+    },
+    {
+      "id": "e2_platform_part2_branch0",
+      "kind": "narrative",
+      "text": "Лея вспоминает ответ незнакомца: «Тот, кто помнит, чем это закончилось». Сегодня сообщение появляется снова, но уже с одной строкой — «Седьмая дверь».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Подземная платформа",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея вспоминает ответ незнакомца: «Тот, кто помнит, чем это закончилось». Сегодня сообщение появляется снова, но уже с одной строкой — «Седьмая дверь».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-door.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_platform_part3"
+    },
+    {
+      "id": "e2_platform_part2_branch1",
+      "kind": "narrative",
+      "text": "Уведомление с неизвестного номера всё ещё непрочитано. Пикси касается носом экрана, и Лея замечает цифру семь без необходимости отвечать на сообщение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Подземная платформа",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Уведомление с неизвестного номера всё ещё непрочитано. Пикси касается носом экрана, и Лея замечает цифру семь без необходимости отвечать на сообщение.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-door.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_platform_part3"
+    },
+    {
+      "id": "e2_platform_part3",
+      "kind": "narrative",
+      "text": "Лея складывает билет вдвое. Пикси летит в щель прежде, чем дверь успевает распахнуться.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Подземная платформа",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея складывает билет вдвое. Пикси летит в щель прежде, чем дверь успевает распахнуться.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/platform-ajar.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_ballroom"
+    },
+    {
+      "id": "e2_ballroom",
+      "kind": "narrative",
+      "text": "Внутри не тот клуб. Вместо привычного танцпола — круглый зал, чёрные балконы и огромный диск светящегося пола. Люди танцуют парами, но никто не разговаривает.\n\nНа пульте Мары зажигается чужое имя. Она надевает наушники и несколько раз смотрит на часы.\n\nЛея видит женщину, которая каждые три шага поправляет серьгу. Мужчину, который бесконечно ищет свой потерянный бокал. Повторы слишком точные, чтобы быть случайными.\n\nНоэль: Не смотри долго на одного человека. Они думают, что это приглашение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Танцевальный зал",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Внутри не тот клуб. Вместо привычного танцпола — круглый зал, чёрные балконы и огромный диск светящегося пола. Люди танцуют парами, но никто не разговаривает.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        },
+        {
+          "text": "На пульте Мары зажигается чужое имя. Она надевает наушники и несколько раз смотрит на часы.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        },
+        {
+          "text": "Лея видит женщину, которая каждые три шага поправляет серьгу. Мужчину, который бесконечно ищет свой потерянный бокал. Повторы слишком точные, чтобы быть случайными.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        },
+        {
+          "text": "Не смотри долго на одного человека. Они думают, что это приглашение.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-noel",
+              "value": "silent"
+            }
+          ],
+          "nextSceneId": "e2_ballroom_part1_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-noel",
+              "value": "gaze"
+            }
+          ],
+          "nextSceneId": "e2_ballroom_part1_branch1"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-noel",
+              "value": "challenge"
+            }
+          ],
+          "nextSceneId": "e2_ballroom_part1_branch2"
+        }
+      ],
+      "nextSceneId": "e2_ballroom_part2"
+    },
+    {
+      "id": "e2_ballroom_part1_branch0",
+      "kind": "narrative",
+      "text": "Лея проверяет бумажный кружок, который Ноэль бросил ей первой ночью: дверь и цифра 7. Теперь понимает, зачем он просил молчать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Танцевальный зал",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея проверяет бумажный кружок, который Ноэль бросил ей первой ночью: дверь и цифра 7. Теперь понимает, зачем он просил молчать.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_ballroom_part2"
+    },
+    {
+      "id": "e2_ballroom_part1_branch1",
+      "kind": "narrative",
+      "text": "Лея ловит знакомый взгляд Ноэля, но не принимает его спокойствие за доказательство безопасности.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Танцевальный зал",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея ловит знакомый взгляд Ноэля, но не принимает его спокойствие за доказательство безопасности.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_ballroom_part2"
+    },
+    {
+      "id": "e2_ballroom_part1_branch2",
+      "kind": "narrative",
+      "text": "На пропуске ещё заметна тёплая полоска от вчерашнего вопроса. Ноэль поднимает руку, показывая, что сейчас не будет произносить её имя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Танцевальный зал",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На пропуске ещё заметна тёплая полоска от вчерашнего вопроса. Ноэль поднимает руку, показывая, что сейчас не будет произносить её имя.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_ballroom_part2"
+    },
+    {
+      "id": "e2_ballroom_part2",
+      "kind": "narrative",
+      "text": "На балконе мелькает Ника. Она не смотрит вниз.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Танцевальный зал",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На балконе мелькает Ника. Она не смотрит вниз.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_nika_balcony"
+    },
+    {
+      "id": "e2_nika_balcony",
+      "kind": "narrative",
+      "text": "Лея поднимается на балкон. Ника стоит у перил, в той же одежде. Волосы сухие, хотя Лея помнит, как они промокли по дороге.\n\nЛея: Ник!\n\nНика: Ты всё-таки пришла. Пожалуйста, не отдавай им твоё имя.\n\nОна тянется к Лее, и пальцы проходят сквозь руку. В зеркале за балконом двух девушек разделяет толстая чёрная линия.\n\nНика: Я видела тебя несколько раз сегодня. Но та Лея, которая приходила, уже не знала, как меня зовут.\n\nЛея: А ты помнишь?\n\nНика: Пока да. Но здесь нужно всё время повторять. Иначе забываешь даже собственный голос.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Балкон",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея поднимается на балкон. Ника стоит у перил, в той же одежде. Волосы сухие, хотя Лея помнит, как они промокли по дороге.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/balcony-before.webp"
+          }
+        },
+        {
+          "text": "Ник!",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/balcony-before.webp"
+          }
+        },
+        {
+          "text": "Ты всё-таки пришла. Пожалуйста, не отдавай им твоё имя.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/balcony-before.webp"
+          }
+        },
+        {
+          "text": "Она тянется к Лее, и пальцы проходят сквозь руку. В зеркале за балконом двух девушек разделяет толстая чёрная линия.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/balcony.webp"
+          }
+        },
+        {
+          "text": "Я видела тебя несколько раз сегодня. Но та Лея, которая приходила, уже не знала, как меня зовут.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/balcony.webp"
+          }
+        },
+        {
+          "text": "А ты помнишь?",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/balcony.webp"
+          }
+        },
+        {
+          "text": "Пока да. Но здесь нужно всё время повторять. Иначе забываешь даже собственный голос.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/balcony.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_dance_choice"
+    },
+    {
+      "id": "e2_dance_choice",
+      "kind": "narrative",
+      "text": "У лестницы появляется афиша: «Одна пара. Три такта. Вход во внутренний круг». Внутренний зал за стеклянными дверями, и там находится запись договора Ники.\n\nМара может дать сигнал с пульта. Ноэль может провести Лею через танец. Пикси показывает стремянку под балконом.\n\nКак попасть во внутренний круг?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "У лестницы появляется афиша: «Одна пара. Три такта. Вход во внутренний круг». Внутренний зал за стеклянными дверями, и там находится запись договора Ники.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        },
+        {
+          "text": "Мара может дать сигнал с пульта. Ноэль может провести Лею через танец. Пикси показывает стремянку под балконом.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        },
+        {
+          "text": "Как попасть во внутренний круг?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/ballroom.webp"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e2_dance_choice-noel",
+          "text": "Танцевать с Ноэлем, но не отдавать ему право решать за меня",
+          "nextSceneId": "e2_dance_noel",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-dance",
+              "value": "noel"
+            }
+          ]
+        },
+        {
+          "id": "e2_dance_choice-mara",
+          "text": "Следовать сигналам Мары и танцевать самостоятельно",
+          "nextSceneId": "e2_dance_mara",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-dance",
+              "value": "mara"
+            }
+          ]
+        },
+        {
+          "id": "e2_dance_choice-pixie",
+          "text": "Не участвовать. Найти технический проход с Пикси",
+          "nextSceneId": "e2_dance_pixie",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-dance",
+              "value": "pixie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2_dance_noel",
+      "kind": "narrative",
+      "text": "Ноэль протягивает ладонь, не приближаясь.\n\nНоэль: Можно?\n\nЛея сама кладёт руку в его. Он ведёт её к диску. Первый шаг совпадает с биением света, второй — чуть позже.\n\nНа третьем Ноэль не поворачивает её за руку. Просто шепчет: «Теперь сама». Лея разворачивается в обратную сторону.\n\nДиск на полу рассыпается на белые полосы. Она чувствует, как ненадолго исчезает давление клуба у запястья.\n\nНоэль: Я помню твои движения.\n\nЛея: Ты знаешь их от другой меня?\n\nОн опускает взгляд, разжимает пальцы, и она понимает: ответом на этот вопрос не должен быть танец.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Внутренний круг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ноэль протягивает ладонь, не приближаясь.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-noel-before.webp"
+          }
+        },
+        {
+          "text": "Можно?",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-noel-before.webp"
+          }
+        },
+        {
+          "text": "Лея сама кладёт руку в его. Он ведёт её к диску. Первый шаг совпадает с биением света, второй — чуть позже.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-noel.webp"
+          }
+        },
+        {
+          "text": "На третьем Ноэль не поворачивает её за руку. Просто шепчет: «Теперь сама». Лея разворачивается в обратную сторону.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-noel.webp"
+          }
+        },
+        {
+          "text": "Диск на полу рассыпается на белые полосы. Она чувствует, как ненадолго исчезает давление клуба у запястья.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/white-floor.webp"
+          }
+        },
+        {
+          "text": "Я помню твои движения.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/white-floor.webp"
+          }
+        },
+        {
+          "text": "Ты знаешь их от другой меня?",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/white-floor.webp"
+          }
+        },
+        {
+          "text": "Он опускает взгляд, разжимает пальцы, и она понимает: ответом на этот вопрос не должен быть танец.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-noel-after.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_inner"
+    },
+    {
+      "id": "e2_dance_mara",
+      "kind": "narrative",
+      "text": "Мара включает белый свет вместо розового. Несколько танцующих теряют ритм, оглядываются, но не останавливаются.\n\nЛея отмечает взглядом первую вспышку, вторую, третью. На третьей разворачивается. Никто её не ведёт.\n\nМара меняет направление пластинки. На секунду музыка звучит, как дождь по крыше трамвая.\n\nСтена сдвигается. Мара не может уйти от пульта — её смена ещё продолжается, — но показывает Лее большим пальцем на проход.\n\nЛея улыбкой благодарит её. Это не победа над всем клубом, только один открытый проход.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Танцпол",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара включает белый свет вместо розового. Несколько танцующих теряют ритм, оглядываются, но не останавливаются.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/white-floor.webp"
+          }
+        },
+        {
+          "text": "Лея отмечает взглядом первую вспышку, вторую, третью. На третьей разворачивается. Никто её не ведёт.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-mara.webp"
+          }
+        },
+        {
+          "text": "Мара меняет направление пластинки. На секунду музыка звучит, как дождь по крыше трамвая.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-mara.webp"
+          }
+        },
+        {
+          "text": "Стена сдвигается. Мара не может уйти от пульта — её смена ещё продолжается, — но показывает Лее большим пальцем на проход.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-mara.webp"
+          }
+        },
+        {
+          "text": "Лея улыбкой благодарит её. Это не победа над всем клубом, только один открытый проход.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/dance-mara.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_inner"
+    },
+    {
+      "id": "e2_dance_pixie",
+      "kind": "narrative",
+      "text": "Пикси цепляется лапками за металлическую стойку. Из темноты слышно три удара, затем один обратный.\n\nЛея крадётся по узкому мостку, который огибает танцпол. Отсюда видны не лица, а пол: световые полосы сходятся к единственной двери.\n\nНа последней перекладине её ждёт отверстие диаметром с серебряный жетон.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Под балконом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Пикси цепляется лапками за металлическую стойку. Из темноты слышно три удара, затем один обратный.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/catwalk.webp"
+          }
+        },
+        {
+          "text": "Лея крадётся по узкому мостку, который огибает танцпол. Отсюда видны не лица, а пол: световые полосы сходятся к единственной двери.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/catwalk.webp"
+          }
+        },
+        {
+          "text": "На последней перекладине её ждёт отверстие диаметром с серебряный жетон.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/catwalk.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-guide",
+              "value": "pixie_path"
+            }
+          ],
+          "nextSceneId": "e2_dance_pixie_part1_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e2-entry",
+              "value": "pixie"
+            }
+          ],
+          "nextSceneId": "e2_dance_pixie_part1_branch0"
+        }
+      ],
+      "nextSceneId": "e2_dance_pixie_part1_branch1"
+    },
+    {
+      "id": "e2_dance_pixie_part1_branch0",
+      "kind": "narrative",
+      "text": "Лея вставляет жетон с цифрой 7 и поворачивает против первого движения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Под балконом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея вставляет жетон с цифрой 7 и поворачивает против первого движения.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/catwalk.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_dance_pixie_part2"
+    },
+    {
+      "id": "e2_dance_pixie_part1_branch1",
+      "kind": "narrative",
+      "text": "Пикси подталкивает лежащую рядом старую круглую крышку от замка. Лея вставляет её в отверстие и поворачивает против первого движения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Под балконом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Пикси подталкивает лежащую рядом старую круглую крышку от замка. Лея вставляет её в отверстие и поворачивает против первого движения.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/catwalk.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_dance_pixie_part2"
+    },
+    {
+      "id": "e2_dance_pixie_part2",
+      "kind": "narrative",
+      "text": "Секция стены открывается. Она смотрит вниз на танцующих: ни разу не поставила себя в пару, и клуб не смог заставить её следовать его фигуре.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Под балконом",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Секция стены открывается. Она смотрит вниз на танцующих: ни разу не поставила себя в пару, и клуб не смог заставить её следовать его фигуре.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/catwalk-open.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_inner"
+    },
+    {
+      "id": "e2_inner",
+      "kind": "narrative",
+      "text": "За внутренней дверью нет зала. Пыльные костюмы висят на рейлах. Под одной из вешалок — коробка с чужими браслетами.\n\nНика стоит по другую сторону стеклянной витрины. В пальцах у неё маленький ножничный секатор, которым она разрезает бумажные ярлыки на одежде.\n\nНика: Я пытаюсь найти своё имя. Его как будто пришили к одному из костюмов.\n\nЛея достаёт браслет. Витрина отзывается звоном.\n\nНика: Не давай его никому. Мне кажется, это единственное, что они ещё не умеют подделывать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Склад костюмов",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "За внутренней дверью нет зала. Пыльные костюмы висят на рейлах. Под одной из вешалок — коробка с чужими браслетами.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-before.webp"
+          }
+        },
+        {
+          "text": "Ника стоит по другую сторону стеклянной витрины. В пальцах у неё маленький ножничный секатор, которым она разрезает бумажные ярлыки на одежде.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp"
+          }
+        },
+        {
+          "text": "Я пытаюсь найти своё имя. Его как будто пришили к одному из костюмов.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp"
+          }
+        },
+        {
+          "text": "Лея достаёт браслет. Витрина отзывается звоном.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp"
+          }
+        },
+        {
+          "text": "Не давай его никому. Мне кажется, это единственное, что они ещё не умеют подделывать.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_labels"
+    },
+    {
+      "id": "e2_labels",
+      "kind": "narrative",
+      "text": "Из коробок выступают свёрнутые ленты с именами. На одной из них написано: «Ника. Желание: ночь без обязательств. Взыскание: следующий рассвет».\n\nЕсть дата, место, цена. Нет только подписи человека, который оплатил вход в клуб.\n\nЛея смотрит на другую ленту. «Лея. Повторный вход. Свидетель».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Зал ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Из коробок выступают свёрнутые ленты с именами. На одной из них написано: «Ника. Желание: ночь без обязательств. Взыскание: следующий рассвет».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels.webp"
+          }
+        },
+        {
+          "text": "Есть дата, место, цена. Нет только подписи человека, который оплатил вход в клуб.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels.webp"
+          }
+        },
+        {
+          "text": "Лея смотрит на другую ленту. «Лея. Повторный вход. Свидетель».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-witness",
+              "value": "sign"
+            }
+          ],
+          "nextSceneId": "e2_labels_part1_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-witness",
+              "value": "refuse"
+            }
+          ],
+          "nextSceneId": "e2_labels_part1_branch1"
+        }
+      ],
+      "nextSceneId": "e2_labels_part1_branch2"
+    },
+    {
+      "id": "e2_labels_part1_branch0",
+      "kind": "narrative",
+      "text": "В графе уже стоит её подпись. Рядом клуб пытается дописать новые обязательства, которых она не принимала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Зал ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В графе уже стоит её подпись. Рядом клуб пытается дописать новые обязательства, которых она не принимала.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_labels_part2"
+    },
+    {
+      "id": "e2_labels_part1_branch1",
+      "kind": "narrative",
+      "text": "В графе свидетеля стоит знак вопроса — клуб всё ещё пытается назначить ей эту роль.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Зал ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В графе свидетеля стоит знак вопроса — клуб всё ещё пытается назначить ей эту роль.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_labels_part2"
+    },
+    {
+      "id": "e2_labels_part1_branch2",
+      "kind": "narrative",
+      "text": "В графе виден непонятный знак. Лея не принимает его за свою подпись.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Зал ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В графе виден непонятный знак. Лея не принимает его за свою подпись.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_labels_part2"
+    },
+    {
+      "id": "e2_labels_part2",
+      "kind": "narrative",
+      "text": "Ноэль убирает руку от витрины. Его имя на ленте вырезано полностью.\n\nМара в наушнике: Лея, не снимай ярлык, пока не знаешь, что его держит.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Зал ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ноэль убирает руку от витрины. Его имя на ленте вырезано полностью.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        },
+        {
+          "text": "Мара в наушнике: Лея, не снимай ярлык, пока не знаешь, что его держит.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_label_choice"
+    },
+    {
+      "id": "e2_label_choice",
+      "kind": "narrative",
+      "text": "С полки медленно сползает лента с именем Ники. Если она упадёт в отверстие в полу, договор исчезнет из видимых записей. Сам долг может остаться.\n\nЧто делать в первую очередь?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Зал ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "С полки медленно сползает лента с именем Ники. Если она упадёт в отверстие в полу, договор исчезнет из видимых записей. Сам долг может остаться.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        },
+        {
+          "text": "Что делать в первую очередь?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e2_label_choice-copy",
+          "text": "Сохранить полную копию договора Ники",
+          "nextSceneId": "e2_copy",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-record",
+              "value": "copy"
+            }
+          ]
+        },
+        {
+          "id": "e2_label_choice-cut",
+          "text": "Освободить Нику от ярлыка прямо сейчас",
+          "nextSceneId": "e2_cut",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-record",
+              "value": "cut"
+            }
+          ]
+        },
+        {
+          "id": "e2_label_choice-ledger",
+          "text": "Запомнить номера соседних договоров, чтобы найти источник",
+          "nextSceneId": "e2_ledger",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-record",
+              "value": "ledger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2_copy",
+      "kind": "narrative",
+      "text": "Лея кладёт пустой лист под ленту и обводит рельеф карандашом, найденным среди портновских инструментов. Телефонные фотографии уже исчезали; теперь она делает физическую копию.\n\nЛиния подписи не заполнена. Внизу виден знак, напоминающий два полукруга с зазором между ними.\n\nНика: Меня же не было в комнате с книгой. Никто не предупредил о цене.\n\nЛея: Значит, у нас есть запись желания и цены, но нет доказательства, что ты согласилась на обе вещи.\n\nНа копии остаётся время 00:00. Это бумажная улика, которую клубу сложнее стереть.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Подсобка ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея кладёт пустой лист под ленту и обводит рельеф карандашом, найденным среди портновских инструментов. Телефонные фотографии уже исчезали; теперь она делает физическую копию.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/label-copy.webp"
+          }
+        },
+        {
+          "text": "Линия подписи не заполнена. Внизу виден знак, напоминающий два полукруга с зазором между ними.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/label-copy.webp"
+          }
+        },
+        {
+          "text": "Меня же не было в комнате с книгой. Никто не предупредил о цене.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/label-copy.webp"
+          }
+        },
+        {
+          "text": "Значит, у нас есть запись желания и цены, но нет доказательства, что ты согласилась на обе вещи.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/label-copy.webp"
+          }
+        },
+        {
+          "text": "На копии остаётся время 00:00. Это бумажная улика, которую клубу сложнее стереть.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/label-copy.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_pull"
+    },
+    {
+      "id": "e2_cut",
+      "kind": "narrative",
+      "text": "Лея берёт секатор и режет крепление ленты. Ника на мгновение проступает рядом с ней, становится тёплой и живой. Девушки успевают крепко сжать руки.\n\nСвет над витриной гаснет. Лента сама втягивается в стену, а Ника снова становится прозрачной.\n\nНа её ладони остаётся тонкий чёрный след. Лея понимает: отрезать ярлык недостаточно, нужно найти саму запись.\n\nНика: Не ругай себя. Теперь мы хотя бы знаем, что меня ещё можно вернуть.\n\nВ обрывке крепления застрял кусочек ленты. На нём — номер и пустая клетка согласия.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Подсобка ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея берёт секатор и режет крепление ленты. Ника на мгновение проступает рядом с ней, становится тёплой и живой. Девушки успевают крепко сжать руки.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cut-embrace.webp"
+          }
+        },
+        {
+          "text": "Свет над витриной гаснет. Лента сама втягивается в стену, а Ника снова становится прозрачной.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp"
+          }
+        },
+        {
+          "text": "На её ладони остаётся тонкий чёрный след. Лея понимает: отрезать ярлык недостаточно, нужно найти саму запись.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp"
+          }
+        },
+        {
+          "text": "Не ругай себя. Теперь мы хотя бы знаем, что меня ещё можно вернуть.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp"
+          }
+        },
+        {
+          "text": "В обрывке крепления застрял кусочек ленты. На нём — номер и пустая клетка согласия.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/costumes-nika.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_pull"
+    },
+    {
+      "id": "e2_ledger",
+      "kind": "narrative",
+      "text": "Лея видит соседние ленты: у каждой свой должник, но на нижнем краю повторяется один и тот же номер кассы.\n\nОна переписывает три номера. В одном договоре желание уже исполнено, а «взыскание» повторяется каждый день. Это невозможно, если платить только следующим рассветом.\n\nНика замечает, что её номер расположен рядом с вырезанной лентой Ноэля.\n\nНика: Ты его знаешь?\n\nЛея: Пока не знаю. Но у меня есть вопрос, который невозможно будет обойти.\n\nОна успевает скопировать также номер Ники, прежде чем полка втягивается в стену.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Подсобка ярлыков",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея видит соседние ленты: у каждой свой должник, но на нижнем краю повторяется один и тот же номер кассы.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        },
+        {
+          "text": "Она переписывает три номера. В одном договоре желание уже исполнено, а «взыскание» повторяется каждый день. Это невозможно, если платить только следующим рассветом.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        },
+        {
+          "text": "Ника замечает, что её номер расположен рядом с вырезанной лентой Ноэля.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        },
+        {
+          "text": "Ты его знаешь?",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        },
+        {
+          "text": "Пока не знаю. Но у меня есть вопрос, который невозможно будет обойти.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        },
+        {
+          "text": "Она успевает скопировать также номер Ники, прежде чем полка втягивается в стену.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/labels-table.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_pull"
+    },
+    {
+      "id": "e2_pull",
+      "kind": "narrative",
+      "text": "Ника оборачивается. За стеклом теперь не подсобка, а улица перед рассветом.\n\nОна просовывает руку сквозь трещину — впервые без отражения. Лея хватает её, и девушки пробуют выйти вместе. По стене бегут чёрные полосы.\n\nНика: Не отпускай.\n\nЕё пальцы становятся холодными. Лея слышит собственный голос из другой стороны стены: «Не та дверь!»\n\nНоэль успевает закрыть створку перед невидимой волной. Лея всё ещё держит руку подруги. Затем Ника исчезает, оставляя отпечаток пальцев на стекле.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Стеклянный переход",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника оборачивается. За стеклом теперь не подсобка, а улица перед рассветом.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/glass-exit.webp"
+          }
+        },
+        {
+          "text": "Она просовывает руку сквозь трещину — впервые без отражения. Лея хватает её, и девушки пробуют выйти вместе. По стене бегут чёрные полосы.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/glass-reach.webp"
+          }
+        },
+        {
+          "text": "Не отпускай.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/glass-reach.webp"
+          }
+        },
+        {
+          "text": "Её пальцы становятся холодными. Лея слышит собственный голос из другой стороны стены: «Не та дверь!»",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/glass-reach.webp"
+          }
+        },
+        {
+          "text": "Ноэль успевает закрыть створку перед невидимой волной. Лея всё ещё держит руку подруги. Затем Ника исчезает, оставляя отпечаток пальцев на стекле.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/glass-empty.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_staff"
+    },
+    {
+      "id": "e2_staff",
+      "kind": "narrative",
+      "text": "Мара выходит из маленького звукоизолированного короба. Она бледна, но наушники наконец сняты: промежуток между треками позволяет ей ненадолго выйти из смены.\n\nМара: Клуб умеет показывать выход, который не ведёт наружу. Настоящий проход не отражает того, кто уже должен рассвет.\n\nЛея: Тогда почему Ноэль есть в зале, а его имени нет?\n\nНоэль долго молчит. В аппаратной поёт кассета, записанная накануне. Среди звуков — чей-то смех и тихое «да».\n\nНоэль: Потому что моя запись — не договор на одну ночь. Я когда-то подписал продление.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Служебная аппаратная",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара выходит из маленького звукоизолированного короба. Она бледна, но наушники наконец сняты: промежуток между треками позволяет ей ненадолго выйти из смены.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Клуб умеет показывать выход, который не ведёт наружу. Настоящий проход не отражает того, кто уже должен рассвет.",
+          "speaker": "Мара",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Тогда почему Ноэль есть в зале, а его имени нет?",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Ноэль долго молчит. В аппаратной поёт кассета, записанная накануне. Среди звуков — чей-то смех и тихое «да».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Потому что моя запись — не договор на одну ночь. Я когда-то подписал продление.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_truth_choice"
+    },
+    {
+      "id": "e2_truth_choice",
+      "kind": "narrative",
+      "text": "Ноэль открывает футляр кассеты. Внутри вырезка из газеты без фотографии. Он не тянется к Лее, но впервые не прячет бумагу.\n\nМара показывает на указатель «Последний выход». Пикси метит когтем край билета — до закрытия немного.\n\nЧто попросить у Ноэля сейчас?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Аппаратная",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ноэль открывает футляр кассеты. Внутри вырезка из газеты без фотографии. Он не тянется к Лее, но впервые не прячет бумагу.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Мара показывает на указатель «Последний выход». Пикси метит когтем край билета — до закрытия немного.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Что попросить у Ноэля сейчас?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e2_truth_choice-truth",
+          "text": "Расскажи о своём договоре. Без оправданий",
+          "nextSceneId": "e2_noel_truth",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-noel",
+              "value": "truth"
+            }
+          ]
+        },
+        {
+          "id": "e2_truth_choice-action",
+          "text": "Помоги Нике сейчас. Остальное потом",
+          "nextSceneId": "e2_noel_action",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e2-noel",
+              "value": "action"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2_noel_truth",
+      "kind": "narrative",
+      "text": "Ноэль: Я попросил не терять голос, когда однажды думал, что больше никогда не смогу выйти на сцену.\n\nЛея: И они забрали рассвет.\n\nНоэль: Сначала один. Потом обещали вернуть его, если я продолжу петь здесь. Я соглашался, пока клуб не начал решать, чьи имена я буду произносить.\n\nОн показывает вырезку. На ней его тень стоит рядом с микрофоном, но лица не видно.\n\nНоэль: Вчера я назвал тебя потому, что видел твоё имя раньше. Ты не обязана верить мне из-за того, что я знаю его.\n\nЛея складывает вырезку. Его ошибка не отменяет возможность исправить её, но и не делает доверие обязательным.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Аппаратная",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я попросил не терять голос, когда однажды думал, что больше никогда не смогу выйти на сцену.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "И они забрали рассвет.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Сначала один. Потом обещали вернуть его, если я продолжу петь здесь. Я соглашался, пока клуб не начал решать, чьи имена я буду произносить.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Он показывает вырезку. На ней его тень стоит рядом с микрофоном, но лица не видно.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Вчера я назвал тебя потому, что видел твоё имя раньше. Ты не обязана верить мне из-за того, что я знаю его.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Лея складывает вырезку. Его ошибка не отменяет возможность исправить её, но и не делает доверие обязательным.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_corridor"
+    },
+    {
+      "id": "e2_noel_action",
+      "kind": "narrative",
+      "text": "Лея: Не сейчас. Покажи, как пройти к реестру.\n\nНоэль кивает. Он не рассказывает о прошлом против её воли и разворачивает схему задней панели.\n\nНоэль: Из зала договоров есть коридор с зеркалами. Только там можно найти настоящую запись, а не ярлыки. На каждом зеркале стоит мой номер смены.\n\nОн снимает с кассеты серебряную защёлку.\n\nНоэль: Не обещай мне ничего за помощь. Просто проверь, подойдёт ли это к замку.\n\nЛея убирает её в карман. Она вправе задать оставшиеся вопросы позже.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Аппаратная",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Не сейчас. Покажи, как пройти к реестру.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Ноэль кивает. Он не рассказывает о прошлом против её воли и разворачивает схему задней панели.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Из зала договоров есть коридор с зеркалами. Только там можно найти настоящую запись, а не ярлыки. На каждом зеркале стоит мой номер смены.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Он снимает с кассеты серебряную защёлку.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Не обещай мне ничего за помощь. Просто проверь, подойдёт ли это к замку.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        },
+        {
+          "text": "Лея убирает её в карман. Она вправе задать оставшиеся вопросы позже.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/staff-booth.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_corridor"
+    },
+    {
+      "id": "e2_corridor",
+      "kind": "narrative",
+      "text": "Все четверо доходят до двери № 7. Вокруг неё следы старых билетов, будто дверь годами заклеивали и отклеивали.\n\nПикси вцепляется в рукав Леи. Дверь реагирует на тишину после третьего такта.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Технический коридор",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Все четверо доходят до двери № 7. Вокруг неё следы старых билетов, будто дверь годами заклеивали и отклеивали.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/corridor.webp"
+          }
+        },
+        {
+          "text": "Пикси вцепляется в рукав Леи. Дверь реагирует на тишину после третьего такта.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/corridor.webp"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-guide",
+              "value": "pixie_path"
+            }
+          ],
+          "nextSceneId": "e2_corridor_part1_branch0"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e2-entry",
+              "value": "pixie"
+            }
+          ],
+          "nextSceneId": "e2_corridor_part1_branch0"
+        }
+      ],
+      "nextSceneId": "e2_corridor_part1_branch1"
+    },
+    {
+      "id": "e2_corridor_part1_branch0",
+      "kind": "narrative",
+      "text": "Мара прикладывает к замку найденный жетон.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Технический коридор",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара прикладывает к замку найденный жетон.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/corridor.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_corridor_part2"
+    },
+    {
+      "id": "e2_corridor_part1_branch1",
+      "kind": "narrative",
+      "text": "Мара достаёт из кармана служебную серебряную защёлку и передаёт Ноэлю. Он отпирает замок.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Технический коридор",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара достаёт из кармана служебную серебряную защёлку и передаёт Ноэлю. Он отпирает замок.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/corridor.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_corridor_part2"
+    },
+    {
+      "id": "e2_corridor_part2",
+      "kind": "narrative",
+      "text": "Из-за неё слышен знакомый голос.\n\nГолос Леи: Пожалуйста. Не открывай.\n\nНа этот раз голос не предостерегает от двери. Он предупреждает о том, что кто-то стоит по другую сторону.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Технический коридор",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Из-за неё слышен знакомый голос.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/corridor.webp"
+          }
+        },
+        {
+          "text": "Пожалуйста. Не открывай.",
+          "speaker": "Голос Леи",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/corridor.webp"
+          }
+        },
+        {
+          "text": "На этот раз голос не предостерегает от двери. Он предупреждает о том, что кто-то стоит по другую сторону.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/corridor.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_archive"
+    },
+    {
+      "id": "e2_archive",
+      "kind": "narrative",
+      "text": "В комнате шесть полноразмерных зеркал и одно пустое место в стене. На стекле нет отражений Мары и Ноэля. Ника за дверью тоже не отражается.\n\nЛея видит себя. На руке у отражения нет браслета. Оно поворачивает голову на звук, которого Лея не слышит, открывает рот.\n\n«Не повторяй за мной» — беззвучно говорит другая Лея.\n\nЗатем отражение прижимает к стеклу обгоревший билет. На нём видны три слова: «ГОЛОС. СВИДЕТЕЛЬ. ВЫХОД».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Зеркальная галерея",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В комнате шесть полноразмерных зеркал и одно пустое место в стене. На стекле нет отражений Мары и Ноэля. Ника за дверью тоже не отражается.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-empty.webp"
+          }
+        },
+        {
+          "text": "Лея видит себя. На руке у отражения нет браслета. Оно поворачивает голову на звук, которого Лея не слышит, открывает рот.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-other-before.webp"
+          }
+        },
+        {
+          "text": "«Не повторяй за мной» — беззвучно говорит другая Лея.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-other-before.webp"
+          }
+        },
+        {
+          "text": "Затем отражение прижимает к стеклу обгоревший билет. На нём видны три слова: «ГОЛОС. СВИДЕТЕЛЬ. ВЫХОД».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirrors.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_mirror_clock"
+    },
+    {
+      "id": "e2_mirror_clock",
+      "kind": "narrative",
+      "text": "Часы впервые показывают не 05:12. Четыре цифры меняются: 05:11, 05:10, 05:09. Лее кажется, будто время идёт назад только внутри зеркала.\n\nДругая Лея стучит по стеклу. Два раза. Потом разжимает руку. Точно так вчера Пикси расправлял крылья.\n\nНа противоположной стороне галереи появляется тёмная фигура. Она похожа на гостя в пальто, но у неё вместо лица пустая полоска бумаги.\n\nМара: Это тот, кто обслуживает кассу. Если он тебя увидит, не называй своё желание.\n\nНо фигура поворачивает голову и произносит:\n\nКассир: Лея. Вы просрочили утро.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Зеркальная галерея",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Часы впервые показывают не 05:12. Четыре цифры меняются: 05:11, 05:10, 05:09. Лее кажется, будто время идёт назад только внутри зеркала.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-other-before.webp"
+          }
+        },
+        {
+          "text": "Другая Лея стучит по стеклу. Два раза. Потом разжимает руку. Точно так вчера Пикси расправлял крылья.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-other-before.webp"
+          }
+        },
+        {
+          "text": "На противоположной стороне галереи появляется тёмная фигура. Она похожа на гостя в пальто, но у неё вместо лица пустая полоска бумаги.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cashier-v2.webp"
+          }
+        },
+        {
+          "text": "Это тот, кто обслуживает кассу. Если он тебя увидит, не называй своё желание.",
+          "speaker": "Мара",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cashier-v2.webp"
+          }
+        },
+        {
+          "text": "Но фигура поворачивает голову и произносит:",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cashier-v2.webp"
+          }
+        },
+        {
+          "text": "Лея. Вы просрочили утро.",
+          "speaker": "Кассир",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/cashier-v2.webp"
+          }
+        }
+      ],
+      "nextSceneId": "e2_end"
+    },
+    {
+      "id": "e2_end",
+      "kind": "terminal",
+      "text": "Другая Лея торопливо пишет на стекле пальцем: «Я вышла. Она — нет».\n\nБуквы у неё расплываются. Она добавляет последнюю строку: «НАЙДИ ДЕВУШКУ, КОТОРАЯ ТЕБЯ НЕ ПОМНИТ».\n\nНа секунду стекло становится прозрачным. За ним Лея видит себя в той же винтажной куртке, только на внутренней стороне запястья нет ни серебряной печати, ни шрама.\n\nКто-то оттуда поднимает точно такой же телефон. Время вызова 05:12.\n\nИ Лея понимает: это не воспоминание о прошлом. Это ещё одна ночь, которая пытается достучаться до неё сейчас.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Седьмое зеркало",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Другая Лея торопливо пишет на стекле пальцем: «Я вышла. Она — нет».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-other-before.webp"
+          }
+        },
+        {
+          "text": "Буквы у неё расплываются. Она добавляет последнюю строку: «НАЙДИ ДЕВУШКУ, КОТОРАЯ ТЕБЯ НЕ ПОМНИТ».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-other-before.webp"
+          }
+        },
+        {
+          "text": "На секунду стекло становится прозрачным. За ним Лея видит себя в той же винтажной куртке, только на внутренней стороне запястья нет ни серебряной печати, ни шрама.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-other-before.webp"
+          }
+        },
+        {
+          "text": "Кто-то оттуда поднимает точно такой же телефон. Время вызова 05:12.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-phone.webp"
+          }
+        },
+        {
+          "text": "И Лея понимает: это не воспоминание о прошлом. Это ещё одна ночь, которая пытается достучаться до неё сейчас.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep2/mirror-phone.webp"
+          }
+        }
+      ]
+    }
+  ]
+}

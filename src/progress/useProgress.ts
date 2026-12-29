@@ -4,13 +4,17 @@ import { trackEvent } from '../analytics/events';
 import { getStoryEpisode, getStoryRuntime } from '../story/stories';
 import { createProgressMachine, progressFromDto, type ProgressState } from './model';
 import { normalizeEpisode2Progress } from './legacyEpisode2';
+import { recentStory, toReaderProgress, type ReaderProgress } from './readerProgress';
+import type { ProgressDto } from '../api/types';
 
 type ProgressStatus = 'loading' | 'ready' | 'saving' | 'error';
 type Operation = 'advance' | 'choose' | 'nextEpisode';
 
-export function useProgress(initData: string, storyId = 'last-online'): {
+export function useProgress(initData: string, storyId: string | null = 'last-online'): {
   status: ProgressStatus;
   state: ProgressState | null;
+  activeStoryId: string | null;
+  storyProgress?: ReaderProgress;
   season1Owned: boolean;
   season1PriceStars: number;
   episodeRewindPriceStars: number;
@@ -22,10 +26,12 @@ export function useProgress(initData: string, storyId = 'last-online'): {
   retry(): Promise<void>;
   refreshOwnership(): Promise<boolean>;
 } {
-  const story = getStoryRuntime(storyId);
   const [status, setStatus] = useState<ProgressStatus>('loading');
   const [state, setState] = useState<ProgressState | null>(null);
   const [loadedStoryId, setLoadedStoryId] = useState<string | null>(null);
+  const [loadedIdentity, setLoadedIdentity] = useState<string | null>(null);
+  const [storyProgress, setStoryProgress] = useState<ReaderProgress>();
+  const story = getStoryRuntime(storyId ?? loadedStoryId ?? 'last-online');
   const [season1Owned, setSeason1Owned] = useState(false);
   const [season1PriceStars, setSeason1PriceStars] = useState(149);
   const [episodeRewindPriceStars, setEpisodeRewindPriceStars] = useState(49);
@@ -43,11 +49,28 @@ export function useProgress(initData: string, storyId = 'last-online'): {
     setEpisodeRewindPriceStars(payload.episodeRewindPriceStars ?? 49);
   }
 
-  function normalizeProgress(progress: Awaited<ReturnType<typeof loadProgress>> | null, episode: ReturnType<typeof getStoryEpisode>) {
+  function normalizeProgress(progress: Awaited<ReturnType<typeof loadProgress>> | null, episode: ReturnType<typeof getStoryEpisode>, story: ReturnType<typeof getStoryRuntime>) {
     if (progress && (progress.storyId !== story.id || progress.seasonId !== story.seasonId)) {
       throw new Error('Progress identity mismatch');
     }
     return story.id === 'last-online' ? normalizeEpisode2Progress(progress, episode) : progress;
+  }
+
+  function updateSummary(summary: ReaderProgress | undefined, id: string, raw: ProgressDto | null): ReaderProgress | undefined {
+    if (summary === undefined) return undefined;
+    const updated = {...summary};
+    delete updated[id];
+    return raw ? {...updated,...toReaderProgress([raw])} : updated;
+  }
+
+  function saveCheckpoint(progress: ProgressDto) {
+    const generation = generationRef.current;
+    return saveProgress(initData, progress).then(saved => {
+      if (generation === generationRef.current && saved.storyId === progress.storyId && saved.seasonId === progress.seasonId && saved.episodeId === progress.episodeId) {
+        setStoryProgress(previous => updateSummary(previous, saved.storyId, saved));
+      }
+      return saved;
+    });
   }
 
   useEffect(() => {
@@ -57,6 +80,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
     machineRef.current = null;
     pendingAnalyticsRef.current = null;
     setLoadedStoryId(null);
+    setStoryProgress(undefined);
     setState(null);
     setStatus('loading');
 
@@ -67,6 +91,8 @@ export function useProgress(initData: string, storyId = 'last-online'): {
         if (inFlight.current) await inFlight.current.catch(() => undefined);
         if (!active) return;
         const payload = await bootstrap(initData);
+        const summary = Array.isArray(payload.storyProgress) ? toReaderProgress(payload.storyProgress) : undefined;
+        const story = getStoryRuntime(storyId ?? recentStory(summary) ?? 'last-online');
         const [rawProgress, access] = story.id === 'last-online'
           ? [payload.progress, payload] as const
           : await Promise.all([
@@ -75,19 +101,21 @@ export function useProgress(initData: string, storyId = 'last-online'): {
             ]);
         if (!active) return;
         const episode = getStoryEpisode(story.id, rawProgress?.episodeId);
-        const initial = progressFromDto(normalizeProgress(rawProgress, episode), episode);
+        const initial = progressFromDto(normalizeProgress(rawProgress, episode, story), episode);
         machineRef.current = createProgressMachine({
           episode: story.firstEpisode,
           episodes: story.episodes,
           storyId: story.id,
           seasonId: story.seasonId,
           initial,
-          save: (progress) => saveProgress(initData, progress),
+          save: saveCheckpoint,
         });
         configureAccess(access);
         setAdminAnalytics(payload.adminAnalytics===true);
         setState(initial);
+        setStoryProgress(updateSummary(summary, story.id, rawProgress));
         setLoadedStoryId(story.id);
+        setLoadedIdentity(initData);
         setStatus('ready');
       } catch {
         if (active) setStatus('error');
@@ -107,7 +135,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
     setSeason1PriceStars(payment.priceStars);
     setEpisodeRewindPriceStars(payment.episodeRewindPriceStars ?? 49);
     return payment.season1Owned;
-  }, [initData, storyId]);
+  }, [initData, story.id]);
 
   const run = useCallback((operation: Operation | 'retry', choiceId?: string): Promise<void> => {
     if (inFlight.current) return inFlight.current;
@@ -158,7 +186,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
       }
     })();
     return inFlight.current;
-  }, [storyId]);
+  }, [story.id]);
 
   const reload = useCallback(async (): Promise<void> => {
     const generation = generationRef.current;
@@ -167,6 +195,7 @@ export function useProgress(initData: string, storyId = 'last-online'): {
     setStatus('loading');
     try {
       const payload = await bootstrap(initData);
+      const summary = Array.isArray(payload.storyProgress) ? toReaderProgress(payload.storyProgress) : undefined;
       const [rawProgress, access] = story.id === 'last-online'
         ? [payload.progress, payload] as const
         : await Promise.all([
@@ -175,31 +204,35 @@ export function useProgress(initData: string, storyId = 'last-online'): {
           ]);
       if (generation !== generationRef.current) return;
       const episode = getStoryEpisode(story.id, rawProgress?.episodeId);
-      const initial = progressFromDto(normalizeProgress(rawProgress, episode), episode);
+      const initial = progressFromDto(normalizeProgress(rawProgress, episode, story), episode);
       machineRef.current = createProgressMachine({
         episode: story.firstEpisode,
         episodes: story.episodes,
         storyId: story.id,
         seasonId: story.seasonId,
         initial,
-        save: (progress) => saveProgress(initData, progress),
+        save: saveCheckpoint,
       });
       pendingAnalyticsRef.current = null;
       configureAccess(access);
       setAdminAnalytics(payload.adminAnalytics===true);
       setState(initial);
+      setStoryProgress(updateSummary(summary, story.id, rawProgress));
       setLoadedStoryId(story.id);
+      setLoadedIdentity(initData);
       setStatus('ready');
     } catch (error) {
       if (generation !== generationRef.current) return;
       setStatus('error');
       throw error;
     }
-  }, [initData, storyId]);
+  }, [initData, story.id]);
 
   return {
     status,
-    state: loadedStoryId === storyId ? state : null,
+    state: loadedIdentity === initData && loadedStoryId && (storyId === null || loadedStoryId === storyId) ? state : null,
+    activeStoryId: loadedStoryId,
+    storyProgress: loadedIdentity === initData ? storyProgress : undefined,
     season1Owned,
     adminAnalytics,
     season1PriceStars,

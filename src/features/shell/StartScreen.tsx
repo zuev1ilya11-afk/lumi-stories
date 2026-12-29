@@ -1,4 +1,7 @@
-import { useState } from 'react';
+import {SoundSettings} from '../audio/SoundControl';
+import {useReaderAudio} from '../audio/useReaderAudio';
+import { HomeWaterSurface } from './homeArt/HomeWaterSurface';
+import { useEffect, useId, useState } from 'react';
 import { LANGUAGES, getLanguage, setLanguage, tr, useLanguage } from '../../i18n/language';
 import { localizedStory } from '../../i18n/catalog';
 import { useReducedMotion } from '../story/useReducedMotion';
@@ -6,9 +9,11 @@ import { useInterfacePreference } from '../../interfacePreferences';
 import { publicAsset } from '../../publicAsset';
 import { STORY_CATALOG, getStoryCatalogEntry } from '../../story/catalog';
 import { getEpisodeNumber } from '../../story/episodes';
+import { isCompleted, recentStory, type ReaderProgress } from '../../progress/readerProgress';
 
 type StartScreenProps = {
   onStart(): void;
+  onHomeStart?(): void;
   initialTab?: StartTab;
   onOpenStory?(storyId: string): void;
   userDisplayName?: string;
@@ -16,6 +21,7 @@ type StartScreenProps = {
   currentStoryId?: string;
   currentEpisodeId?: string;
   currentEpisodeCompleted?: boolean;
+  storyProgress?: ReaderProgress;
   season1Owned?: boolean;
   season1PriceStars?: number;
   onOpenAdmin?():void;
@@ -87,15 +93,80 @@ function countLabel(count: number, forms: [string, string, string]): string {
 }
 
 function publishedCount(story: (typeof STORY_CATALOG)[number]): number {
-  return story.episodes.filter(episode => Boolean(episode.id)).length;
+  return story.episodes.filter(episode => Boolean(episode.id)).length + (story.additionalPublishedEpisodes ?? 0);
 }
 
 function episodeCount(count: number): string {
   return countLabel(count, ['эпизод', 'эпизода', 'эпизодов']);
 }
 
+// The SVG shares the exact background image coordinate system. Its water mask
+// follows the canal banks in the original 941 × 1672 illustration.
+function HomeWaterAtmosphere() {
+  const id = useId();
+  return (
+    <svg className="lumi-start__water-atmosphere" viewBox="0 0 941 1672" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id={`${id}-water`}>
+          <path d="M206 779 Q255 759 352 761 L729 763 Q819 763 867 785 L844 881 803 983 754 1105 687 1194 601 1302 534 1360 459 1325 371 1222 293 1115 233 987 209 875Z" />
+        </clipPath>
+        <linearGradient id={`${id}-tail`} x1="100%" x2="0%">
+          <stop stopColor="#ffde9a" stopOpacity="0" />
+          <stop offset=".76" stopColor="#ffe4b2" stopOpacity=".7" />
+          <stop offset="1" stopColor="#fff9df" />
+        </linearGradient>
+        <linearGradient id={`${id}-water-light`} gradientUnits="userSpaceOnUse" x1="825" y1="1181" x2="735" y2="1126">
+          <stop stopColor="#e9b86f" stopOpacity="0" />
+          <stop offset=".35" stopColor="#ffdc9a" stopOpacity=".43" />
+          <stop offset=".78" stopColor="#fff0bd" stopOpacity=".82" />
+          <stop offset="1" stopColor="#fff7df" />
+        </linearGradient>
+        <radialGradient id={`${id}-fog`}>
+          <stop stopColor="#d6d5e8" stopOpacity=".53" />
+          <stop offset=".46" stopColor="#bfc6dc" stopOpacity=".30" />
+          <stop offset="1" stopColor="#a8b7d2" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <g className="lumi-start__bank-fog lumi-start__bank-fog--left" fill={`url(#${id}-fog)`}>
+        <ellipse cx="81" cy="746" rx="143" ry="46" opacity=".67" />
+        <ellipse cx="146" cy="769" rx="128" ry="30" opacity=".73" />
+        <g className="lumi-start__fog-wisp lumi-start__fog-wisp--left">
+          <ellipse cx="132" cy="748" rx="52" ry="28" opacity=".56" />
+          <ellipse cx="195" cy="768" rx="112" ry="22" opacity=".66" />
+          <ellipse cx="242" cy="785" rx="102" ry="15" opacity=".52" />
+        </g>
+      </g>
+      <g className="lumi-start__bank-fog lumi-start__bank-fog--right" fill={`url(#${id}-fog)`}>
+        <ellipse cx="853" cy="755" rx="154" ry="43" opacity=".70" />
+        <ellipse cx="770" cy="775" rx="116" ry="29" opacity=".74" />
+        <g className="lumi-start__fog-wisp lumi-start__fog-wisp--right">
+          <ellipse cx="825" cy="751" rx="63" ry="23" opacity=".57" />
+          <ellipse cx="738" cy="781" rx="120" ry="22" opacity=".68" />
+          <ellipse cx="686" cy="795" rx="108" ry="15" opacity=".55" />
+        </g>
+      </g>
+      <g clipPath={`url(#${id}-water)`}>
+        {/* Actual mirrored trajectory about the horizon y=723, with three
+            small breaks caused by ripples, and a distinct leading light. */}
+        <g className="lumi-start__meteor-reflection" fill="none" strokeLinecap="round">
+          <path d="M735 1126 L754 1138 M758 1141 L779 1154 M785 1156 L801 1167 M807 1170 L825 1181" stroke={`url(#${id}-water-light)`} strokeWidth="3.1" />
+          <path d="M735 1126 L746 1133 M752 1136 L761 1142" stroke="#fff1cd" strokeWidth="1.25" opacity=".58" />
+          <circle cx="735" cy="1126" r="5.6" fill="#ffe1a6" opacity=".10" />
+          <circle cx="735" cy="1126" r="2.8" fill="#fff5df" />
+        </g>
+      </g>
+      <g className="lumi-start__meteor">
+        <path d="M825 265 735 320" stroke={`url(#${id}-tail)`} strokeWidth="4.5" strokeLinecap="round" />
+        <circle cx="735" cy="320" r="10" fill="#ffe1a6" opacity=".18" />
+        <circle cx="735" cy="320" r="4.5" fill="#fff9df" />
+      </g>
+    </svg>
+  );
+}
+
 export function StartScreen({
   onStart,
+  onHomeStart = onStart,
   initialTab = 'home',
   onOpenStory,
   userDisplayName = tr("Игрок LUMI"),
@@ -103,16 +174,29 @@ export function StartScreen({
   currentStoryId = 'last-online',
   currentEpisodeId = 'last-online-s1-e1',
   currentEpisodeCompleted = false,
+  storyProgress,
   season1Owned = false,
   season1PriceStars = 149,
   onOpenAdmin,
 }: StartScreenProps) {
   const language = useLanguage();
   const [tab, setTab] = useState<StartTab>(initialTab);
+  const menuAudio = useReaderAudio();
+  useEffect(() => {
+    menuAudio.setCue(tab === 'home' ? {music: 'home'} : undefined);
+    return () => menuAudio.setCue(undefined);
+  }, [menuAudio, tab]);
   const [motionEnabled, toggleMotion] = useInterfacePreference('motion');
   const systemReduced = useReducedMotion();
   const [hapticsEnabled, toggleHaptics] = useInterfacePreference('haptics');
+  const startLabel = storyProgress !== undefined && currentEpisodeCompleted ? tr("Открыть историю") : hasProgress ? tr("Продолжить историю") : tr("Начать историю");
   const currentStory = localizedStory(getStoryCatalogEntry(currentStoryId), language);
+  const recentId = recentStory(storyProgress);
+  const homeCheckpoint = recentId ? storyProgress?.[recentId] : undefined;
+  const homeStory = recentId ? localizedStory(getStoryCatalogEntry(recentId), language) : currentStory;
+  const homeFinished = homeCheckpoint ? isCompleted(homeCheckpoint) : currentEpisodeCompleted;
+  const homeLabel = homeCheckpoint ? (homeFinished ? tr('Открыть историю') : tr('Продолжить историю')) : startLabel;
+  const homeEpisodeId = homeCheckpoint?.episodeId ?? currentEpisodeId;
 
   function openStory(storyId: string) {
     if (!STORY_CATALOG.some(story => story.id === storyId && story.available)) return;
@@ -129,11 +213,13 @@ export function StartScreen({
         className="lumi-start__hero-art"
         aria-hidden="true"
         style={{ backgroundImage: `url(${publicAsset('assets/ui/lumi-home-bg-v2.webp')})` }}
-      />
-      <div className="lumi-start__stars" aria-hidden="true" />
-      <div className="lumi-start__shooting-stars" aria-hidden="true">
-        <i /><i /><i />
+      >
+        {tab === 'home' && motionEnabled && !systemReduced && <>
+          <HomeWaterSurface />
+          <HomeWaterAtmosphere />
+        </>}
       </div>
+      <div className="lumi-start__stars" aria-hidden="true" />
       <div className="lumi-start__mist" aria-hidden="true">
         <span /><span />
       </div>
@@ -153,9 +239,9 @@ export function StartScreen({
             </div>
           </div>
 
-          <button className="lumi-start__cta" type="button" aria-label={hasProgress ? tr("Продолжить историю") : tr("Начать историю")} onClick={onStart}>
+          <button className="lumi-start__cta" type="button" aria-label={homeLabel} onClick={onHomeStart}>
             <span className="lumi-start__cta-play" aria-hidden="true"><Icon name="play" /></span>
-            <span className="lumi-start__cta-copy"><strong>{hasProgress ? tr("Продолжить историю") : tr("Начать историю")}</strong><small>{currentStory.title}</small></span>
+            <span className="lumi-start__cta-copy"><strong>{homeLabel}</strong><small>{homeStory.title}{storyProgress !== undefined && homeFinished ? ' · '+episodeLabel(homeEpisodeId)+' '+tr('завершён') : ''}</small></span>
             <Icon name="arrow" />
           </button>
         </section>
@@ -177,7 +263,10 @@ export function StartScreen({
           <div className="lumi-story-catalog">
             {STORY_CATALOG.map(source => {
               const story = localizedStory(source, language);
-              const reading = story.available && story.id === currentStoryId && hasProgress;
+              const checkpoint = storyProgress?.[story.id];
+              const reading = story.available && (Boolean(checkpoint) || (story.id === currentStoryId && hasProgress));
+              const readEpisodeId = checkpoint?.episodeId ?? currentEpisodeId;
+              const finished = checkpoint ? isCompleted(checkpoint) : currentEpisodeCompleted;
               const count = publishedCount(story);
               return (
                 <button
@@ -200,9 +289,9 @@ export function StartScreen({
                     <span className="lumi-story-card__footer">
                       <span className="lumi-story-card__status">
                         <span>{story.available ? episodeCount(count) : tr("Скоро")}</span>
-                        {reading ? <span className="lumi-story-card__reading">{episodeLabel(currentEpisodeId)}{currentEpisodeCompleted ? " "+tr("завершён") : ""}</span> : story.available && count > 0 ? <span className="lumi-story-card__premiere">{story.pilot ? tr("Премьера · бесплатно") : tr("1-й бесплатно")}</span> : null}
+                        {reading ? <span className="lumi-story-card__reading">{episodeLabel(readEpisodeId)}{finished ? " "+tr("завершён") : ""}</span> : story.available && count > 0 ? <span className="lumi-story-card__premiere">{story.pilot ? tr("Новые главы · бесплатно") : tr("1-й бесплатно")}</span> : null}
                       </span>
-                      {story.available && <span className="lumi-story-card__open">{reading && !currentEpisodeCompleted ? tr("Продолжить") : tr("Открыть")} <Icon name="arrow" /></span>}
+                      {story.available && <span className="lumi-story-card__open">{reading && !finished ? tr("Продолжить") : tr("Открыть")} <Icon name="arrow" /></span>}
                     </span>
                   </span>
                 </button>
@@ -227,13 +316,13 @@ export function StartScreen({
             </article>
             <article className="lumi-start__card">
               <small>{tr("Доступ к сезону")}</small>
-              <strong>{currentStory.pilot ? tr("Первый эпизод бесплатно") : season1PriceStars === 0 ? tr("Бесплатный доступ") : season1Owned ? tr("Полный сезон открыт") : `${season1PriceStars} ⭐`}</strong>
+              <strong>{currentStory.pilot ? tr("Опубликованные эпизоды бесплатно") : season1PriceStars === 0 ? tr("Бесплатный доступ") : season1Owned ? tr("Полный сезон открыт") : `${season1PriceStars} ⭐`}</strong>
               <span>{currentStory.pilot ? tr("Продолжение в разработке") : season1PriceStars === 0 ? (currentStoryId === 'last-online' ? tr("Эпизоды 1–5 бесплатно") : tr("Эпизоды сезона доступны бесплатно")) : season1Owned ? tr("Покупка подтверждена") : tr("Эпизод 1 доступен бесплатно")}</span>
             </article>
           </div>
 
           <button className="lumi-start__panel-action" type="button" onClick={onStart}>
-            {hasProgress ? tr("Продолжить историю") : tr("Начать историю")}
+            {startLabel}
           </button>
         </section>
       ) : null}
@@ -254,6 +343,7 @@ export function StartScreen({
               <span><strong>{tr("Анимации интерфейса")}</strong><small>{tr("Плавные переходы на главном экране")}</small></span>
               <b>{motionEnabled ? tr("Вкл") : tr("Выкл")}</b>
             </button>
+            <section className="lumi-sound-inline" aria-label={tr("Настройки звука")}><SoundSettings mixer={menuAudio}/></section>
             <button type="button" className="lumi-settings__row" aria-pressed={hapticsEnabled} onClick={toggleHaptics}>
               <span><strong>{tr("Тактильная отдача")}</strong><small>{tr("Отклик при действиях в Telegram")}</small></span>
               <b>{hapticsEnabled ? tr("Вкл") : tr("Выкл")}</b>

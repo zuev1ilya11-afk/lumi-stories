@@ -35,8 +35,8 @@ async function open(page:Page,store:ReturnType<typeof createStore>){
  await page.goto('/');await page.getByRole('button',{name:'Истории',exact:true}).click();
  await page.getByRole('button',{name:'Открыть историю «Пульс полуночи»',exact:true}).click();
  await expect(page.locator('.lumi-episode')).toHaveCount(5);
- await expect(page.getByText('В разработке',{exact:true})).toHaveCount(4);
- await expect(page.getByText('Эпизод 1 — бесплатно. Следующие эпизоды в разработке.')).toBeVisible();
+ await expect(page.getByText('В разработке',{exact:true})).toHaveCount(3);
+ await expect(page.getByText('Опубликованные эпизоды бесплатно. Следующие главы в разработке.')).toBeVisible();
  await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
  await page.locator('.lumi-season').getByRole('button',{name:store.progress&&store.progress.sceneId!==ep.startSceneId?'Продолжить':'Начать',exact:true}).click();
  await expect(page.locator('[data-scene-id]')).toBeVisible();
@@ -71,7 +71,7 @@ for(const [name,route] of [['emotion',[0,0,0,0,0]],['proof',[1,1,1,1,1]],['dista
   }
  }
  expect(decision).toBe(5);expect(store.progress?.sceneId).toBe('reveal_end');
- await expect(page.getByRole('heading',{name:'Эпизод 2 в разработке'})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Продолжить — Эпизод 2'})).toBeVisible();
  expect(store.invoice).toBe(0);
  await page.screenshot({path:'test-results/pulse-terminal-'+name+'.png',animations:'disabled'});
  await page.getByRole('button',{name:'К сезону',exact:true}).click();
@@ -115,7 +115,7 @@ for (const [lang,title] of [['ru','Пульс полуночи'],['en','Midnight
   await setup(page,store,true);
   await page.goto('/');
   await expect(page.locator('.lumi-season h1')).toHaveText(title);
-  await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(4);
+  await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(3);
   await page.locator('.lumi-season__play').click();
   await expect(page.locator('[data-testid=story-stage]')).toHaveAttribute('data-translation',lang==='ru'?'original':'reviewed');
   await expect(page.locator('[data-testid=story-stage]')).toHaveAttribute('data-calm','true');

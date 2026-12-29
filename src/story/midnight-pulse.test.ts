@@ -11,10 +11,10 @@ import ko from '../i18n/approved/midnight-pulse-s1-e1.ko.json';
 const story=getStoryRuntime('midnight-pulse'),e=story.firstEpisode;
 const zero={junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{}};
 describe('Midnight Pulse first chapter',()=>{
- it('exposes one free pilot without offering unopened chapters',()=>{
-   expect(story.episodes).toHaveLength(1);
+ it('exposes two free pilot chapters without offering unopened chapters',()=>{
+   expect(story.episodes).toHaveLength(2);
    const cat=getStoryCatalogEntry(story.id);expect(cat.pilot).toBe(true);
-   expect(cat.episodes.filter(x=>x.id)).toHaveLength(1);
+   expect(cat.episodes.filter(x=>x.id)).toHaveLength(2);
    expect(cat.episodes).toHaveLength(5);
  });
  it('keeps 40 scenes, 131 beats and 108 distinct reachable paths with durable choices',()=>{

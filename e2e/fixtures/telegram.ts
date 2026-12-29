@@ -90,9 +90,10 @@ export async function installMockLumiApi(page: Page, store: MockApiStore): Promi
     }
 
     if (url.pathname.endsWith('/payments/status')) {
+      const pilot=['memory-for-two','midnight-pulse'].includes(url.searchParams.get('storyId')??'');
       await route.fulfill({ status: 200, headers: cors, body: JSON.stringify({
-        season1Owned: store.season1Owned,
-        priceStars: store.season1PriceStars ?? 149,
+        season1Owned: pilot ? false : store.season1Owned,
+        priceStars: pilot ? 0 : store.season1PriceStars ?? 149,
         episodeRewindPriceStars: store.episodeRewindPriceStars ?? 49,
         storyId: url.searchParams.get('storyId') ?? 'last-online',
         seasonId: url.searchParams.get('seasonId') ?? 'season-1',

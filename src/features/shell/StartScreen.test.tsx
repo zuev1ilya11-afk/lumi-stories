@@ -127,7 +127,7 @@ it('shows published episode counts, genres and only the active story progress in
   render(<StartScreen onStart={vi.fn()} onOpenStory={vi.fn()} hasProgress currentStoryId="house-of-black-roses" currentEpisodeId="house-of-black-roses-s1-e3" />);
   fireEvent.click(screen.getByRole('button', { name: 'Истории' }));
   const library = screen.getByRole('region', { name: 'Истории' });
-  expect(library).toHaveTextContent('4 истории · 12 эпизодов');
+  expect(library).toHaveTextContent('4 истории · 15 эпизодов');
   const current = screen.getByRole('button', { name: 'Открыть историю «Дом чёрных роз»' });
   expect(current).toHaveTextContent('Готическая мистика');
   expect(current).toHaveTextContent('Эпизод 3');
@@ -135,8 +135,8 @@ it('shows published episode counts, genres and only the active story progress in
   expect(current).toHaveTextContent('5 эпизодов');
   expect(current).toHaveAttribute('data-reading','true');
   const pilot = screen.getByRole('button', {name:'Открыть историю «Память на двоих»'});
-  expect(pilot).toHaveTextContent('1 эпизод');
-  expect(pilot).toHaveTextContent('Премьера · бесплатно');
+  expect(pilot).toHaveTextContent('2 эпизода');
+  expect(pilot).toHaveTextContent('Новые главы · бесплатно');
   expect(pilot).not.toHaveTextContent('5 эпизодов');
   expect(pilot).not.toHaveTextContent('Продолжить');
   expect(library.querySelectorAll('img')).toHaveLength(4);
@@ -156,3 +156,25 @@ it.each([['🥷','🥷'], ['👩🏽‍💻','👩🏽‍💻'], ['🇰🇷','�
     expect(container.querySelector('.lumi-profile__avatar')?.textContent).toBe(initial);
   },
 );
+
+it('mounts the paired sky and water decoration only when home animations are enabled', () => {
+  render(<StartScreen onStart={vi.fn()} />);
+  const atmosphere = () => document.querySelector('.lumi-start__water-atmosphere');
+  expect(atmosphere()).toHaveAttribute('aria-hidden', 'true');
+  expect(atmosphere()?.querySelector('.lumi-start__meteor')).not.toBeNull();
+  expect(atmosphere()?.querySelector('.lumi-start__meteor-reflection')).not.toBeNull();
+  const water = () => document.querySelector('.lumi-start__water-surface');
+  expect(water()).toHaveAttribute('aria-hidden', 'true');
+  expect(atmosphere()?.querySelectorAll('.lumi-start__bank-fog')).toHaveLength(2);
+  fireEvent.click(screen.getByRole('button', { name: 'Настройки' }));
+  expect(atmosphere()).toBeNull();
+  expect(water()).toBeNull();
+  fireEvent.click(screen.getByRole('button', {name: /Анимации интерфейса/}));
+  fireEvent.click(screen.getByRole('button', {name: 'На главный экран'}));
+  expect(atmosphere()).toBeNull();
+  expect(water()).toBeNull();
+  fireEvent.click(screen.getByRole('button', {name: 'Настройки'}));
+  fireEvent.click(screen.getByRole('button', {name: /Анимации интерфейса/}));
+  fireEvent.click(screen.getByRole('button', {name: 'На главный экран'}));
+  expect(atmosphere()).not.toBeNull();
+});

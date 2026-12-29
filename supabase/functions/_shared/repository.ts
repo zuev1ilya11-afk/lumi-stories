@@ -43,6 +43,7 @@ export type AnalyticsEventRow = AnalyticsEventInput & {
 export interface LumiDatabaseAdapter {
   upsertPlayerByTelegramId(telegramUserId: number): Promise<Player>;
   findProgress(playerId: string, storyId: string, seasonId: string): Promise<ProgressRow | null>;
+  listStoryProgress(playerId: string, storyIds: readonly string[], seasonId: string): Promise<ProgressRow[]>;
   upsertProgress(row: ProgressRow): Promise<ProgressRow>;
   findEpisodeCheckpoint(playerId: string, storyId: string, seasonId: string, episodeId: string): Promise<EpisodeCheckpointRow | null>;
   upsertEpisodeCheckpoint(row: EpisodeCheckpointRow): Promise<EpisodeCheckpointRow>;
@@ -52,6 +53,7 @@ export interface LumiDatabaseAdapter {
 export interface LumiRepository {
   getOrCreatePlayer(telegramUserId: number): Promise<Player>;
   getProgress(playerId: string, storyId: string, seasonId: string): Promise<Progress | null>;
+  listStoryProgress(playerId: string, storyIds: readonly string[], seasonId: string): Promise<Progress[]>;
   saveProgress(playerId: string, input: SaveProgressInput): Promise<Progress>;
   getEpisodeCheckpoint(playerId: string, storyId: string, seasonId: string, episodeId: string): Promise<EpisodeCheckpoint | null>;
   saveEpisodeCheckpoint(playerId: string, input: SaveProgressInput): Promise<EpisodeCheckpoint>;
@@ -65,6 +67,9 @@ export function createRepository(database: LumiDatabaseAdapter): LumiRepository 
     },
     getProgress(playerId, storyId, seasonId) {
       return database.findProgress(playerId, storyId, seasonId);
+    },
+    listStoryProgress(playerId, storyIds, seasonId) {
+      return database.listStoryProgress(playerId, storyIds, seasonId);
     },
     saveProgress(playerId, input) {
       return database.upsertProgress({
@@ -186,6 +191,22 @@ export function createSupabaseRestDatabaseAdapter(
       const response = await fetcher(`${root}/rest/v1/progress?${query.toString()}`, { headers });
       const [row] = await readRows<ProgressDbRow>(response);
       return row ? progressFromRow(row) : null;
+    },
+
+    async listStoryProgress(playerId, storyIds, seasonId) {
+      if (!storyIds.length) return [];
+      const query = new URLSearchParams({
+        player_id: `eq.${playerId}`,
+        story_id: `in.(${storyIds.join(',')})`,
+        season_id: `eq.${seasonId}`,
+        select: 'player_id,story_id,season_id,episode_id,scene_id,junho_score,taeyun_score,truth_score,risk_score,flags,updated_at',
+        order: 'updated_at.desc,story_id.asc',
+        limit: String(storyIds.length),
+      });
+      const response = await fetcher(`${root}/rest/v1/progress?${query.toString()}`, { method: 'GET', headers });
+      return (await readRows<ProgressDbRow>(response))
+        .filter(row => row.player_id === playerId && row.season_id === seasonId && storyIds.includes(row.story_id))
+        .map(progressFromRow);
     },
 
     async upsertProgress(row) {

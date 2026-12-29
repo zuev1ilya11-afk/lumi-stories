@@ -2,6 +2,7 @@ import { tr, useLanguage } from './i18n/language';
 import { useEffect, useState } from 'react';
 import { trackEvent } from './analytics/events';
 import { EpisodeRecap } from './features/shell/EpisodeRecap';
+import { Season2Screen } from './features/shell/Season2Screen';
 import { SeasonScreen } from './features/shell/SeasonScreen';
 import { StartScreen } from './features/shell/StartScreen';
 import { AdminAnalyticsScreen } from './features/shell/AdminAnalyticsScreen';
@@ -9,6 +10,7 @@ import { StoryScreen } from './features/story/StoryScreen';
 import { RereadScreen } from './features/story/RereadScreen';
 import { completedEpisodes } from './progress/reread';
 import { useProgress } from './progress/useProgress';
+import { isCompleted, recentStory, type ReaderProgress } from './progress/readerProgress';
 import { createProgressMachine, progressFromDto, type ProgressState } from './progress/model';
 import { getScene } from './story/engine';
 import { getNextStoryEpisode, getStoryEpisode, getStoryRuntime } from './story/stories';
@@ -26,7 +28,8 @@ type StoryFrameProps = {
   season1Owned: boolean;
   season1PriceStars: number;
   episodeRewindPriceStars: number;
-  initialScreen?: 'start' | 'season';
+  initialScreen?: 'start' | 'season' | 'story';
+  storyProgress?: ReaderProgress;
   onOpenStory?(storyId: string): void;
   onRewindComplete?(episodeId: string): Promise<void>;
   onChoose(id: string): Promise<void>;
@@ -37,17 +40,21 @@ type StoryFrameProps = {
   analytics?: boolean;
   userDisplayName?: string;
   adminInitData?:string;
+  readerInitData?:string;
 };
 
 function StoryFrame(props: StoryFrameProps) {
-  const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread' | 'admin'>(props.initialScreen ?? 'start');
   const [recapEpisodeId, setRecapEpisodeId] = useState<string>();
   const [startTab, setStartTab] = useState<'home' | 'stories' | 'settings'>('home');
   const story = getStoryRuntime(props.storyId);
   const { sceneId, storyState } = props.progress;
   const episode = getStoryEpisode(props.storyId, props.progress.episodeId);
-  const hasProgress = episode.id !== story.firstEpisode.id || sceneId !== story.firstEpisode.startSceneId;
+  const hasProgress = Boolean(props.storyProgress?.[props.storyId]) || episode.id !== story.firstEpisode.id || sceneId !== story.firstEpisode.startSceneId;
   const episodeCompleted = getScene(episode, sceneId).kind === 'terminal';
+  const directResume = props.storyProgress !== undefined && hasProgress && !episodeCompleted;
+  const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread' | 'admin' | 'season2'>(
+    props.initialScreen === 'story' && !directResume ? 'season' : props.initialScreen ?? 'start'
+  );
 
   const canReread = (props.status === undefined || props.status === 'ready') && completedEpisodes(story, props.progress).length > 0;
   function openReread() { if (canReread) setScreen('reread'); }
@@ -57,9 +64,24 @@ function StoryFrame(props: StoryFrameProps) {
     if (props.analytics) void trackEvent('episode_started', { episodeId: episode.id, sceneId });
   }
 
+  // A direct catalog resume enters the same reader as opening a saved episode.
+  useEffect(() => {
+    if (props.initialScreen === 'story' && directResume && props.analytics) {
+      void trackEvent('episode_started', { episodeId: episode.id, sceneId });
+    }
+  }, []);
+
+  function openHomeStory() {
+    const recentId = recentStory(props.storyProgress);
+    if (recentId && recentId !== props.storyId) props.onOpenStory?.(recentId);
+    else if (directResume) openSavedEpisode();
+    else setScreen('season');
+  }
+
   function openStory(storyId: string) {
     if (storyId === props.storyId) {
-      setScreen('season');
+      if (directResume) openSavedEpisode();
+      else setScreen('season');
       return;
     }
     props.onOpenStory?.(storyId);
@@ -78,7 +100,9 @@ function StoryFrame(props: StoryFrameProps) {
   if (screen === 'admin' && props.adminInitData) return <AdminAnalyticsScreen initData={props.adminInitData} onBack={()=>{setStartTab('settings');setScreen('start');}} />;
   if (screen === 'start') return <StartScreen
     initialTab={startTab}
-    onStart={() => setScreen('season')}
+    onStart={() => directResume ? openSavedEpisode() : setScreen('season')}
+    onHomeStart={openHomeStory}
+    storyProgress={props.storyProgress}
     onOpenStory={openStory}
     userDisplayName={props.userDisplayName}
     onOpenAdmin={props.adminInitData ? ()=>setScreen('admin') : undefined}
@@ -89,6 +113,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1Owned={props.season1Owned}
     season1PriceStars={props.season1PriceStars}
   />;
+  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
     storyId={props.storyId}
     hasProgress={hasProgress}
@@ -97,6 +122,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1Owned={props.season1Owned}
     season1PriceStars={props.season1PriceStars}
     onPlay={openSavedEpisode}
+    onOpenSeason2={props.storyId==='last-online'&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     onOpenRecap={openRecap}
     onReread={canReread ? openReread : undefined}
     onBack={() => { setStartTab('stories'); setScreen('start'); }}
@@ -125,6 +151,7 @@ function StoryFrame(props: StoryFrameProps) {
         nextEpisode={getNextStoryEpisode(props.storyId, episode.id)}
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
+        onOpenLibrary={() => {setStartTab('stories');setScreen('start');}}
         disabled={props.status === 'loading' || props.status === 'saving' || props.status === 'error'}
         analytics={props.analytics}
         season1Owned={props.season1Owned}
@@ -140,10 +167,11 @@ function StoryFrame(props: StoryFrameProps) {
 
 function ConnectedPrototype({ context }: { context: TelegramContext }) {
   const [sharedStoryId] = useState(() => resolveSharedStory(context.initData));
-  const [storyId, setStoryId] = useState(sharedStoryId ?? 'last-online');
+  const [selectedStoryId, setStoryId] = useState<string | null>(sharedStoryId ?? null);
   const [selectionRevision, setSelectionRevision] = useState(0);
-  const [initialScreen, setInitialScreen] = useState<'start' | 'season'>(sharedStoryId ? 'season' : 'start');
-  const progress = useProgress(context.initData, storyId);
+  const [initialScreen, setInitialScreen] = useState<'start' | 'season' | 'story'>(sharedStoryId ? 'season' : 'start');
+  const progress = useProgress(context.initData, selectedStoryId);
+  const storyId = progress.activeStoryId;
 
   useEffect(() => {
     readyTelegramApp();
@@ -152,23 +180,26 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
 
   function selectStory(nextStoryId: string) {
     setStoryId(nextStoryId);
-    setInitialScreen('season');
+    const checkpoint = progress.storyProgress?.[nextStoryId];
+    setInitialScreen(checkpoint && !isCompleted(checkpoint) ? 'story' : 'season');
     setSelectionRevision(revision => revision + 1);
   }
 
   if (progress.status === 'error' && !progress.state) return <main className="lumi-shell lumi-shell--error"><p role="alert">{tr("Не удалось загрузить историю.")}</p><button className="lumi-primary" type="button" onClick={() => void progress.retry().catch(() => undefined)}>{tr("Повторить")}</button></main>;
-  if (!progress.state) return <main className="lumi-shell"><p>{tr("Загружаем историю…")}</p></main>;
+  if (!progress.state || !storyId) return <main className="lumi-shell"><p>{tr("Загружаем историю…")}</p></main>;
   return <StoryFrame
     key={`${storyId}:${selectionRevision}`}
     storyId={storyId}
     initialScreen={initialScreen}
     progress={progress.state}
+    storyProgress={progress.storyProgress}
     status={progress.status}
     season1Owned={progress.season1Owned}
     season1PriceStars={progress.season1PriceStars}
     episodeRewindPriceStars={progress.episodeRewindPriceStars}
     userDisplayName={context.userDisplayName}
     adminInitData={progress.adminAnalytics ? context.initData : undefined}
+    readerInitData={context.initData}
     onOpenStory={selectStory}
     onRewindComplete={async () => { await progress.reload(); }}
     onChoose={progress.choose}
@@ -233,5 +264,5 @@ export function App({ production = isProductionBuild() }: { production?: boolean
     }
     throw error;
   }
-  return context ? <ConnectedPrototype context={context} /> : <LocalPrototype />;
+  return context ? <ConnectedPrototype key={context.initData} context={context} /> : <LocalPrototype />;
 }
