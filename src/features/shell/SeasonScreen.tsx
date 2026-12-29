@@ -82,7 +82,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
           {story.coverAsset && <img className="lumi-season__cover" alt="" src={publicAsset(story.coverAsset)} />}
           <div className="lumi-season__identity">
             <p className="lumi-eyebrow">{tr("История {0}",String(story.order).padStart(2,"0"))}</p>
-            <h1>{story.title} {story.contentRating && <span className="lumi-content-rating" aria-label={`${tr("Возрастная категория")} ${story.contentRating}`}>{story.contentRating}</span>}</h1>
+            <h1 aria-label={story.contentRating ? story.title : undefined} aria-describedby={story.contentRating ? "lumi-season-rating" : undefined}>{story.title} {story.contentRating && <span id="lumi-season-rating" className="lumi-content-rating" aria-label={`${tr("Возрастная категория")} ${story.contentRating}`}>{story.contentRating}</span>}</h1>
             {story.genre && <p className="lumi-season__genre">{story.genre}</p>}
             <p className="lumi-season__meta">{story.seasonLabel} · {tr(published%100>=11&&published%100<=14?"{0} эпизодов":published%10===1?"{0} эпизод":published%10>=2&&published%10<=4?"{0} эпизода":"{0} эпизодов", published)}</p>
           </div>
