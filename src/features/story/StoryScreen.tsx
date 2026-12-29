@@ -44,6 +44,7 @@ type Props = {
   replayLimited?: boolean;
   season1Owned?: boolean;
   season1PriceStars?: number;
+  seasonSaleAvailable?:boolean;
   onRefreshOwnership?(): Promise<boolean>;
 };
 
@@ -61,7 +62,7 @@ export function StoryScreen(props: Props) {
   return <ScenePlayer audio={audio} key={`${props.episode.id}:${scene.id}:${variant.language}`} {...props} scene={scene} viewScene={viewScene} viewEpisode={variant.episode} variantStatus={variant.status} previous={previousArt} onArt={src => { previous.current = src; }} chatHistory={chatHistory.current} onHistory={messages => { chatHistory.current = messages; }} autoReading={autoReading} onToggleAuto={() => setAutoReading(value => !value)} />;
 }
 
-function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, scene, viewScene, viewEpisode, variantStatus, state, onChoose, onAdvance, onMenu, onOpenLibrary, season2InitData, onOpenSeason2, nextEpisode, onNextEpisode, disabled = false, analytics = false, replay = false, replayChoiceId, replayLimited = false, season1Owned = false, season1PriceStars = 149, onRefreshOwnership, previous, onArt, chatHistory, onHistory, autoReading, onToggleAuto, audio }: Props & { audio:AudioMixer; autoReading: boolean; onToggleAuto(): void; scene: Scene; viewScene: Scene; viewEpisode: Episode; variantStatus: "original"|"reviewed"|"preview"|"fallback"; previous?: string; onArt(src?: string): void; chatHistory: ChatTimelineEvent[]; onHistory(messages: ChatTimelineEvent[]): void }) {
+function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, scene, viewScene, viewEpisode, variantStatus, state, onChoose, onAdvance, onMenu, onOpenLibrary, season2InitData, onOpenSeason2, nextEpisode, onNextEpisode, disabled = false, analytics = false, replay = false, replayChoiceId, replayLimited = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, onRefreshOwnership, previous, onArt, chatHistory, onHistory, autoReading, onToggleAuto, audio }: Props & { audio:AudioMixer; autoReading: boolean; onToggleAuto(): void; scene: Scene; viewScene: Scene; viewEpisode: Episode; variantStatus: "original"|"reviewed"|"preview"|"fallback"; previous?: string; onArt(src?: string): void; chatHistory: ChatTimelineEvent[]; onHistory(messages: ChatTimelineEvent[]): void }) {
   const systemReduced = useReducedMotion();
   const readingControls = getStoryCatalogEntry(storyId).available;
   const reduced = systemReduced || (readingControls && !readInterfacePreference('motion'));
@@ -118,14 +119,13 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
     }, delay);
     return () => window.clearTimeout(timer);
   }, [readingControls, autoReading, visible, disabled, pending, error, offer, scene.kind, playback.complete, playback.final, playback.index, playback.beat.text, choices.length]);
-  // Released pilot continuations are free without pretending the unfinished
-  // season has been purchased. Only the exact published sequel is unlocked.
-  const pilotNext = seasonId === 'season-1' && (storyId === 'memory-for-two'||storyId === 'midnight-pulse')
-    && nextEpisode?.id === storyId+'-s1-e2' && season1PriceStars === 0;
-  const entitlement = season1Owned || purchased || pilotNext;
+  const entitlement = season1Owned || purchased;
   const episodeNumber = getEpisodeNumber(episode.id);
   const catalogNext=seasonId==='season-1'?getStoryCatalogEntry(storyId).episodes.find(entry=>Number(entry.number)===episodeNumber+1):undefined;
   const seasonComplete = seasonId==='season-1' && !nextEpisode && episodeNumber >= getStoryCatalogEntry(storyId).episodes.length;
+  if(offer&&!replay&&nextEpisode&&onNextEpisode&&!entitlement&&(!seasonSaleAvailable||season1PriceStars===0)){
+    return <section className="lumi-paywall" aria-label={tr("Продолжение сезона")}>{art&&<img src={art} alt={tr("Финал эпизода")}/>}<div className="lumi-paywall__body"><p className="lumi-eyebrow">{tr("Эпизод {0} завершён",episodeNumber)}</p><h2>{tr("Покупка продолжения пока недоступна")}</h2><p>{tr("Прогресс сохранён. Продолжение можно будет открыть после покупки сезона.")}</p>{onRefreshOwnership&&<button className="lumi-primary" type="button" disabled={pending} onClick={()=>void run(async()=>{if(await onRefreshOwnership())setPurchased(true);})}>{tr("Проверить доступ")}</button>}{onMenu&&<button className="lumi-primary" type="button" onClick={onMenu}>{tr("К сезону")}</button>}</div></section>;
+  }
   if (offer && !replay && nextEpisode && onNextEpisode && !entitlement) {
     return <PrototypePaywall
       storyId={storyId}

@@ -1,6 +1,7 @@
 import {useEffect,useState} from 'react';
 import {getAdminAnalytics} from '../../api/client';
 import type {AdminAnalyticsReport} from '../../api/types';
+import {AdminPricesPanel} from './AdminPricesPanel';
 import {tr,useLanguage} from '../../i18n/language';
 
 const stories=[
@@ -15,6 +16,7 @@ const percent=(done:number,start:number)=>start?Math.round(done/start*100):0;
 export function AdminAnalyticsScreen({initData,onBack}:{initData:string;onBack:()=>void}){
  const language=useLanguage();
  const numberFormat=new Intl.NumberFormat(language,{maximumFractionDigits:1});
+ const [tab,setTab]=useState<'stats'|'prices'>('stats');
  const [report,setReport]=useState<AdminAnalyticsReport>();
  const [loading,setLoading]=useState(true);
  const [failed,setFailed]=useState(false);
@@ -27,7 +29,9 @@ export function AdminAnalyticsScreen({initData,onBack}:{initData:string;onBack:(
  },[initData,revision]);
  const metrics=report?.[range];
  return <main className="lumi-admin" aria-label="Закрытая статистика LUMI">
-  <header className="lumi-admin__top"><button type="button" aria-label="Назад" onClick={onBack}>‹</button><span> LUMI / ВЛАДЕЛЕЦ </span><button type="button" aria-label="Обновить статистику" disabled={loading} onClick={()=>setRevision(v=>v+1)}>↻</button></header>
+  <header className="lumi-admin__top"><button type="button" aria-label="Назад" onClick={onBack}>‹</button><span> LUMI / ВЛАДЕЛЕЦ </span>{tab==='stats'?<button type="button" aria-label="Обновить статистику" disabled={loading} onClick={()=>setRevision(v=>v+1)}>↻</button>:<span aria-hidden="true">⭐</span>}</header>
+  <div className="lumi-admin__switch" role="group" aria-label={tr('Раздел админ-панели')}><button type="button" aria-pressed={tab==='stats'} onClick={()=>setTab('stats')}>{tr('Статистика')}</button><button type="button" aria-pressed={tab==='prices'} onClick={()=>setTab('prices')}>{tr('Цены')}</button></div>
+  {tab==='prices'?<AdminPricesPanel initData={initData}/>:<>
   <div className="lumi-admin__intro"><p>ЧИТАТЕЛИ И ДОХОД</p><h1>Статистика</h1><small>Только для владельца · МСК</small></div>
   {loading?<p role="status">Загружаем статистику…</p>:failed?<section className="lumi-admin__card" role="alert">Статистика недоступна. Проверьте подключение и доступ.<button className="lumi-primary" onClick={()=>setRevision(v=>v+1)}>Повторить</button></section>:report && metrics?<>
    <div className="lumi-admin__switch" role="group" aria-label="Период"><button type="button" aria-pressed={range==='today'} onClick={()=>setRange('today')}>Сегодня</button><button type="button" aria-pressed={range==='total'} onClick={()=>setRange('total')}>За всё время</button></div>
@@ -60,5 +64,6 @@ export function AdminAnalyticsScreen({initData,onBack}:{initData:string;onBack:(
    </section>
    <footer>Обновлено: {fmt(report.updatedAt)} МСК. Исключено тестовых/владелец: {report.excludedTests}. Дочитывание — зарегистрированное достижение финального экрана эпизода. Оплаты — подтверждённые, без возвратов. {metrics.purchases} подтверждённых оплат.</footer>
   </>:null}
+  </>}
  </main>;
 }

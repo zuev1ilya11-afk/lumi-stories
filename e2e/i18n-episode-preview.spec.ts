@@ -244,7 +244,7 @@ for(const l of all){
   test.skip(!process.env.VITE_LUMI_TRANSLATION_PREVIEW||!existsSync(path),'Local preview only');
   const source=memoryEpisode,translated=applyEpisodeTranslation(source,JSON.parse(readFileSync(path,'utf8')));
   const start='mem_ep1_first',state={junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{}};
-  const store=seed(start,source,state);store.progress!.storyId='memory-for-two';store.season1Owned=false;store.season1PriceStars=0;
+  const store=seed(start,source,state);store.progress!.storyId='memory-for-two';store.season1Owned=true;store.season1PriceStars=0;
   await page.addInitScript(lang=>localStorage.setItem('lumi:language',lang),l.code);
   await page.emulateMedia({reducedMotion:'reduce'});await installTelegram(page,(await signTelegramInitData())+'&start_param=story_memory-for-two');
   await installMockLumiApi(page,store);

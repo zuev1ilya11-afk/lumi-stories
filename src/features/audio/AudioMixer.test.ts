@@ -75,3 +75,17 @@ it('does not load new mood music until explicit audio opt-in and gesture',async(
  mixer.setPreferences({...DEFAULT_AUDIO_PREFS,enabled:true,music:0});await mixer.unlock();await flush();
  expect(sources).toHaveLength(0);
 });
+
+it('retries a loop whose decode completed during an iOS-style context interruption',async()=>{
+ const {mixer,context,sources}=fixture();const events=new EventTarget();
+ Object.assign(context,{addEventListener:events.addEventListener.bind(events),removeEventListener:events.removeEventListener.bind(events)});
+ let release!:()=>void;
+ context.decodeAudioData.mockImplementation(()=>new Promise(resolve=>{release=()=>resolve({});}));
+ mixer.setPreferences({...DEFAULT_AUDIO_PREFS,enabled:true});mixer.setCue({music:'home'});
+ await mixer.unlock();await flush();
+ context.state='interrupted';events.dispatchEvent(new Event('statechange'));
+ release();await flush();expect(sources).toHaveLength(0);
+ context.state='running';events.dispatchEvent(new Event('statechange'));await flush();
+ expect(sources).toHaveLength(1);
+ await mixer.unlock();await flush();expect(sources).toHaveLength(1);
+});

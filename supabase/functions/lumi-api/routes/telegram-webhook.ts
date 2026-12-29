@@ -2,7 +2,7 @@ import { jsonResponse } from '../../_shared/http.ts';
 import type { StarPaymentOrder, StarPaymentStore } from '../../_shared/payments.ts';
 import type { LumiRepository } from '../../_shared/repository.ts';
 import { constantTimeTextEqual } from '../../_shared/telegram-bot.ts';
-import { REWIND_PRODUCT_PREFIX, SEASON_PRODUCT_PREFIX, episodeRewindInput, isSeasonProductId, seasonPriceStarsFor } from './payments.ts';
+import { REWIND_PRODUCT_PREFIX, SEASON_PRODUCT_PREFIX, episodeRewindInput, isSeasonProductId, currentSeasonPrice, seasonPurchaseEligible } from './payments.ts';
 import { EPISODE_REWIND_TARGETS, type RewindEpisodeId } from '../rewind-targets.ts';
 
 type TelegramUser = { id?: number };
@@ -46,12 +46,14 @@ type TelegramUpdate = {
 
 export type TelegramWebhookRepository = Pick<
   LumiRepository,
-  'getOrCreatePlayer' | 'getEpisodeCheckpoint'
+  'getOrCreatePlayer' | 'getEpisodeCheckpoint' | 'getProgress'
 >;
 
 export type TelegramWebhookDependencies = {
   webhookSecret: string;
   seasonPriceStars: number;
+  readSeasonPrice?(storyId:string,seasonId:string):Promise<number|null>;
+  hasReferralReward?(playerId:string,storyId:string):Promise<boolean>;
   rewindPriceStars: number;
   seasonFree?: boolean;
   repository: TelegramWebhookRepository;
@@ -60,13 +62,13 @@ export type TelegramWebhookDependencies = {
   sendMessage(chatId: number, text: string): Promise<void>;
 };
 
-function productPrice(productId: string, dependencies: TelegramWebhookDependencies): number | null {
-  if (productId === 'season-1') return dependencies.seasonPriceStars;
+async function productPrice(productId: string, dependencies: TelegramWebhookDependencies): Promise<number | null> {
+  if (productId === 'season-1') return currentSeasonPrice('last-online','season-1',dependencies);
   if (isSeasonProductId(productId)) {
     const key = productId.slice(SEASON_PRODUCT_PREFIX.length);
     const separator = key.lastIndexOf(':');
     if (separator <= 0) return null;
-    return seasonPriceStarsFor(key.slice(0, separator), key.slice(separator + 1), dependencies.seasonPriceStars);
+    return currentSeasonPrice(key.slice(0, separator), key.slice(separator + 1), dependencies);
   }
   if (productId.startsWith(REWIND_PRODUCT_PREFIX)) {
     const episodeId = productId.slice(REWIND_PRODUCT_PREFIX.length);
@@ -83,8 +85,10 @@ function validOrder(
   dependencies: TelegramWebhookDependencies,
 ): order is StarPaymentOrder {
   if (!order || order.playerId !== playerId || order.currency !== 'XTR' || currency !== 'XTR') return false;
-  const expectedPrice = productPrice(order.productId, dependencies);
-  return expectedPrice !== null && order.amount === expectedPrice && amount === expectedPrice;
+  const season=order.productId==='season-1'||isSeasonProductId(order.productId);
+  const rewind=rewindEpisodeId(order.productId);
+  return Number.isSafeInteger(order.amount)&&order.amount>0&&amount===order.amount&&
+    (season ? order.amount<=10000 : Boolean(rewind)&&order.amount===dependencies.rewindPriceStars);
 }
 
 function rewindEpisodeId(productId: string): RewindEpisodeId | null {
@@ -108,11 +112,22 @@ async function handlePreCheckout(
     if (queryId && Number.isSafeInteger(telegramUserId) && telegramUserId > 0 && payload) {
       const player = await dependencies.repository.getOrCreatePlayer(telegramUserId);
       const order = await dependencies.store.findByPayload(payload);
-      const alreadyOwned = order && isSeasonProductId(order.productId)
-        ? await dependencies.store.hasPaidProduct(player.id, order.productId)
-        : false;
+      const scopedSeason=order&&isSeasonProductId(order.productId);
+      const storyId=scopedSeason ? order.productId.slice(SEASON_PRODUCT_PREFIX.length).split(':')[0] : order?.productId==='season-1'?'last-online':null;
+      const alreadyOwned=order&&storyId ? (storyId==='last-online'&&player.season1Owned)||
+        await dependencies.store.hasPaidProduct(player.id,order.productId)||
+        Boolean(await dependencies.hasReferralReward?.(player.id,storyId)) : false;
+      // A pending invoice must match today's quote. An already approved query
+      // is idempotent and a subsequent successful payment uses the stored amount.
+      const quoteMatches=order?.status==='approved'&&order.preCheckoutQueryId===queryId ||
+        Boolean(order&&order.amount===await productPrice(order.productId,dependencies));
+      const eligible=!storyId||
+        (order?.status==='approved'&&order.preCheckoutQueryId===queryId)||
+        seasonPurchaseEligible(storyId,'season-1',await dependencies.repository.getProgress(player.id,storyId,'season-1'));
       if (
+        eligible &&
         validOrder(order, player.id, query.currency, query.total_amount, dependencies) &&
+        quoteMatches &&
         player.freeAccess !== true &&
         !alreadyOwned &&
         !(dependencies.seasonFree === true && (order.productId === 'season-1' || isSeasonProductId(order.productId))) &&

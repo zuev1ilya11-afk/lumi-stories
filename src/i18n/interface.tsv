@@ -377,3 +377,32 @@ D7 · На седьмой день	D7 · Seventh day	D7 · 7일째	D7 · Am sieb
 Подтверждённые главы: {0}. Остальные выбранные решения не удалось восстановить.	Verified chapters: {0}. Your original choices in the remaining chapters could not be recovered.	확인된 에피소드: {0}개. 나머지 에피소드의 이전 선택을 복원할 수 없습니다.	Bestätigte Kapitel: {0}. Deine ursprünglichen Entscheidungen in den übrigen Kapiteln konnten nicht rekonstruiert werden.
 Перечитать подтверждённые главы	Reread verified chapters	확인된 에피소드 다시 읽기	Bestätigte Kapitel erneut lesen
 Подтверждённые главы перечитаны. Остальные решения не удалось восстановить.	The verified chapters have been reread. The remaining choices could not be recovered.	확인된 에피소드를 다시 읽었습니다. 나머지 선택을 복원할 수 없습니다.	Die bestätigten Kapitel wurden erneut gelesen. Die übrigen Entscheidungen konnten nicht rekonstruiert werden.
+Цены	Prices	가격	Preise
+Раздел админ-панели	Admin section	관리자 메뉴	Adminbereich
+Цены сезонов	Season prices	시즌 가격	Staffelpreise
+УПРАВЛЕНИЕ ПРОДАЖАМИ	SALES MANAGEMENT	판매 관리	VERKAUFSVERWALTUNG
+Первая глава бесплатна. Цены для новых покупок; оплаченный доступ сохраняется.	The first chapter is free. Prices apply to new purchases; paid access stays valid.	첫 번째 챕터는 무료입니다. 새 구매에만 가격이 적용되며 이미 구매한 이용권은 유지됩니다.	Das erste Kapitel ist kostenlos. Preise gelten für neue Käufe; bezahlter Zugang bleibt erhalten.
+{0} из {1} глав опубликовано	{0} of {1} chapters published	{1}개 중 {0}개 챕터 공개	{0} von {1} Kapiteln veröffentlicht
+Продажа открыта	On sale	판매 중	Im Verkauf
+Продажа ещё закрыта	Not on sale yet	아직 판매하지 않음	Noch nicht im Verkauf
+Цена будет применена после выпуска всего сезона.	The price will apply after the whole season is released.	시즌 전체가 공개된 후 가격이 적용됩니다.	Der Preis gilt nach Veröffentlichung der vollständigen Staffel.
+Цена в Stars	Price in Stars	Stars 가격	Preis in Stars
+Сохранить цену	Save price	가격 저장	Preis speichern
+Сохранить цену {0} ⭐? Ранее купленный доступ не изменится.	Save the price of {0} ⭐? Previously purchased access will not change.	{0} ⭐ 가격을 저장할까요? 이전에 구매한 이용권은 변경되지 않습니다.	Preis von {0} ⭐ speichern? Bereits gekaufter Zugang bleibt unverändert.
+Цена сохранена	Price saved	가격 저장 완료	Preis gespeichert
+Цена уже изменена. Обновите список.	The price has already changed. Refresh the list.	가격이 이미 변경되었습니다. 목록을 새로 고침하세요.	Der Preis wurde bereits geändert. Aktualisiere die Liste.
+Не удалось сохранить цену. Попробуйте ещё раз.	Could not save the price. Please try again.	가격을 저장하지 못했습니다. 다시 시도하세요.	Preis konnte nicht gespeichert werden. Versuche es erneut.
+Обновить список	Refresh list	목록 새로 고침	Liste aktualisieren
+Не удалось загрузить цены.	Could not load prices.	가격을 불러오지 못했습니다.	Preise konnten nicht geladen werden.
+Загружаем цены…	Loading prices…	가격 불러오는 중…	Preise werden geladen…
+Цена изменилась. Подтвердите новую стоимость.	The price has changed. Please confirm the new price.	가격이 변경되었습니다. 새 가격을 확인하세요.	Der Preis hat sich geändert. Bitte bestätige den neuen Preis.
+Статистика	Statistics	통계	Statistik
+Подтвердить	Confirm	확인	Bestätigen
+Не назначена	Not set	미설정	Nicht festgelegt
+Изменить цену	Edit price	가격 수정	Preis ändern
+Продажа откроется после публикации второй главы.	Sales open when chapter two is published.	두 번째 챕터가 공개되면 판매가 시작됩니다.	Der Verkauf beginnt mit Veröffentlichung des zweiten Kapitels.
+Продажа откроется после назначения цены.	Sales open once a price is set.	가격을 설정하면 판매가 시작됩니다.	Der Verkauf beginnt, sobald ein Preis festgelegt ist.
+Покупка продолжения пока недоступна	Purchasing the continuation is not available yet.	아직 다음 챕터를 구매할 수 없습니다.	Der Kauf der Fortsetzung ist noch nicht verfügbar.
+Покупка скоро	Purchase coming soon	곧 구매 가능	Kauf demnächst möglich
+Прогресс сохранён. Продолжение можно будет открыть после покупки сезона.	Progress saved. The continuation will unlock with a season purchase.	진행 상황이 저장되었습니다. 시즌을 구매하면 계속 읽을 수 있습니다.	Fortschritt gespeichert. Die Fortsetzung wird durch den Staffelkauf freigeschaltet.
+Проверить доступ	Check access	이용권 확인	Zugang prüfen

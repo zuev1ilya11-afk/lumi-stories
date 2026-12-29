@@ -21,7 +21,7 @@ async function setup(page:Page,store:ReturnType<typeof createStore>){
   else if(u.pathname.endsWith('/progress')){
    if(r.method()==='PUT'){const dto=r.postDataJSON() as ProgressDto;expect(dto.storyId).toBe(storyId);store.progress=structuredClone(dto);store.saves.push(dto)}
    data={progress:u.searchParams.get('storyId')==='last-online'?other:store.progress};
-  }else if(u.pathname.endsWith('/payments/status')){expect(u.searchParams.get('storyId')).toBe(storyId);data={season1Owned:false,priceStars:0,episodeRewindPriceStars:0,storyId,seasonId};}
+  }else if(u.pathname.endsWith('/payments/status')){expect(u.searchParams.get('storyId')).toBe(storyId);data={season1Owned:true,priceStars:0,episodeRewindPriceStars:0,storyId,seasonId};}
   else if(u.pathname.endsWith('/analytics'))return route.fulfill({status:204,headers:h,body:''});
   else if(u.pathname.includes('/payments/rewind/')){
    if(r.method()==='POST'){expect(r.postDataJSON()).toEqual({episodeId:ep.id,allowFreeRewind:true});store.rewinds++;store.progress=structuredClone(initial);}
@@ -36,7 +36,7 @@ async function open(page:Page,store:ReturnType<typeof createStore>){
  await page.getByRole('button',{name:'Открыть историю «Память на двоих»',exact:true}).click();
  await expect(page.locator('.lumi-episode')).toHaveCount(5);
  await expect(page.getByText('В разработке',{exact:true})).toHaveCount(3);
- await expect(page.getByText('Опубликованные эпизоды бесплатно. Следующие главы в разработке.')).toBeVisible();
+ await expect(page.getByText('Сезон открыт для вашего аккаунта.')).toBeVisible();
  await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
  await page.locator('.lumi-season').getByRole('button',{name:store.progress&&store.progress.sceneId!==ep.startSceneId?'Продолжить':'Начать',exact:true}).click();
  await expect(page.locator('[data-scene-id]')).toBeVisible();

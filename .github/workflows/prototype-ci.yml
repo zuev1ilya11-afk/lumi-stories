@@ -52,6 +52,9 @@ jobs:
       - name: Verify published translation provenance
         run: node --experimental-strip-types scripts/verify-published-lumi-locales.ts
 
+      - name: Verify price release readiness
+        run: node --experimental-strip-types scripts/verify-season-pricing-catalog.ts
+
       - name: Reader pacing audit
         run: |
           mkdir -p docs/visual-qa

@@ -10,7 +10,7 @@ test('Pixie visible on corrected cover and rooftop',async({page})=>{
  const req=route.request(),u=new URL(req.url());
  if(req.method()==='OPTIONS')return route.fulfill({status:204,headers,body:''});
  if(u.pathname.endsWith('/bootstrap'))return route.fulfill({headers,json:{playerId:'p',telegramUserId:555111,season1Owned:false,season1PriceStars:149,progress:null}});
- if(u.pathname.endsWith('/payments/status'))return route.fulfill({headers,json:{season1Owned:false,priceStars:0,episodeRewindPriceStars:49,storyId:'midnight-pulse',seasonId:'season-1'}});
+ if(u.pathname.endsWith('/payments/status'))return route.fulfill({headers,json:{season1Owned:false,priceStars:0,seasonSaleAvailable:false,episodeRewindPriceStars:49,storyId:'midnight-pulse',seasonId:'season-1'}});
  if(u.pathname.endsWith('/progress')){if(req.method()==='PUT')progress=req.postDataJSON();return route.fulfill({headers,json:{progress}});}
  if(u.pathname.endsWith('/analytics'))return route.fulfill({status:204,headers,body:''});return route.fulfill({status:404,headers,body:'{}'});
  });

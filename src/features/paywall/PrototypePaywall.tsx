@@ -45,12 +45,14 @@ export function PrototypePaywall({
   onPurchased,
   onMenu,
 }: Props = {}) {
+  const [quotedPrice,setQuotedPrice]=useState(priceStars);
   const [pending, setPending] = useState(false);
   const [checking, setChecking] = useState(false);
   const [awaitingConfirmation, setAwaitingConfirmation] = useState(false);
   const [notice, setNotice] = useState<string>();
   const storyTitle = getStoryCatalogEntry(storyId).title;
   const offer = `season:${storyId}:${seasonId}`;
+  useEffect(()=>setQuotedPrice(priceStars),[priceStars]);
 
   useEffect(() => {
     void trackEvent('paywall_opened', { episodeId, sceneId, offer, priceStars });
@@ -77,7 +79,7 @@ export function PrototypePaywall({
     if (pending || checking || awaitingConfirmation) return;
     setPending(true);
     setNotice(undefined);
-    void trackEvent('purchase_clicked', { episodeId, sceneId, offer, priceStars });
+    void trackEvent('purchase_clicked', { episodeId, sceneId, offer, priceStars:quotedPrice });
     try {
       const { initData } = getTelegramContext();
       const invoice = await createSeasonInvoice(initData, storyId, seasonId);
@@ -87,6 +89,7 @@ export function PrototypePaywall({
         return;
       }
       if (!invoice.invoiceUrl) throw new Error('INVOICE_URL_MISSING');
+      if(invoice.priceStars!==quotedPrice){setQuotedPrice(invoice.priceStars);setNotice('Цена изменилась. Подтвердите новую стоимость.');return;}
 
       const invoiceStatus = await openTelegramInvoice(invoice.invoiceUrl);
       if (invoiceStatus === 'cancelled') {
@@ -128,10 +131,10 @@ export function PrototypePaywall({
       <p className="lumi-eyebrow">{tr("Эпизод {0} завершён",episodeNumber)}</p>
       <h2>{tr("Продолжить: {0}",tr(nextEpisodeTitle))}</h2>
       <p>{tr("Эпизод 1 — бесплатно. Купи сезон «{0}», чтобы открыть все опубликованные эпизоды после первого и будущие эпизоды этого сезона.",tr(storyTitle))}</p>
-      <div className="lumi-paywall__offer"><strong>{tr("Полный сезон")}</strong><span>{priceStars} ⭐</span></div>
+      <div className="lumi-paywall__offer"><strong>{tr("Полный сезон")}</strong><span>{quotedPrice} ⭐</span></div>
       <small>{tr("Оплата проходит внутри Telegram через Telegram Stars. Доступ выдаётся только после подтверждения платежа Telegram.")}</small>
       {!awaitingConfirmation && <button className="lumi-primary" type="button" disabled={pending || checking} onClick={() => void handlePurchase()}>
-        {pending ? tr("Открываем оплату…") : tr("Купить за {0} ⭐",priceStars)}
+        {pending ? tr("Открываем оплату…") : tr("Купить за {0} ⭐",quotedPrice)}
       </button>}
       {awaitingConfirmation ? (
         <button className="lumi-primary" type="button" disabled={pending || checking} onClick={() => void handleCheck()}>

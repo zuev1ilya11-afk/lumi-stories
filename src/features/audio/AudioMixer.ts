@@ -44,6 +44,14 @@ export class AudioMixer {
   try{
    if(!this.context){
     this.context=this.factory();
+    const context=this.context;
+    // WebKit can interrupt a running audio context when Telegram backgrounds.
+    // Recovery must retry pending loop requests, without requesting autoplay.
+    context.addEventListener?.('statechange',()=>{
+     if(this.context!==context||this.disposed)return;
+     this.active=context.state==='running';
+     this.refresh();
+    });
     // Bound the combined output from multiple layers, including at 100%.
     if(typeof this.context.createDynamicsCompressor==='function'){
      this.output=this.context.createDynamicsCompressor();
@@ -99,7 +107,8 @@ export class AudioMixer {
   try{
    let buffer=this.buffers.get(path);if(!buffer){buffer=this.load(path).then(data=>context.decodeAudioData(data));this.buffers.set(path,buffer);}
    const decoded=await buffer;
-   if(!this.ready()||generation!==this.generation||this.requests.get(channel)!==request)return;
+   if(generation!==this.generation||this.requests.get(channel)!==request)return;
+   if(!this.ready()){this.requests.delete(channel);return;}
    const previous=this.voices.get(channel);const source=context.createBufferSource(), gain=context.createGain();
    source.buffer=decoded;source.loop=loop;gain.gain.value=0;source.connect(gain);gain.connect(this.output??context.destination);
    const voice={name,source,gain,request};this.voices.set(channel,voice);this.gain(voice,this.target(channel),channel==='music'&&previous ? .18 : .07);source.start();
@@ -110,6 +119,9 @@ export class AudioMixer {
    source.onended=()=>{this.retiringMusic.delete(voice);source.disconnect();gain.disconnect();if(this.voices.get(channel)===voice){this.voices.delete(channel);if(this.requests.get(channel)===request)this.requests.delete(channel);}};
   }catch{this.buffers.delete(path);if(this.requests.get(channel)===request)this.requests.delete(channel);}
  }
+ // Screen changes silence all previous cues; keep the unlocked context
+ // for the next screen. One-shots and typing never carry across routes.
+ clearScreen(){this.cue=undefined;this.sceneKey=undefined;this.effectsId=undefined;this.typing=false;this.halt();}
  activate(){this.disposed=false;}
  dispose(){this.disposed=true;this.halt();this.active=false;const context=this.context;this.context=undefined;this.output?.disconnect();this.output=undefined;if(context)void context.close().catch(()=>undefined);this.buffers.clear();}
 }

@@ -24,6 +24,7 @@ type StartScreenProps = {
   storyProgress?: ReaderProgress;
   season1Owned?: boolean;
   season1PriceStars?: number;
+  seasonSaleAvailable?:boolean;
   onOpenAdmin?():void;
 };
 
@@ -177,15 +178,16 @@ export function StartScreen({
   storyProgress,
   season1Owned = false,
   season1PriceStars = 149,
+  seasonSaleAvailable=true,
   onOpenAdmin,
 }: StartScreenProps) {
   const language = useLanguage();
   const [tab, setTab] = useState<StartTab>(initialTab);
   const menuAudio = useReaderAudio();
   useEffect(() => {
-    menuAudio.setCue(tab === 'home' ? {music: 'home'} : undefined);
+    menuAudio.setCue({music: 'home'});
     return () => menuAudio.setCue(undefined);
-  }, [menuAudio, tab]);
+  }, [menuAudio]);
   const [motionEnabled, toggleMotion] = useInterfacePreference('motion');
   const systemReduced = useReducedMotion();
   const [hapticsEnabled, toggleHaptics] = useInterfacePreference('haptics');
@@ -289,7 +291,7 @@ export function StartScreen({
                     <span className="lumi-story-card__footer">
                       <span className="lumi-story-card__status">
                         <span>{story.available ? episodeCount(count) : tr("Скоро")}</span>
-                        {reading ? <span className="lumi-story-card__reading">{episodeLabel(readEpisodeId)}{finished ? " "+tr("завершён") : ""}</span> : story.available && count > 0 ? <span className="lumi-story-card__premiere">{story.pilot ? tr("Новые главы · бесплатно") : tr("1-й бесплатно")}</span> : null}
+                        {reading ? <span className="lumi-story-card__reading">{episodeLabel(readEpisodeId)}{finished ? " "+tr("завершён") : ""}</span> : story.available && count > 0 ? <span className="lumi-story-card__premiere">{tr("1-й бесплатно")}</span> : null}
                       </span>
                       {story.available && <span className="lumi-story-card__open">{reading && !finished ? tr("Продолжить") : tr("Открыть")} <Icon name="arrow" /></span>}
                     </span>
@@ -316,8 +318,8 @@ export function StartScreen({
             </article>
             <article className="lumi-start__card">
               <small>{tr("Доступ к сезону")}</small>
-              <strong>{currentStory.pilot ? tr("Опубликованные эпизоды бесплатно") : season1PriceStars === 0 ? tr("Бесплатный доступ") : season1Owned ? tr("Полный сезон открыт") : `${season1PriceStars} ⭐`}</strong>
-              <span>{currentStory.pilot ? tr("Продолжение в разработке") : season1PriceStars === 0 ? (currentStoryId === 'last-online' ? tr("Эпизоды 1–5 бесплатно") : tr("Эпизоды сезона доступны бесплатно")) : season1Owned ? tr("Покупка подтверждена") : tr("Эпизод 1 доступен бесплатно")}</span>
+              <strong>{!season1Owned&&!seasonSaleAvailable?tr("Эпизод 1 — бесплатно"):season1PriceStars===0?tr("Бесплатный доступ"):season1Owned?tr("Полный сезон открыт"):`${season1PriceStars} ⭐`}</strong>
+              <span>{!season1Owned&&!seasonSaleAvailable?tr("Покупка продолжения пока недоступна"):season1PriceStars === 0 ? (currentStoryId === 'last-online' ? tr("Эпизоды 1–5 бесплатно") : tr("Эпизоды сезона доступны бесплатно")) : season1Owned ? tr("Покупка подтверждена") : tr("Эпизод 1 доступен бесплатно")}</span>
             </article>
           </div>
 

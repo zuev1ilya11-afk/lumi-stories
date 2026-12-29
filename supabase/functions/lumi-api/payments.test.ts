@@ -103,13 +103,13 @@ function paymentDependencies(store: StarPaymentStore): PaymentDependencies {
         return { id: 'player-' + telegramUserId, telegramUserId, season1Owned: false, createdAt: 'now' };
       },
       async saveProgress(playerId, input) { return { playerId, ...input, updatedAt: 'now' }; },
-      async getProgress(playerId) {
+      async getProgress(playerId,storyId,seasonId) {
         return {
           playerId,
-          storyId: 'last-online',
-          seasonId: 'season-1',
-          episodeId: 'last-online-s1-e2',
-          sceneId: 'ep2_end',
+          storyId,
+          seasonId,
+          episodeId: storyId==='house-of-black-roses'?'house-of-black-roses-s1-e1':'last-online-s1-e2',
+          sceneId: storyId==='house-of-black-roses'?'gothic_ep1_end':'ep2_end',
           junhoScore: 6,
           taeyunScore: 8,
           truthScore: 5,
@@ -657,16 +657,16 @@ Deno.test('new Black Roses chapters restore scoped entry snapshots, never zero o
   }
 });
 
-Deno.test('Memory pilot status never creates a paid season, normal rewind rule remains', async()=>{
+Deno.test('Memory unpriced season cannot create invoices, normal rewind rule remains', async()=>{
  const store=storeMock();
  const deps=paymentDependencies(store);
  const init=await validInitData();
  const status=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId=memory-for-two&seasonId=season-1',{headers:{'X-Telegram-Init-Data':init}}),deps);
  assert(status.status===200,'pilot status should work');
  const result=await status.json();
- assert(result.season1Owned===false && result.priceStars===0 && result.episodeRewindPriceStars===49,'no paid season ownership or price; existing replay price');
+ assert(result.season1Owned===false && result.priceStars===0 && result.seasonSaleAvailable===false && result.episodeRewindPriceStars===49,'no paid season ownership or price; existing replay price');
  const invoice=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify({storyId:'memory-for-two',seasonId:'season-1'})}),deps);
- assert(invoice.status===400,'pilot must not sell future chapters');
+ assert(invoice.status===409,'unpriced season must not create invoice');
  const reset=await episodeRewindInput('player-555111','memory-for-two-s1-e1' as Parameters<typeof episodeRewindInput>[1],deps.repository);
  assert(reset.storyId==='memory-for-two' && reset.sceneId==='mem_ep1_city' && reset.junhoScore===0 && Object.keys(reset.flags).length===0,'story-scoped reset');
 });
@@ -685,16 +685,149 @@ Deno.test('referral gift opens only its awarded season, does not create an invoi
   assert(invoice.season1Owned===true&&invoice.priceStars===0&&!invoice.invoiceUrl,'gift bypasses invoice');
 });
 
-Deno.test('Midnight Pulse pilot status never creates a paid season, normal rewind rule remains', async()=>{
+Deno.test('Midnight Pulse unpriced season cannot create invoices, normal rewind rule remains', async()=>{
  const store=storeMock();
  const deps=paymentDependencies(store);
  const init=await validInitData();
  const status=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId=midnight-pulse&seasonId=season-1',{headers:{'X-Telegram-Init-Data':init}}),deps);
  assert(status.status===200,'pilot status should work');
  const result=await status.json();
- assert(result.season1Owned===false && result.priceStars===0 && result.episodeRewindPriceStars===49,'no paid season ownership or price; existing replay price');
+ assert(result.season1Owned===false && result.priceStars===0 && result.seasonSaleAvailable===false && result.episodeRewindPriceStars===49,'no paid season ownership or price; existing replay price');
  const invoice=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify({storyId:'midnight-pulse',seasonId:'season-1'})}),deps);
- assert(invoice.status===400,'pilot must not sell future chapters');
+ assert(invoice.status===409,'unpriced season must not create invoice');
  const reset=await episodeRewindInput('player-555111','midnight-pulse-s1-e1' as Parameters<typeof episodeRewindInput>[1],deps.repository);
  assert(reset.storyId==='midnight-pulse' && reset.sceneId==='cold_open' && reset.junhoScore===0 && Object.keys(reset.flags).length===0,'story-scoped reset');
+});
+
+Deno.test('configured season price is read server-side once and used for the invoice', async()=>{
+ const store=storeMock();
+ let stored=0, telegram=0, reads=0;
+ store.createOrder=async(playerId,productId,amount)=>{stored=amount;return order({playerId,productId,amount});};
+ const deps={...paymentDependencies(store),readSeasonPrice:async(storyId:string,seasonId:string)=>{reads++;assert(storyId==='house-of-black-roses'&&seasonId==='season-1','scope');return 399;}};
+ deps.telegram.createInvoiceLink=async(_payload,amount)=>{telegram=amount;return 'https://t.me/$invoice';};
+ const response=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers:{'X-Telegram-Init-Data':await validInitData()},body:JSON.stringify({storyId:'house-of-black-roses',seasonId:'season-1',priceStars:1})}),deps);
+ const body=await response.json();
+ assert(response.status===200&&body.priceStars===399&&stored===399&&telegram===399&&reads===1,'configured price must be authoritative and consistent');
+});
+
+Deno.test('new season price rejects a stale pending checkout, but fulfils a previously approved amount',async()=>{
+ const existing=order({productId:'season:house-of-black-roses:season-1',amount:249,status:'pending'});
+ const store=storeMock(existing);let approved: boolean|undefined;
+ const deps={webhookSecret:'secret',seasonPriceStars:149,rewindPriceStars:49,repository:paymentDependencies(store).repository,store,readSeasonPrice:async()=>399,answerPreCheckout:async(_id:string,ok:boolean)=>{approved=ok;},sendMessage:async()=>{}};
+ const headers={'X-Telegram-Bot-Api-Secret-Token':'secret'};
+ const checkout=new Request('https://example.test/webhook',{method:'POST',headers,body:JSON.stringify({pre_checkout_query:{id:'stale',from:{id:555111},currency:'XTR',total_amount:249,invoice_payload:existing.invoicePayload}})});
+ await handleTelegramWebhook(checkout,deps);
+ assert(approved===false,'pending checkout with changed price must not be approved');
+ const paidStore=storeMock({...existing,status:'approved',preCheckoutQueryId:'previously-approved'});
+ const result=await handleTelegramWebhook(new Request('https://example.test/webhook',{method:'POST',headers,body:JSON.stringify({message:{from:{id:555111},successful_payment:{currency:'XTR',total_amount:249,invoice_payload:existing.invoicePayload,telegram_payment_charge_id:'valid-charge'}}})}),{...deps,store:paidStore});
+ assert(result.status===200&&paidStore.paidCalls===1&&await paidStore.hasPaidProduct(existing.playerId,existing.productId),'approved payment at old order amount must be fulfilled');
+});
+
+import {handleAdminPrices,type SeasonPriceRow,type SeasonPriceStore} from './routes/admin-prices.ts';
+Deno.test('admin price routes reject unsigned and ordinary users before reading or writing',async()=>{
+ let touched=0;
+ const store={list:async()=>{touched++;return[];},update:async()=>{touched++;return null;},readPrice:async()=>{touched++;return 149;}};
+ const deps={botToken:BOT_TOKEN,nowSeconds:NOW,authorize:async(id:number)=>id===555111,store};
+ for(const [method,headers,status] of [['GET',{},401],['PUT',{'X-Telegram-Init-Data':await validInitData(555112)},403]] as const){
+  const res=await handleAdminPrices(new Request('https://example.test/admin/prices',{method,headers, ...(method==='PUT'?{body:JSON.stringify({storyId:'last-online',seasonId:'season-1',priceStars:777,version:1})}:{})}),deps);
+  assert(res.status===status,'admin authorization required');
+ }
+ assert(touched===0,'unauthorized access touched storage');
+});
+Deno.test('admin stores early sale price and keeps season two locked before chapter two; stale and invalid writes rejected',async()=>{
+ let rows:SeasonPriceRow[]=[
+  {storyId:'last-online',seasonId:'season-1',priceStars:149,version:1},
+  {storyId:'last-online',seasonId:'season-2',priceStars:null,version:1},
+  {storyId:'house-of-black-roses',seasonId:'season-1',priceStars:249,version:1},
+  {storyId:'memory-for-two',seasonId:'season-1',priceStars:null,version:1},
+  {storyId:'midnight-pulse',seasonId:'season-1',priceStars:null,version:1}
+ ];
+ let updates=0;
+ const store:SeasonPriceStore={list:async()=>rows,readPrice:async()=>149,update:async(storyId,seasonId,priceStars,version,actor)=>{
+  assert(actor===555111,'verified actor');
+  const current=rows.find(r=>r.storyId===storyId&&r.seasonId===seasonId);
+  if(!current||current.version!==version)return null;
+  updates++;const next={...current,priceStars,version:version+1};rows=rows.map(r=>r===current?next:r);return next;
+ }};
+ const deps={botToken:BOT_TOKEN,nowSeconds:NOW,authorize:async()=>true,store};
+ const headers={'X-Telegram-Init-Data':await validInitData()};
+ const get=await handleAdminPrices(new Request('https://example.test/admin/prices',{headers}),deps);
+ const body=await get.json();assert(body.seasons.length===5&&body.seasons.find((r:{storyId:string})=>r.storyId==='memory-for-two').saleReady===false,'draft must not be sellable');
+ const write=async(body:unknown)=>handleAdminPrices(new Request('https://example.test/admin/prices',{method:'PUT',headers,body:JSON.stringify(body)}),deps);
+ const request={storyId:'memory-for-two',seasonId:'season-1',priceStars:199,version:1};
+ const saved=await write(request);const result=await saved.json();
+ assert(saved.status===200&&result.season.priceStars===199&&result.season.saleReady===true&&result.season.version===2,'early-sale price save');
+ assert((await write(request)).status===409,'stale version must conflict');
+ for(const invalid of [-1,0,1.2,10001,'199',null])assert((await write({...request,priceStars:invalid,version:2})).status===400,'invalid price accepted');
+ assert((await write({...request,storyId:'unknown',version:2})).status===400,'unknown story accepted');
+ assert(updates===1,'invalid or stale request changed pricing');
+ const second=await write({storyId:'last-online',seasonId:'season-2',priceStars:199,version:1});
+ assert(second.status===200&&(await second.json()).season.saleReady===false,'S2 price stores but sale closed until E2');
+ const pilotInvoice=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers,body:JSON.stringify({storyId:'memory-for-two',seasonId:'season-1'})}),{...paymentDependencies(storeMock()),readSeasonPrice:async()=>199});
+ assert(pilotInvoice.status===409,'uncompleted first chapter must not create invoice even after price set');
+});
+
+Deno.test('already purchased access is not lost when price settings are temporarily unavailable',async()=>{
+ const store=storeMock(order({productId:'season:house-of-black-roses:season-1',status:'paid'}));
+ const response=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId=house-of-black-roses&seasonId=season-1',{headers:{'X-Telegram-Init-Data':await validInitData()}}),{...paymentDependencies(store),readSeasonPrice:async()=>{throw new Error('pricing offline');}});
+ assert(response.status===200&&(await response.json()).season1Owned===true,'paid entitlement must survive a pricing read failure');
+});
+
+import {createSeasonPriceStore} from './routes/admin-prices.ts';
+Deno.test('pricing REST store reads authoritative scoped row and updates exclusively via audited RPC',async()=>{
+ const calls:Request[]=[];
+ const fetcher:typeof fetch=async(input,init)=>{
+  const request=new Request(input,init);calls.push(request);
+  return new Response(JSON.stringify([{story_id:'last-online',season_id:'season-1',price_stars:199,version:2}]),{status:200});
+ };
+ const store=createSeasonPriceStore('https://db.example.test','server-test-secret',fetcher);
+ assert(await store.readPrice('last-online','season-1')===199,'price adapter');
+ const query=new URL(calls[0].url);
+ assert(query.searchParams.get('story_id')==='eq.last-online'&&query.searchParams.get('season_id')==='eq.season-1','price query not scoped');
+ assert(calls[0].headers.get('apikey')==='server-test-secret','missing service authorization');
+ const saved=await store.update('last-online','season-1',199,1,555111);
+ assert(saved?.version===2&&calls[1].method==='POST'&&calls[1].url.endsWith('/rpc/set_lumi_season_price'),'audit RPC must be used');
+ const parameters=await calls[1].json();assert(parameters.p_expected_version===1&&parameters.p_actor===555111&&parameters.p_price_stars===199,'incorrect version/actor');
+ const missing=createSeasonPriceStore('https://db.example.test','server-test-secret',async()=>new Response('[]'));
+ let rejected=false;try{await missing.readPrice('last-online','season-1');}catch{rejected=true;}
+ assert(rejected,'missing current price may not silently fallback for invoices');
+});
+
+Deno.test('configured pilot season invoices only after verified first finale and unlocks all paid content',async()=>{
+ for(const [storyId,end] of [['memory-for-two','mem_ep1_end'],['midnight-pulse','reveal_end']]){
+  const store=storeMock();let quoted=0;
+  store.createOrder=async(playerId,productId,amount)=>{quoted=amount;return order({playerId,productId,amount});};
+  const deps={...paymentDependencies(store),readSeasonPrice:async()=>199};
+  const base=deps.repository.getProgress;let complete=false;
+  deps.repository.getProgress=async(playerId)=>({...await base(playerId,'last-online','season-1')!,playerId,storyId,seasonId:'season-1',episodeId:storyId+'-s1-e1',sceneId:complete?end:'not-finished',junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{},updatedAt:'now'});
+  const request=async()=>handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers:{'X-Telegram-Init-Data':await validInitData()},body:JSON.stringify({storyId,seasonId:'season-1'})}),deps);
+  assert((await request()).status===409&&quoted===0,'invoice before first finale');
+  complete=true;const res=await request();assert(res.status===200&&(await res.json()).priceStars===199&&Number(quoted)===199,'configured pilot invoice must work after first finale');
+ }
+});
+Deno.test('all original seasons also reject a new invoice before the first episode finale',async()=>{
+ for(const storyId of ['last-online','house-of-black-roses']){
+  const deps=paymentDependencies(storeMock());
+  deps.repository.getProgress=async()=>null;
+  const r=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers:{'X-Telegram-Init-Data':await validInitData()},body:JSON.stringify({storyId,seasonId:'season-1'})}),deps);
+  assert(r.status===409,'first episode required for '+storyId);
+ }
+});
+Deno.test('configured pilot purchase settles the scoped product after E1 and survives later price change',async()=>{
+ for(const [storyId,end] of [['memory-for-two','mem_ep1_end'],['midnight-pulse','reveal_end']]){
+  const productId='season:'+storyId+':season-1';
+  const original=order({productId,amount:199});
+  const store=storeMock(original);let price=199,approved=false;
+  const payment=paymentDependencies(store);
+  payment.repository.getProgress=async(playerId)=>({playerId,storyId,seasonId:'season-1',episodeId:storyId+'-s1-e1',sceneId:end,junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{},updatedAt:'now'});
+  const dependencies={...payment,webhookSecret:'secret',readSeasonPrice:async()=>price,answerPreCheckout:async(_id:string,ok:boolean)=>{approved=ok;},sendMessage:async()=>{}};
+  const headers={'X-Telegram-Bot-Api-Secret-Token':'secret'};
+  await handleTelegramWebhook(new Request('https://example.test/webhook',{method:'POST',headers,body:JSON.stringify({pre_checkout_query:{id:'query-'+storyId,from:{id:555111},currency:'XTR',total_amount:199,invoice_payload:original.invoicePayload}})}),dependencies);
+  assert(approved,'pilot precheckout after first finale must approve');
+  price=299;
+  const success=await handleTelegramWebhook(new Request('https://example.test/webhook',{method:'POST',headers,body:JSON.stringify({message:{from:{id:555111},successful_payment:{currency:'XTR',total_amount:199,invoice_payload:original.invoicePayload,telegram_payment_charge_id:'charge-'+storyId}}})}),dependencies);
+  assert(success.status===200&&store.paidCalls===1,'pilot payment fulfillment');
+  const status=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId='+storyId+'&seasonId=season-1',{headers:{'X-Telegram-Init-Data':await validInitData()}}),dependencies);
+  const result=await status.json();assert(result.season1Owned===true&&result.priceStars===299,'paid access persists after price update');
+ }
 });

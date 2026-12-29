@@ -12,6 +12,7 @@ export type BootstrapPayload = {
   adminAnalytics?: boolean;
   season1Owned: boolean;
   season1PriceStars: number;
+  seasonSaleAvailable?:boolean;
   episodeRewindPriceStars: number;
   progress: unknown | null;
   storyProgress?: Omit<Progress, 'playerId'>[];

@@ -27,6 +27,7 @@ type StoryFrameProps = {
   status?: string;
   season1Owned: boolean;
   season1PriceStars: number;
+  seasonSaleAvailable?:boolean;
   episodeRewindPriceStars: number;
   initialScreen?: 'start' | 'season' | 'story';
   storyProgress?: ReaderProgress;
@@ -112,6 +113,7 @@ function StoryFrame(props: StoryFrameProps) {
     currentEpisodeCompleted={episodeCompleted}
     season1Owned={props.season1Owned}
     season1PriceStars={props.season1PriceStars}
+    seasonSaleAvailable={props.seasonSaleAvailable}
   />;
   if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
@@ -121,6 +123,7 @@ function StoryFrame(props: StoryFrameProps) {
     episodeCompleted={episodeCompleted}
     season1Owned={props.season1Owned}
     season1PriceStars={props.season1PriceStars}
+    seasonSaleAvailable={props.seasonSaleAvailable}
     onPlay={openSavedEpisode}
     onOpenSeason2={props.storyId==='last-online'&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
@@ -159,6 +162,7 @@ function StoryFrame(props: StoryFrameProps) {
         analytics={props.analytics}
         season1Owned={props.season1Owned}
         season1PriceStars={props.season1PriceStars}
+    seasonSaleAvailable={props.seasonSaleAvailable}
         onRefreshOwnership={props.onRefreshOwnership}
       />
       {props.status === 'error' && props.onRetry ? (
@@ -199,6 +203,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     status={progress.status}
     season1Owned={progress.season1Owned}
     season1PriceStars={progress.season1PriceStars}
+    seasonSaleAvailable={progress.seasonSaleAvailable}
     episodeRewindPriceStars={progress.episodeRewindPriceStars}
     userDisplayName={context.userDisplayName}
     adminInitData={progress.adminAnalytics ? context.initData : undefined}

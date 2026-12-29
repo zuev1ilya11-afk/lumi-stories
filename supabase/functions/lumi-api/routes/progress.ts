@@ -17,6 +17,7 @@ export type ProgressDependencies = {
   nowSeconds: number;
   repository: ProgressRepository;
   canAccessSeason?(player: Player, storyId: string, seasonId: string): Promise<boolean>;
+  hasLegacyPilotEpisodeAccess?(playerId:string,storyId:string):Promise<boolean>;
 };
 
 const SAVE_KEYS = new Set([
@@ -118,14 +119,18 @@ export async function handleProgress(
     const result=pilotEpisodeGuard(input,previous);
     if(!result.allowed)return jsonResponse({error:result.error},result.status??400);
   }
-  if (!pilot && !isFreeFirstEpisode(input.storyId, input.seasonId, input.episodeId) && dependencies.canAccessSeason) {
-    let allowed = false;
-    try {
-      allowed = await dependencies.canAccessSeason(player, input.storyId, input.seasonId);
-    } catch {
-      return jsonResponse({ error: 'INVALID_SEASON' }, 400);
-    }
-    if (!allowed) return jsonResponse({ error: 'SEASON_REQUIRED' }, 403);
+  // Every new continuation beyond E1 requires an actual season entitlement.
+  // Existing free pilot E2 readers were snapshotted at migration; only that exact
+  // chapter remains accessible to them, not the season or later chapters.
+  if (!isFreeFirstEpisode(input.storyId, input.seasonId, input.episodeId) && dependencies.canAccessSeason) {
+    let allowed=false;
+    try{
+      allowed=await dependencies.canAccessSeason(player,input.storyId,input.seasonId);
+      if(!allowed&&pilot&&previous?.episodeId===input.episodeId&&input.episodeId===input.storyId+'-s1-e2'){
+        allowed=Boolean(await dependencies.hasLegacyPilotEpisodeAccess?.(player.id,input.storyId));
+      }
+    }catch{return jsonResponse({error:'ACCESS_UNAVAILABLE'},503);}
+    if(!allowed)return jsonResponse({error:'SEASON_REQUIRED'},403);
   }
 
   if (previous && previous.episodeId !== input.episodeId) {

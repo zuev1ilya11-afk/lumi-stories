@@ -16,9 +16,10 @@ import {
   sendTelegramMessage,
 } from '../_shared/telegram-bot.ts';
 import { handleAnalytics } from './routes/analytics.ts';
+import { createSeasonPriceStore,handleAdminPrices } from './routes/admin-prices.ts';
 import { handleAdminAnalytics,fetchAnalyticsReport,isAnalyticsAdmin } from './routes/admin-analytics.ts';
 import { handleBootstrap } from './routes/bootstrap.ts';
-import { handleCreateEpisodeRewindInvoice, handleCreateSeasonInvoice, handleEpisodeRewindStatus, handlePaymentStatus, seasonAccess } from './routes/payments.ts';
+import { handleCreateEpisodeRewindInvoice, handleCreateSeasonInvoice, handleEpisodeRewindStatus, handlePaymentStatus, seasonAccess, seasonEntitlement } from './routes/payments.ts';
 import { createReferralStore, handleReferralOffer } from './routes/referral.ts';
 import { createChapterDispatchStore, handleChapterDispatch, sendChapterTelegramMessage, verifyReleasedChapter } from './routes/chapter-dispatch.ts';
 import { createChapterSubscriptionStore, handleChapterSubscription } from './routes/chapter-subscriptions.ts';
@@ -77,6 +78,8 @@ Deno.serve(async (request: Request) => {
   const supabaseUrl = Deno.env.get('SUPABASE_URL');
 
   if (url.pathname.endsWith('/health')) {
+    let configuredPrice:number|null=null;
+    try{const c=runtimeCredentials();configuredPrice=await createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID);}catch{/* health remains responsive when pricing is unavailable */}
     return jsonResponse({
       ok: true,
       telegramConfigured: Boolean(botToken),
@@ -85,7 +88,7 @@ Deno.serve(async (request: Request) => {
           readSupabaseServerSecret((name) => Deno.env.get(name)),
       ),
       paymentsConfigured: Boolean(botToken && supabaseUrl),
-      season1PriceStars: SEASON_1_FREE ? 0 : SEASON_1_PRICE_STARS,
+      season1PriceStars: SEASON_1_FREE ? 0 : configuredPrice,
       season1Free: SEASON_1_FREE,
       episodeRewindPriceStars: EPISODE_REWIND_PRICE_STARS,
     });
@@ -118,11 +121,17 @@ Deno.serve(async (request: Request) => {
     return jsonResponse({ error: 'SERVER_NOT_CONFIGURED' }, 500);
   }
 
+  const credentials=runtimeCredentials();
+  const prices=createSeasonPriceStore(credentials.supabaseUrl,credentials.secretKey);
+  const readSeasonPrice=prices.readPrice;
+  const referrals=createReferralStore(credentials.supabaseUrl,credentials.secretKey);
   if (url.pathname.endsWith('/telegram/webhook')) {
     const webhookSecret = await deriveTelegramWebhookSecret(botToken);
     return handleTelegramWebhook(request, {
       webhookSecret,
       ...ACCESS_POLICY,
+      readSeasonPrice,
+      hasReferralReward:referrals.hasReward,
       repository,
       store: paymentStore,
       answerPreCheckout: (queryId, ok, errorMessage) =>
@@ -132,19 +141,19 @@ Deno.serve(async (request: Request) => {
   }
 
   const nowSeconds = Math.floor(Date.now() / 1000);
-  const credentials=runtimeCredentials();
   if(url.pathname.endsWith('/season2-premiere')) {
     return handleSeason2(request,{enabled:S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createSeason2Store(credentials.supabaseUrl,credentials.secretKey)});
   }
   if (url.pathname.endsWith('/chapter-subscription')) {
     return handleChapterSubscription(request,{botToken,nowSeconds,store:createChapterSubscriptionStore(credentials.supabaseUrl,credentials.secretKey)});
   }
-  const referrals=createReferralStore(credentials.supabaseUrl,credentials.secretKey);
   const hasReferralReward=referrals.hasReward;
   if (url.pathname.endsWith('/referral/offer')) {
     return handleReferralOffer(request,{botToken,nowSeconds,offer:referrals.offer});
   }
   const authorizeAnalytics=async (id:number)=>{const {supabaseUrl,secretKey}=runtimeCredentials();return isAnalyticsAdmin(supabaseUrl,secretKey,id);};
+
+  if(url.pathname.endsWith('/admin/prices'))return handleAdminPrices(request,{botToken,nowSeconds,authorize:authorizeAnalytics,store:prices});
 
   if (url.pathname.endsWith('/bootstrap')) {
     return handleBootstrap(request, {
@@ -162,6 +171,7 @@ Deno.serve(async (request: Request) => {
           const access = await seasonAccess(player, STORY_ID, SEASON_ID, {
             seasonFree: SEASON_1_FREE,
             seasonPriceStars: SEASON_1_PRICE_STARS,
+            readSeasonPrice,
             store: paymentStore,
             hasReferralReward,
           });
@@ -183,6 +193,7 @@ Deno.serve(async (request: Request) => {
     botToken,
     nowSeconds,
     ...ACCESS_POLICY,
+    readSeasonPrice,
     repository,
     store: paymentStore,
     hasReferralReward,
@@ -218,14 +229,14 @@ Deno.serve(async (request: Request) => {
       botToken,
       nowSeconds,
       repository,
+      hasLegacyPilotEpisodeAccess:async(playerId,storyId)=>Boolean(await prices.hasLegacyPilotEpisodeAccess?.(playerId,storyId)),
       canAccessSeason: async (player, storyId, seasonId) => (
-        await seasonAccess(player, storyId, seasonId, {
+        await seasonEntitlement(player, storyId, seasonId, {
           seasonFree: SEASON_1_FREE,
-          seasonPriceStars: SEASON_1_PRICE_STARS,
           store: paymentStore,
           hasReferralReward,
         })
-      ).season1Owned,
+      ).owned,
     });
   }
 

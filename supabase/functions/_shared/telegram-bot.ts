@@ -94,6 +94,8 @@ export async function createStarsInvoiceLink(
   const isBlackRosesSeason = invoicePayload.startsWith('lumi:season:house-of-black-roses:season-1:');
   const isLastOnlineSeason = invoicePayload.startsWith('lumi:season:last-online:season-1:')
     || invoicePayload.startsWith('lumi:season-1:');
+  const isMemorySeason=invoicePayload.startsWith('lumi:season:memory-for-two:season-1:');
+  const isPulseSeason=invoicePayload.startsWith('lumi:season:midnight-pulse:season-1:');
   const isRewind = invoicePayload.startsWith('lumi:episode-rewind:');
 
   const title = isRewind ? 'LUMI — Перепрохождение' : 'LUMI — Сезон 1';
@@ -101,6 +103,8 @@ export async function createStarsInvoiceLink(
     ? 'Полный доступ к сезону «Дом чёрных роз»'
     : isLastOnlineSeason
       ? 'Полный доступ к сезону «Последний онлайн»'
+      : isMemorySeason ? 'Полный доступ к сезону «Память на двоих»'
+      : isPulseSeason ? 'Полный доступ к сезону «Пульс полуночи»'
       : isRewind
         ? 'Повторное прохождение выбранного эпизода'
         : 'Покупка в LUMI';

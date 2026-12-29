@@ -293,23 +293,37 @@ Deno.test('signed referral binding precedes both bootstrap and analytics getOrCr
   assert(analytics.status===204&&events.join(',')==='bind,player,event','analytics binds first');
 });
 
-Deno.test('exact two new pilot chapters are free only after a preserved prior ending; later chapter still closed', async () => {
+Deno.test('priced pilot continuations require entitlement and preserved prior ending; later chapter still closed', async () => {
   for (const [story, start, end] of [
     ['memory-for-two', 'mem_ep2_01', 'mem_ep1_end'],
     ['midnight-pulse', 'e2_roof', 'reveal_end'],
   ] as const) {
     const repo = createProgressRepository();
     const initData = await validInitData();
-    const dependencies = { botToken: BOT_TOKEN, nowSeconds: NOW, repository: repo, async canAccessSeason(){ throw new Error('pilot unavailable for full season sale'); } };
+    let paid=false;
+    const dependencies = { botToken: BOT_TOKEN, nowSeconds: NOW, repository: repo, async canAccessSeason(){return paid;} };
     const common = {storyId:story,seasonId:'season-1',junhoScore:1,taeyunScore:2,truthScore:3,riskScore:0,flags:{choice:'preserved',number:1}};
     const put = (episodeId:string,sceneId:string,extra={}) => handleProgress(new Request('https://example.test/progress', {method:'PUT',headers:{'Content-Type':'application/json','X-Telegram-Init-Data':initData},body:JSON.stringify({...common,episodeId,sceneId,...extra})}),dependencies);
     assert((await put(story+'-s1-e2',start)).status===409, 'cannot skip E1');
     assert((await put(story+'-s1-e1',end)).status===200,'existing free first chapter remains');
     assert((await put(story+'-s1-e2',start,{flags:{choice:'forged'}})).status===409,'cannot replace inherited flags');
     assert((await put(story+'-s1-e2','invented-scene')).status===400,'scene must exist');
-    assert((await put(story+'-s1-e2',start)).status===200,'published E2 starts without paid-season ownership');
+    assert((await put(story+'-s1-e2',start)).status===403,'unpaid E2 must remain locked');
+    paid=true;
+    assert((await put(story+'-s1-e2',start)).status===200,'paid E2 starts');
     assert((await put(story+'-s1-e2',start)).status===200,'idempotent retry');
     assert((await put(story+'-s1-e3','any')).status===400,'unpublished E3 stays closed');
     assert(repo.saves===3,'only valid writes recorded');
   }
+});
+Deno.test('only snapshotted pre-monetization E2 readers retain that chapter without owning the season',async()=>{
+ const repo=createProgressRepository();const storyId='memory-for-two';
+ const initial={storyId,seasonId:'season-1',episodeId:'memory-for-two-s1-e2',sceneId:'mem_ep2_02',junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{}};
+ await repo.saveProgress('player-555111',initial);
+ const init=await validInitData();let legacy=false;
+ const deps={botToken:BOT_TOKEN,nowSeconds:NOW,repository:repo,canAccessSeason:async()=>false,hasLegacyPilotEpisodeAccess:async(playerId:string,story:string)=>playerId==='player-555111'&&story===storyId&&legacy};
+ const put=(dto:typeof initial)=>handleProgress(new Request('https://example.test/progress',{method:'PUT',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify(dto)}),deps);
+ assert((await put({...initial,sceneId:'mem_ep2_03'})).status===403,'existing progress alone must not grant access');
+ legacy=true;assert((await put({...initial,sceneId:'mem_ep2_03'})).status===200,'legacy chapter continues');
+ assert((await put({...initial,episodeId:'memory-for-two-s1-e3',sceneId:'invented'})).status===400,'legacy does not open future chapter');
 });

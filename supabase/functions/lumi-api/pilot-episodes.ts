@@ -1,5 +1,4 @@
-// Only these published free pilot continuations are allowed. A season is
-// not sold or marked owned; later planned episodes are still closed.
+// Only actually published pilot continuations are allowed; access after E1 is paid.
 import type {Progress,SaveProgressInput} from '../_shared/repository.ts';
 const PILOTS = {
   "memory-for-two": {
@@ -149,3 +148,10 @@ export function pilotEpisodeGuard(input:SaveProgressInput,previous:Progress|null
   return {allowed:true};
 }
 export function pilotPublishedSceneIds(storyId:keyof typeof PILOTS):readonly string[]{return PILOTS[storyId].scenes;}
+
+export function pilotPurchaseEligible(storyId:string,progress:Progress|null):boolean{
+ if(!isPilotStory(storyId)||!progress||progress.storyId!==storyId||progress.seasonId!=='season-1')return false;
+ const contract=PILOTS[storyId];
+ return (progress.episodeId===contract.previous&&progress.sceneId===contract.previousTerminal)||
+   (progress.episodeId===contract.episodeId&&(contract.scenes as readonly string[]).includes(progress.sceneId));
+}

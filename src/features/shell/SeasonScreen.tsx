@@ -16,6 +16,7 @@ type SeasonScreenProps = {
   episodeCompleted?: boolean;
   season1Owned?: boolean;
   season1PriceStars?: number;
+  seasonSaleAvailable?:boolean;
   onPlay(): void;
   onOpenSeason2?():void;
   season2InitData?:string;
@@ -36,7 +37,7 @@ function EpisodeIcon({ state, selectable }: { state: EpisodeState; selectable: b
   </svg>;
 }
 
-export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
+export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
   const language = useLanguage();
   const story = localizedStory(getStoryCatalogEntry(storyId), language);
   const runtime = getStoryRuntime(storyId);
@@ -46,14 +47,14 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
   const textStatus=episodeTextVariant(activeRuntime,language).status;
   const completed = story.episodes.filter(({number,id}) => id && (Number(number) < currentEpisode || (Number(number) === currentEpisode && episodeCompleted))).length;
   const published = story.episodes.filter(({id}) => id && runtime.episodes.some(episode=>episode.id===id)).length;
-  const access = season1PriceStars === 0 || season1Owned;
+  const access = season1Owned || (season1PriceStars === 0 && seasonSaleAvailable);
 
   function episodeStatus(number: number, episodeId?: string): { state: EpisodeState; label: string } {
     const published = Boolean(episodeId && runtime.episodes.some(episode => episode.id === episodeId));
     if (!published) return {state:'planned',label:tr("В разработке")};
     if (number < currentEpisode || (number === currentEpisode && episodeCompleted)) return {state:'completed',label:tr("Завершён")};
     if (number === currentEpisode) return hasProgress ? {state:'current',label:tr("Текущий эпизод")} : {state:'available',label:tr("Бесплатно")};
-    if (number === currentEpisode + 1 && episodeCompleted) return access ? {state:'available',label:tr("Доступно")} : {state:'paid',label:`${season1PriceStars} ⭐`};
+    if (number === currentEpisode + 1 && episodeCompleted) return access ? {state:'available',label:tr("Доступно")} : seasonSaleAvailable ? {state:'paid',label:`${season1PriceStars} ⭐`} : {state:'locked',label:tr('Покупка скоро')};
     return {state:'locked',label:tr("После Эпизода {0}",number-1)};
   }
 
@@ -77,8 +78,8 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
         </div>
         <p className="lumi-season__description">{story.description}</p>{(textStatus==="fallback"||textStatus==="preview") && <p className="lumi-settings__note" role="status">{tr(textStatus==="preview"?"Черновой перевод · предпросмотр":"Текст эпизода пока на русском языке.")}</p>}
         <div className="lumi-season__access" aria-label={tr("Доступ к истории")}>
-          <div><small>{tr("Доступ")}</small><strong>{story.pilot ? tr("Опубликованные эпизоды бесплатно. Следующие главы в разработке.") : access ? tr("Сезон открыт для вашего аккаунта.") : tr("Эпизод 1 — бесплатно")}</strong></div>
-          {!story.pilot && !access && <span>{tr("Полный сезон · {0} ⭐",season1PriceStars)}</span>}
+          <div><small>{tr("Доступ")}</small><strong>{access ? tr("Сезон открыт для вашего аккаунта.") : tr("Эпизод 1 — бесплатно")}</strong></div>
+          {!access && <span>{seasonSaleAvailable?tr("Полный сезон · {0} ⭐",season1PriceStars):tr("Покупка скоро")}</span>}
         </div>
         <button className="lumi-primary lumi-season__play" type="button" onClick={onPlay}>
           <span>{hasProgress ? tr("Продолжить") : tr("Начать")}</span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="m9 5 10 7-10 7z"/></svg>

@@ -17,6 +17,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   storyProgress?: ReaderProgress;
   season1Owned: boolean;
   season1PriceStars: number;
+  seasonSaleAvailable:boolean;
   episodeRewindPriceStars: number;
   adminAnalytics:boolean;
   reload(): Promise<void>;
@@ -34,6 +35,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const story = getStoryRuntime(storyId ?? loadedStoryId ?? 'last-online');
   const [season1Owned, setSeason1Owned] = useState(false);
   const [season1PriceStars, setSeason1PriceStars] = useState(149);
+  const [seasonSaleAvailable,setSeasonSaleAvailable]=useState(true);
   const [episodeRewindPriceStars, setEpisodeRewindPriceStars] = useState(49);
   const [adminAnalytics,setAdminAnalytics]=useState(false);
   const [bootstrapAttempt, setBootstrapAttempt] = useState(0);
@@ -43,9 +45,10 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const inFlight = useRef<Promise<void> | null>(null);
   const pendingAnalyticsRef = useRef<{ operation: Operation; episodeId: string; sceneId: string; choiceId?: string } | null>(null);
 
-  function configureAccess(payload: { season1Owned: boolean; season1PriceStars?: number; priceStars?: number; episodeRewindPriceStars?: number }) {
+  function configureAccess(payload: { season1Owned: boolean; season1PriceStars?: number; priceStars?: number; seasonSaleAvailable?:boolean; episodeRewindPriceStars?: number }) {
     setSeason1Owned(payload.season1Owned);
     setSeason1PriceStars(payload.season1PriceStars ?? payload.priceStars ?? 149);
+    setSeasonSaleAvailable(payload.seasonSaleAvailable!==false);
     setEpisodeRewindPriceStars(payload.episodeRewindPriceStars ?? 49);
   }
 
@@ -133,6 +136,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     if (generation !== generationRef.current) return false;
     setSeason1Owned(payment.season1Owned);
     setSeason1PriceStars(payment.priceStars);
+    setSeasonSaleAvailable(payment.seasonSaleAvailable!==false);
     setEpisodeRewindPriceStars(payment.episodeRewindPriceStars ?? 49);
     return payment.season1Owned;
   }, [initData, story.id]);
@@ -236,6 +240,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     season1Owned,
     adminAnalytics,
     season1PriceStars,
+    seasonSaleAvailable,
     episodeRewindPriceStars,
     reload,
     choose: choiceId => run('choose', choiceId),

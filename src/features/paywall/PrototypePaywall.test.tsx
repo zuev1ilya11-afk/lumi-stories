@@ -70,3 +70,13 @@ describe('PrototypePaywall', () => {
   });
 
 });
+
+it('requires a new reader confirmation if the server quote changed',async()=>{
+ mocks.getTelegramContext.mockReturnValue({initData:'signed'});
+ mocks.createSeasonInvoice.mockResolvedValue({season1Owned:false,priceStars:299,invoiceUrl:'https://t.me/$new'});
+ mocks.openTelegramInvoice.mockClear();
+ render(<PrototypePaywall priceStars={149}/>);
+ fireEvent.click(screen.getByRole('button',{name:'Купить за 149 ⭐'}));
+ await screen.findByRole('button',{name:'Купить за 299 ⭐'});
+ expect(mocks.openTelegramInvoice).not.toHaveBeenCalled();
+});

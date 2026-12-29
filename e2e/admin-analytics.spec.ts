@@ -59,3 +59,49 @@ test('server permission denial never renders a report',async({page})=>{
  await expect(page.getByRole('alert')).toContainText('Статистика недоступна');
  await expect(page.locator('.lumi-admin__grid')).toHaveCount(0);
 });
+
+test('owner configures early-season sale and compact editor persists after reopening',async({page})=>{
+ await setup(page,true);
+ let writes=0;
+ let rows=[
+  {storyId:'last-online',seasonId:'season-1',priceStars:149 as number|null,version:1,publishedEpisodes:5,totalEpisodes:5,saleReady:true},
+  {storyId:'house-of-black-roses',seasonId:'season-1',priceStars:249 as number|null,version:1,publishedEpisodes:5,totalEpisodes:5,saleReady:true},
+  {storyId:'memory-for-two',seasonId:'season-1',priceStars:null as number|null,version:1,publishedEpisodes:2,totalEpisodes:5,saleReady:false},
+  {storyId:'midnight-pulse',seasonId:'season-1',priceStars:null as number|null,version:1,publishedEpisodes:2,totalEpisodes:5,saleReady:false},
+  {storyId:'last-online',seasonId:'season-2',priceStars:null as number|null,version:1,publishedEpisodes:1,totalEpisodes:5,saleReady:false},
+ ];
+ const priceCors={...cors,'Access-Control-Allow-Methods':'GET,PUT,OPTIONS'};
+ await page.route('http://lumi.test/admin/prices',async route=>{
+  if(route.request().method()==='OPTIONS')return route.fulfill({status:204,headers:priceCors});
+  if(route.request().method()==='GET')return route.fulfill({status:200,headers:priceCors,json:{seasons:rows}});
+  const body=route.request().postDataJSON();expect(body).toEqual({storyId:'memory-for-two',seasonId:'season-1',priceStars:199,version:1});writes++;
+  const updated={...rows[2],priceStars:199,version:2,saleReady:true};rows=rows.map((r,i)=>i===2?updated:r);
+  return route.fulfill({status:200,headers:priceCors,json:{season:updated}});
+ });
+ await page.getByRole('button',{name:/Статистика LUMI/}).click();
+ await page.getByRole('button',{name:'Цены',exact:true}).click();
+ const memory=page.getByRole('region',{name:'Память на двоих · Сезон 1'});
+ await expect(memory.getByText('Продажа ещё закрыта')).toBeVisible();
+ await expect(page.getByRole('region',{name:'Последний онлайн · Сезон 1'}).getByText('149 ⭐')).toBeVisible();
+ await expect(page.getByRole('region',{name:'Последний онлайн · Сезон 2'}).getByText('Продажа ещё закрыта')).toBeVisible();
+ await expect(page.getByRole('spinbutton')).toHaveCount(0);
+ for(const width of [390,320]){
+  await page.setViewportSize({width,height:844});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
+  if(process.env.LUMI_ADMIN_SHOTS)await page.screenshot({path:process.env.LUMI_ADMIN_SHOTS+'/pricing-'+width+'.png',fullPage:true});
+ }
+ await memory.getByRole('button',{name:/Изменить цену/}).click();
+ await expect(page.getByRole('spinbutton')).toHaveCount(1);
+ await memory.getByRole('spinbutton').fill('199');
+ await memory.getByRole('button',{name:'Сохранить цену'}).click();expect(writes).toBe(0);
+ await memory.getByRole('button',{name:'Подтвердить'}).click();
+ await expect(memory.getByText('Цена сохранена')).toBeVisible();expect(writes).toBe(1);
+ await expect(memory.getByText('Продажа открыта')).toBeVisible();
+ if(process.env.LUMI_ADMIN_SHOTS)await page.screenshot({path:process.env.LUMI_ADMIN_SHOTS+'/pricing-expanded.png',fullPage:true});
+ await page.getByRole('button',{name:'Статистика',exact:true}).click();
+ await page.getByRole('button',{name:'Цены',exact:true}).click();
+ await expect(memory.getByText('199 ⭐')).toBeVisible();
+ await memory.getByRole('button',{name:/Изменить цену/}).click();
+ await expect(memory.getByRole('spinbutton')).toHaveValue('199');
+ expect(writes).toBe(1);
+});

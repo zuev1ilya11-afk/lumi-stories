@@ -17,6 +17,7 @@ export type BootstrapResponse = {
   adminAnalytics?: boolean;
   season1Owned: boolean;
   season1PriceStars?: number;
+  seasonSaleAvailable?:boolean;
   episodeRewindPriceStars?: number;
   progress: ProgressDto | null;
   /** Optional, read-only canonical checkpoints across published stories. */
@@ -31,6 +32,7 @@ export type PaymentInvoiceResponse = {
 
 export type PaymentStatusResponse = {
   season1Owned: boolean;
+  seasonSaleAvailable?:boolean;
   priceStars: number;
   episodeRewindPriceStars?: number;
 };
@@ -75,3 +77,7 @@ export type AdminAnalyticsReport = {
 };
 
 export type ReferralOffer = { status:'available'|'rewarded'|'closed'|'ineligible'; remaining?:number; token?:string; rewardStoryId?:string };
+
+export type AdminSeasonPrice={storyId:string;seasonId:string;priceStars:number|null;version:number;publishedEpisodes:number;totalEpisodes:number;saleReady:boolean};
+export type AdminPricesResponse={seasons:AdminSeasonPrice[]};
+export type AdminPriceUpdate={storyId:string;seasonId:string;priceStars:number;version:number};

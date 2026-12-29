@@ -2,6 +2,9 @@ import {
   LumiApiError,
   type AnalyticsPayload,
   type AdminAnalyticsReport,
+  type AdminPricesResponse,
+  type AdminPriceUpdate,
+  type AdminSeasonPrice,
   type BootstrapResponse,
   type EpisodeRewindInvoiceResponse,
   type EpisodeRewindStatusResponse,
@@ -77,6 +80,13 @@ export function createApiClient({ baseUrl, fetcher = fetch }: ApiClientOptions) 
 
     async adminAnalytics(initData:string):Promise<AdminAnalyticsReport> {
       return parseJson<AdminAnalyticsReport>(await fetcher(`${root}/admin/analytics`,{headers:telegramHeaders(initData),cache:'no-store'}));
+    },
+
+    async adminPrices(initData:string):Promise<AdminPricesResponse>{
+      return parseJson<AdminPricesResponse>(await fetcher(`${root}/admin/prices`,{headers:telegramHeaders(initData),cache:'no-store'}));
+    },
+    async setAdminPrice(initData:string,update:AdminPriceUpdate):Promise<{season:AdminSeasonPrice}>{
+      return parseJson<{season:AdminSeasonPrice}>(await fetcher(`${root}/admin/prices`,{method:'PUT',headers:telegramHeaders(initData,true),body:JSON.stringify(update),cache:'no-store'}));
     },
 
     async loadProgress(initData: string, storyId = STORY_ID, seasonId = SEASON_ID): Promise<ProgressDto | null> {
@@ -184,3 +194,6 @@ export function getAdminAnalytics(initData:string):Promise<AdminAnalyticsReport>
 export function getReferralOffer(initData:string,storyId:string):Promise<ReferralOffer>{
   return createApiClient({baseUrl:configuredBaseUrl()}).referralOffer(initData,storyId);
 }
+
+export function getAdminPrices(initData:string){return createApiClient({baseUrl:configuredBaseUrl()}).adminPrices(initData);}
+export function setAdminPrice(initData:string,update:AdminPriceUpdate){return createApiClient({baseUrl:configuredBaseUrl()}).setAdminPrice(initData,update);}

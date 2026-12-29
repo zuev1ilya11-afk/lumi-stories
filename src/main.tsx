@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
+import { AudioSession } from './features/audio/useReaderAudio';
 import './styles/tokens.css';
 import './styles/global.css';
 import './styles/story.css';
@@ -11,6 +12,6 @@ if (!root) throw new Error('Root element not found');
 
 createRoot(root).render(
   <StrictMode>
-    <App />
+    <AudioSession><App /></AudioSession>
   </StrictMode>,
 );

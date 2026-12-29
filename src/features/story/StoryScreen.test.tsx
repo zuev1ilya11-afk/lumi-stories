@@ -287,11 +287,11 @@ it('uses a distinct three-person framing for Han, Lera and Mina in episode five'
   expect(container.querySelectorAll('.lumi-actor')).toHaveLength(3);
 });
 
-it.each(['memory-for-two','midnight-pulse'])('free published E2 for %s does not show a season paywall',async storyId=>{
+it.each(['memory-for-two','midnight-pulse'])('owner access to published E2 for %s does not show a season paywall',async storyId=>{
   const terminal: Episode = {id:storyId+'-s1-e1',title:'One',startSceneId:'end',scenes:[{id:'end',kind:'terminal',text:'Конец'}]};
   const next = getStoryRuntime(storyId).episodes[1];
   const advance=vi.fn(async()=>{});
-  render(<StoryScreen storyId={storyId} episode={terminal} nextEpisode={next} sceneId="end" state={state} onChoose={vi.fn()} onAdvance={vi.fn()} onNextEpisode={advance} season1Owned={false} season1PriceStars={0}/>);
+  render(<StoryScreen storyId={storyId} episode={terminal} nextEpisode={next} sceneId="end" state={state} onChoose={vi.fn()} onAdvance={vi.fn()} onNextEpisode={advance} season1Owned={true} season1PriceStars={0}/>);
   fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));
   expect(screen.queryByRole('button',{name:/Купить за/})).not.toBeInTheDocument();
   await act(async()=>fireEvent.click(screen.getByRole('button',{name:'Продолжить — Эпизод 2'})));
@@ -303,4 +303,17 @@ it('does not advertise season-one chapter two as the next chapter of season two'
   fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));
   expect(screen.getByText('Эпизод 2 в разработке')).toBeVisible();
   expect(screen.queryByText('Тот, кого все знают')).not.toBeInTheDocument();
+});
+
+it.each(['memory-for-two','midnight-pulse'])('paid pilot %s requires payment after E1, unassigned price closes continuation',async storyId=>{
+ const terminal:Episode={id:storyId+'-s1-e1',title:'One',startSceneId:'end',scenes:[{id:'end',kind:'terminal',text:'Конец'}]};
+ const next=getStoryRuntime(storyId).episodes[1];const advance=vi.fn(async()=>{});
+ const props={storyId,episode:terminal,nextEpisode:next,sceneId:"end",state,onChoose:vi.fn(),onAdvance:vi.fn(),onNextEpisode:advance};
+ const {rerender}=render(<StoryScreen {...props} season1Owned={false} season1PriceStars={0} seasonSaleAvailable={false}/>);
+ fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));fireEvent.click(screen.getByRole('button',{name:'Продолжить'}));
+ expect(screen.queryByRole('button',{name:/Купить за/})).not.toBeInTheDocument();
+ expect(screen.queryByRole('button',{name:'Продолжить — Эпизод 2'})).not.toBeInTheDocument();
+ expect(advance).not.toHaveBeenCalled();
+ rerender(<StoryScreen {...props} season1Owned={false} season1PriceStars={149} seasonSaleAvailable={true}/>);
+ expect(screen.getByRole('button',{name:'Купить за 149 ⭐'})).toBeVisible();
 });

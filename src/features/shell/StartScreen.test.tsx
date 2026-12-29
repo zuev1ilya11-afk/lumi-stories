@@ -136,7 +136,7 @@ it('shows published episode counts, genres and only the active story progress in
   expect(current).toHaveAttribute('data-reading','true');
   const pilot = screen.getByRole('button', {name:'Открыть историю «Память на двоих»'});
   expect(pilot).toHaveTextContent('2 эпизода');
-  expect(pilot).toHaveTextContent('Новые главы · бесплатно');
+  expect(pilot).toHaveTextContent('1-й бесплатно');
   expect(pilot).not.toHaveTextContent('5 эпизодов');
   expect(pilot).not.toHaveTextContent('Продолжить');
   expect(library.querySelectorAll('img')).toHaveLength(4);

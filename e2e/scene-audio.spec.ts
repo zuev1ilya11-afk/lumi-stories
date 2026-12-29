@@ -128,3 +128,55 @@ test('authored phone and door Foley use native one-shot playback, not background
  await expect.poll(async()=> (await trace(newPage)).started.filter(x=>x.path.endsWith('/effects/door.m4a')&&!x.loop&&x.rms*x.gain>.005).length).toBe(1);
  await newPage.close();
 });
+
+for(const width of [320,390])test('menu music survives tabs, mutes and returns from reader at '+width,async({page})=>{
+ await page.setViewportSize({width,height:844});await page.emulateMedia({reducedMotion:'reduce'});await traceNativeAudio(page);
+ await page.addInitScript(()=>{localStorage.setItem('lumi:language','ru');localStorage.removeItem('lumi:audio:v1');});
+ await installTelegram(page,await signTelegramInitData());await installMockLumiApi(page,seed(episodeOne.startSceneId));
+ await page.goto('/');await expect(page.locator('.lumi-start__cta')).toBeVisible();
+ const menuStarts=async()=> (await trace(page)).started.filter(x=>x.path.endsWith('/music/home.m4a')).length;
+ const menuStops=async()=> (await trace(page)).stopped.filter(x=>x.endsWith('/music/home.m4a')).length;
+ expect(await menuStarts()).toBe(0);
+ await page.getByRole('button',{name:'Настройки',exact:true}).click();
+ await page.getByRole('button',{name:/Звук Выкл/}).click();
+ await waitSound(page,'/music/home.m4a');
+ for(const tab of ['Главная','Истории','Профиль','Настройки','Главная']){
+  await page.getByRole('button',{name:tab,exact:true}).click();
+  expect(await menuStarts()).toBe(1);expect(await menuStops()).toBe(0);
+ }
+ await page.getByRole('button',{name:'Настройки',exact:true}).click();
+ await page.getByRole('button',{name:/Звук Вкл/}).click();
+ await expect.poll(menuStops).toBe(1);
+ await page.getByRole('button',{name:'Главная',exact:true}).click();expect(await menuStarts()).toBe(1);
+ await page.getByRole('button',{name:'Настройки',exact:true}).click();
+ await page.getByRole('button',{name:/Звук Выкл/}).click();await expect.poll(menuStarts).toBe(2);
+ await page.getByRole('button',{name:'Главная',exact:true}).click();
+ await page.locator('.lumi-start__cta').click();await expect.poll(menuStops).toBe(2);
+ await page.getByRole('button',{name:'Начать',exact:true}).click();
+ await expect(page.locator('[data-scene-id]')).toBeVisible();
+ await waitSound(page,'/music/last-online.m4a');
+ expect(await menuStarts()).toBe(2);
+ await page.getByRole('button',{name:'Меню',exact:true}).click();
+ await page.getByRole('button',{name:'Назад',exact:true}).click();
+ await expect(page.getByRole('region',{name:'Истории',exact:true})).toBeVisible();
+ await expect.poll(menuStarts).toBe(3);
+ expect(await menuStops()).toBe(2);
+});
+
+test('saved sound preference resumes on a real gesture and page lifecycle without duplicate music',async({page})=>{
+ await traceNativeAudio(page);
+ await page.addInitScript(()=>{localStorage.setItem('lumi:language','ru');localStorage.setItem('lumi:audio:v1',JSON.stringify({enabled:true,music:.22,effects:.3}));});
+ await installTelegram(page,await signTelegramInitData());await installMockLumiApi(page,seed(episodeOne.startSceneId));
+ await page.goto('/');await expect(page.locator('.lumi-start__cta')).toBeVisible();
+ const starts=async()=> (await trace(page)).started.filter(x=>x.path.endsWith('/music/home.m4a')).length;
+ const stops=async()=> (await trace(page)).stopped.filter(x=>x.endsWith('/music/home.m4a')).length;
+ expect(await starts()).toBe(0);
+ await page.getByRole('button',{name:'Истории',exact:true}).click();
+ await waitSound(page,'/music/home.m4a');expect(await starts()).toBe(1);
+ await page.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true})));
+ await expect.poll(stops).toBe(1);
+ await page.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true})));
+ await expect.poll(starts).toBe(2);
+ await page.getByRole('button',{name:'Профиль',exact:true}).click();
+ expect(await starts()).toBe(2);expect(await stops()).toBe(1);
+});
