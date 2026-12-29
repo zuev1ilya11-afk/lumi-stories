@@ -1,7 +1,7 @@
 import {SoundSettings} from '../audio/SoundControl';
 import {useReaderAudio} from '../audio/useReaderAudio';
 import { HomeWaterSurface } from './homeArt/HomeWaterSurface';
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { LANGUAGES, getLanguage, setLanguage, tr, useLanguage } from '../../i18n/language';
 import { localizedStory } from '../../i18n/catalog';
 import { useReducedMotion } from '../story/useReducedMotion';
@@ -15,7 +15,7 @@ type StartScreenProps = {
   onStart(): void;
   onHomeStart?(): void;
   initialTab?: StartTab;
-  onOpenStory?(storyId: string): void;
+  onOpenStory?(storyId: string, season?: 2): void;
   userDisplayName?: string;
   hasProgress?: boolean;
   currentStoryId?: string;
@@ -101,6 +101,35 @@ function episodeCount(count: number): string {
   return countLabel(count, ['эпизод', 'эпизода', 'эпизодов']);
 }
 
+// These are published S2 illustrations, not additional catalog entries.
+const season2Covers: Record<string, string> = {
+  'last-online': 'assets/last-online/season-2/ep1/screening.webp',
+  'house-of-black-roses': 'assets/house-of-black-roses/season-2/ep1/ash-rose.webp',
+};
+const bookOpenDuration = 580;
+type OpeningBook = { storyId: string; season: 1 | 2; title: string; cover?: string };
+
+function BookCover({ title, season, cover }: { title: string; season: 1 | 2; cover?: string }) {
+  return <span className="lumi-book__cover" aria-hidden="true">
+    {cover ? <img src={publicAsset(cover)} alt="" /> : <span className="lumi-book__ornament"><Icon name="spark" /></span>}
+    <span className="lumi-book__foil" data-title={title}><span>{season === 1 ? 'I' : 'II'}</span></span>
+  </span>;
+}
+
+function BookOpening({ book }: { book: OpeningBook }) {
+  return <div className="lumi-book-opening" aria-hidden="true">
+    <div className="lumi-book-opening__halo" />
+    <div className="lumi-book-opening__glints" />
+    <div className="lumi-book-opening__volume">
+      <div className="lumi-book-opening__paper"><span><Icon name="spark" /><strong>{book.title}</strong><small>{book.season === 1 ? "I" : "II"}</small></span></div>
+      <div className="lumi-book-opening__front">
+        <BookCover title={book.title} season={book.season} cover={book.cover} />
+        <span className="lumi-book-opening__inside" />
+      </div>
+    </div>
+  </div>;
+}
+
 // The SVG shares the exact background image coordinate system. Its water mask
 // follows the canal banks in the original 941 × 1672 illustration.
 function HomeWaterAtmosphere() {
@@ -183,6 +212,9 @@ export function StartScreen({
 }: StartScreenProps) {
   const language = useLanguage();
   const [tab, setTab] = useState<StartTab>(initialTab);
+  const [openingBook, setOpeningBook] = useState<OpeningBook>();
+  const openTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (openTimer.current !== null) clearTimeout(openTimer.current); }, []);
   const menuAudio = useReaderAudio();
   useEffect(() => {
     menuAudio.setCue({music: 'home'});
@@ -200,13 +232,34 @@ export function StartScreen({
   const homeLabel = homeCheckpoint ? (homeFinished ? tr('Открыть историю') : tr('Продолжить историю')) : startLabel;
   const homeEpisodeId = homeCheckpoint?.episodeId ?? currentEpisodeId;
 
-  function openStory(storyId: string) {
+  function openStory(storyId: string, season?: 2) {
     if (!STORY_CATALOG.some(story => story.id === storyId && story.available)) return;
     if (onOpenStory) {
-      onOpenStory(storyId);
+      if(season===2)onOpenStory(storyId,2); else onOpenStory(storyId);
       return;
     }
     if (storyId === currentStoryId) onStart();
+  }
+
+  function changeTab(next: StartTab) {
+    if (openTimer.current !== null) clearTimeout(openTimer.current);
+    openTimer.current = null;
+    setOpeningBook(undefined);
+    setTab(next);
+  }
+
+  function openVolume(book: OpeningBook) {
+    if (openTimer.current !== null) return;
+    if (!motionEnabled || systemReduced) {
+      openStory(book.storyId,book.season===2?2:undefined);
+      return;
+    }
+    setOpeningBook(book);
+    openTimer.current = setTimeout(() => {
+      openTimer.current = null;
+      setOpeningBook(undefined);
+      openStory(book.storyId,book.season===2?2:undefined);
+    }, bookOpenDuration);
   }
 
   return (
@@ -251,7 +304,7 @@ export function StartScreen({
 
       {tab !== 'home' ? (
         <header className="lumi-start__panel-header">
-          <button type="button" aria-label={tr("На главный экран")} onClick={() => setTab('home')}>‹</button>
+          <button type="button" aria-label={tr("На главный экран")} onClick={() => changeTab('home')}>‹</button>
           <span>LUMI</span>
         </header>
       ) : null}
@@ -269,34 +322,36 @@ export function StartScreen({
               const reading = story.available && (Boolean(checkpoint) || (story.id === currentStoryId && hasProgress));
               const readEpisodeId = checkpoint?.episodeId ?? currentEpisodeId;
               const finished = checkpoint ? isCompleted(checkpoint) : currentEpisodeCompleted;
-              const count = publishedCount(story);
+              const count = story.episodes.filter(episode => Boolean(episode.id)).length;
+              const s2Count = story.additionalPublishedEpisodes ?? 0;
+              const s2Available = story.available && s2Count > 0;
               return (
-                <button
-                  className={`lumi-story-card${story.available ? '' : ' is-coming'}`}
-                  type="button"
-                  key={story.id}
-                  data-reading={reading}
-                  data-story-id={story.id}
-                  disabled={!story.available}
-                  aria-label={story.available ? tr("Открыть историю «{0}»", story.title) : tr("История «{0}» скоро", story.title)}
-                  onClick={() => openStory(story.id)}
-                >
-                  <span className="lumi-story-card__cover" aria-hidden="true">
-                    {story.coverAsset ? <img src={publicAsset(story.coverAsset)} alt="" /> : <Icon name="book" />}
-                  </span>
-                  <span className="lumi-story-card__body">
-                    <span className="lumi-story-card__meta">{story.genre ?? story.seasonLabel}</span>
-                    <strong>{story.title}</strong>
-                    <span className="lumi-story-card__description">{story.description}</span>
-                    <span className="lumi-story-card__footer">
-                      <span className="lumi-story-card__status">
-                        <span>{story.available ? episodeCount(count) : tr("Скоро")}</span>
-                        {reading ? <span className="lumi-story-card__reading">{episodeLabel(readEpisodeId)}{finished ? " "+tr("завершён") : ""}</span> : story.available && count > 0 ? <span className="lumi-story-card__premiere">{tr("1-й бесплатно")}</span> : null}
-                      </span>
-                      {story.available && <span className="lumi-story-card__open">{reading && !finished ? tr("Продолжить") : tr("Открыть")} <Icon name="arrow" /></span>}
-                    </span>
-                  </span>
-                </button>
+                <article className="lumi-bookshelf" key={story.id} data-shelf-id={story.id}>
+                  <header className="lumi-bookshelf__heading">
+                    <div><h2>{story.title}</h2><p>{story.genre ?? story.seasonLabel}</p></div>
+                    <span>{episodeCount(publishedCount(story))}</span>
+                  </header>
+                  <div className="lumi-bookshelf__books">
+                    <button className="lumi-story-card lumi-book"
+                      type="button" data-reading={reading} data-story-id={story.id} disabled={!story.available}
+                      aria-label={story.available ? tr("Открыть историю «{0}»", story.title) : tr("История «{0}» скоро", story.title)}
+                      onClick={() => openVolume({storyId: story.id, season: 1, title: story.title, cover: story.coverAsset})}>
+                      <BookCover title={story.title} season={1} cover={story.coverAsset} />
+                      <span className="lumi-book__title">{tr("Сезон 1")}</span>
+                      <span className="lumi-book__status">{story.available ? episodeCount(count) : tr("Скоро")}</span>
+                      {reading && <span className="lumi-book__progress">{episodeLabel(readEpisodeId)}{finished ? " "+tr("завершён") : ""}</span>}
+                      {story.available && <span className="lumi-book__action">{reading && !finished ? tr("Продолжить") : tr("Открыть")} <Icon name="arrow" /></span>}
+                    </button>
+                    <button className="lumi-book lumi-book--second"
+                      type="button" disabled={!s2Available} aria-label={`${story.title} · ${tr("Сезон 2")}`}
+                      onClick={() => openVolume({storyId: story.id, season: 2, title: story.title, cover: season2Covers[story.id]})}>
+                      <BookCover title={story.title} season={2} cover={s2Available ? season2Covers[story.id] : undefined} />
+                      <span className="lumi-book__title">{tr("Сезон 2")}</span>
+                      <span className="lumi-book__status">{s2Available ? episodeCount(s2Count) : tr("В разработке")}</span>
+                      {s2Available && <span className="lumi-book__progress">{tr("После завершения первого сезона")}</span>}
+                    </button>
+                  </div>
+                </article>
               );
             })}
           </div>
@@ -357,7 +412,8 @@ export function StartScreen({
         </section>
       ) : null}
 
-      <Navigation tab={tab} onTab={setTab} />
+      <Navigation tab={tab} onTab={changeTab} />
+      {openingBook && <BookOpening book={openingBook} />}
     </main>
   );
 }

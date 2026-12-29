@@ -327,6 +327,25 @@ SOA потребовала объяснить, кому Лера верит, а 
 Музыка	Music	음악	Musik
 Звуки сцен	Scene sounds	장면 효과음	Szenengeräusche
 Готово	Done	완료	Fertig
+Как считаем · всё время, МСК	Method · all time, Moscow time	집계 방식 · 전체 기간, 모스크바 시간	Berechnung · Gesamtzeit, Moskau
+Статистика по историям	Story statistics	이야기 통계	Geschichtenstatistik
+Глава 1 · уникальные читатели.	Chapter 1 · unique readers.	챕터 1 · 순 독자 수.	Kapitel 1 · einzelne Leser.
+Доля дошедших до финального экрана среди начавших за всё время.	Share of all-time starters who reached the final screen.	전체 기간 시작한 독자 중 마지막 화면에 도달한 비율입니다.	Anteil aller Leser, die den Endbildschirm erreichten.
+Начало и конец могут приходиться на разные даты.	Starts and finishes may fall on different dates.	시작일과 완료일이 다를 수 있습니다.	Beginn und Abschluss können auf unterschiedliche Tage fallen.
+{0} начали · {1} дочитали	{0} started · {1} finished	{0}명 시작 · {1}명 완료	{0} begonnen · {1} beendet
+Нет данных о первой главе	No first-chapter data	첫 챕터 데이터 없음	Keine Daten zum ersten Kapitel
+Все эпизоды	All episodes	모든 에피소드	Alle Episoden
+Начали → дочитали	Started → finished	시작 → 완료	Begonnen → beendet
+Пока нет данных по эпизодам.	No episode data yet.	아직 에피소드 데이터가 없습니다.	Noch keine Episodendaten.
+Глава {0}	Chapter {0}	챕터 {0}	Kapitel {0}
+Сезон {0}	Season {0}	시즌 {0}	Staffel {0}
+Читатели	Readers	독자	Leser
+Последние активные аккаунты. Имена не сохраняются; каждому аккаунту присвоен условный код.	Recently active accounts. Names are not stored; each account has an anonymous code.	최근 활동한 계정입니다. 이름 대신 각 계정에 익명 코드가 부여됩니다.	Zuletzt aktive Konten. Namen werden nicht gespeichert; jedes Konto hat einen anonymen Code.
+Пока нет читателей с зафиксированной активностью.	No readers with recorded activity yet.	아직 활동이 기록된 독자가 없습니다.	Noch keine Leser mit erfasster Aktivität.
+Историй: {0} · глав завершено: {1}	Stories: {0} · chapters finished: {1}	이야기: {0} · 완료 챕터: {1}	Geschichten: {0} · Kapitel beendet: {1}
+{0} гл.	{0} ch.	{0}챕터	{0} Kap.
+Начата	Started	시작함	Begonnen
+Показаны 100 последних активных читателей.	Showing the 100 most recently active readers.	최근 활동한 독자 100명이 표시됩니다.	Die 100 zuletzt aktiven Leser werden angezeigt.
 Возвращаемость читателей	Reader retention	독자 재방문율	Leserbindung
 За всё время · МСК. Считаем первое открытие LUMI и возврат ровно на указанный день. Только завершённые дни; владелец и тестовые аккаунты исключены.	All time · Moscow time. Based on the first opening of LUMI and a return on the exact day. Completed days only; owner and test accounts excluded.	전체 기간 · 모스크바 시간. LUMI 최초 실행일과 지정된 날의 재방문 기준. 종료된 날짜만 집계하며 소유자 및 테스트 계정은 제외합니다.	Gesamter Zeitraum · Moskauer Zeit. Erster LUMI-Aufruf und Rückkehr genau am angegebenen Tag. Nur abgeschlossene Tage; Inhaber- und Testkonten sind ausgeschlossen.
 D1 · На следующий день	D1 · Next day	D1 · 다음 날	D1 · Am nächsten Tag
@@ -367,6 +386,7 @@ D7 · На седьмой день	D7 · Seventh day	D7 · 7일째	D7 · Am sieb
 В старом сохранении не хватает отметки финала. Подтверждение не изменит первый сезон.	The older save is missing its ending marker. Confirmation will not change season one.	이전 저장에 결말 표시가 없습니다. 확인해도 시즌 1은 바뀌지 않습니다.	Im älteren Spielstand fehlt die Endmarkierung. Die Bestätigung verändert die erste Staffel nicht.
 Открыть финал	Open ending	결말 열기	Ende öffnen
 После завершения первого сезона	After finishing season 1	시즌 1 완료 후	Nach Abschluss von Staffel 1
+В разработке. Доступ после выхода и подтверждённого завершения сезона 1.	In development. Access after release and verified completion of season 1.	제작 중입니다. 공개 후 시즌 1 완료가 확인되면 이용할 수 있습니다.	In Arbeit. Verfügbar nach Veröffentlichung und bestätigtem Abschluss von Staffel 1.
 Перейти ко второму сезону	Continue to Season 2	시즌 2로 계속하기	Weiter zu Staffel 2
 Бесплатно, по сохранённому маршруту. Другие варианты закрыты.	Free, along your saved route. Other choices are locked.	저장된 경로를 무료로 다시 읽을 수 있습니다. 다른 선택지는 잠겨 있습니다.	Kostenlos auf deinem gespeicherten Weg. Andere Optionen sind gesperrt.
 Доступен только сохранённый маршрут. Изменение событий второго сезона пока недоступно.	Only the saved route is available. Rewriting season two is not yet available.	저장된 경로만 이용할 수 있습니다. 시즌 2의 사건 변경은 아직 지원되지 않습니다.	Nur der gespeicherte Weg ist verfügbar. Die Handlung der zweiten Staffel kann noch nicht geändert werden.
@@ -422,3 +442,7 @@ D7 · На седьмой день	D7 · Seventh day	D7 · 7일째	D7 · Am sieb
 Марк пригласил Нику к старому бассейну и попросил не говорить Ангелине. Ника выбрала, как ответить.	Mark invited Nika to the old pool and asked her not to tell Angelina. Nika chose how to reply.	마르크는 니카를 옛 수영장으로 초대하고 앙겔리나에게 말하지 말라고 했다. 니카는 어떻게 답할지 선택했다.	Mark lud Nika zum alten Schwimmbad ein und bat sie, Angelina nichts zu sagen. Nika entschied, wie sie antwortet.
 5 историй	5 stories	이야기 5개	5 Geschichten
 17 эпизодов	17 episodes	에피소드 17개	17 Episoden
+Выход {0}	Release {0}	공개 {0}	Veröffentlichung {0}
+За кадром	Behind the Scenes	카메라 뒤에서	Hinter den Kulissen
+Ночь без масок	A Night Without Masks	가면 없는 밤	Eine Nacht ohne Masken
+Цена близости	The Price of Closeness	친밀함의 대가	Der Preis der Nähe

@@ -8,6 +8,8 @@ import { getStoryRuntime } from '../../story/stories';
 import { ChapterSubscription } from '../story/ChapterSubscription';
 import { StoryShareControl } from './StoryShareControl';
 import { Season2Gate } from './Season2Gate';
+import { hasPlannedSeason2, PlannedSeason2 } from './PlannedSeason2';
+import {plannedEpisodeLabel,upcomingRelease} from '../../story/releaseSchedule';
 
 type SeasonScreenProps = {
   storyId?: string;
@@ -51,7 +53,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
 
   function episodeStatus(number: number, episodeId?: string): { state: EpisodeState; label: string } {
     const published = Boolean(episodeId && runtime.episodes.some(episode => episode.id === episodeId));
-    if (!published) return {state:'planned',label:tr("В разработке")};
+    if (!published) return {state:'planned',label:plannedEpisodeLabel(storyId,1,number,language)};
     if (number < currentEpisode || (number === currentEpisode && episodeCompleted)) return {state:'completed',label:tr("Завершён")};
     if (number === currentEpisode) return hasProgress ? {state:'current',label:tr("Текущий эпизод")} : {state:'available',label:tr("Бесплатно")};
     if (number === currentEpisode + 1 && episodeCompleted) return access ? {state:'available',label:tr("Доступно")} : seasonSaleAvailable ? {state:'paid',label:`${season1PriceStars} ⭐`} : {state:'locked',label:tr('Покупка скоро')};
@@ -66,14 +68,14 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
         <StoryShareControl storyId={storyId} />
       </header>
       <section className="lumi-season__hero">
-        {onOpenSeason2&&season2InitData&&<Season2Gate key={`${storyId}:${activeEpisodeId}:${episodeCompleted}:${season2InitData}`} storyId={storyId} initData={season2InitData} onOpen={onOpenSeason2}/>}
+        {hasPlannedSeason2(storyId)?<PlannedSeason2/>:onOpenSeason2&&season2InitData&&<Season2Gate key={`${storyId}:${activeEpisodeId}:${episodeCompleted}:${season2InitData}`} storyId={storyId} initData={season2InitData} onOpen={onOpenSeason2}/>}
         <div className="lumi-season__feature">
           {story.coverAsset && <img className="lumi-season__cover" alt="" src={publicAsset(story.coverAsset)} />}
           <div className="lumi-season__identity">
             <p className="lumi-eyebrow">{tr("История {0}",String(story.order).padStart(2,"0"))}</p>
             <h1>{story.title}</h1>
             {story.genre && <p className="lumi-season__genre">{story.genre}</p>}
-            <p className="lumi-season__meta">{story.seasonLabel} · {tr("{0} эпизодов", published)}</p>
+            <p className="lumi-season__meta">{story.seasonLabel} · {tr(published%100>=11&&published%100<=14?"{0} эпизодов":published%10===1?"{0} эпизод":published%10>=2&&published%10<=4?"{0} эпизода":"{0} эпизодов", published)}</p>
           </div>
         </div>
         <p className="lumi-season__description">{story.description}</p>{(textStatus==="fallback"||textStatus==="preview") && <p className="lumi-settings__note" role="status">{tr(textStatus==="preview"?"Черновой перевод · предпросмотр":"Текст эпизода пока на русском языке.")}</p>}
@@ -113,6 +115,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
             key={number}
             data-state={state}
             data-episode-id={episodeId}
+            data-release-at={state==='planned'?upcomingRelease(storyId,1,episodeNumber)?.at:undefined}
             role={selectable ? 'button' : undefined}
             tabIndex={selectable ? 0 : undefined}
             aria-label={selectable ? tr("Эпизод {0}: {1}. {2}",episodeNumber,title,recap ? tr("Краткая сводка") : hasProgress ? tr("Продолжить") : tr("Начать")) : undefined}

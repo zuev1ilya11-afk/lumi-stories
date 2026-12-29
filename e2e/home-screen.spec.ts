@@ -364,7 +364,7 @@ test('cold library never assumes other stories unread; Roses resumes and an unpr
   await page.getByRole('button',{name:'Истории',exact:true}).click();
   await page.getByRole('button',{name:'Открыть историю «Память на двоих»'}).click();
   await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',pilot.storyId);
-  await expect(page.getByText('В разработке',{exact:true})).toHaveCount(3);
+  await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(3);
   await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
   await expect(page.locator('[data-episode-id="memory-for-two-s1-e1"]')).toContainText('Завершён');
   await page.getByRole('button',{name:'Назад',exact:true}).click();

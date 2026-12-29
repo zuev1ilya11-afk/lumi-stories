@@ -1,3 +1,4 @@
+import {UpcomingSeasonEpisodes} from './UpcomingSeasonEpisodes';
 import {useEffect,useRef,useState} from 'react';
 import {season2Request,type S2Action,type S2Snapshot} from '../../api/season2';
 import {tr,useLanguage} from '../../i18n/language';
@@ -74,6 +75,6 @@ export function Season2Screen({initData,onBack,onOpenLibrary}:{initData:string;o
    {complete&&<section className="lumi-reread-entry"><button className="lumi-reread-action" type="button" onClick={()=>setReplay(true)}>{tr("Перечитать с начала · бесплатно")} ↻</button><p>{tr("Доступен только сохранённый маршрут. Изменение событий второго сезона пока недоступно.")}</p></section>}
    {error&&<div role="alert"><p>{tr("Не удалось загрузить историю.")}</p><button className="lumi-reread-action" type="button" disabled={busy} onClick={()=>void perform()}>{tr("Повторить")}</button></div>}
   </section>
-  <section className="lumi-episodes" aria-label={tr("Эпизоды сезона")}><header className="lumi-episodes__heading"><div><p className="lumi-eyebrow">{tr("Сезон 2")}</p><h2>{tr("Эпизоды")}</h2></div><p>{tr("{0} из {1} прочитано",complete?1:0,1)}</p></header><article className="lumi-episode" data-episode-id={premiere.id} data-state={complete?'completed':started?'current':status==='eligible'?'available':'locked'}><span className="lumi-episode__number">01</span><div><strong>{episodeTitle}</strong><small>{complete?tr("Завершён"):started?tr("Текущий эпизод"):status==='eligible'?tr("Бесплатно"):tr("После завершения первого сезона")}</small></div><span aria-hidden="true">{complete?'✓':'›'}</span></article></section>
+  <section className="lumi-episodes" aria-label={tr("Эпизоды сезона")}><header className="lumi-episodes__heading"><div><p className="lumi-eyebrow">{tr("Сезон 2")}</p><h2>{tr("Эпизоды")}</h2></div><p>{tr("{0} из {1} прочитано",complete?1:0,1)}</p></header><article className="lumi-episode" data-episode-id={premiere.id} data-state={complete?'completed':started?'current':status==='eligible'?'available':'locked'}><span className="lumi-episode__number">01</span><div><strong>{episodeTitle}</strong><small>{complete?tr("Завершён"):started?tr("Текущий эпизод"):status==='eligible'?tr("Бесплатно"):tr("После завершения первого сезона")}</small></div><span aria-hidden="true">{complete?'✓':'›'}</span></article><UpcomingSeasonEpisodes storyId="last-online"/></section>
  </main>;
 }

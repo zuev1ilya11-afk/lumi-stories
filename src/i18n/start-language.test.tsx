@@ -1,10 +1,10 @@
-import {render, screen, fireEvent, cleanup} from '@testing-library/react';
+import {render, screen, fireEvent, cleanup, waitFor} from '@testing-library/react';
 import {afterEach,describe,it,expect,vi} from 'vitest';
 import {StartScreen} from '../features/shell/StartScreen';
 import {setLanguage,getLanguage} from './language';
 afterEach(()=>{cleanup();setLanguage('ru');localStorage.removeItem('lumi:language');});
 describe('LUMI language settings',()=>{
- it('switches 4 languages and opens canonical story',()=>{
+ it('switches 4 languages and opens canonical story',async()=>{
   const onOpenStory=vi.fn();
   render(<StartScreen onStart={()=>{}} onOpenStory={onOpenStory}/>);
   fireEvent.click(screen.getByRole('button',{name:'Настройки'}));
@@ -18,6 +18,6 @@ describe('LUMI language settings',()=>{
   fireEvent.click(screen.getByRole('button',{name:'Stories'}));
   expect(screen.getByRole('heading',{name:'Library'})).toBeTruthy();
   fireEvent.click(screen.getByRole('button',{name:'Open “Last Seen”'}));
-  expect(onOpenStory).toHaveBeenCalledWith('last-online');
+  await waitFor(()=>expect(onOpenStory).toHaveBeenCalledWith('last-online'),{timeout:2000});
  },15000);
 });

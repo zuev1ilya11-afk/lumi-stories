@@ -137,7 +137,7 @@ it('returns from a catalogue story to the catalogue, including after switching s
   fireEvent.click(await screen.findByRole('button', { name: 'Истории' }));
   for (const title of ['Последний онлайн','Дом чёрных роз']) {
     fireEvent.click(screen.getByRole('button',{name:`Открыть историю «${title}»`}));
-    await screen.findByRole('heading',{name:title});
+    await screen.findByRole('button',{name:'Назад'});
     fireEvent.click(screen.getByRole('button',{name:'Назад'}));
     expect(screen.getByRole('region',{name:'Истории'})).toBeVisible();
     expect(screen.getByRole('button',{name:'Истории'})).toHaveAttribute('aria-current','page');

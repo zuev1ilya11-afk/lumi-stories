@@ -35,7 +35,7 @@ async function open(page:Page,store:ReturnType<typeof createStore>){
  await page.goto('/');await page.getByRole('button',{name:'Истории',exact:true}).click();
  await page.getByRole('button',{name:'Открыть историю «Память на двоих»',exact:true}).click();
  await expect(page.locator('.lumi-episode')).toHaveCount(5);
- await expect(page.getByText('В разработке',{exact:true})).toHaveCount(3);
+ await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(3);
  await expect(page.getByText('Сезон открыт для вашего аккаунта.')).toBeVisible();
  await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
  await page.locator('.lumi-season').getByRole('button',{name:store.progress&&store.progress.sceneId!==ep.startSceneId?'Продолжить':'Начать',exact:true}).click();

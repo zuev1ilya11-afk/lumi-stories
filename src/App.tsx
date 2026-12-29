@@ -33,9 +33,9 @@ type StoryFrameProps = {
   season1PriceStars: number;
   seasonSaleAvailable?:boolean;
   episodeRewindPriceStars: number;
-  initialScreen?: 'start' | 'season' | 'story';
+  initialScreen?: 'start' | 'season' | 'story' | 'season2';
   storyProgress?: ReaderProgress;
-  onOpenStory?(storyId: string): void;
+  onOpenStory?(storyId: string, season?:2): void;
   onRewindComplete?(episodeId: string): Promise<void>;
   onChoose(id: string): Promise<void>;
   onAdvance(): Promise<void>;
@@ -83,13 +83,19 @@ function StoryFrame(props: StoryFrameProps) {
     else setScreen('season');
   }
 
-  function openStory(storyId: string) {
+  function openStory(storyId: string, season?:2) {
     if (storyId === props.storyId) {
+      // The selected second volume opens its existing signed season screen,
+      // never resumes S1; that screen still requires server-attested eligibility.
+      if(season===2){
+        setScreen((storyId==='last-online'||storyId==='house-of-black-roses')&&props.readerInitData?'season2':'season');
+        return;
+      }
       if (directResume) openSavedEpisode();
       else setScreen('season');
       return;
     }
-    props.onOpenStory?.(storyId);
+    if(season===2)props.onOpenStory?.(storyId,2); else props.onOpenStory?.(storyId);
   }
 
   function openRecap(episodeId: string) {
@@ -181,7 +187,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
   const [sharedStoryId] = useState(() => resolveSharedStory(context.initData));
   const [selectedStoryId, setStoryId] = useState<string | null>(sharedStoryId ?? null);
   const [selectionRevision, setSelectionRevision] = useState(0);
-  const [initialScreen, setInitialScreen] = useState<'start' | 'season' | 'story'>(sharedStoryId ? 'season' : 'start');
+  const [initialScreen, setInitialScreen] = useState<'start' | 'season' | 'story' | 'season2'>(sharedStoryId ? 'season' : 'start');
   const progress = useProgress(context.initData, selectedStoryId);
   const storyId = progress.activeStoryId;
 
@@ -190,10 +196,10 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     void trackEvent('app_opened');
   }, []);
 
-  function selectStory(nextStoryId: string) {
+  function selectStory(nextStoryId: string, season?:2) {
     setStoryId(nextStoryId);
     const checkpoint = progress.storyProgress?.[nextStoryId];
-    setInitialScreen(checkpoint && !isCompleted(checkpoint) ? 'story' : 'season');
+    setInitialScreen(season===2?(nextStoryId==='last-online'||nextStoryId==='house-of-black-roses'?'season2':'season'):checkpoint && !isCompleted(checkpoint) ? 'story' : 'season');
     setSelectionRevision(revision => revision + 1);
   }
 

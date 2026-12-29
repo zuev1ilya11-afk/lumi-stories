@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen } from '@testing-library/react';
 import { beforeEach, expect, it, vi } from 'vitest';
 import { StartScreen } from './StartScreen';
 import { STORY_CATALOG } from '../../story/catalog';
@@ -53,6 +53,7 @@ it('returns from each tab to the home CTA without starting a story', () => {
 });
 
 it('passes the selected story identity and blocks unavailable stories', () => {
+  sessionStorage.setItem('lumi:interface:motion', 'off');
   const onOpenStory = vi.fn();
   const onStart = vi.fn();
   const roses = STORY_CATALOG[1];
@@ -103,7 +104,8 @@ it('opens the story catalog, profile and settings from the bottom navigation', (
   expect(screen.getByText('Последний онлайн')).toBeVisible();
   const currentStory = screen.getByRole('button', { name: 'Открыть историю «Последний онлайн»' });
   expect(currentStory).toBeVisible();
-  fireEvent.click(currentStory);
+  vi.useFakeTimers();
+  try { fireEvent.click(currentStory); act(() => vi.advanceTimersByTime(600)); } finally { vi.useRealTimers(); }
   expect(onStart).toHaveBeenCalledTimes(1);
 
   fireEvent.click(screen.getByRole('button', { name: 'Профиль' }));
@@ -129,17 +131,20 @@ it('shows published episode counts, genres and only the active story progress in
   const library = screen.getByRole('region', { name: 'Истории' });
   expect(library).toHaveTextContent('5 историй · 17 эпизодов');
   const current = screen.getByRole('button', { name: 'Открыть историю «Дом чёрных роз»' });
-  expect(current).toHaveTextContent('Готическая мистика');
+  expect(current.closest('.lumi-bookshelf')).toHaveTextContent('Готическая мистика');
   expect(current).toHaveTextContent('Эпизод 3');
   expect(current).toHaveTextContent('Продолжить');
-  expect(current).toHaveTextContent('6 эпизодов');
+  expect(current.closest('.lumi-bookshelf')).toHaveTextContent('6 эпизодов');
+  expect(current).toHaveTextContent('5 эпизодов');
   expect(current).toHaveAttribute('data-reading','true');
   const pilot = screen.getByRole('button', {name:'Открыть историю «Память на двоих»'});
   expect(pilot).toHaveTextContent('2 эпизода');
-  expect(pilot).toHaveTextContent('1-й бесплатно');
+  expect(pilot).toHaveTextContent('Сезон 1');
   expect(pilot).not.toHaveTextContent('5 эпизодов');
   expect(pilot).not.toHaveTextContent('Продолжить');
-  expect(library.querySelectorAll('img')).toHaveLength(5);
+  expect(library.querySelectorAll('img')).toHaveLength(7);
+  expect(library.querySelectorAll('.lumi-bookshelf')).toHaveLength(5);
+  expect(library.querySelectorAll('.lumi-book--second:disabled')).toHaveLength(3);
 });
 
 it('does not describe a completed pilot as an unfinished episode in the profile', () => {
@@ -177,4 +182,32 @@ it('mounts the paired sky and water decoration only when home animations are ena
   fireEvent.click(screen.getByRole('button', {name: /Анимации интерфейса/}));
   fireEvent.click(screen.getByRole('button', {name: 'На главный экран'}));
   expect(atmosphere()).not.toBeNull();
+});
+
+it('performs one short book-opening animation, cancels navigation on tab change, and never opens planned books', () => {
+  const onOpenStory = vi.fn();
+  vi.useFakeTimers();
+  try {
+    const {container} = render(<StartScreen initialTab="stories" onStart={vi.fn()} onOpenStory={onOpenStory} />);
+    const first = screen.getByRole('button', {name:'Открыть историю «Последний онлайн»'});
+    const second = screen.getByRole('button', {name:'Последний онлайн · Сезон 2'});
+    const planned = screen.getByRole('button', {name:'Память на двоих · Сезон 2'});
+    expect(planned).toBeDisabled();
+    fireEvent.click(planned);
+    expect(onOpenStory).not.toHaveBeenCalled();
+    fireEvent.click(first);
+    expect(container.querySelector('.lumi-book-opening')).not.toBeNull();
+    fireEvent.click(second);
+    act(()=>vi.advanceTimersByTime(580));
+    expect(onOpenStory.mock.calls).toEqual([['last-online']]);
+    expect(container.querySelector('.lumi-book-opening')).toBeNull();
+    fireEvent.click(second);
+    fireEvent.click(screen.getByRole('button',{name:'Настройки'}));
+    act(()=>vi.advanceTimersByTime(600));
+    expect(onOpenStory).toHaveBeenCalledTimes(1);
+    fireEvent.click(screen.getByRole('button',{name:'Истории'}));
+    fireEvent.click(screen.getByRole('button',{name:'Дом чёрных роз · Сезон 2'}));
+    act(()=>vi.advanceTimersByTime(580));
+    expect(onOpenStory.mock.calls).toEqual([['last-online'],['house-of-black-roses',2]]);
+  } finally {vi.useRealTimers();}
 });
