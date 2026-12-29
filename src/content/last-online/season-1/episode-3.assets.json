@@ -28,6 +28,24 @@
       "id": "final",
       "path": "assets/last-online/ep3/cg/final.webp",
       "prompt": "Use case: illustration-story. Create single portrait 2:3 finished story CG for LUMI Korean premium webtoon mystery visual novel. Use reference ONLY for adult Lera's identity and outfit: long wavy chestnut hair, green-hazel eyes, pink cardigan ivory top. Night in her quiet apartment, rainy neon city window behind, piano hinted in dark corner. Close medium shot of Lera seated at desk, looking down toward a smartphone that LIES FLAT screen upward on desk, cool violet-blue glow illuminating her worried thoughtful face. No hand holds the phone; both hands rest simply in her lap below frame. Camera sees phone only at a shallow side angle, no readable screen, no duplicated device. On desk a modest open notebook with indistinct small lines, no readable lettering. Psychological mystery atmosphere, subtle, no ghosts, no threat or violence. Faces in upper 45%, phone in central area, darker lower third for game dialogue. Beautiful coherent detailed Korean webtoon illustration matching reference. No text no logo no watermark."
+    },
+    {
+      "id": "junho-rain-reaction",
+      "path": "assets/last-online/ep3/cg/junho-rain-reaction.webp",
+      "prompt": "Rainy evening under the same glass awning; same Junho, soft relaxed almost-smile, eyes engaged, chest portrait. Exact black jacket and turtleneck, established hair and cheek scar. Lera off-camera; hands not visible. Detailed consistent premium Korean manhwa style, vertical 2:3, no text or watermark.",
+      "references": [
+        "assets/last-online/ep3/cg/junho.webp"
+      ],
+      "review": "Built-in Imagegen; original anatomy, expression, face, outfit and time/place visually inspected; no visible hands or introduced evidence. Converted to 900x1350 WebP."
+    },
+    {
+      "id": "taeyun-cafe-reaction",
+      "path": "assets/last-online/ep3/cg/taeyun-cafe-reaction.webp",
+      "prompt": "Same quiet evening café and rainy window; same Taeyun, shy natural amused smile, ivory blazer and burgundy shirt. Chest portrait. Lera off-camera; hands not visible. Detailed consistent premium Korean manhwa style, vertical 2:3, no text or watermark.",
+      "references": [
+        "assets/last-online/ep3/cg/taeyun.webp"
+      ],
+      "review": "Built-in Imagegen; original anatomy, expression, face, outfit and time/place visually inspected; no visible hands or introduced evidence. Converted to 900x1350 WebP."
     }
   ]
 }

@@ -175,7 +175,7 @@
           "text": "Теперь имя есть в реестре. Подсказка оказалась точной, но источник всё ещё ничего не доказал о себе.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -431,7 +431,7 @@
           "text": "Лера сохраняет сообщение. Впервые его обещание не требует немедленной проверки.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -481,7 +481,7 @@
           "text": "Ни одного вопроса о том, что нашли. Лера замечает это.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -590,7 +590,7 @@
           "text": "Хранитель остаётся в комнате. Мина садится рядом с Лерой и открывает чистую страницу блокнота.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -665,16 +665,39 @@
           "text": "Соа вышла через погрузочный коридор одна. У служебного выхода она передала мне папку.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
+                "emotion": "neutral",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "То есть после 02:26 она была жива.",
           "speaker": "Мина",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground",
+                "pose": "concerned"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -741,24 +764,57 @@
           "text": "Соа сказала: если до полудня не напишет, передать комплект журналистке. Потом сняла SIM и отдала мне телефон.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
+                "emotion": "remorseful",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "Почему телефон остался у вас?",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "Потому что она боялась, что через него её найдут.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
+                "emotion": "remorseful",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         }
       ],
@@ -930,16 +986,38 @@
           "text": "Вы помогали нам искать правду, не сказав, что были последним человеком из VANTA, видевшим её.",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "Да. И это нельзя назвать помощью без этой части.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
+                "emotion": "remorseful",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         }
       ],
@@ -997,8 +1075,19 @@
           "text": "Личность клиента была проверена по документам. Имя в открытой копии закрыто, но номер дела совпадает.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         }
       ],
@@ -1048,8 +1137,19 @@
           "text": "Я. Почти все сообщения отправляла я.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
+                "emotion": "neutral",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -1063,8 +1163,19 @@
           "text": "Сначала доказательства жизни Соа. Потом вы объясните каждое сообщение.",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         }
       ],
@@ -1123,8 +1234,19 @@
           "text": "Ответ пришёл через одиннадцать дней вместе с коротким видео. На нём Соа называет дату и ту же фразу.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
+                "emotion": "neutral",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -1273,8 +1395,19 @@
           "text": "Соа вышла из аккаунта не везде. На этом устройстве старая сессия осталась активной через Wi‑Fi.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
+                "emotion": "neutral",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -1282,7 +1415,7 @@
           "speaker": "Хан",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -1538,16 +1671,38 @@
           "text": "Да. Я ненавидела в VANTA именно это и повторила тот же приём.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "Тогда не называйте это защитой Соа.",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         }
       ],
@@ -1598,8 +1753,19 @@
           "text": "Не буду. Телефон сегодня уйдёт отсюда не со мной.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
+                "emotion": "neutral",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -1656,8 +1822,19 @@
           "text": "Покажите второй комплект. Потом устройство. Потом полную историю отправки сообщений.",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -1869,7 +2046,7 @@
           "text": "Каждый путь открывает правду по-разному и по-разному рискует людьми, которые в ней остались.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -2007,7 +2184,7 @@
           "text": "Хан впервые за утро выглядит не облегчённой, а просто готовой отвечать за своё имя.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -2253,16 +2430,38 @@
           "text": "Я подпишу фотографию как есть: я удерживал её за руку. И подпишу, что через четыре дня помог ей выйти.",
           "speaker": "Джунхо",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "junho",
+                "src": "assets/last-online/v2/characters/junho/vulnerable.webp",
+                "emotion": "vulnerable",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "Не проси один поступок стереть другой.",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -2320,16 +2519,38 @@
           "text": "В 02:19 я был у двери и не вошёл. Я больше не буду называть это «ничего не заметил».",
           "speaker": "Тэюн",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/vulnerable.webp",
+                "emotion": "vulnerable",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "Даже если агентство попытается это использовать против тебя?",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -2387,8 +2608,19 @@
           "text": "Если они подпишут — хорошо. Если нет, у нас всё равно есть проверяемые документы.",
           "speaker": "Мина",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/v2/characters/mina/friendly.webp",
+                "emotion": "friendly",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -2561,8 +2793,19 @@
           "text": "Я больше не могу писать с него. И не буду входить в аккаунт с другого устройства.",
           "speaker": "Хан",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/remorseful-v2.webp",
+                "emotion": "remorseful",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -2974,7 +3217,7 @@
           "text": "Лера впервые позволяет вопросу остаться вопросом.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -3198,16 +3441,38 @@
           "text": "Раньше я думал, что вернуться к музыке — значит доказать всем, что они ошибались.",
           "speaker": "Джунхо",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "junho",
+                "src": "assets/last-online/v2/characters/junho/vulnerable.webp",
+                "emotion": "vulnerable",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "А сейчас?",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/neutral.webp",
+                "emotion": "neutral",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -3265,16 +3530,38 @@
           "text": "Можно я однажды приглашу тебя сюда не из-за Соа?",
           "speaker": "Джунхо",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "junho",
+                "src": "assets/last-online/v2/characters/junho/soft.webp",
+                "emotion": "soft",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "Можно. Но без загадочных фотографий и признаний в два часа ночи.",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/shy.webp",
+                "emotion": "shy",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -3395,15 +3682,15 @@
           "text": "Агентство называет его слова личной позицией. Он впервые не пытается подобрать безопаснее.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
           "text": "Мне страшно почти так же, как тогда.",
           "speaker": "Тэюн",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "close",
+            "motion": "tension"
           }
         },
         {
@@ -3475,7 +3762,7 @@
           "text": "Впервые тишина вокруг него не выглядит подготовленной.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -3525,16 +3812,38 @@
           "text": "Я всё ещё должен тебе встречу, где не говорю о VANTA.",
           "speaker": "Тэюн",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/amused.webp",
+                "emotion": "amused",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
           "text": "Должен — плохое начало.",
           "speaker": "Лера",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/shy.webp",
+                "emotion": "shy",
+                "position": "center",
+                "framing": "full-body",
+                "depth": "foreground"
+              }
+            ],
+            "position": "center"
           }
         },
         {
@@ -3784,7 +4093,7 @@
           "text": "Только перед сном она ещё раз открывает сохранённый скриншот: «Спасибо.»",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],

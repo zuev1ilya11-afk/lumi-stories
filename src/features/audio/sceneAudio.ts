@@ -1,9 +1,10 @@
 import type {Scene,ScenePresentation} from '../../story/schema';
+import {musicMood,type SceneMood} from './sceneMood';
 export type AudioPrefs={enabled:boolean;music:number;effects:number};
-export type MusicCue='home'|'last-online'|'black-roses'|'memory'|'midnight';
-export type AmbientCue='rain'|'city'|'club'|'lab'|'hall'|'wind';
-export type EffectCue='door'|'typing';
-export type SceneAudioCue={music:MusicCue;ambient?:AmbientCue;effect?:EffectCue};
+export type MusicCue='home'|'last-online'|'black-roses'|'memory'|'midnight'|SceneMood;
+export type AmbientCue='rain'|'city'|'club'|'lab'|'hall'|'wind'|'cafe'|'tram'|'cinema'|'room'|'fireplace';
+export type EffectCue='door'|'typing'|'phone'|'glass';
+export type SceneAudioCue={music:MusicCue;ambient?:AmbientCue;effect?:EffectCue;effectBeat?:number;focus?:boolean};
 const music:Record<string,MusicCue>={'last-online':'last-online','house-of-black-roses':'black-roses','memory-for-two':'memory','midnight-pulse':'midnight'};
 export const DEFAULT_AUDIO_PREFS:AudioPrefs={enabled:false,music:0.22,effects:0.30};
 const levels=(x:unknown,fallback:number)=>typeof x==='number'&&Number.isFinite(x)?Math.max(0,Math.min(1,x)):fallback;
@@ -11,17 +12,46 @@ export function sanitizeAudioPrefs(value:unknown):AudioPrefs{
  const raw=(typeof value==='object'&&value!==null?value:{}) as Partial<AudioPrefs>;
  return {enabled:raw.enabled===true,music:levels(raw.music,DEFAULT_AUDIO_PREFS.music),effects:levels(raw.effects,DEFAULT_AUDIO_PREFS.effects)};
 }
-export function cueForScene(storyId:string,scene:Scene,p:ScenePresentation):SceneAudioCue{
- const result:SceneAudioCue={music:music[storyId]??'last-online'};
+
+// A few visually untagged scenes still describe ongoing rain in the canonical
+// manuscript. This is authored by scene ID (not text inference or locale).
+const rainScenes=new Set(['ep1_return_home','ep3_junho_arrival','ep3_junho_close','ep3_junho_careful','gothic_ep1_landing','gothic_ep5_bond_self','thrift']);
+const fireplaceScenes=new Set(['gothic_ep1_room','gothic_ep1_roses','gothic_ep1_waiting','gothic_ep1_ignored_door']);
+const focusScenes=new Set(['ep2_last_call','ep2_archive_0226','ep3_viewing','ep5_registry','gothic_ep1_portrait_face','gothic_ep2_mirror','gothic_ep2_end','s2e1_01','s2e1_14','s2e1_15','s2e1_27','s2e1_29','mem_ep1_warning','mem_ep2_26','cold_open','call','e2_mirror_clock','e2_end']);
+
+// Audio at the beat where the event occurs; no dialogue changes, invented
+// dialogue/voices, or sounds triggered by a mere mention of the event.
+const eventBeats:Record<string,Record<number,EffectCue>>={
+ gothic_ep1_foyer:{1:'door'},gothic_ep1_opened_door:{0:'door'},gothic_ep1_ignored_door:{3:'glass',6:'door'},
+ gothic_ep2_west_alone:{0:'door'},gothic_ep4_power:{2:'door'},gothic_ep5_chamber:{0:'door'},
+ ep1_return_home:{3:'door'},ep1_after_soa_choice:{2:'door'},ep1_photo_save:{0:'phone'},
+ ep2_soa_hidden:{0:'phone'},ep2_rooftop_believe:{4:'phone'},ep2_junho_close:{2:'door'},
+ ep5_device_handover:{3:'phone'},s2e1_27:{0:'phone'},mem_ep2_26:{3:'phone'},cold_open:{1:'phone'},call:{0:'phone'},
+ e2_tram_part2:{2:'door'},e2_platform_part1_branch0:{0:'door'},
+};
+
+export function cueForScene(storyId:string,scene:Scene,p:ScenePresentation,beatIndex=0):SceneAudioCue{
+ const result:SceneAudioCue={music:musicMood(storyId,scene.id)??music[storyId]??'last-online'};
  const location=p.location?.toLowerCase()??'';
- if(p.ambient==='rain') result.ambient='rain';
- else if(/nocturne.*(танцпол|диджейск|сцена|бар)/u.test(location)) result.ambient='club';
- else if(/лаборатор|закрытый контур/u.test(location)) result.ambient='lab';
- else if(/город|улица|хансу|кампус|станция|автомобил|подъезд/u.test(location)) result.ambient='city';
- else if(/крыш|сад|ворота|крыльцо|дорога/u.test(location)) result.ambient='wind';
- else if(storyId==='house-of-black-roses'&&/холл|лестниц|галере|часовн|коридор|бал|крыло/u.test(location)) result.ambient='hall';
- if(p.sound==='door'||p.sound==='typing') result.effect=p.sound;
- // A door cue is attached to a canonical scene id, not a translated dialogue.
+ if(p.ambient==='rain'||rainScenes.has(scene.id)||storyId==='midnight-pulse'&&/комната леи · 21:36|секонд-хенд «луна»/u.test(location)) result.ambient='rain';
+ else if(fireplaceScenes.has(scene.id)) result.ambient='fireplace';
+ else if(/nocturne.*(?:танц|диджейск|сцена|бар|балкон|внутренний круг|верхняя площадка)/u.test(location)) result.ambient='club';
+ else if(/кафе/u.test(location)) result.ambient='cafe';
+ else if(/трамва|вагон|платформ|метро|станци/u.test(location)) result.ambient='tram';
+ else if(/(?:кинозал|кинотеатр|т[её]мный зал|ряд [a-z]$|экран|титры|сессия вопросов|^фойе$|гардероб|перед залом)/u.test(location)) result.ambient='cinema';
+ else if(/лаборатор|закрытый контур|отдел сертификации|мастерская|аппаратная|терминал/u.test(location)) result.ambient='lab';
+ else if(/квартир|спальня|комната|дом ·|редакци|юридическ|архив|магазин|секонд-хенд|студи|исходная папка|письмо студии|консультаци/u.test(location)) result.ambient='room';
+ else if(/крыш|ворота|крыльцо|дорога|сервисный мост|^стеклянный сад/u.test(location)||storyId==='house-of-black-roses'&&/сад|у часовни/u.test(location)) result.ambient='wind';
+ else if(/город|улица|хансу|кампус|университет|автомобил|подъезд|астера|северная линия|переход над|мост над|боковой выход|навес/u.test(location)) result.ambient='city';
+ else if(/холл|лестниц|галере|часовн|коридор|бал|крыло|этаж|лифт|порог|вход|выход|за сценой|репетицион|зал ярлыков|фойе|стойка|^nocturne|^рейвенхолл/u.test(location)) result.ambient='hall';
+ // Flashbacks, closeups of private notes and choice screens can intentionally
+ // remain quiet. Explicitly intense presentation gets more space, not louder music.
+ if(focusScenes.has(scene.id)||p.motion==='tension'||p.motion==='reveal'||p.effect==='flash'||p.effect==='dark-pulse')result.focus=true;
+ if(p.sound==='door'||p.sound==='typing'||p.sound==='phone'||p.sound==='glass') result.effect=p.sound;
+ else if(eventBeats[scene.id]?.[beatIndex]){
+  result.effect=eventBeats[scene.id][beatIndex];result.effectBeat=beatIndex;
+ }
  else if(/(?:^|_)door_(?:open|opens|close|closes)(?:_|$)/u.test(scene.id)) result.effect='door';
+ if(result.effect)result.focus=true;
  return result;
 }

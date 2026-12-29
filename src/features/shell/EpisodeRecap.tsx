@@ -131,7 +131,7 @@ export function EpisodeRecap({
         <p className="lumi-recap__note">{tr("Ранее сделанные выборы сохранены. Сводка ничего не меняет в истории.")}</p>
 
         {onReread && <section className="lumi-reread-entry lumi-reread-entry--recap" aria-label={tr("Повторное чтение")}>
-          <div><strong>{tr("Перечитать без изменения сюжета")}</strong><p>{tr("Бесплатно, с начала истории. Временные решения не заменяют твои прежние выборы.")}</p></div>
+          <div><strong>{tr("Перечитать без изменения сюжета")}</strong><p>{tr("Бесплатно, по сохранённому маршруту. Другие варианты закрыты.")}</p></div>
           <button className="lumi-reread-action" type="button" disabled={pending || checking || needsCheck || confirming} onClick={onReread}>{tr("Перечитать с начала")}<span aria-hidden="true">→</span></button>
         </section>}
 

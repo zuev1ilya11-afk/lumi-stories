@@ -93,7 +93,7 @@
           "text": "Лера открывает заметку с тремя отметками: 02:17, 02:19, 02:26. Между ними — чужое молчание.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -321,8 +321,10 @@
         {
           "text": "Вчера я обещал рассказать о себе. Начну с того, что тебе уже показали.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -357,7 +359,9 @@
           "text": "Я хотел помочь Соа уйти из VANTA. Но до этого я пытался её остановить.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -468,8 +472,10 @@
         {
           "text": "Я удержал её. Всего на секунду — так я потом говорил себе. Ей от этого было не легче.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -484,8 +490,10 @@
         {
           "text": "Нет. У него нет продолжения. Но то, что на нём, сделал я.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         }
@@ -528,16 +536,20 @@
         {
           "text": "Да. После того, как я наконец перестал объяснять, почему ей нужно потерпеть.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
         {
           "text": "Он говорит последнее без гордости. Лера не торопится помогать ему закончить.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           }
         }
       ],
@@ -579,8 +591,10 @@
         {
           "text": "Потом боялся, что признание в одном дурном поступке сделает правдой все остальные обвинения.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -588,7 +602,7 @@
           "text": "И право рассказать её историю осталось у тех, кому было удобно молчать.",
           "presentation": {
             "camera": "close",
-            "motion": "none"
+            "motion": "pull-out"
           },
           "speaker": "Лера"
         }
@@ -616,7 +630,9 @@
           "text": "На старом фото я отбираю у неё блокнот. В ту ночь, четыре дня спустя, помогаю вынести копии. Одно не отменяет другого.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -631,8 +647,10 @@
         {
           "text": "Репетиции до утра. Травмы, которые записывали как пропуски по личным причинам. Штрафы тем, кто пытался уйти.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -829,8 +847,10 @@
         {
           "text": "Я помог ей дойти до коридора. Слишком долго называл это «я сделал всё». Это не одно и то же.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -845,8 +865,10 @@
         {
           "text": "От меня — нет. Папка оставалась у Соа. Контакта журналистки у меня не было.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/junho-confession.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -887,8 +909,10 @@
         {
           "text": "Я сказал тебе, что увидел её слишком поздно. Не сказал, что мог подойти раньше.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -903,8 +927,10 @@
         {
           "text": "Он кивает. На этот раз не смотрит в сторону двери.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           }
         }
       ],
@@ -946,8 +972,10 @@
         {
           "text": "Я поднял руку. И не постучал.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -962,8 +990,10 @@
         {
           "text": "Потому что поверил: если войду, потеряю всё. И решил, что кто-нибудь другой справится.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         }
@@ -991,7 +1021,9 @@
           "text": "Я написал Джунхо. Это было проще, чем открыть дверь. Потом ждал у лестницы.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -1006,8 +1038,10 @@
         {
           "text": "«Ты пошёл за ней?» — «Нет. Остался с дежурным и Джунхо. А потом подписал объяснение: ничего необычного не заметил».",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           }
         },
         {
@@ -1041,15 +1075,19 @@
           "text": "Я боялся. Но это не делает мой выбор случайностью.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
         {
           "text": "Он не просит Леру произнести за Соа слова прощения.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           }
         },
         {
@@ -1152,8 +1190,10 @@
         {
           "text": "Я уже попросил независимого адвоката помочь подать дополнение. Покажу подтверждение подачи, когда оно будет.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -1168,8 +1208,10 @@
         {
           "text": "Да. И без твоего имени.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         }
@@ -1197,7 +1239,9 @@
           "text": "Расторжением контракта. Долгом за обучение. Тем, что остальных накажут из-за меня.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -1212,8 +1256,10 @@
         {
           "text": "Он медленно кивает. Ни одно из этих слов не выглядит для него новым.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           }
         },
         {
@@ -1255,8 +1301,10 @@
         {
           "text": "Я понимаю.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -1271,8 +1319,10 @@
         {
           "text": "Начну со своего объяснения. Подам дополнение через адвоката.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         }
@@ -1314,8 +1364,10 @@
         {
           "text": "Ты должна.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/taeyun-confession.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -1365,7 +1417,9 @@
           "text": "На столе две папки: журнал репетиций и внутренние распоряжения. Мина кладёт рядом чистый блокнот.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "reveal",
+            "cg": "assets/last-online/ep4/cg/records-evidence.webp",
+            "position": "center"
           }
         },
         {
@@ -1598,8 +1652,10 @@
         {
           "text": "У первой сводки и исправленного варианта разные номера регистрации. Это не случайно переписанная строка.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom"
+            "camera": "medium",
+            "motion": "reveal",
+            "cg": "assets/last-online/ep4/cg/records-evidence.webp",
+            "position": "center"
           }
         },
         {
@@ -1622,7 +1678,9 @@
           "text": "Лера записывает номер запроса. Теперь у обещания есть след, который можно проверить.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "reveal",
+            "cg": "assets/last-online/ep4/cg/records-evidence.webp",
+            "position": "center"
           }
         }
       ],
@@ -1698,8 +1756,10 @@
         {
           "text": "В реестре обращений стоит пометка: «Комплект 2 — по личному запросу заявителя». Получатель не указан в этой выписке.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom"
+            "camera": "medium",
+            "motion": "reveal",
+            "cg": "assets/last-online/ep4/cg/records-evidence.webp",
+            "position": "center"
           }
         },
         {
@@ -1722,7 +1782,9 @@
           "text": "Хан отмечает строку для запроса хранителю. Самого комплекта в папке нет.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "reveal",
+            "cg": "assets/last-online/ep4/cg/records-evidence.webp",
+            "position": "center"
           }
         }
       ],
@@ -1748,8 +1810,10 @@
         {
           "text": "Перед уходом Хан сводит три проверки: исправленная сводка зарегистрирована отдельно; камера не видит служебный выход; второй комплект документов значится в реестре.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom"
+            "camera": "medium",
+            "motion": "reveal",
+            "cg": "assets/last-online/ep4/cg/records-evidence.webp",
+            "position": "center"
           }
         },
         {
@@ -1813,8 +1877,10 @@
         {
           "text": "И никто не знает, кто пишет мне сейчас.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -1872,14 +1938,18 @@
           "text": "Лера вспоминает вчерашний разговор с Джунхо под стеклянным козырьком. Тепло никуда не делось. Сегодня рядом с ним появилась тяжесть.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           }
         },
         {
           "text": "Мне было хорошо с ним. Теперь я боюсь, что стану искать оправдания.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -1915,14 +1985,18 @@
           "text": "Вчера в кафе Тэюн впервые перестал быть человеком со сцены. Сегодня Лера увидела то, что он прятал даже от себя.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           }
         },
         {
           "text": "Я верю, что ему было страшно. Этого недостаточно, да?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -1964,8 +2038,10 @@
         {
           "text": "А если я пока не хочу быть ни на чьей стороне?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -2007,15 +2083,19 @@
         {
           "text": "Довериться — не значит объявить человека невиновным. Это решить, кому позволить участвовать в следующем шаге.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           }
         },
         {
           "text": "Она может выбрать одного из них. Или продолжить без их участия.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           }
         }
       ],
@@ -2105,8 +2185,10 @@
         {
           "text": "Я хочу, чтобы ты помог найти получателя второй копии. Через официальный запрос, без личных походов в VANTA.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -2121,8 +2203,10 @@
         {
           "text": "И больше никаких решений вместо неё. Или вместо меня.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         }
@@ -2186,7 +2270,7 @@
           "text": "Лера впервые за день улыбается. Это ещё не обещание счастливого конца. Просто желание снова его увидеть.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "pull-out"
           }
         }
       ],
@@ -2220,8 +2304,10 @@
         {
           "text": "Этот шаг. Не всю историю заранее.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -2236,8 +2322,10 @@
         {
           "text": "Он не просит большего. Для Леры это сейчас важнее красивого ответа.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           }
         }
       ],
@@ -2270,8 +2358,10 @@
         {
           "text": "Помоги запросить полный реестр через адвоката. И исправь своё объяснение независимо от того, что мы найдём.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -2286,8 +2376,10 @@
         {
           "text": "Моего номера и имени в публичном заявлении не будет.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         }
@@ -2385,8 +2477,10 @@
         {
           "text": "Она открыта для поступков. Пока так.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -2401,8 +2495,10 @@
         {
           "text": "Он не пытается превратить её осторожное решение в признание. Лера замечает это.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           }
         }
       ],
@@ -2429,7 +2525,9 @@
           "text": "Лера отвечает обоим: «Пока я продолжу сама. Если понадобится уточнение — напишу».",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           }
         },
         {
@@ -2443,8 +2541,10 @@
         {
           "text": "Так мне подходит.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep4/cg/lera-reflection.webp",
+            "position": "center"
           },
           "speaker": "Лера"
         },

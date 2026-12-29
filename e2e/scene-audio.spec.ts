@@ -1,0 +1,130 @@
+import {test,expect,type Page} from '@playwright/test';
+import {seed,episodeOne} from './fixtures/story';
+import {installTelegram,signTelegramInitData,installMockLumiApi} from './fixtures/telegram';
+import {parseEpisode} from '../src/story/schema';
+import memoryRaw from '../src/content/memory-for-two/season-1/episode-1.json' with {type:'json'};
+import rosesRaw from '../src/content/house-of-black-roses/season-1/episode-1.json' with {type:'json'};
+import pulseRaw from '../src/content/midnight-pulse/season-1/episode-1.json' with {type:'json'};
+import {readFileSync} from 'node:fs';
+
+type Played={path:string;loop:boolean;duration:number;rms:number;gain:number};
+async function traceNativeAudio(page:Page){
+ await page.addInitScript(()=>{
+  const traces:{started:Played[];stopped:string[];decoded:string[]}={started:[],stopped:[],decoded:[]};
+  (window as any).__sceneAudio=traces;
+  const bytes=new WeakMap<ArrayBuffer,string>(),buffers=new WeakMap<AudioBuffer,string>();
+  const fetchOriginal=window.fetch;
+  window.fetch=async(...args:Parameters<typeof fetch>)=>{
+   const resp=await fetchOriginal(...args);
+   if(/\.m4a(?:$|\?)/.test(resp.url)){
+    const original=resp.arrayBuffer.bind(resp);
+    resp.arrayBuffer=async()=>{const value=await original();bytes.set(value,resp.url);return value;};
+   }
+   return resp;
+  };
+  const decode=AudioContext.prototype.decodeAudioData;
+  AudioContext.prototype.decodeAudioData=async function(data,...args){
+   const path=bytes.get(data);const buffer=await decode.call(this,data,...args);
+   if(path){buffers.set(buffer,path);traces.decoded.push(path);}
+   return buffer;
+  };
+  const targets=new WeakMap<AudioParam,number>(),gains=new WeakMap<AudioBufferSourceNode,GainNode>();
+  const setTarget=AudioParam.prototype.setTargetAtTime;
+  AudioParam.prototype.setTargetAtTime=function(value,time,constant){targets.set(this,value);return setTarget.call(this,value,time,constant);};
+  const connect=AudioNode.prototype.connect;
+  (AudioBufferSourceNode.prototype as any).connect=function(destination:any,...args:any[]){
+   if(destination instanceof GainNode)gains.set(this,destination);
+   return (connect as any).call(this,destination,...args);
+  };
+  const originalStart=AudioBufferSourceNode.prototype.start,originalStop=AudioBufferSourceNode.prototype.stop;
+  AudioBufferSourceNode.prototype.start=function(...args){
+   if(this.buffer){
+    const path=buffers.get(this.buffer);
+    if(path){const data=this.buffer.getChannelData(0);let sum=0,count=0;
+     for(let i=0;i<data.length;i+=7){sum+=data[i]*data[i];count++;}
+     const g=gains.get(this);
+     traces.started.push({path,loop:this.loop,duration:this.buffer.duration,rms:Math.sqrt(sum/count),gain:g?targets.get(g.gain)??g.gain.value:0});
+    }
+   }
+   return originalStart.apply(this,args);
+  };
+  AudioBufferSourceNode.prototype.stop=function(...args){const path=this.buffer&&buffers.get(this.buffer);if(path)traces.stopped.push(path);return originalStop.apply(this,args);};
+ });
+}
+const trace=(page:Page)=>page.evaluate(()=>(window as any).__sceneAudio as {started:Played[];stopped:string[];decoded:string[]});
+async function enable(page:Page){
+ await page.getByRole('button',{name:'Настройки звука'}).click();
+ await page.getByRole('button',{name:/Звук Выкл/}).click();
+ await page.getByRole('button',{name:'Готово'}).click();
+}
+async function waitSound(page:Page,name:string){
+ await expect.poll(async()=> (await trace(page)).started.some(x=>x.path.endsWith(name)&&x.loop&&x.duration>1&&x.rms>.005&&x.gain>0)).toBe(true);
+}
+async function open(page:Page,story:string,id:string,episode=episodeOne){
+ const store=seed(id,episode);store.progress!.storyId=story;
+ await page.emulateMedia({reducedMotion:'reduce'});await traceNativeAudio(page);
+ await page.addInitScript(()=>{localStorage.setItem('lumi:language','ru');localStorage.removeItem('lumi:audio:v1');});
+ await installTelegram(page,await signTelegramInitData(555111,1_800_000_000,'story_'+story));
+ await installMockLumiApi(page,store);
+ await page.goto('/');await page.getByRole('button',{name:id===episode.startSceneId?'Начать':'Продолжить',exact:true}).click();
+ await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',id);
+ return store;
+}
+for(const width of [320,390])test('rain is audible, changes to indoor hall, and stops on mute at '+width,async({page})=>{
+ await page.setViewportSize({width,height:844});
+ const store=await open(page,'last-online','ep1_arrival');
+ expect((await trace(page)).started).toEqual([]);
+ await enable(page);await waitSound(page,'/ambience/rain-v2.m4a');await waitSound(page,'/music/last-online.m4a');
+ const {started}=await trace(page);const r=started.find(x=>x.path.endsWith('/rain-v2.m4a'))!,m=started.find(x=>x.path.endsWith('/last-online.m4a'))!;
+ // Native decoded signal times actual scheduled volume, before protective limiter.
+ expect(r.rms*r.gain).toBeGreaterThan(m.rms*m.gain);
+ for(let i=0;i<15&&await page.locator('[data-scene-id]').getAttribute('data-scene-id')==='ep1_arrival';i++)await page.getByRole('button',{name:'Продолжить',exact:true}).click();
+ await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id','ep1_building');
+ await waitSound(page,'/ambience/hall.m4a');
+ await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/rain-v2.m4a'))).toBe(true);
+ expect((await trace(page)).started.filter(x=>x.path.endsWith('/music/last-online.m4a'))).toHaveLength(1);
+ await page.getByRole('button',{name:'Настройки звука'}).click();
+ await page.getByRole('button',{name:/Звук Вкл/}).click();
+ await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/music/last-online.m4a'))).toBe(true);
+ expect(store.saves).toEqual(['ep1_building']);
+ console.log('native mobile mix',width,JSON.stringify({rain:r,music:m}));
+});
+for(const {story,id,episode,expected} of [
+ {story:'last-online',id:'ep1_campus_cafe',episode:episodeOne,expected:'/ambience/cafe.m4a'},
+ {story:'memory-for-two',id:'mem_ep1_first',episode:parseEpisode(memoryRaw),expected:'/ambience/lab.m4a'},
+ {story:'midnight-pulse',id:'inside',episode:parseEpisode(pulseRaw),expected:'/ambience/club.m4a'},
+ {story:'house-of-black-roses',id:'gothic_ep1_room',episode:parseEpisode(rosesRaw),expected:'/ambience/fireplace.m4a'},
+])test('scene-specific native sound '+story+' '+id,async({page})=>{
+ await open(page,story,id,episode);await enable(page);await waitSound(page,expected);
+ await page.getByRole('button',{name:'Меню',exact:true}).click();
+ await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith(expected))).toBe(true);
+});
+
+test('second season cinema plays native ambience without starting or changing earlier season',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'reduce'});await traceNativeAudio(page);
+ await page.addInitScript(()=>{localStorage.setItem('lumi:language','ru');localStorage.removeItem('lumi:audio:v1');});
+ const fixtures=JSON.parse(readFileSync('src/test/fixtures/s1-ending-fixtures.json','utf8'));
+ const source={storyId:'last-online',seasonId:'season-1',episodeId:'last-online-s1-e5',sceneId:'ep5_end_self',...fixtures.self.state};
+ await installTelegram(page,await signTelegramInitData(555111,1_800_000_000,'story_last-online'));
+ const store=seed('ep1_arrival');store.progress=source;await installMockLumiApi(page,store);
+ const origin={...source,seasonId:'season-2',episodeId:'last-online-s2-e1',sceneId:'s2e1_01'};
+ const current={...origin,sceneId:'s2e1_14'};
+ await page.route('http://lumi.test/season2-premiere',async r=>r.fulfill({status:r.request().method()==='OPTIONS'?204:200,headers:{'Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'Content-Type,X-Telegram-Init-Data'},...(r.request().method()==='OPTIONS'?{}:{json:{status:'ready',episodePreviewFree:true,season2Owned:false,origin,current,revision:0,completed:false}})}));
+ await page.goto('/');await page.getByRole('button',{name:'Сезон 2',exact:true}).click();
+ await page.getByRole('button',{name:'Продолжить',exact:false}).click();await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id','s2e1_14');
+ await enable(page);await waitSound(page,'/ambience/cinema.m4a');
+ expect(store.saves).toEqual([]);
+});
+
+test('authored phone and door Foley use native one-shot playback, not background loops',async({page})=>{
+ await open(page,'last-online','ep1_photo_save');await enable(page);
+ await expect.poll(async()=> (await trace(page)).started.filter(x=>x.path.endsWith('/effects/phone.m4a')&&!x.loop&&x.duration>0&&x.rms*x.gain>.005).length).toBe(1);
+ await page.getByRole('button',{name:'Настройки звука'}).click();await page.getByRole('button',{name:'Готово'}).click();
+ expect((await trace(page)).started.filter(x=>x.path.endsWith('/effects/phone.m4a'))).toHaveLength(1);
+ const context=page.context(),newPage=await context.newPage();
+ await open(newPage,'house-of-black-roses','gothic_ep1_foyer',parseEpisode(rosesRaw));await enable(newPage);
+ expect((await trace(newPage)).started.some(x=>x.path.endsWith('/effects/door.m4a'))).toBe(false);
+ await newPage.getByRole('button',{name:'Продолжить',exact:true}).click();
+ await expect.poll(async()=> (await trace(newPage)).started.filter(x=>x.path.endsWith('/effects/door.m4a')&&!x.loop&&x.rms*x.gain>.005).length).toBe(1);
+ await newPage.close();
+});

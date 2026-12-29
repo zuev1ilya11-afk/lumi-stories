@@ -49,6 +49,14 @@ jobs:
           done < <(find src/content -type f -name 'episode-*.json' ! -name '*.assets.json' | sort)
           npm run validate:replay
 
+      - name: Verify published translation provenance
+        run: node --experimental-strip-types scripts/verify-published-lumi-locales.ts
+
+      - name: Reader pacing audit
+        run: |
+          mkdir -p docs/visual-qa
+          node --experimental-strip-types scripts/audit-reader-pacing.ts > docs/visual-qa/pacing-audit.json
+
       - name: Build
         run: npm run build
 
@@ -76,5 +84,6 @@ jobs:
           name: lumi-visual-qa-${{ github.run_id }}
           path: |
             docs/visual-qa/screenshots
+            docs/visual-qa/pacing-audit.json
             test-results
           retention-days: 14

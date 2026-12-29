@@ -1,0 +1,48 @@
+/** Canonical emotional arcs. Keep a single treatment for every beat of a scene
+ * and neighboring branches; do not infer music from translated dialogue,
+ * camera movements, face poses, or randomization. New episodes can opt into
+ * either original score by adding their authored scene IDs here.
+ */
+export type SceneMood='mood-mystery'|'mood-warm';
+const groups:Record<string,{mystery:string;warm:string}>={
+ 'last-online':{
+  mystery:`ep1_soa_ping ep1_soa_first_message ep1_choice_soa_message ep1_soa_tell ep1_soa_hide ep1_soa_reply ep1_after_soa_choice           ep1_old_photo ep1_choice_photo_response ep1_photo_call_junho ep1_photo_save ep1_photo_reply ep1_end_paywall
+ ep2_last_call ep2_photo_choice ep2_photo_full ep2_photo_pendant ep2_photo_refuse        ep2_archive_0226 ep2_archive_reflection ep2_archive_deep ep2_archive_caution ep2_soa_door      ep2_lift_checkpoint ep2_lift_yours ep2_lift_his ep2_blocked ep2_confrontation ep2_end
+ ep3_viewing ep3_restored ep3_limits ep3_evidence_choice ep3_show_junho ep3_show_taeyun ep3_keep_evidence ep3_soa_pressure
+ ep4_night_call ep4_night_corridor ep4_night_exit ep4_junho_after ep4_records_proof ep4_records_suppression      ep4_soa_returns ep4_reply_choice ep4_soa_proof ep4_soa_limit ep4_soa_silent ep4_soa_last ep4_last_note ep4_end
+ ep5_registry ep5_han_admission ep5_han_question ep5_ask_silence ep5_ask_soa ep5_ask_account ep5_survival_proof ep5_escape ep5_device ep5_sender_reveal ep5_han_response ep5_han_angry ep5_han_understand ep5_han_evidence ep5_second_copy ep5_statement
+ s2e1_01 s2e1_13 s2e1_14 s2e1_15 s2e1_16 s2e1_17 s2e1_18 s2e1_19      s2e1_27 s2e1_28 s2e1_29 s2e1_30 s2e1_31 s2e1_32`,
+  warm:`ep1_first_impression_warm ep2_junho_close ep2_junho_distant ep3_breathing ep3_closeness ep3_junho_arrival ep3_junho_close ep3_junho_careful ep3_junho_exit ep3_taeyun_arrival ep3_taeyun_close ep3_taeyun_careful ep3_taeyun_exit ep3_mina_evening
+ ep4_closeness_junho ep4_closeness_taeyun ep4_closeness_mina ep4_trust_choice ep4_trust_junho ep4_junho_warm ep4_junho_guarded ep4_trust_taeyun ep4_taeyun_warm ep4_taeyun_guarded ep4_trust_none
+ ep5_future_choice ep5_junho_epilogue ep5_junho_music ep5_junho_romance ep5_end_junho ep5_taeyun_epilogue ep5_taeyun_statement ep5_taeyun_romance ep5_end_taeyun ep5_self_epilogue ep5_self_story ep5_self_future ep5_end_self
+ s2e1_04 s2e1_05 s2e1_06 s2e1_25 s2e1_25_solo s2e1_25_notes s2e1_25_junho s2e1_25_taeyun s2e1_25_self`
+ },
+ 'house-of-black-roses':{
+  mystery:`gothic_ep1_voice gothic_ep1_door_choice gothic_ep1_opened_door gothic_ep1_ignored_door       gothic_ep1_portrait gothic_ep1_portrait_face gothic_ep1_nameplate gothic_ep1_recognition gothic_ep1_adrian_portrait gothic_ep1_end
+ gothic_ep2_west_door gothic_ep2_enter_choice gothic_ep2_west_alone gothic_ep2_west_isabel gothic_ep2_west_note gothic_ep2_west_corridor gothic_ep2_first_evelyn_room gothic_ep2_letters gothic_ep2_diary gothic_ep2_diary_choice gothic_ep2_diary_beginning gothic_ep2_diary_final_days gothic_ep2_diary_adrian_entries gothic_ep2_diary_core gothic_ep2_torn_page gothic_ep2_mirror gothic_ep2_end
+ gothic_ep3_rose gothic_ep3_rose_choice gothic_ep3_rose_call gothic_ep3_rose_study gothic_ep3_rose_record gothic_ep3_touch gothic_ep3_ball gothic_ep3_promise gothic_ep3_memory_choice gothic_ep3_memory_evelyn gothic_ep3_memory_adrian gothic_ep3_memory_order gothic_ep3_evening gothic_ep3_apparition gothic_ep3_end
+ gothic_ep4_power gothic_ep4_hall gothic_ep4_company_choice gothic_ep4_with_adrian gothic_ep4_with_lucian gothic_ep4_with_self           gothic_ep4_crow_seen gothic_ep4_west_1901 gothic_ep4_stop_1901 gothic_ep4_break gothic_ep4_end
+ gothic_ep5_voice gothic_ep5_ground_choice gothic_ep5_ground_write gothic_ep5_ground_isabel gothic_ep5_ground_face gothic_ep5_chamber gothic_ep5_last_conversation gothic_ep5_final_choice`,
+  warm:`gothic_ep2_isabel_confide gothic_ep2_isabel_support gothic_ep2_isabel_reserve gothic_ep2_isabel_departure gothic_ep3_return_garden gothic_ep3_return_call gothic_ep3_return_record gothic_ep3_return_alone gothic_ep3_adrian_truth gothic_ep3_adrian_choice gothic_ep3_adrian_demand gothic_ep3_adrian_help gothic_ep3_adrian_hide
+ gothic_ep5_reunion gothic_ep5_bond_adrian gothic_ep5_bond_lucian gothic_ep5_bond_self gothic_ep5_self_release gothic_ep5_self_epilogue gothic_ep5_end_self gothic_ep5_adrian_release gothic_ep5_adrian_epilogue gothic_ep5_end_adrian gothic_ep5_lucian_release gothic_ep5_lucian_epilogue gothic_ep5_end_lucian`
+ },
+ 'memory-for-two':{
+  mystery:`mem_ep1_verify mem_ep1_quarantine mem_ep1_cooldown mem_ep1_proof mem_ep1_proof_choice mem_ep1_save_private mem_ep1_share_rey mem_ep1_share_kael mem_ep1_signature mem_ep1_warning mem_ep1_end
+     mem_ep2_16      mem_ep2_22 mem_ep2_23 mem_ep2_24 mem_ep2_25 mem_ep2_26 mem_ep2_27 mem_ep2_28 mem_ep2_29`,
+  warm:`mem_ep1_wedding mem_ep1_first mem_ep1_restore mem_ep1_kael_detail mem_ep1_kael_choice mem_ep1_listen mem_ep1_show_proof mem_ep1_leave
+ mem_ep2_10_listen mem_ep2_10_evidence mem_ep2_10_distance mem_ep2_10 mem_ep2_10_after mem_ep2_11 mem_ep2_12 mem_ep2_13 mem_ep2_14 mem_ep2_15`
+ },
+ 'midnight-pulse':{
+  mystery:`cold_open     vanish search    mirror_entry mirror_nika rules deal_choice sign refuse escape  call roof reveal_end
+         e2_inner e2_labels e2_labels_part1_branch0 e2_labels_part1_branch1 e2_labels_part1_branch2 e2_labels_part2 e2_label_choice e2_copy e2_cut e2_ledger e2_pull e2_corridor e2_corridor_part1_branch0 e2_corridor_part1_branch1 e2_corridor_part2 e2_archive e2_mirror_clock e2_end`,
+  warm:`bar nika_truth dance e2_nika_balcony  e2_dance_noel        e2_noel_truth `
+ }
+};
+const moodByStory=new Map<string,Map<string,SceneMood>>();
+for(const [story,group] of Object.entries(groups)){
+ const scenes=new Map<string,SceneMood>();
+ for(const [ids,mood] of [[group.mystery,'mood-mystery'],[group.warm,'mood-warm']] as const)
+  for(const id of ids.trim().split(/\s+/))scenes.set(id,mood);
+ moodByStory.set(story,scenes);
+}
+export function musicMood(storyId:string,sceneId:string):SceneMood|undefined{return moodByStory.get(storyId)?.get(sceneId);}

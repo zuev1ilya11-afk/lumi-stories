@@ -9,9 +9,9 @@ export function useReaderAudio(){
   mixer.activate();
   const gesture=()=>{mixer.setPreferences(getAudioPrefs());void mixer.unlock();};
   const visibility=()=>mixer.setVisible(document.visibilityState!=='hidden');
-  document.addEventListener('pointerdown',gesture,{passive:true});document.addEventListener('keydown',gesture);
+  document.addEventListener('pointerdown',gesture,{passive:true});document.addEventListener('touchend',gesture,{passive:true});document.addEventListener('keydown',gesture);
   document.addEventListener('visibilitychange',visibility);visibility();
-  return()=>{document.removeEventListener('pointerdown',gesture);document.removeEventListener('keydown',gesture);document.removeEventListener('visibilitychange',visibility);mixer.dispose();};
+  return()=>{document.removeEventListener('pointerdown',gesture);document.removeEventListener('touchend',gesture);document.removeEventListener('keydown',gesture);document.removeEventListener('visibilitychange',visibility);mixer.dispose();};
  },[mixer]);
  return mixer;
 }

@@ -7,6 +7,7 @@ import { getEpisodeNumber } from '../../story/episodes';
 import { getStoryRuntime } from '../../story/stories';
 import { ChapterSubscription } from '../story/ChapterSubscription';
 import { StoryShareControl } from './StoryShareControl';
+import { Season2Gate } from './Season2Gate';
 
 type SeasonScreenProps = {
   storyId?: string;
@@ -17,6 +18,7 @@ type SeasonScreenProps = {
   season1PriceStars?: number;
   onPlay(): void;
   onOpenSeason2?():void;
+  season2InitData?:string;
   onOpenRecap?(episodeId: string): void;
   onReread?(): void;
   onBack(): void;
@@ -34,7 +36,7 @@ function EpisodeIcon({ state, selectable }: { state: EpisodeState; selectable: b
   </svg>;
 }
 
-export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, onPlay, onOpenSeason2, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
+export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
   const language = useLanguage();
   const story = localizedStory(getStoryCatalogEntry(storyId), language);
   const runtime = getStoryRuntime(storyId);
@@ -63,7 +65,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
         <StoryShareControl storyId={storyId} />
       </header>
       <section className="lumi-season__hero">
-        {onOpenSeason2&&<nav className="lumi-season-tabs" aria-label={tr("Выбор сезона")}><button type="button" aria-pressed="true" disabled>{tr("Сезон 1")}</button><button type="button" aria-pressed="false" onClick={onOpenSeason2}>{tr("Сезон 2")}</button></nav>}
+        {storyId==='last-online'&&onOpenSeason2&&season2InitData&&<Season2Gate key={`${activeEpisodeId}:${episodeCompleted}:${season2InitData}`} initData={season2InitData} onOpen={onOpenSeason2}/>}
         <div className="lumi-season__feature">
           {story.coverAsset && <img className="lumi-season__cover" alt="" src={publicAsset(story.coverAsset)} />}
           <div className="lumi-season__identity">
@@ -84,7 +86,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
         <StoryShareControl storyId={storyId} promoOnly />
         {onReread && <section className="lumi-reread-entry" aria-label={tr("Повторное чтение")}>
           <button className="lumi-reread-action" type="button" onClick={onReread} aria-label={tr("Перечитать с начала")}><span>{tr("Перечитать с начала · бесплатно")}</span><span aria-hidden="true">↻</span></button>
-          <p>{tr("С начала до последнего завершённого эпизода. Основной сюжет останется прежним.")}</p>
+          <p>{tr("Бесплатно, по сохранённому маршруту. Другие варианты закрыты.")}</p>
         </section>}
       </section>
       <section className="lumi-episodes" aria-label={tr("Эпизоды сезона")}>

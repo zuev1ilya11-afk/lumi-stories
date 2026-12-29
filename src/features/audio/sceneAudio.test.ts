@@ -28,3 +28,50 @@ describe('scene audio',()=>{
   expect(sanitizeAudioPrefs({enabled:'true',music:'bad',effects:NaN})).toEqual({enabled:false,music:0.22,effects:0.30});
  });
 });
+
+it('matches published environments rather than treating every scene as city or music-only',()=>{
+  const s={id:'a',kind:'dialogue' as const,text:''};
+  expect(cueForScene('last-online',s,{location:'Кафе кампуса'}).ambient).toBe('cafe');
+  expect(cueForScene('last-online',s,{location:'Кинозал · 20:46'}).ambient).toBe('cinema');
+  expect(cueForScene('last-online',s,{location:'Ночной трамвай'}).ambient).toBe('tram');
+  expect(cueForScene('memory-for-two',s,{location:'Кафе у стеклянного сада'}).ambient).toBe('cafe');
+  expect(cueForScene('midnight-pulse',s,{location:'NOCTURNE · Танцевальный зал'}).ambient).toBe('club');
+  expect(cueForScene('house-of-black-roses',s,{location:'Спальня Эвелин'}).ambient).toBe('room');
+});
+it('adds rain at existing authored rainy moments even when not tagged visually',()=>{
+  const s={id:'ep1_return_home',kind:'dialogue' as const,text:''};
+  expect(cueForScene('last-online',s,{location:'Восьмой этаж',ambient:'none'}).ambient).toBe('rain');
+  expect(cueForScene('last-online',{...s,id:'ep3_junho_close'},{location:'Дом Леры · под навесом'}).ambient).toBe('rain');
+  expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep3_dawn'},{location:'Рейвенхолл · рассвет',ambient:'dust'}).ambient).not.toBe('rain');
+});
+it('plays only the authored event beat, and ducks score at reveals',()=>{
+  const s={id:'gothic_ep1_foyer',kind:'dialogue' as const,text:''};
+  expect(cueForScene('house-of-black-roses',s,{},0).effect).toBeUndefined();
+  expect(cueForScene('house-of-black-roses',s,{},1).effect).toBe('door');
+  expect(cueForScene('house-of-black-roses',s,{},2).effect).toBeUndefined();
+  expect(cueForScene('last-online',{...s,id:'s2e1_27'},{location:'Квартира Леры · вечер'},0).effect).toBe('phone');
+  expect(cueForScene('last-online',{...s,id:'s2e1_14'},{location:'Экран · 20:46'},0).focus).toBe(true);
+});
+it('assigns the original scene beds in new chapters without changing story graphs',()=>{
+ const s={id:'a',kind:'dialogue' as const,text:''};
+ expect(cueForScene('memory-for-two',s,{location:'Северная станция · 18:40'}).ambient).toBe('tram');
+ expect(cueForScene('midnight-pulse',s,{location:'Старый трамвай'}).ambient).toBe('tram');
+ expect(cueForScene('last-online',{...s,id:'s2e1_14'},{location:'Экран · 20:46'})).toMatchObject({ambient:'cinema',focus:true});
+ expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep1_room'},{location:'Спальня Эвелин'}).ambient).toBe('fireplace');
+ expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep1_ignored_door'},{location:'Спальня Эвелин'},3).effect).toBe('glass');
+ expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep1_ignored_door'},{location:'Спальня Эвелин'},4).effect).toBeUndefined();
+});
+it('assigns stable mystery and emotional scores by canonical arc, never by beat animation or locale',()=>{
+ const s={id:'s2e1_14',kind:'dialogue' as const,text:'test'};
+ for(const beat of [0,1,2,3]){
+  expect(cueForScene('last-online',s,{location:'Экран · 20:46',motion:beat%2?'tension':'none'},beat).music).toBe('mood-mystery');
+  expect(cueForScene('last-online',{...s,id:'s2e1_25_junho'},{location:'Ночной трамвай',effect:'flash'},beat).music).toBe('mood-warm');
+ }
+ expect(cueForScene('last-online',{...s,id:'s2e1_15'},{}).music).toBe('mood-mystery');
+ expect(cueForScene('last-online',{...s,id:'s2e1_26'},{}).music).toBe('last-online');
+ expect(cueForScene('last-online',{...s,id:'ep1_arrival'},{motion:'tension'}).music).toBe('last-online');
+ expect(cueForScene('house-of-black-roses',{...s,id:'gothic_ep2_mirror'},{}).music).toBe('mood-mystery');
+ expect(cueForScene('memory-for-two',{...s,id:'mem_ep2_15'},{}).music).toBe('mood-warm');
+ expect(cueForScene('midnight-pulse',{...s,id:'e2_inner'},{}).music).toBe('mood-mystery');
+ expect(cueForScene('last-online',{...s,id:'e2_inner'},{}).music).toBe('last-online'); // scoped by story
+});

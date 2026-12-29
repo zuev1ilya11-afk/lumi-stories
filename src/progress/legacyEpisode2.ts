@@ -85,3 +85,15 @@ export function normalizeEpisode2Progress(progress: ProgressDto | null, episode:
   if (!Object.hasOwn(flags, 'ep2_legacy_normalized')) flags.ep2_legacy_normalized = true;
   return { ...progress, episodeId: episode.id, sceneId: mappedScene ?? progress.sceneId, flags };
 }
+
+/** Remove only proven redundant metadata written by the documented E2 normalizer.
+ * Do not infer new canonical values or ignore unknown choice history. */
+export function projectRereadLegacyAliases(flags:Record<string,import('../story/schema').FlagValue>,canonicalFlags:ReadonlySet<string>){
+  const projected={...flags};
+  if(projected.ep2_legacy_normalized!==true)return projected;
+  if(!canonicalFlags.has('ep2_legacy_normalized'))delete projected.ep2_legacy_normalized;
+  for(const [oldFlag,newFlag,value] of legacyResponses){
+    if(!canonicalFlags.has(oldFlag)&&projected[oldFlag]===true&&projected[newFlag]===value)delete projected[oldFlag];
+  }
+  return projected;
+}

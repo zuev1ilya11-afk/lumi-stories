@@ -811,7 +811,7 @@
           "text": "Лера не показывает экран. «Я уже ответила». — «Тогда прежде следующего ответа позвони живому человеку. Хотя бы Мине».",
           "presentation": {
             "camera": "medium",
-            "motion": "none",
+            "motion": "push-in",
             "characters": [
               {
                 "id": "lera",
@@ -1041,7 +1041,7 @@
           "text": "Лера открывает настройки SIM — новый университетский номер. Самый обычный.",
           "presentation": {
             "camera": "close",
-            "motion": "none",
+            "motion": "push-in",
             "characters": [
               {
                 "id": "lera",
@@ -1147,7 +1147,27 @@
           "text": "Откуда у тебя этот номер?",
           "presentation": {
             "camera": "close",
-            "motion": "tension"
+            "motion": "tension",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/phone-reading.webp",
+                "emotion": "phone-reading",
+                "pose": "phone-reading",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/surprised.webp",
+                "emotion": "surprised",
+                "pose": "surprised",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ]
           },
           "speaker": "Тэюн"
         }
@@ -1471,7 +1491,27 @@
           "text": "Соа. Но я не ждал. Я три года боялся, что однажды всё-таки услышу.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/vulnerable.webp",
+                "emotion": "vulnerable",
+                "pose": "vulnerable",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ]
           },
           "speaker": "Тэюн"
         }
@@ -1725,7 +1765,7 @@
           "text": "Тэюн замечает серебряный отблеск, но не тянется к телефону.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -1987,7 +2027,7 @@
           "text": "Подвеску я вчера нашла в коридоре. Джунхо забрал её.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           },
           "speaker": "Лера"
         },
@@ -2058,7 +2098,27 @@
           "text": "Или получил только вчера. Мы этого не знаем.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "left",
+                "depth": "foreground",
+                "framing": "medium"
+              },
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/serious.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "right",
+                "depth": "foreground",
+                "framing": "medium"
+              }
+            ]
           },
           "speaker": "Лера"
         }
@@ -2778,7 +2838,7 @@
           "text": "Она открывает файл с датой исчезновения. Тэюн остаётся у двери, Мина — рядом с Лерой.",
           "presentation": {
             "camera": "close",
-            "motion": "none",
+            "motion": "push-in",
             "characters": [
               {
                 "id": "lera",
@@ -3906,7 +3966,7 @@
           "text": "Лера отправляет геометку. Доверия от этого не прибавилось, но впервые он хотя бы едет к её вопросу.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -4455,7 +4515,7 @@
           "text": "Лера возвращает пропуск Тэюну для прохода. Не передаёт его Джунхо — тот пока существует только на экране.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -4832,7 +4892,7 @@
           "text": "Джунхо удерживает дверь. Тэюн не разжимает пальцы. Лера стоит достаточно близко, чтобы увидеть страх у обоих.",
           "presentation": {
             "camera": "close",
-            "motion": "none"
+            "motion": "tension"
           }
         },
         {

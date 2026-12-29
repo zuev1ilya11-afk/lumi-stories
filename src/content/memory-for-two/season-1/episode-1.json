@@ -22,7 +22,7 @@
         "location": "Астера · 2086",
         "cg": "assets/memory-for-two/ep1/city.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "slow-zoom",
         "ambient": "rain",
         "transition": "crossfade"
       },
@@ -37,7 +37,13 @@
           }
         },
         {
-          "text": "Лия возвращает людям то, что они боялись потерять. Сегодня она ещё не знает, что будет искать собственную память."
+          "text": "Лия возвращает людям то, что они боялись потерять. Сегодня она ещё не знает, что будет искать собственную память.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/city.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_delivery"
@@ -66,11 +72,23 @@
           }
         },
         {
-          "text": "Она подносит капсулу к сканеру. В стекле на секунду мелькает незнакомое кольцо. На руке, которую она узнаёт как свою."
+          "text": "Она подносит капсулу к сканеру. В стекле на секунду мелькает незнакомое кольцо. На руке, которую она узнаёт как свою.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "close",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Это не я. Этого дня не было.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_wedding"
@@ -84,7 +102,7 @@
         "location": "Фрагмент памяти · неизвестная дата",
         "cg": "assets/memory-for-two/ep1/wedding.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "push-in",
         "ambient": "none",
         "transition": "crossfade"
       },
@@ -100,10 +118,22 @@
         },
         {
           "text": "Что бы ни случилось, я запомню за нас обоих.",
-          "speaker": "Незнакомец"
+          "speaker": "Незнакомец",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/wedding.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Она слышит собственный смех. Не запись голоса, а ощущение, что в эту минуту она была счастлива. Воспоминание обрывается."
+          "text": "Она слышит собственный смех. Не запись голоса, а ощущение, что в эту минуту она была счастлива. Воспоминание обрывается.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "pull-out",
+            "transition": "crossfade",
+            "effect": "dark-pulse"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_first"
@@ -123,7 +153,13 @@
       },
       "beats": [
         {
-          "text": "На экране три безопасных пути. Запись повреждена; Лия выбирает, что восстановить в первую очередь."
+          "text": "На экране три безопасных пути. Запись повреждена; Лия выбирает, что восстановить в первую очередь.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         }
       ],
       "choices": [
@@ -189,7 +225,7 @@
         "location": "Фрагмент · свадьба",
         "cg": "assets/memory-for-two/ep1/wedding.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "push-in",
         "ambient": "none",
         "transition": "crossfade"
       },
@@ -202,13 +238,31 @@
         },
         {
           "text": "Как тебя зовут?",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Воспоминание не отвечает. Оно не собеседник, а след уже случившегося или записанного события."
+          "text": "Воспоминание не отвечает. Оно не собеседник, а след уже случившегося или записанного события.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/wedding.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "На мгновение возникает звук поезда, а затем запах жасмина. Лия отмечает эти детали отдельно: чувства помогают искать, но ничего сами по себе не доказывают."
+          "text": "На мгновение возникает звук поезда, а затем запах жасмина. Лия отмечает эти детали отдельно: чувства помогают искать, но ничего сами по себе не доказывают.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "wide",
+            "motion": "drift-left",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_cooldown"
@@ -222,7 +276,7 @@
         "location": "Лаборатория · метаданные",
         "cg": "assets/memory-for-two/ep1/archive.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "push-in",
         "ambient": "none",
         "transition": "crossfade"
       },
@@ -231,13 +285,30 @@
           "text": "Она гасит изображение и открывает служебную часть записи. На соседних строках разные даты, и обе подписаны одним архивом."
         },
         {
-          "text": "Одна метка указывает на прошлогоднюю дату, другая — на повторную запись три недели назад. В простом семейном архиве так быть не должно."
+          "text": "Одна метка указывает на прошлогоднюю дату, другая — на повторную запись три недели назад. В простом семейном архиве так быть не должно.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Лия делает контрольную копию отметок. Изображение могло быть подделано, а подпись требует независимой проверки."
+          "text": "Лия делает контрольную копию отметок. Изображение могло быть подделано, а подпись требует независимой проверки.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Внизу отчёта появляется идентификатор К-17. Она записывает его в блокнот, не открывая личное содержимое."
+          "text": "Внизу отчёта появляется идентификатор К-17. Она записывает его в блокнот, не открывая личное содержимое.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "close",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_cooldown"
@@ -260,18 +331,42 @@
           "text": "Лия отключает сетевое соединение станции. Свет индикатора становится тусклым. Капсулу можно изучать без передачи её содержимого наружу."
         },
         {
-          "text": "Она вызывает Рея только в лабораторию и не отправляет сам архив. До его прихода создаёт контрольный снимок заголовка."
+          "text": "Она вызывает Рея только в лабораторию и не отправляет сам архив. До его прихода создаёт контрольный снимок заголовка.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Ты обычно звонишь, когда система уже дымится.",
-          "speaker": "Рей"
+          "speaker": "Рей",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-neutral-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Пока не дымится. Но сегодня я хочу, чтобы у меня был свидетель.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Он перестаёт улыбаться. В первый раз за долгое время она видит, как внимательно он на неё смотрит."
+          "text": "Он перестаёт улыбаться. В первый раз за долгое время она видит, как внимательно он на неё смотрит.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_cooldown"
@@ -294,16 +389,40 @@
           "text": "Лия выключает воспроизведение. Чужой голос уже затих, но ощущение тепла на коже остаётся. За стеклом города тянутся поезда, как длинные светящиеся нити."
         },
         {
-          "text": "Она достаёт свой ежедневник. На каждую неделю есть короткая запись: смены, счета, сообщения матери. Ни одного упоминания о знакомстве с человеком из капсулы."
+          "text": "Она достаёт свой ежедневник. На каждую неделю есть короткая запись: смены, счета, сообщения матери. Ни одного упоминания о знакомстве с человеком из капсулы.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Один год она помнит странно: как будто перебирает фотографии незнакомого отпуска. События известны, но не вспоминаются изнутри."
+          "text": "Один год она помнит странно: как будто перебирает фотографии незнакомого отпуска. События известны, но не вспоминаются изнутри.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Она не пытается срочно «вернуть себя». Если запись фальшивая, спешка лишь сделает её убедительнее. Если настоящая, будет время принять решение."
+          "text": "Она не пытается срочно «вернуть себя». Если запись фальшивая, спешка лишь сделает её убедительнее. Если настоящая, будет время принять решение.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "В дверь звонят. Лия оставляет капсулу в шкафу. Раньше она никогда не испытывала желания спрятать рабочий архив от коллег."
+          "text": "В дверь звонят. Лия оставляет капсулу в шкафу. Раньше она никогда не испытывала желания спрятать рабочий архив от коллег.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_rey_arrives"
@@ -315,7 +434,7 @@
       "presentation": {
         "mode": "cinematic",
         "location": "Лаборатория · Рей",
-        "cg": "assets/memory-for-two/ep1/rey-lab.webp",
+        "cg": "assets/memory-for-two/ep1/rey-neutral-lab.webp",
         "camera": "wide",
         "motion": "none",
         "ambient": "none",
@@ -337,28 +456,70 @@
         },
         {
           "text": "Мне его принесли без имени. Я не нашла записи в журнале приёма.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Он наклоняется к выключенному терминалу и узнаёт отметку."
+          "text": "Он наклоняется к выключенному терминалу и узнаёт отметку.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "К-17. Это не подразделение архива. Это закрытый исследовательский корпус у северной станции.",
-          "speaker": "Рей"
+          "speaker": "Рей",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Ты только что назвал код, которого я тебе не показывала.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Рей смотрит на капсулу, словно на неожиданно вернувшуюся вещь. Несколько секунд слышно только дождь."
+          "text": "Рей смотрит на капсулу, словно на неожиданно вернувшуюся вещь. Несколько секунд слышно только дождь.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Я работал там. Недолго. И ушёл, когда понял, что некоторые записи не должны существовать.",
-          "speaker": "Рей"
+          "speaker": "Рей",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Лия впервые слышит о его прежней работе. Они знакомы почти два года, но до сих пор он переводил разговор на другую тему."
+          "text": "Лия впервые слышит о его прежней работе. Они знакомы почти два года, но до сих пор он переводил разговор на другую тему.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_rey_choice"
@@ -370,7 +531,7 @@
       "presentation": {
         "mode": "cinematic",
         "location": "Лаборатория · доверие",
-        "cg": "assets/memory-for-two/ep1/rey-lab.webp",
+        "cg": "assets/memory-for-two/ep1/rey-neutral-lab.webp",
         "camera": "wide",
         "motion": "none",
         "ambient": "none",
@@ -378,7 +539,13 @@
       },
       "beats": [
         {
-          "text": "Рей предлагает вернуть контейнер в хранилище и ничего больше не открывать. Лия решает, как поступить с его предложением."
+          "text": "Рей предлагает вернуть контейнер в хранилище и ничего больше не открывать. Лия решает, как поступить с его предложением.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         }
       ],
       "choices": [
@@ -447,7 +614,7 @@
       "presentation": {
         "mode": "cinematic",
         "location": "Лаборатория · общий анализ",
-        "cg": "assets/memory-for-two/ep1/rey-lab.webp",
+        "cg": "assets/memory-for-two/ep1/rey-neutral-lab.webp",
         "camera": "wide",
         "motion": "none",
         "ambient": "none",
@@ -456,20 +623,50 @@
       "beats": [
         {
           "text": "Не возвращай его. Помоги мне разобраться. Только на условиях, которые я выберу сама.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Справедливо. Сначала заголовок, потом мы согласуем, что именно читаем.",
-          "speaker": "Рей"
+          "speaker": "Рей",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Он отделяет повреждённую часть от служебных записей и показывает ей ход проверки на отдельной панели."
+          "text": "Он отделяет повреждённую часть от служебных записей и показывает ей ход проверки на отдельной панели.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "wide",
+            "motion": "drift-right",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Там значится адрес станции и временное окно сегодняшнего дня. Кто-то оставил маршрут, а не случайные данные."
+          "text": "Там значится адрес станции и временное окно сегодняшнего дня. Кто-то оставил маршрут, а не случайные данные.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "close",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Лия понимает, что Рей действительно умеет работать с этой системой. Но даже полезная помощь не делает его рассказ полным."
+          "text": "Лия понимает, что Рей действительно умеет работать с этой системой. Но даже полезная помощь не делает его рассказ полным.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_route"
@@ -493,17 +690,41 @@
         },
         {
           "text": "Не доверяешь мне?",
-          "speaker": "Рей"
+          "speaker": "Рей",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Я не доверяю архиву. Если завтра появится другая версия, у нас останется сегодняшняя.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Он кивает и отступает от панели. В этом простом жесте неожиданно больше уважения, чем в его первом предложении всё вернуть."
+          "text": "Он кивает и отступает от панели. В этом простом жесте неожиданно больше уважения, чем в его первом предложении всё вернуть.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Независимая запись содержит адрес северной станции. Лия решает проверить его лично."
+          "text": "Независимая запись содержит адрес северной станции. Лия решает проверить его лично.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "close",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_route"
@@ -515,7 +736,7 @@
       "presentation": {
         "mode": "cinematic",
         "location": "Лаборатория · неудобный вопрос",
-        "cg": "assets/memory-for-two/ep1/rey-lab.webp",
+        "cg": "assets/memory-for-two/ep1/rey-neutral-lab.webp",
         "camera": "wide",
         "motion": "none",
         "ambient": "none",
@@ -524,25 +745,61 @@
       "beats": [
         {
           "text": "Почему ты никогда не говорил мне про К-17?",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Потому что я обещал не обсуждать работу корпуса. Некоторых людей это всё ещё касается.",
-          "speaker": "Рей"
+          "speaker": "Рей",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "А теперь касается меня. Обещание другим не может быть важнее моего права знать.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Он не спорит. Достаёт старый пропуск с потёртым углом и кладёт его на стол, не пытаясь заставить её взять."
+          "text": "Он не спорит. Достаёт старый пропуск с потёртым углом и кладёт его на стол, не пытаясь заставить её взять.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Проверь северную станцию. Если найдёшь человека с таким же знаком, не позволяй ему торопить тебя.",
-          "speaker": "Рей"
+          "speaker": "Рей",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Лия записывает адрес и возвращает пропуск. Это пока совет, не ответ."
+          "text": "Лия записывает адрес и возвращает пропуск. Это пока совет, не ответ.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_route"
@@ -556,7 +813,7 @@
         "location": "Астера · северная линия",
         "cg": "assets/memory-for-two/ep1/city.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "slow-zoom",
         "ambient": "rain",
         "transition": "crossfade"
       },
@@ -571,16 +828,36 @@
           }
         },
         {
-          "text": "В вагоне пассажирка смотрит сохранённое видео: ребёнок на берегу моря машет ей через тонкий лист стекла. Лия привычно отводит взгляд. Чужое воспоминание остаётся чужим, даже когда его видно."
+          "text": "В вагоне пассажирка смотрит сохранённое видео: ребёнок на берегу моря машет ей через тонкий лист стекла. Лия привычно отводит взгляд. Чужое воспоминание остаётся чужим, даже когда его видно.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "drift-right",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Когда поезд поднимается выше улиц, она вспоминает одну деталь свадьбы: за цветами виднелись такие же блестящие рельсы. Возможно, встреча будет совсем не там, где она думает."
+          "text": "Когда поезд поднимается выше улиц, она вспоминает одну деталь свадьбы: за цветами виднелись такие же блестящие рельсы. Возможно, встреча будет совсем не там, где она думает.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Станция появляется впереди. За стеклянной аркой видны деревья, которые цветут круглый год. Лия выходит, оставив электронную отметку маршрута у себя."
+          "text": "Станция появляется впереди. За стеклянной аркой видны деревья, которые цветут круглый год. Лия выходит, оставив электронную отметку маршрута у себя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Её тревожит не то, что незнакомец может знать её прошлое. Её пугает возможность, что кто-то решил, какое прошлое ей разрешено иметь."
+          "text": "Её тревожит не то, что незнакомец может знать её прошлое. Её пугает возможность, что кто-то решил, какое прошлое ей разрешено иметь.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_station"
@@ -609,7 +886,13 @@
           }
         },
         {
-          "text": "Он замечает Лию и делает шаг, но сразу останавливается."
+          "text": "Он замечает Лию и делает шаг, но сразу останавливается.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Я Каэль. Я не знаю, что именно ты успела увидеть.",
@@ -617,21 +900,45 @@
         },
         {
           "text": "Ты отправил капсулу?",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Я оставил возможность доставить её тебе, если официальный архив снова откажет. Сегодня она наконец сработала.",
           "speaker": "Каэль"
         },
         {
-          "text": "Он не произносит ни уменьшительного имени, ни слов о том, что они должны быть вместе. Лия удивлена своей благодарностью за это."
+          "text": "Он не произносит ни уменьшительного имени, ни слов о том, что они должны быть вместе. Лия удивлена своей благодарностью за это.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-vulnerable.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Не верь моему рассказу только потому, что он похож на то, что ты видела. У меня самого есть пробелы.",
-          "speaker": "Каэль"
+          "speaker": "Каэль",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-vulnerable.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Слышен сигнал прибывающего поезда. Люди проходят между ними, но Каэль остаётся на месте, оставляя ей возможность уйти."
+          "text": "Слышен сигнал прибывающего поезда. Люди проходят между ними, но Каэль остаётся на месте, оставляя ей возможность уйти.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "wide",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_kael_detail"
@@ -655,29 +962,59 @@
           "speaker": "Каэль"
         },
         {
-          "text": "Лия машинально опускает руку, которой только что коснулась перил. Привычка действительно её, но наблюдение можно было получить и другими способами."
+          "text": "Лия машинально опускает руку, которой только что коснулась перил. Привычка действительно её, но наблюдение можно было получить и другими способами.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Это слишком личное, чтобы было случайным. И слишком простое, чтобы быть доказательством.",
           "speaker": "Лия"
         },
         {
-          "text": "Он показывает серебряный браслет. Не пытается приблизить его к ней; на внутренней стороне виден старый знак, похожий на маркировку контейнера."
+          "text": "Он показывает серебряный браслет. Не пытается приблизить его к ней; на внутренней стороне виден старый знак, похожий на маркировку контейнера.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Этот браслет выдавали участникам К-17. Сверь метку там, где обрабатывали запись. Я не могу войти в тот корпус без оставленного следа.",
-          "speaker": "Каэль"
+          "speaker": "Каэль",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "А что я должна узнать, по-твоему?",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-vulnerable.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Не что должна. Что захочешь. Моя память не имеет права решать, кем ты будешь.",
           "speaker": "Каэль"
         },
         {
-          "text": "Ей хочется поверить, но именно этого она себе сейчас запрещает."
+          "text": "Ей хочется поверить, но именно этого она себе сейчас запрещает.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-vulnerable.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_kael_choice"
@@ -697,7 +1034,13 @@
       },
       "beats": [
         {
-          "text": "Лия может остановить разговор, не переставая искать правду. Как она ответит Каэлю?"
+          "text": "Лия может остановить разговор, не переставая искать правду. Как она ответит Каэлю?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         }
       ],
       "choices": [
@@ -772,19 +1115,43 @@
           "text": "Каэль говорит, что они познакомились в архиве. Вместе собирали свидетельства о людях, потерявших часть жизни после закрытия корпуса."
         },
         {
-          "text": "Он помнит маленький сад под стеклом, подготовку к свадьбе и то, как она однажды попросила не искать её несколько дней. Остальное обрывается."
+          "text": "Он помнит маленький сад под стеклом, подготовку к свадьбе и то, как она однажды попросила не искать её несколько дней. Остальное обрывается.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/wedding.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Я не знаю, в какой момент исчезла последовательность. Только то, что позже ты посмотрела на меня как на чужого.",
-          "speaker": "Каэль"
+          "speaker": "Каэль",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-vulnerable.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Если это правда, я всё равно не могу обещать, что вспомню тебя такой, какой ты меня помнишь.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Я знаю.",
-          "speaker": "Каэль"
+          "speaker": "Каэль",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-vulnerable.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "В его взгляде нет обиды. Лия отмечает это не как улику, а как шанс продолжить разговор когда-нибудь позже."
@@ -810,18 +1177,42 @@
           "text": "Она показывает Каэлю только код из заголовка. Он сверяет его с отметкой на браслете; последние три цифры совпадают."
         },
         {
-          "text": "Каэль обещает передать подписанную копию своей записи отдельно, чтобы Лия могла проверить её без его участия."
+          "text": "Каэль обещает передать подписанную копию своей записи отдельно, чтобы Лия могла проверить её без его участия.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-vulnerable.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Тогда мы сможем сравнить обе версии и не зависеть от твоих слов.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "И от чьих-либо других.",
-          "speaker": "Каэль"
+          "speaker": "Каэль",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-vulnerable.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Она заносит отметку в блокнот, не прибавляя к ней догадок о свадьбе. Это первая связь, которую можно будет проверить независимо."
+          "text": "Она заносит отметку в блокнот, не прибавляя к ней догадок о свадьбе. Это первая связь, которую можно будет проверить независимо.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "medium",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_return_lab"
@@ -835,7 +1226,7 @@
         "location": "Северная линия · расстояние",
         "cg": "assets/memory-for-two/ep1/city.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "slow-zoom",
         "ambient": "none",
         "transition": "crossfade"
       },
@@ -844,13 +1235,23 @@
           "text": "Лия просит дать ей время и записывает безопасный способ связаться с Каэлем. Он не идёт следом."
         },
         {
-          "text": "В вагоне она отправляет Рею только маркировку, без изображений и признаний."
+          "text": "В вагоне она отправляет Рею только маркировку, без изображений и признаний.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "drift-right",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Рей отвечает: «Вернись в лабораторию. Я найду архивный терминал, где можно проверить её без записи нового следа»."
         },
         {
-          "text": "Лия чувствует облегчение: она не обязана принимать решения в присутствии человека, который помнит её лучше, чем она сама. Возвращение к проверяемым фактам даёт ей опору."
+          "text": "Лия чувствует облегчение: она не обязана принимать решения в присутствии человека, который помнит её лучше, чем она сама. Возвращение к проверяемым фактам даёт ей опору.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_return_lab"
@@ -864,7 +1265,7 @@
         "location": "Астера · сумерки",
         "cg": "assets/memory-for-two/ep1/city.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "slow-zoom",
         "ambient": "none",
         "transition": "crossfade"
       },
@@ -873,16 +1274,32 @@
           "text": "На обратном пути город уже зажигает вечерний свет. На огромной панели над платформой обещают: «Верните самый счастливый день». Лия останавливается, пока толпа обтекает её."
         },
         {
-          "text": "Когда запись становится товаром, её легко принять за правду только потому, что она красива. Она впервые понимает, насколько уязвимы люди, которые приходили к ней за прошлым."
+          "text": "Когда запись становится товаром, её легко принять за правду только потому, что она красива. Она впервые понимает, насколько уязвимы люди, которые приходили к ней за прошлым.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Она вспоминает клиентов: женщину, забывшую голос матери, мужчину, пытавшегося восстановить первый день сына. Ни одному она бы не посоветовала заменить настоящее чужим обещанием."
         },
         {
-          "text": "Поэтому Лия решает сделать для себя ровно то, что делала для них: проверить происхождение файла, отделить свидетельства от эмоций и оставить право остановиться."
+          "text": "Поэтому Лия решает сделать для себя ровно то, что делала для них: проверить происхождение файла, отделить свидетельства от эмоций и оставить право остановиться.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "В лаборатории уже горит свет. Никто не прислал ей решения; ей предстоит найти его самой."
+          "text": "В лаборатории уже горит свет. Никто не прислал ей решения; ей предстоит найти его самой.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_proof"
@@ -896,7 +1313,7 @@
         "location": "Лаборатория · независимый журнал",
         "cg": "assets/memory-for-two/ep1/archive.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "push-in",
         "ambient": "none",
         "transition": "crossfade"
       },
@@ -911,23 +1328,58 @@
           }
         },
         {
-          "text": "Служебная подпись контейнера не совпадает с текущей записью об отправителе. Зато часть неё совпадает с отметкой её старого рабочего допуска."
+          "text": "Служебная подпись контейнера не совпадает с текущей записью об отправителе. Зато часть неё совпадает с отметкой её старого рабочего допуска.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Она сравнивает цифры повторно. Вторая отметка — дата, которую она помнит как первый день работы здесь. На самом деле в этот день её допустили к системе уже в третий раз."
+          "text": "Она сравнивает цифры повторно. Вторая отметка — дата, которую она помнит как первый день работы здесь. На самом деле в этот день её допустили к системе уже в третий раз.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Нет. Если бы я потеряла работу дважды, я бы увидела документы.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "На экране появляются три одинаковых закрытых записи. Идентификатор её личности один и тот же. В каждой — не восстановление, а очистка."
+          "text": "На экране появляются три одинаковых закрытых записи. Идентификатор её личности один и тот же. В каждой — не восстановление, а очистка.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "close",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Она делает копию только журнала; эмоциональный файл остаётся запечатанным. В колонке подтверждения нет подписи клиента, которую можно проверить."
+          "text": "Она делает копию только журнала; эмоциональный файл остаётся запечатанным. В колонке подтверждения нет подписи клиента, которую можно проверить.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Лия больше не ищет доказательство свадьбы. Теперь ей нужно понять, кто и почему распорядился её прошлым."
+          "text": "Лия больше не ищет доказательство свадьбы. Теперь ей нужно понять, кто и почему распорядился её прошлым.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_proof_choice"
@@ -947,7 +1399,13 @@
       },
       "beats": [
         {
-          "text": "Она может открыть часть личной капсулы или сохранить её закрытой. Решение изменит то, что Лия знает в следующей главе."
+          "text": "Она может открыть часть личной капсулы или сохранить её закрытой. Решение изменит то, что Лия знает в следующей главе.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         }
       ],
       "choices": [
@@ -1022,10 +1480,22 @@
           "text": "Лия сохраняет независимый журнал, но не воспроизводит эмоции повторно. Если захочет, она вернётся к ним позже."
         },
         {
-          "text": "Она ставит пометку: «Не открывать без моего согласия». Эта строка кажется ей важнее любой технической отметки."
+          "text": "Она ставит пометку: «Не открывать без моего согласия». Эта строка кажется ей важнее любой технической отметки.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Пусть прошлое существует. Сегодня ей не обязательно позволять ему отвечать вместо неё."
+          "text": "Пусть прошлое существует. Сегодня ей не обязательно позволять ему отвечать вместо неё.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_signature"
@@ -1037,7 +1507,7 @@
       "presentation": {
         "mode": "cinematic",
         "location": "Лаборатория · сообщение Рею",
-        "cg": "assets/memory-for-two/ep1/rey-lab.webp",
+        "cg": "assets/memory-for-two/ep1/rey-neutral-lab.webp",
         "camera": "wide",
         "motion": "none",
         "ambient": "none",
@@ -1045,17 +1515,41 @@
       },
       "beats": [
         {
-          "text": "Лия приглашает Рея к терминалу и показывает подтверждённую часть журнала. Личный фрагмент остаётся в капсуле."
+          "text": "Лия приглашает Рея к терминалу и показывает подтверждённую часть журнала. Личный фрагмент остаётся в капсуле.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Рей смотрит на три закрытые записи и признаётся, что такой шаблон никогда не использовали для обычного восстановления."
+          "text": "Рей смотрит на три закрытые записи и признаётся, что такой шаблон никогда не использовали для обычного восстановления.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Я могу помочь запросить следующее свидетельство. Но я не хочу, чтобы решение принималось без тебя.",
-          "speaker": "Рей"
+          "speaker": "Рей",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/rey-grave.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Лия замечает, что на этот раз он не предлагает вернуть контейнер."
+          "text": "Лия замечает, что на этот раз он не предлагает вернуть контейнер.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_signature"
@@ -1079,13 +1573,31 @@
         },
         {
           "text": "Совпадает с моей копией. Я помню, как ты просила сохранить проверяемую версию. Не содержание, а именно подпись.",
-          "speaker": "Каэль"
+          "speaker": "Каэль",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Лия сохраняет оба подтверждения в разных местах. Если одна запись исчезнет, останется вторая."
+          "text": "Лия сохраняет оба подтверждения в разных местах. Если одна запись исчезнет, останется вторая.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "close",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Она не пишет ему о чувствах. Сегодня им обоим важнее возможность проверить, что случилось."
+          "text": "Она не пишет ему о чувствах. Сегодня им обоим важнее возможность проверить, что случилось.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "pull-out",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_signature"
@@ -1099,7 +1611,7 @@
         "location": "Лаборатория · подпись",
         "cg": "assets/memory-for-two/ep1/archive.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "push-in",
         "ambient": "none",
         "transition": "crossfade"
       },
@@ -1114,23 +1626,58 @@
           }
         },
         {
-          "text": "Лия видит четыре поля. Первое — номер контейнера. Второе — дата последнего переноса. Третье поле закрыто предупреждением."
+          "text": "Лия видит четыре поля. Первое — номер контейнера. Второе — дата последнего переноса. Третье поле закрыто предупреждением.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "В четвёртом поле её собственный идентификатор, подтверждённый ключом, который она использует сейчас. Нет похожего имени, нет случайного совпадения."
+          "text": "В четвёртом поле её собственный идентификатор, подтверждённый ключом, который она использует сейчас. Нет похожего имени, нет случайного совпадения.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
           "text": "Это моя запись.",
-          "speaker": "Лия"
+          "speaker": "Лия",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Она не понимает, зачем её подпись осталась в чужой капсуле. Но теперь ей ясно: память о незнакомце и потерянный период связаны."
+          "text": "Она не понимает, зачем её подпись осталась в чужой капсуле. Но теперь ей ясно: память о незнакомце и потерянный период связаны.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "В самом низу появляется строка: «Очистка автобиографической памяти № 03. Пользователь: Лия. Состояние: завершено»."
+          "text": "В самом низу появляется строка: «Очистка автобиографической памяти № 03. Пользователь: Лия. Состояние: завершено».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "close",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "В отражении стекла она видит лицо женщины, не похожей на беззаботную невесту. Это она, сейчас. И именно за неё она будет бороться."
+          "text": "В отражении стекла она видит лицо женщины, не похожей на беззаботную невесту. Это она, сейчас. И именно за неё она будет бороться.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_warning"
@@ -1144,7 +1691,7 @@
         "location": "Последний фрагмент · перед обрывом",
         "cg": "assets/memory-for-two/ep1/wedding.webp",
         "camera": "wide",
-        "motion": "none",
+        "motion": "push-in",
         "ambient": "none",
         "transition": "crossfade"
       },
@@ -1160,13 +1707,32 @@
         },
         {
           "text": "Лия, если ты это видишь, значит я снова тебя потерял.",
-          "speaker": "Каэль"
+          "speaker": "Каэль",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/wedding.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "Уведомление на терминале появляется поверх записи. Отправитель неизвестен. Сообщение состоит всего из четырёх слов."
+          "text": "Уведомление на терминале появляется поверх записи. Отправитель неизвестен. Сообщение состоит всего из четырёх слов.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/archive.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
         },
         {
-          "text": "НЕ ВОССТАНАВЛИВАЙ ЧЕТВЁРТЫЙ АРХИВ."
+          "text": "НЕ ВОССТАНАВЛИВАЙ ЧЕТВЁРТЫЙ АРХИВ.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade",
+            "effect": "dark-pulse"
+          }
         }
       ],
       "nextSceneId": "mem_ep1_end"
@@ -1189,7 +1755,13 @@
           "text": "Лия гасит терминал, но не удаляет копии. В городе по-прежнему дождь."
         },
         {
-          "text": "Её прошлое теперь не пустое место. Оно стало вопросом, который она не позволит никому решить за неё."
+          "text": "Её прошлое теперь не пустое место. Оно стало вопросом, который она не позволит никому решить за неё.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/lia-lab.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
         }
       ]
     }

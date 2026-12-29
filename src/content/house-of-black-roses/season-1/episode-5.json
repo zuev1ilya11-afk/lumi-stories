@@ -31,18 +31,20 @@
           "text": "«Я ждала тебя сто двадцать пять лет». Слова звучат уже внутри Эвелин. В зеркале первая Эвелин улыбается, хотя сама она едва заставляет себя вдохнуть.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom",
+            "motion": "reveal",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           }
         },
         {
           "text": "Ты устала быть чужой. Я знаю, каково это. Здесь всё уже твоё.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -50,9 +52,10 @@
           "text": "Моё имя — не место, в которое может войти кто угодно.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "tension",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/evelyn-startled-bedroom.webp"
           },
           "speaker": "Эвелин"
         },
@@ -60,9 +63,10 @@
           "text": "Эвелин смотрит на вырванную страницу дневника. Именно её дом прятал все эти годы. На обороте появляется запись о том, что ритуал требует живой наследницы.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "reveal",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/diary-torn.webp"
           }
         },
         {
@@ -71,7 +75,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/bedroom.webp"
           }
         },
         {
@@ -80,7 +85,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         }
       ],
@@ -101,8 +107,8 @@
         {
           "text": "Голос напоминает ей о том, что никогда не случалось в её жизни. Она может закрепить настоящее прежде, чем идти в западное крыло.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -113,7 +119,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
           }
         }
       ],
@@ -191,10 +198,11 @@
         {
           "text": "Эвелин открывает свой настоящий блокнот. Имена друзей, учёба, любимый кофе на остановке, обычный город, где она когда-то опоздала на поезд.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/bedroom.webp"
           }
         },
         {
@@ -203,7 +211,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         },
         {
@@ -212,7 +221,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
           }
         }
       ],
@@ -233,8 +243,8 @@
         {
           "text": "Изабель приходит по её просьбе и оставляет дверь открытой. Она не смотрит в зеркало, пока Эвелин записывает свой рассказ.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -255,7 +265,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
           },
           "speaker": "Эвелин"
         },
@@ -289,7 +300,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Эвелин"
         },
@@ -299,7 +311,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -309,7 +322,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
           },
           "speaker": "Эвелин"
         },
@@ -317,9 +331,10 @@
           "text": "Отражение перестаёт улыбаться. Впервые его спокойствие даёт трещину — не от угрозы, а от того, что Эвелин отказалась спорить по его правилам.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "pull-out",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           }
         }
       ],
@@ -340,8 +355,8 @@
         {
           "text": "Изабель принесла копию завещания и протокол последнего бала. Они лежат рядом: современная подпись нотариуса и старые чернила, которыми писала первая Эвелин.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -362,7 +377,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/isabel-worried-archive.webp"
           },
           "speaker": "Изабель"
         },
@@ -384,7 +400,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/isabel-worried-archive.webp"
           },
           "speaker": "Изабель"
         },
@@ -392,7 +408,7 @@
           "text": "Эвелин переворачивает вырванную страницу. Там записано, что первая Эвелин хотела победить смерть, но её сознание осталось внутри дома, смешавшись с его памятью.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "reveal",
             "transition": "crossfade",
             "effect": "none",
             "cg": "assets/house-of-black-roses/ep2/diary-torn.webp"
@@ -425,8 +441,8 @@
         {
           "text": "Адриан читает страницу и медленно закрывает глаза. Он больше не отрицает то, что случилось.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
             "cg": "assets/house-of-black-roses/diversity/ep5-adrian-library.webp"
@@ -435,8 +451,8 @@
         {
           "text": "Она умирала, а я обещал, что не оставлю её. Когда она завершила ритуал, дом услышал это обещание и сделал его частью себя.",
           "presentation": {
-            "camera": "wide",
-            "motion": "none",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
             "cg": "assets/house-of-black-roses/diversity/ep5-adrian-library.webp"
@@ -468,8 +484,8 @@
         {
           "text": "Ты любишь её или меня?",
           "presentation": {
-            "camera": "wide",
-            "motion": "none",
+            "camera": "medium",
+            "motion": "tension",
             "transition": "crossfade",
             "effect": "none",
             "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
@@ -515,8 +531,8 @@
         {
           "text": "Люциан приносит последнюю страницу отцовских записей и показывает на ней дату исчезновения. Дом в ту ночь удержал его отца, пытавшегося выйти из комнаты памяти.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -534,9 +550,10 @@
           "text": "Я искал его столько лет. Дом обещает показать мне ещё один кадр, если я снова войду.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/lucian-concerned-chapel.webp"
           },
           "speaker": "Люциан"
         },
@@ -546,7 +563,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
           },
           "speaker": "Эвелин"
         },
@@ -554,9 +572,10 @@
           "text": "Да. И я не дам ему использовать это против нас. Я помогу разорвать связь, а не торговать чужими жизнями.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "pull-out",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/lucian-concerned-chapel.webp"
           },
           "speaker": "Люциан"
         },
@@ -566,7 +585,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
           }
         }
       ],
@@ -587,8 +607,8 @@
         {
           "text": "Если довериться документам, можно найти способ разорвать связь самой наследницы, вывести хранителя по его согласию или открыть дорогу к часовне для ухода вместе с Люцианом.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -599,7 +619,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
           }
         }
       ],
@@ -672,8 +693,8 @@
         {
           "text": "Изабель сверяет протокол и старое обещание Адриана. В них нет требования сохранить Рейвенхолл после его освобождения.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -684,7 +705,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/isabel-worried-archive.webp"
           },
           "speaker": "Изабель"
         },
@@ -694,7 +716,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep3/order-record.webp"
           }
         }
       ],
@@ -715,8 +738,8 @@
         {
           "text": "Люциан сверяет план отца со старой описью. Часовня соединена с западным крылом проходом, который остаётся открыт, когда дом теряет связь с памятью.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -727,7 +750,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/lucian-concerned-chapel.webp"
           },
           "speaker": "Люциан"
         },
@@ -758,8 +782,8 @@
         {
           "text": "Эвелин находит в протоколе подпись первой Эвелин. Она перечитывает строку о согласии. Ритуал начался с её решения, но не даёт ей права решать за наследниц.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -770,7 +794,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep3/order-record.webp"
           }
         },
         {
@@ -779,7 +804,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/isabel-confide.webp"
           }
         }
       ],
@@ -800,10 +826,11 @@
         {
           "text": "У лестницы снова собрались все трое. Изабель остаётся у выхода с копиями. Люциан проверяет, свободна ли дверь к часовне. Адриан смотрит на лестницу, словно впервые видит её конец.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
           }
         },
         {
@@ -812,7 +839,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-concerned.webp"
           }
         },
         {
@@ -899,8 +927,8 @@
         {
           "text": "Я хочу, чтобы у тебя была жизнь, а не обязанность. Но даже если ты не можешь уйти, я не останусь по обещанию, которое дал другой человек.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           },
@@ -912,7 +940,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/adrian-grief-hall.webp"
           },
           "speaker": "Адриан"
         },
@@ -931,7 +960,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/adrian-soft.webp"
           },
           "speaker": "Адриан"
         }
@@ -954,9 +984,10 @@
           "text": "Я говорил, что Рейвенхолл нужно уничтожить. Теперь понимаю, что это не единственный способ не дать ему победить.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom",
+            "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/lucian-concerned-chapel.webp"
           },
           "speaker": "Люциан"
         },
@@ -976,7 +1007,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/lucian-concerned-chapel.webp"
           }
         },
         {
@@ -985,7 +1017,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v2/diversity/ep2-lucian-portrait.webp"
           },
           "speaker": "Люциан"
         }
@@ -1007,10 +1040,11 @@
         {
           "text": "Эвелин садится на нижнюю ступень и слушает дождь. Она решает, что не обязана выбирать любовь, чтобы получить хороший финал своей истории.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/grand-staircase.webp"
           }
         },
         {
@@ -1019,7 +1053,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/ravenhall-exterior.webp"
           }
         },
         {
@@ -1028,7 +1063,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/evelyn-determined-night.webp"
           }
         }
       ],
@@ -1049,8 +1085,8 @@
         {
           "text": "Дверь открывает новый ключ, найденный после надписи на зеркале. Старая комната выглядит почти так же, как в памяти 1901 года.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1059,10 +1095,10 @@
           "text": "За стеклом стоит первая Эвелин. На лице — та самая молодость, которую она пыталась сохранить. Но её взгляд одновременно принадлежит многим людям.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "reveal",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           }
         },
         {
@@ -1072,7 +1108,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1083,15 +1119,15 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           },
           "speaker": "Эвелин"
         },
         {
           "text": "Зеркало показывает Адриана, Люциана, Изабель и её собственную прошлую жизнь — как картинки, которые можно заменить другими.",
           "presentation": {
-            "camera": "wide",
-            "motion": "none",
+            "camera": "medium",
+            "motion": "tension",
             "transition": "crossfade",
             "effect": "none",
             "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
@@ -1104,7 +1140,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1139,18 +1175,18 @@
             "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Эвелин"
         },
         {
           "text": "Я не хотела исчезать.",
           "presentation": {
-            "camera": "wide",
-            "motion": "none",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1161,7 +1197,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           }
         },
         {
@@ -1171,7 +1207,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1179,10 +1215,10 @@
           "text": "Первая Эвелин не отвечает. В отражении на секунду появляется открытая дорога, а затем снова темнота.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "reveal",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
+            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
           }
         },
         {
@@ -1213,8 +1249,8 @@
         {
           "text": "У неё есть один бесспорный выход — отказаться от чужой памяти и защитить своё имя. Но если она нашла нужные доказательства и заслужила доверие, открыты и другие дороги.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1226,7 +1262,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           }
         },
         {
@@ -1333,7 +1369,7 @@
             "motion": "slow-zoom",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1354,7 +1390,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           }
         },
         {
@@ -1375,7 +1411,7 @@
             "motion": "none",
             "transition": "crossfade",
             "effect": "none",
-            "cg": "assets/house-of-black-roses/diversity/ep5-mirror-choice.webp"
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1383,7 +1419,7 @@
           "text": "Дом теряет силу удерживать наследницу. Узоры на зеркале темнеют, стены возвращаются в тишину.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "pull-out",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1406,8 +1442,8 @@
         {
           "text": "Адриан и Люциан ждут у входа. Никто не спрашивает, почему Эвелин не выбрала его. Изабель выносит копии в архив.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1457,8 +1493,8 @@
         {
           "text": "Рейвенхолл остаётся за её спиной. Она не перестала быть человеком, который хочет любви. Она просто больше не считает её платой за право жить.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1490,8 +1526,8 @@
         {
           "text": "Здесь есть запись о том, что обещание должно быть твоим. Ты можешь его отдать обратно, если сам захочешь.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           },
@@ -1503,7 +1539,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           }
         },
         {
@@ -1512,7 +1549,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/adrian-grief.webp"
           },
           "speaker": "Адриан"
         },
@@ -1522,17 +1560,19 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           },
           "speaker": "Первая Эвелин"
         },
         {
           "text": "Да. Но не потому, что ты не была важна. Потому что мы оба имели право жить.",
           "presentation": {
-            "camera": "wide",
-            "motion": "none",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep2/adrian-grief.webp"
           },
           "speaker": "Адриан"
         },
@@ -1540,9 +1580,10 @@
           "text": "Он добровольно отказывается от клятвы. Связь между ним и домом гаснет. Эвелин повторяет собственное имя, не позволяя памяти заменить её личность.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "pull-out",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep4/ritual-chamber.webp"
           }
         }
       ],
@@ -1563,8 +1604,8 @@
         {
           "text": "Они выходят к воротам. Адриан останавливается на границе, где раньше любая попытка уйти заканчивалась болью. Сейчас дорога открыта.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1625,8 +1666,8 @@
         {
           "text": "Они идут по освещённой дороге, не торопясь обещать вечность. Адриан впервые улыбается так, будто завтрашний день может быть другим.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1658,8 +1699,8 @@
         {
           "text": "Люциан. Мы нашли путь, который твой отец оставил. Я доверяю нашему плану — но отказываюсь обещать дому что-либо взамен.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none",
             "cg": "assets/house-of-black-roses/ep2/lucian-evidence.webp"
@@ -1725,8 +1766,8 @@
         {
           "text": "На станции пахнет кофе и железной дорогой. Эвелин смотрит на список обычных поездов, в котором нет ни одного слова о наследии.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1787,8 +1828,8 @@
         {
           "text": "Их поезд трогается. Эвелин смотрит на отражение в стекле: оно движется одновременно с ней. Люциан сидит рядом, и тишина не пугает.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1823,7 +1864,8 @@
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Эвелин"
         },
@@ -1833,16 +1875,18 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           }
         },
         {
           "text": "Ты наконец поняла.",
           "presentation": {
             "camera": "wide",
-            "motion": "none",
+            "motion": "push-in",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Первая Эвелин"
         },
@@ -1852,17 +1896,19 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           },
           "speaker": "Эвелин"
         },
         {
           "text": "Она берёт чёрную розу. Зеркало становится тихим. Дом принимает её как хозяйку, но Эвелин не может проверить, действительно ли он принял все условия.",
           "presentation": {
-            "camera": "wide",
-            "motion": "none",
+            "camera": "medium",
+            "motion": "tension",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/ep5/mirror-confrontation.webp"
           }
         },
         {
@@ -1871,7 +1917,8 @@
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade",
-            "effect": "none"
+            "effect": "none",
+            "cg": "assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp"
           }
         }
       ],
@@ -1893,7 +1940,7 @@
           "text": "Утром Эвелин стоит на лестнице в тёмном бархатном платье. Дом исполняет её желания, свечи вспыхивают от одного взгляда.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom",
+            "motion": "reveal",
             "transition": "crossfade",
             "effect": "none"
           }
@@ -1933,8 +1980,8 @@
         {
           "text": "Она уверена, что сказала это сама. Но на мгновение не может объяснить, какую Эвелин он имел в виду.",
           "presentation": {
-            "camera": "wide",
-            "motion": "none",
+            "camera": "medium",
+            "motion": "tension",
             "transition": "crossfade",
             "effect": "none",
             "cg": "assets/house-of-black-roses/ep5/ending-house.webp"
@@ -1967,8 +2014,8 @@
         {
           "text": "В галерее появляется новая рама. На табличке нет даты смерти. Эвелин касается края дерева и узнаёт жест женщины, написанной сто двадцать пять лет назад.",
           "presentation": {
-            "camera": "wide",
-            "motion": "slow-zoom",
+            "camera": "medium",
+            "motion": "push-in",
             "transition": "crossfade",
             "effect": "none"
           }

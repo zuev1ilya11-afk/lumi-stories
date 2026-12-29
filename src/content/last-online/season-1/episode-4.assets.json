@@ -67,6 +67,33 @@
         "assets/last-online/ep3/cg/final.webp"
       ],
       "review": "Arms, wrists, hands, clothing and staging inspected at original resolution; final mobile framing checked before publication."
+    },
+    {
+      "id": "junho-confession",
+      "path": "assets/last-online/ep4/cg/junho-confession.webp",
+      "prompt": "Same morning piano apartment, same Junho black jacket and turtleneck, eyes lowered brows tense remorseful. Single-person chest portrait, Lera off-camera, hands not visible. Detailed consistent premium Korean manhwa style, vertical 2:3, no text or watermark.",
+      "references": [
+        "assets/last-online/ep4/cg/junho.webp"
+      ],
+      "review": "Built-in Imagegen; original anatomy, expression, face, outfit and time/place visually inspected; no visible hands or introduced evidence. Converted to 900x1350 WebP."
+    },
+    {
+      "id": "taeyun-confession",
+      "path": "assets/last-online/ep4/cg/taeyun-confession.webp",
+      "prompt": "Same daytime VANTA rehearsal room; same Taeyun ivory blazer and burgundy shirt, eyes lowered anxious remorseful expression. Chest portrait; hands not visible. Detailed consistent premium Korean manhwa style, vertical 2:3, no text or watermark.",
+      "references": [
+        "assets/last-online/ep4/cg/taeyun.webp"
+      ],
+      "review": "Built-in Imagegen; original anatomy, expression, face, outfit and time/place visually inspected; no visible hands or introduced evidence. Converted to 900x1350 WebP."
+    },
+    {
+      "id": "lera-reflection",
+      "path": "assets/last-online/ep4/cg/lera-reflection.webp",
+      "prompt": "Same late afternoon campus library terrace. Exact Lera pink cardigan, ivory top and wavy chestnut hair, thoughtful determined eyes. Chest portrait, Mina off-camera, hands not visible. Detailed consistent premium Korean manhwa style, vertical 2:3, no text or watermark.",
+      "references": [
+        "assets/last-online/ep4/cg/independent.webp"
+      ],
+      "review": "Built-in Imagegen; original anatomy, expression, face, outfit and time/place visually inspected; no visible hands or introduced evidence. Converted to 900x1350 WebP."
     }
   ]
 }

@@ -5,6 +5,7 @@ import {parseEpisode} from '../src/story/schema';
 import {applyChoice,getAvailableChoices} from '../src/story/engine';
 import {installTelegram,signTelegramInitData} from './fixtures/telegram';
 import {marker,step,zeroState} from './fixtures/story';
+import {savedRoute,fixtureRuntime} from './fixtures/reread';
 
 const ep=parseEpisode(raw), storyId='midnight-pulse', seasonId='season-1';
 const initial:ProgressDto={storyId,seasonId,episodeId:ep.id,sceneId:ep.startSceneId,...zeroState};
@@ -144,7 +145,7 @@ test('neon moves when enabled and actually stops with reader motion off',async({
   await expect(neon).toHaveCSS('animation-name','none');
 });
 test('completed pilot can be reread without changing saved branch or issuing invoice',async({page})=>{
-  const saved={...initial,sceneId:'reveal_end',flags:{'pulse-ticket':'inspect','pulse-guide':'pixie_path'}};
+  const {saved}=await savedRoute(fixtureRuntime(storyId),1);
   const store=createStore(saved);
   await setup(page,store,true);
   await page.emulateMedia({reducedMotion:'reduce'});

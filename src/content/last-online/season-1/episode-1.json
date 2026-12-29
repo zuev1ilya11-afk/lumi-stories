@@ -48,7 +48,7 @@
           "text": "Два чемодана, университет и шанс оставить прежние ошибки позади. Навигатор сообщил: «Вы прибыли».",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "tension"
           }
         }
       ]
@@ -484,7 +484,7 @@
           "speaker": "Лера",
           "presentation": {
             "camera": "close",
-            "motion": "none",
+            "motion": "push-in",
             "characters": [
               {
                 "id": "lera",
@@ -691,7 +691,7 @@
           "text": "Разбирая вещи, Лера нашла конверт от оператора связи. Университетская программа заранее заказала ей местную SIM-карту.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -766,7 +766,7 @@
           "text": "Через минуту музыка оборвалась, будто сосед почувствовал чужое внимание. На экране телефона мигнуло уведомление: «Номер активирован».",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -818,7 +818,7 @@
           "text": "Лера несколько раз сверилась с картой кампуса, прежде чем нашла факультет.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -1001,14 +1001,14 @@
           "text": "Лера уже собиралась сменить тему, когда на экране мелькнуло знакомое лицо. Тот же шрам у брови. Те же тёмные глаза.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
           "text": "Только на фотографии он улыбался под светом сцены, а вокруг его имени стояли тысячи комментариев.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -1438,7 +1438,7 @@
           "text": "Она несколько раз убеждала себя, что всё это совпадения, а затем поймала себя на том, что снова открывает фотографию ECLIPSE.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -2113,7 +2113,7 @@
           "text": "«Где ты это взяла?» Лера показала на пол. На его лице впервые появилось не раздражение и не усталость — страх.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "tension"
           }
         },
         {
@@ -2251,7 +2251,7 @@
           "text": "Он впервые произнёс её имя без дистанции.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         },
         {
@@ -2542,7 +2542,7 @@
           "speaker": "Кан Джунхо",
           "presentation": {
             "camera": "close",
-            "motion": "none",
+            "motion": "tension",
             "characters": [
               {
                 "id": "junho",

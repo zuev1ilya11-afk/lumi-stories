@@ -123,6 +123,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1PriceStars={props.season1PriceStars}
     onPlay={openSavedEpisode}
     onOpenSeason2={props.storyId==='last-online'&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
+    season2InitData={props.readerInitData}
     onOpenRecap={openRecap}
     onReread={canReread ? openReread : undefined}
     onBack={() => { setStartTab('stories'); setScreen('start'); }}
@@ -151,6 +152,8 @@ function StoryFrame(props: StoryFrameProps) {
         nextEpisode={getNextStoryEpisode(props.storyId, episode.id)}
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
+        season2InitData={props.readerInitData}
+        onOpenSeason2={props.storyId==='last-online'&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
         onOpenLibrary={() => {setStartTab('stories');setScreen('start');}}
         disabled={props.status === 'loading' || props.status === 'saving' || props.status === 'error'}
         analytics={props.analytics}

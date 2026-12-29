@@ -4,20 +4,22 @@ import {tr,useLanguage} from '../../i18n/language';
 import {episodeTextVariant} from '../../i18n/episodeVariants';
 import {parseEpisode} from '../../story/schema';
 import {getScene} from '../../story/engine';
-import {createProgressMachine,progressFromDto,type ProgressState} from '../../progress/model';
+import {progressFromDto} from '../../progress/model';
+import {RereadScreen} from '../story/RereadScreen';
+import type {StoryRuntime} from '../../story/stories';
 import {StoryScreen} from '../story/StoryScreen';
 import {publicAsset} from '../../publicAsset';
 import {trackEvent} from '../../analytics/events';
 import raw from '../../content/last-online/season-2/episode-1.json';
 
 const premiere=parseEpisode(raw);
-type Ready=Extract<S2Snapshot,{status:'ready'}>;
+const premiereRuntime:StoryRuntime={id:'last-online',seasonId:'season-2',firstEpisode:premiere,episodes:[premiere],free:true};
 const endingLabels={junho:'Музыка без страха',taeyun:'Право на будущее',self:'Своя история'};
 export function Season2Screen({initData,onBack,onOpenLibrary}:{initData:string;onBack():void;onOpenLibrary():void}){
  const language=useLanguage(),episodeTitle=episodeTextVariant(premiere,language).episode.title;
  const [snapshot,setSnapshot]=useState<S2Snapshot|null>(null);
  const [error,setError]=useState(false),[busy,setBusy]=useState(false),[reader,setReader]=useState(false);
- const [replay,setReplay]=useState<{machine:ReturnType<typeof createProgressMachine>;progress:ProgressState}|null>(null);
+ const [replay,setReplay]=useState(false);
  const lock=useRef(false),mounted=useRef(true);
  function validated(data:S2Snapshot){
   if(data.status==='ready'){
@@ -43,12 +45,8 @@ export function Season2Screen({initData,onBack,onOpenLibrary}:{initData:string;o
    if(action)throw Error('S2_SAVE_UNCERTAIN');
   }finally{lock.current=false;if(mounted.current)setBusy(false)}
  }
- function reread(data:Ready){
-  const machine=createProgressMachine({episode:premiere,episodes:[premiere],storyId:'last-online',seasonId:'season-2',initial:progressFromDto(data.origin,premiere),save:async dto=>dto});
-  setReplay({machine,progress:machine.current()});
- }
- function exit(){setReader(false);setReplay(null);}
- if(replay)return <StoryScreen storyId="last-online" seasonId="season-2" episode={premiere} sceneId={replay.progress.sceneId} state={replay.progress.storyState} onChoose={async id=>setReplay({...replay,progress:await replay.machine.choose(id)})} onAdvance={async()=>setReplay({...replay,progress:await replay.machine.advance()})} onMenu={exit} replay analytics={false}/>;
+ function exit(){setReader(false);setReplay(false);}
+ if(replay&&snapshot?.status==='ready'&&snapshot.completed)return <RereadScreen story={premiereRuntime} canonical={progressFromDto(snapshot.current,premiere)} origin={progressFromDto(snapshot.origin,premiere)} onExit={exit}/>;
  if(reader&&snapshot?.status==='ready'){
   const progress=progressFromDto(snapshot.current,premiere);
   return <div data-reader-season="season-2"><StoryScreen storyId="last-online" seasonId="season-2" episode={premiere} sceneId={progress.sceneId} state={progress.storyState} disabled={busy}
@@ -73,7 +71,7 @@ export function Season2Screen({initData,onBack,onOpenLibrary}:{initData:string;o
    {confirmSnapshot&&<div className="lumi-reread-entry"><div><strong>{tr("Подтвердите сохранённый финал")}</strong><p>{tr("В старом сохранении не хватает отметки финала. Подтверждение не изменит первый сезон.")}</p></div><button className="lumi-primary" type="button" disabled={busy} onClick={()=>void perform({kind:'start',legacyEnding:confirmSnapshot.ending},true).catch(()=>undefined)}>{tr(endingLabels[confirmSnapshot.ending])} ✓</button></div>}
    {status==='eligible'&&<button className="lumi-primary lumi-season__play" type="button" disabled={busy} onClick={()=>void perform({kind:'start'},true).catch(()=>undefined)}>{tr("Начать")} →</button>}
    {started&&<button className="lumi-primary lumi-season__play" type="button" disabled={busy} onClick={()=>setReader(true)}>{complete?tr("Открыть финал"):tr("Продолжить")} →</button>}
-   {complete&&<section className="lumi-reread-entry"><button className="lumi-reread-action" type="button" onClick={()=>reread(readySnapshot!)}>{tr("Перечитать с начала · бесплатно")} ↻</button><p>{tr("Основной прогресс и прежние решения сохранены.")}</p></section>}
+   {complete&&<section className="lumi-reread-entry"><button className="lumi-reread-action" type="button" onClick={()=>setReplay(true)}>{tr("Перечитать с начала · бесплатно")} ↻</button><p>{tr("Доступен только сохранённый маршрут. Изменение событий второго сезона пока недоступно.")}</p></section>}
    {error&&<div role="alert"><p>{tr("Не удалось загрузить историю.")}</p><button className="lumi-reread-action" type="button" disabled={busy} onClick={()=>void perform()}>{tr("Повторить")}</button></div>}
   </section>
   <section className="lumi-episodes" aria-label={tr("Эпизоды сезона")}><header className="lumi-episodes__heading"><div><p className="lumi-eyebrow">{tr("Сезон 2")}</p><h2>{tr("Эпизоды")}</h2></div><p>{tr("{0} из {1} прочитано",complete?1:0,1)}</p></header><article className="lumi-episode" data-episode-id={premiere.id} data-state={complete?'completed':started?'current':status==='eligible'?'available':'locked'}><span className="lumi-episode__number">01</span><div><strong>{episodeTitle}</strong><small>{complete?tr("Завершён"):started?tr("Текущий эпизод"):status==='eligible'?tr("Бесплатно"):tr("После завершения первого сезона")}</small></div><span aria-hidden="true">{complete?'✓':'›'}</span></article></section>

@@ -67,22 +67,34 @@
         "motion": "slow-zoom",
         "transition": "crossfade",
         "ambient": "none",
-        "characters": [],
-        "cg": "assets/last-online/ep2/cg/elevator-cliffhanger.webp"
+        "characters": []
       },
       "beats": [
         {
           "text": "Двери лифта снова открыты. Последние слова Тэюна всё ещё звучат в металлической кабине.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/ep2/cg/elevator-cliffhanger.webp"
           }
         },
         {
           "text": "Не делай вид, что речь только обо мне.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "tension",
+            "characters": [
+              {
+                "id": "junho",
+                "src": "assets/last-online/v2/characters/junho/warning.webp",
+                "emotion": "warning",
+                "pose": "warning",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -90,14 +102,27 @@
           "text": "Лера переводит взгляд с одного на другого. Карта B-17 остаётся в руке Тэюна.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "assets/last-online/ep2/cg/elevator-cliffhanger.webp"
           }
         },
         {
           "text": "Я здесь. И слышу вас обоих.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/defensive.webp",
+                "emotion": "defensive",
+                "pose": "defensive",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         }
@@ -179,8 +204,20 @@
         {
           "text": "Ты права. Прости.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/vulnerable.webp",
+                "emotion": "vulnerable",
+                "pose": "vulnerable",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -247,8 +284,20 @@
         {
           "text": "Хорошо. Тогда выйдем и дождёмся её.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "junho",
+                "src": "assets/last-online/v2/characters/junho/soft.webp",
+                "emotion": "soft",
+                "pose": "soft",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -315,8 +364,20 @@
         {
           "text": "Понял. Я перегнул.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "junho",
+                "src": "assets/last-online/v2/characters/junho/vulnerable.webp",
+                "emotion": "vulnerable",
+                "pose": "vulnerable",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -324,7 +385,7 @@
           "text": "Впервые за этот вечер его короткого ответа хватает.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "push-in"
           }
         }
       ],
@@ -366,16 +427,40 @@
         {
           "text": "Он опять хочет, чтобы мы ждали.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/guarded.webp",
+                "emotion": "guarded",
+                "pose": "guarded",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
         {
           "text": "Я хочу, чтобы она вышла отсюда.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "tension",
+            "characters": [
+              {
+                "id": "junho",
+                "src": "assets/last-online/v2/characters/junho/warning.webp",
+                "emotion": "warning",
+                "pose": "warning",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -540,7 +625,19 @@
           "text": "«Опоздал» — куда? Скажи это мне, а не ему.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/defensive.webp",
+                "emotion": "defensive",
+                "pose": "defensive",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -555,8 +652,20 @@
         {
           "text": "Это снова не ответ.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -600,7 +709,19 @@
           "text": "Останься. Но если я спрошу — отвечай, даже когда тебе не нравится вопрос.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/defensive.webp",
+                "emotion": "defensive",
+                "pose": "defensive",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -622,8 +743,20 @@
         {
           "text": "Вторая часть важнее первой.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -674,8 +807,20 @@
         {
           "text": "На сегодня вниз никто не идёт. Пропуск я заберу по журналу, при вас всех.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Хан"
         },
@@ -689,24 +834,60 @@
         {
           "text": "Хранитель нашёл исходный носитель той записи. Завтра проверят повреждённый фрагмент. Если он читается — я позвоню.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/neutral-v2.webp",
+                "emotion": "neutral",
+                "pose": "neutral",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Хан"
         },
         {
           "text": "Не улучшенная картинка. То, что действительно сохранилось.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
         {
           "text": "Именно. Новых кадров из пустоты не появится.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Хан"
         }
@@ -902,7 +1083,7 @@
           "text": "На следующем повороте вспышек уже нет. Лера впервые замечает, как дрожат колени.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "tension"
           }
         },
         {
@@ -1083,8 +1264,20 @@
         {
           "text": "Я пожаловалась на публикацию. Ещё несколько человек попросили удалить фото.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Мина"
         },
@@ -1098,8 +1291,20 @@
         {
           "text": "Они даже не знают, как меня зовут.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -1163,16 +1368,40 @@
         {
           "text": "Иногда уже кажется, что я додумала половину.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
         {
           "text": "Нет. Время 02:26. Отражение Тэюна. Дальше пробел. У меня записано.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Мина"
         },
@@ -1223,16 +1452,40 @@
         {
           "text": "Ты не устала от чужих секретов?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
         {
           "text": "От секретов — да. От тебя — нет.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/v2/characters/mina/friendly.webp",
+                "emotion": "friendly",
+                "pose": "friendly",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Мина"
         },
@@ -1358,8 +1611,20 @@
         {
           "text": "Вчера у нас было 02:26. Сегодня читается кусок раньше. Пропуск между ними никуда не делся.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Хан"
         },
@@ -1393,45 +1658,82 @@
         "motion": "slow-zoom",
         "transition": "crossfade",
         "ambient": "none",
-        "characters": [],
-        "cg": "assets/last-online/ep3/cg/archive.webp"
+        "characters": []
       },
       "beats": [
         {
           "text": "Тэюн у B17. Теперь его видно прямо. Он поднимает руку к закрытой двери, но так и не стучит. Что внутри — не видно.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "slow-zoom",
+            "cg": "assets/last-online/ep3/cg/archive.webp"
           }
         },
         {
           "text": "На звук из коридора он оборачивается. Запись рассыпается на серые полосы.",
           "presentation": {
             "camera": "medium",
-            "motion": "none"
+            "motion": "none",
+            "cg": "assets/last-online/ep3/cg/archive.webp"
           }
         },
         {
           "text": "Семь минут до того, как он бежал к ней.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "tension",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/shocked.webp",
+                "emotion": "shocked",
+                "pose": "shocked",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
         {
           "text": "Мы не знаем, что происходит за дверью.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/ep5/characters/mina/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Мина"
         },
         {
           "text": "Но он уже был здесь. И этого он не рассказал.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         }
@@ -1474,8 +1776,20 @@
         {
           "text": "На этом фрагмент заканчивается. Почему он стоял у двери, камера не скажет.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "han",
+                "src": "assets/last-online/ep5/characters/han/serious-v2.webp",
+                "emotion": "serious",
+                "pose": "serious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Хан"
         },
@@ -1658,8 +1972,20 @@
         {
           "text": "Ты знал?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -1674,16 +2000,40 @@
         {
           "text": "Я показала тебе улику, а не выбрала виновного.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/defensive.webp",
+                "emotion": "defensive",
+                "pose": "defensive",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
         {
           "text": "Я понимаю. И не буду просить тебя прислать копию.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "junho",
+                "src": "assets/last-online/v2/characters/junho/soft.webp",
+                "emotion": "soft",
+                "pose": "soft",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Джунхо"
         }
@@ -1734,16 +2084,40 @@
         {
           "text": "Поэтому говорил про 02:26?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
         {
           "text": "Нет. Да… Я надеялся, что не придётся начинать раньше.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/vulnerable.webp",
+                "emotion": "vulnerable",
+                "pose": "vulnerable",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -1801,8 +2175,20 @@
         {
           "text": "Да. Мне сейчас нужен человек, который не был в том коридоре.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -1920,8 +2306,20 @@
         {
           "text": "Почему ты не сказал об этом вчера?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/suspicious.webp",
+                "emotion": "suspicious",
+                "pose": "suspicious",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -1936,8 +2334,20 @@
         {
           "text": "Ты вошёл?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -1951,8 +2361,20 @@
         {
           "text": "Я не хочу снова назвать полуправду заботой о тебе. Дай мне до завтра. Я расскажу по порядку.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "taeyun",
+                "src": "assets/last-online/ep2/characters/taeyun/vulnerable.webp",
+                "emotion": "vulnerable",
+                "pose": "vulnerable",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Тэюн"
         }
@@ -2362,8 +2784,10 @@
         {
           "text": "Можно.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep3/cg/junho-rain-reaction.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         }
@@ -2432,8 +2856,10 @@
         {
           "text": "Хорошо.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep3/cg/junho-rain-reaction.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -2474,8 +2900,10 @@
         {
           "text": "Можем просто постоять.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep3/cg/junho-rain-reaction.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -2497,8 +2925,10 @@
         {
           "text": "Учусь.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep3/cg/junho-rain-reaction.webp",
+            "position": "center"
           },
           "speaker": "Джунхо"
         },
@@ -2556,8 +2986,20 @@
         {
           "text": "Я буду задавать неудобные вопросы.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/defensive.webp",
+                "emotion": "defensive",
+                "pose": "defensive",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
@@ -2606,8 +3048,10 @@
         {
           "text": "Если здесь неудобно, уйдём. Или я уйду.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep3/cg/taeyun-cafe-reaction.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -2662,7 +3106,9 @@
           "text": "С тобой я всё время забываю, как должен выглядеть.",
           "presentation": {
             "camera": "wide",
-            "motion": "slow-zoom"
+            "motion": "push-in",
+            "cg": "assets/last-online/ep3/cg/taeyun-cafe-reaction.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -2677,8 +3123,10 @@
         {
           "text": "Он смеётся. Лера тоже, неожиданно для себя.",
           "presentation": {
-            "camera": "medium",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep3/cg/taeyun-cafe-reaction.webp",
+            "position": "center"
           }
         },
         {
@@ -2735,15 +3183,17 @@
           "text": "Ты всегда улыбаешься, когда страшно?",
           "presentation": {
             "camera": "close",
-            "motion": "none"
+            "motion": "tension"
           },
           "speaker": "Лера"
         },
         {
           "text": "Обычно это срабатывает.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/last-online/ep3/cg/taeyun-cafe-reaction.webp",
+            "position": "center"
           },
           "speaker": "Тэюн"
         },
@@ -2860,16 +3310,40 @@
         {
           "text": "Я всё время думаю: если мне нравится кто-то из них, я перестану замечать очевидное.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/shy.webp",
+                "emotion": "shy",
+                "pose": "shy",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
         {
           "text": "Тогда проверяй факты. Нравиться тебе никто не запрещает.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "slow-zoom",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/v2/characters/mina/friendly.webp",
+                "emotion": "friendly",
+                "pose": "friendly",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Мина"
         },
@@ -2883,16 +3357,40 @@
         {
           "text": "А если не захочу выбирать?",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "lera",
+                "src": "assets/last-online/v2/characters/lera/concerned.webp",
+                "emotion": "concerned",
+                "pose": "concerned",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Лера"
         },
         {
           "text": "Значит, сегодня не выберешь.",
           "presentation": {
-            "camera": "close",
-            "motion": "none"
+            "camera": "wide",
+            "motion": "push-in",
+            "characters": [
+              {
+                "id": "mina",
+                "src": "assets/last-online/v2/characters/mina/friendly.webp",
+                "emotion": "friendly",
+                "pose": "friendly",
+                "position": "center",
+                "depth": "foreground",
+                "framing": "full-body"
+              }
+            ],
+            "position": "center"
           },
           "speaker": "Мина"
         }

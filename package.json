@@ -10,7 +10,8 @@
     "build": "tsc --noEmit && vite build",
     "e2e": "playwright test",
     "validate:story": "node --experimental-strip-types scripts/validate-story.ts",
-    "validate:replay": "node --experimental-strip-types scripts/validate-replay.ts"
+    "validate:replay": "node --experimental-strip-types scripts/validate-replay.ts",
+    "audit:pacing": "node --experimental-strip-types scripts/audit-reader-pacing.ts"
   },
   "dependencies": {
     "react": "^19.3.0",

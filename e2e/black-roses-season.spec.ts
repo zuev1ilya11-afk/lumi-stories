@@ -164,7 +164,7 @@ for(const width of [320,390])test('diversity artwork appears on the actual dialo
   [1,'isabel_hint',0,'ep2-archive-detail'],[1,'lucian_meet',1,'ep2-lucian-portrait'],
   [2,'rose',3,'ep3-garden-adrian'],[2,'promise',0,'ep3-promise-close'],
   [3,'crow_seen',0,'ep4-crow-memory'],[3,'ball_order',0,'ep4-order-guests'],[3,'west_1901',1,'ep4-ritual-1901'],
-  [4,'adrian_bind',0,'ep5-adrian-library'],[4,'chamber',1,'ep5-mirror-choice'],[4,'lucian_release',3,'ep5-chapel-escape']
+  [4,'adrian_bind',0,'ep5-adrian-library'],[4,'last_conversation',4,'ep5-mirror-choice'],[4,'lucian_release',3,'ep5-chapel-escape']
  ] as const;
  for(const [idx,id,index,shot] of targets){
   store.progress.episodeId=eps[idx].id;store.progress.sceneId='gothic_ep'+(idx+1)+'_'+id;
@@ -176,5 +176,47 @@ for(const width of [320,390])test('diversity artwork appears on the actual dialo
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.screenshot({path:'test-results/diversity-'+width+'-'+shot+'.png',animations:'disabled'});
  }
+ expect(store.saves).toHaveLength(0);
+});
+
+for(const width of [320,390])test('new emotional and continuity reaction shots are readable in the actual reader at '+width+'px',async({page})=>{
+ test.setTimeout(120000);
+ await page.setViewportSize({width,height:width===320?568:844});
+ const store=makeStore({...initial,junhoScore:12,taeyunScore:12,truthScore:15,riskScore:1,flags:{gothic_ep4_release_proof:true,gothic_ep4_crow_proof:true}});
+ await setup(page,store);
+ const targets=[
+  [0,'voice',3,'evelyn-startled-bedroom'],
+  [1,'isabel_confide',3,'isabel-worried-archive'],
+  [1,'show_adrian',3,'adrian-grief-hall'],
+  [2,'return_garden',2,'garden-after-rose'],
+  [2,'adrian_truth',2,'garden-confession'],
+  [3,'crow_seen',1,'lucian-concerned-chapel'],
+  [4,'voice',0,'mirror-persuasive'],
+ ] as const;
+ for(const [idx,id,index,shot] of targets){
+  store.progress.episodeId=eps[idx].id;store.progress.sceneId='gothic_ep'+(idx+1)+'_'+id;
+  await open(page);
+  for(let i=0;i<index;i++)await step(page,[],eps[idx]);
+  const art=page.locator('img.lumi-story__backdrop.is-loaded[src*="'+shot+'"]');
+  await expect(art).toHaveCount(1);await art.evaluate(el=>(el as HTMLImageElement).decode());
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(width);
+  expect(await page.locator('.lumi-dialogue__copy').evaluate(el=>el.scrollHeight<=el.clientHeight+1)).toBe(true);
+  await expect(page.locator('.lumi-camera')).toHaveCSS('animation-name','none');
+  const box=await page.locator('.lumi-dialogue').boundingBox();
+  expect(box?.y).toBeGreaterThan(0);expect(box!.y+box!.height).toBeLessThanOrEqual((width===320?568:844)+1);
+  await page.screenshot({path:'test-results/roses-reaction-'+width+'-'+shot+'.png',animations:'disabled'});
+ }
+ expect(store.saves).toHaveLength(0);
+});
+
+test('story reveal moves the camera and keeps choice pauses reduced-motion safe',async({page})=>{
+ const store=makeStore({...initial,episodeId:eps[4].id,sceneId:'gothic_ep5_voice'});
+ await setup(page,store);await page.emulateMedia({reducedMotion:'no-preference'});await open(page);
+ const camera=page.locator('.lumi-camera');
+ await expect(camera).toHaveAttribute('data-motion','reveal');
+ // The renderer's authored reveal must play, even if it is short.
+ expect(await camera.evaluate(e=>getComputedStyle(e).animationName)).not.toBe('none');
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await expect(camera).toHaveCSS('animation-name','none');
  expect(store.saves).toHaveLength(0);
 });

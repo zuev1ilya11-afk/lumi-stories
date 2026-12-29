@@ -6,7 +6,7 @@ import roses from '../src/content/house-of-black-roses/season-1/episode-1.json' 
 import memory from '../src/content/memory-for-two/season-1/episode-1.json' with {type:'json'};
 for(const {story,episode,id} of [
  {story:'house-of-black-roses',episode:parseEpisode(roses),id:'gothic_ep1_letter'},
- {story:'memory-for-two',episode:parseEpisode(memory),id:'mem_ep1_first'},
+ {story:'memory-for-two',episode:parseEpisode(memory),id:'mem_ep1_delivery'},
 ]) test('illustrated shot motion '+story,async({page})=>{
   const store=seed(id,episode);store.progress!.storyId=story;store.season1Owned=story==='house-of-black-roses';
   await page.addInitScript(()=>localStorage.setItem('lumi:language','ru'));
@@ -17,7 +17,7 @@ for(const {story,episode,id} of [
   const camera=page.locator('.lumi-camera');
   await expect(page.locator('.lumi-stage-layers')).toHaveAttribute('data-cg','true');
   await expect(page.locator('.lumi-actor')).toHaveCount(0);
-  expect(await camera.evaluate(n=>getComputedStyle(n).animationName)).toBe('lumi-illustration-drift');
+  expect(await camera.evaluate(n=>getComputedStyle(n).animationName)).toBe('lumi-camera-push');
   await page.emulateMedia({reducedMotion:'reduce'});
   await expect.poll(()=>camera.evaluate(n=>getComputedStyle(n).animationName)).toBe('none');
   expect(store.saves).toEqual([]);

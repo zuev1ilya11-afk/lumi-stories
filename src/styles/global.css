@@ -995,5 +995,18 @@ button { color: inherit; }
 .lumi-season-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 12px;}
 .lumi-season-tabs button{min-height:44px;border:1px solid #d5bd8833;background:#1b202c;color:#d4d9e3;border-radius:12px;font-weight:650;}
 .lumi-season-tabs button[aria-pressed=true]{color:#20170d;background:#f0d39f;border-color:#f0d39f;opacity:1;}
+.lumi-season-tabs button[data-locked=true]{display:flex;align-items:center;justify-content:center;gap:6px;opacity:.72;cursor:not-allowed;}
+.lumi-season-gate-note{color:#c1cada;font-size:.75rem;line-height:1.35;margin:-5px 0 12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+.lumi-season-gate-note button{border:0;background:transparent;color:#f0d39f;font:inherit;text-decoration:underline;min-height:44px;padding:4px 8px;cursor:pointer;}
 .lumi-season2 .lumi-season__hero .lumi-reread-entry{margin-top:9px;}
 .lumi-season2 [role=alert]{padding:10px 0;}
+/* Keep the primary reading, sharing and canonical reread actions on one
+   compact mobile season screen even with the new locked season hint. */
+@media(max-width:350px) and (max-height:650px) {
+  .lumi-season[data-story-id="last-online"][data-can-reread="true"] .lumi-season__hero {padding-top:6px;}
+  .lumi-season[data-story-id="last-online"][data-can-reread="true"] .lumi-season__feature {grid-template-columns:minmax(84px,31%) minmax(0,1fr);padding:8px;gap:10px;}
+  .lumi-season[data-story-id="last-online"][data-can-reread="true"] .lumi-season__description {margin:8px 2px;}
+  .lumi-season[data-story-id="last-online"][data-can-reread="true"] .lumi-season__access {padding:6px 9px;margin-bottom:8px;}
+  .lumi-season[data-story-id="last-online"][data-can-reread="true"] .lumi-season-tabs {margin-bottom:8px;}
+  .lumi-season[data-story-id="last-online"][data-can-reread="true"] .lumi-season-gate-note {margin:0 0 6px;}
+}

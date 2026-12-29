@@ -6,9 +6,9 @@ import { useReducedMotion } from '../story/useReducedMotion';
 import { AttachmentViewer } from './AttachmentViewer';
 
 export type ChatTimelineEvent = { type: 'message'; message: ChatMessage } | { type: 'attachment'; src: string; label?: string };
-type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean; replay?: boolean; soundControl?:ReactNode; onTypingChange?(typing:boolean):void };
+type Props = { scene: Scene; availableChoices: Choice[]; onChoose(choiceId: string): Promise<void> | void; onAdvance(): Promise<void> | void; disabled?: boolean; onMenu?(): void; history?: ChatTimelineEvent[]; onHistory?(events: ChatTimelineEvent[]): void; dateLabel?: string; calm?: boolean; replay?: boolean; canonicalChoiceId?: string|null; soundControl?:ReactNode; onTypingChange?(typing:boolean):void };
 function messageKey(m: ChatMessage) { return `${m.from}:${m.text}`; }
-export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = tr("Сегодня · 23:46"), calm = false, replay = false, soundControl, onTypingChange }: Props) {
+export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, disabled = false, onMenu, history = [], onHistory, dateLabel = tr("Сегодня · 23:46"), calm = false, replay = false, canonicalChoiceId, soundControl, onTypingChange }: Props) {
   const systemReduced = useReducedMotion();
   const reduced = systemReduced || calm;
   const [timeline] = useState<ChatTimelineEvent[]>(() => {
@@ -55,7 +55,7 @@ export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, di
   useEffect(() => { if (thread.current) thread.current.scrollTop = thread.current.scrollHeight; }, [visible, typing]);
   function reveal() { setVisible(timeline.length); setReadUntil(timeline.length); setTailDone(true); }
   async function act(action: () => Promise<void> | void, id?: string) {
-    if (lock.current || disabled) return;
+    if (lock.current || disabled || (canonicalChoiceId!==undefined&&id!==undefined&&id!==canonicalChoiceId)) return;
     lock.current = true; setPending(true); setSelected(id); setError(false);
     try { await action(); } catch { setError(true); }
     finally { lock.current = false; setPending(false); }
@@ -85,7 +85,7 @@ export function SoaChatScreen({ scene, availableChoices, onChoose, onAdvance, di
     </div>
     <div className="lumi-soa__replies" aria-label={tr("Ответы SOA")}>
       {!complete ? <button className="lumi-soa__skip" type="button" onClick={reveal}>{tr("Показать сообщения")}<span aria-hidden="true">›</span></button> : <>
-        {availableChoices.map(choice => <button type="button" disabled={disabled || pending} data-selected={selected === choice.id} key={choice.id} onClick={event => { if (event.detail < 2) void act(() => onChoose(choice.id), choice.id); }}><span>{choice.text}</span><span aria-hidden="true">›</span></button>)}
+        {availableChoices.map(choice => {const restricted=canonicalChoiceId!==undefined,locked=restricted&&choice.id!==canonicalChoiceId;return <button type="button" disabled={disabled||pending||locked} data-selected={selected === choice.id} data-replay-choice={restricted?(locked?'locked':'original'):undefined} aria-label={restricted?`${choice.text} · ${tr(locked?"Другой вариант закрыт":"Твой прежний выбор")}`:undefined} key={choice.id} onClick={event => { if (!locked&&event.detail < 2) void act(() => onChoose(choice.id), choice.id); }}><span>{choice.text}</span><span aria-hidden="true">{restricted?(locked?'🔒':'✓'):'›'}</span></button>;})}
         {availableChoices.length === 0 && (scene.nextSceneId || scene.transitions?.length) ? <button type="button" className="lumi-soa__advance" disabled={disabled || pending} onClick={event => { if (event.detail < 2) void act(onAdvance); }}>{tr("Продолжить")}<span aria-hidden="true">›</span></button> : null}
       </>}
       {error ? <p role="alert">{tr("Не удалось сохранить ответ. Попробуйте ещё раз.")}</p> : null}

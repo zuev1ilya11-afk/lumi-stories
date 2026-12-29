@@ -13,11 +13,12 @@
 .lumi-story__backdrop { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; object-fit: cover; object-position: center 25%; animation: none; filter: none; will-change: auto; }
 .lumi-story__backdrop:not(.is-loaded):not(.lumi-art-previous), .lumi-story__character:not(.is-loaded):not(.lumi-art-previous) { opacity: 0; }
 .lumi-story__backdrop.is-loaded, .lumi-story__character.is-loaded { animation: lumi-art-in .45s ease-out both; }
-.lumi-camera[data-motion="slow-zoom"], .lumi-camera[data-motion="push-in"] { animation: lumi-camera-in 9s ease-out both; }
-.lumi-camera[data-motion="pull-out"] { animation: lumi-camera-out 8s ease-out both; }
-.lumi-camera[data-motion="drift-left"] { animation: lumi-camera-left 9s ease-out both; }
-.lumi-camera[data-motion="drift-right"] { animation: lumi-camera-right 9s ease-out both; }
-.lumi-camera[data-motion="tension"] { animation: lumi-camera-in 6s ease-out both; }
+.lumi-camera[data-motion="slow-zoom"] { animation: lumi-camera-in 5.2s ease-out both; }
+.lumi-camera[data-motion="push-in"] { animation: lumi-camera-push 3.2s cubic-bezier(.15,.55,.3,1) both; }
+.lumi-camera[data-motion="pull-out"] { animation: lumi-camera-out 4.2s ease-out both; }
+.lumi-camera[data-motion="drift-left"] { animation: lumi-camera-left 4.8s ease-out both; }
+.lumi-camera[data-motion="drift-right"] { animation: lumi-camera-right 4.8s ease-out both; }
+.lumi-camera[data-motion="tension"] { animation: lumi-camera-tension 2.4s cubic-bezier(.18,.75,.3,1) both; }
 .lumi-camera[data-motion="shake"] { animation: lumi-shake .35s ease-out 1; }
 .lumi-camera[data-position="left"] { transform-origin: 30% 35%; }
 .lumi-camera[data-position="right"] { transform-origin: 70% 35%; }
@@ -62,9 +63,11 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 .lumi-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @keyframes lumi-art-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes lumi-camera-in { from { transform: scale(1); } to { transform: scale(1.045); } }
+@keyframes lumi-camera-push { from { transform: scale(1); } to { transform: scale(1.06); } }
+@keyframes lumi-camera-tension { from { transform: scale(1); } to { transform: scale(1.065); } }
 @keyframes lumi-camera-out { from { transform: scale(1.045); } to { transform: scale(1); } }
-@keyframes lumi-camera-left { from { transform: scale(1.04) translateX(1%); } to { transform: scale(1.04) translateX(-1%); } }
-@keyframes lumi-camera-right { from { transform: scale(1.04) translateX(-1%); } to { transform: scale(1.04) translateX(1%); } }
+@keyframes lumi-camera-left { from { transform: scale(1.055) translateX(1.7%); } to { transform: scale(1.055) translateX(-1.7%); } }
+@keyframes lumi-camera-right { from { transform: scale(1.055) translateX(-1.7%); } to { transform: scale(1.055) translateX(1.7%); } }
 @keyframes lumi-shake { 20% { transform: translateX(-2px); } 40% { transform: translateX(2px); } 60% { transform: translateX(-1px); } }
 @keyframes lumi-soft-flash { 0% { opacity: .18; } 100% { opacity: 0; } }
 @keyframes lumi-dark-pulse { 0%,100% { opacity: 0; } 45% { opacity: .3; } }
@@ -91,7 +94,11 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @media (max-height: 650px) { .lumi-paywall { padding-top: calc(10px + var(--lumi-safe-top)); gap: 9px; } .lumi-paywall__body { gap: 8px; } .lumi-paywall__body h2 { font-size: 1.55rem; } .lumi-paywall__body p { font-size: .85rem; } .lumi-paywall__body small { font-size: .66rem; } .lumi-paywall__offer { padding: 10px 14px; } }
 
 /* Keep faces below Telegram/header controls in authored event illustrations. */
-.lumi-stage-layers[data-cg="true"] .lumi-framing { top: calc(62px + var(--lumi-safe-top)); bottom: 15%; }
+.lumi-stage-layers[data-cg="true"] .lumi-framing { top: calc(76px + var(--lumi-safe-top)); bottom: 15%; transform-origin:50% 0; }
+/* Zoom into a CG below the header rather than sliding its face behind controls. */
+.lumi-stage-layers[data-cg="true"] .lumi-camera {transform-origin:50% 0;}
+.lumi-stage-layers[data-cg="true"] .lumi-camera[data-position="left"] {transform-origin:30% 0;}
+.lumi-stage-layers[data-cg="true"] .lumi-camera[data-position="right"] {transform-origin:70% 0;}
 .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop { object-position: center top; }
 .lumi-paywall > img { object-position: center top; }
 
@@ -186,6 +193,9 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 
 /* Depth-aware shots: the same camera transforms art, actors and furniture. */
 .lumi-actor-motion {position:absolute;inset:0;transform-origin:50% 100%}
+/* Reserve header headroom for the entire depth-aware shot. Background,
+   masks, floor and actors move together so perspective remains aligned. */
+.lumi-stage-layers[data-depth-stage="true"] .lumi-framing {top:calc(80px + var(--lumi-safe-top));}
 .lumi-stage-layers[data-depth-stage="true"] .lumi-camera {container-type:size;}
 .lumi-stage-layers[data-depth-stage="true"] .lumi-actor {top:14%;bottom:0;width:74%;left:13%;transform:none;transform-origin:50% 100%;z-index:2;animation:lumi-actor-enter .4s ease-out both}
 .lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-position="left"] {left:-2%}
@@ -208,9 +218,9 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 /* Gentle breathing only, no lip or face deformation; anchored at the lower body. */
 .lumi-story[data-calm="false"] .lumi-actor-motion {animation:lumi-actor-breath 6.4s ease-in-out infinite}
 .lumi-story[data-calm="false"] .lumi-actor:nth-of-type(2n) .lumi-actor-motion {animation-delay:-2.1s}
-@keyframes lumi-actor-breath {0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.006)}}
-.lumi-story[data-calm="false"] .lumi-stage-layers[data-cg="true"] .lumi-camera[data-motion="none"] {animation:lumi-illustration-drift 12s ease-in-out both}
-@keyframes lumi-illustration-drift {from{transform:scale(1)}to{transform:scale(1.025)}}
+@keyframes lumi-actor-breath {0%,100%{transform:scale(1)}50%{transform:scale(1.004)}}
+.lumi-story[data-calm="false"] .lumi-stage-layers[data-cg="true"] .lumi-camera[data-motion="none"]:not([data-authored-hold="true"]) {animation:lumi-illustration-drift 5.5s ease-out both}
+@keyframes lumi-illustration-drift {from{transform:scale(1)}to{transform:scale(1.035)}}
 .lumi-story[data-calm="true"] .lumi-actor-motion {animation:none!important}
 @media (prefers-reduced-motion:reduce) {.lumi-actor-motion {animation:none!important}}
 /* Location-aware atmospheric light, softly animated behind the actors. */
@@ -253,7 +263,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @keyframes lumi-city-glimmer {0%,100%{opacity:.12;transform:scale(.7)}30%{opacity:.65;transform:scale(1.3)}70%{opacity:.22;transform:scale(.85)}}
 .lumi-scene-particles[data-atmosphere="rain"] i {width:1px;height:26px;border-radius:1px;background:linear-gradient(transparent,#c7e4ffb5);box-shadow:none;animation:lumi-rain-drop calc(var(--d) / 5) linear var(--delay) infinite;opacity:.65}
 @keyframes lumi-rain-drop {from{transform:translate(20px,-35vh) rotate(13deg)}to{transform:translate(-65px,70vh) rotate(13deg)}}
-.lumi-story[data-calm="false"] .lumi-stage-layers[data-depth-stage="true"] .lumi-camera[data-motion="none"] {animation:lumi-illustration-drift 12s ease-out both}
+.lumi-story[data-calm="false"] .lumi-stage-layers[data-depth-stage="true"] .lumi-camera[data-motion="none"]:not([data-authored-hold="true"]) {animation:lumi-illustration-drift 5.5s ease-out both}
 .lumi-story[data-calm="false"] .lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-position="left"] {animation:lumi-actor-arrive-left .65s ease-out both}
 .lumi-story[data-calm="false"] .lumi-stage-layers[data-depth-stage="true"] .lumi-actor[data-position="right"] {animation:lumi-actor-arrive-right .65s ease-out both}
 @keyframes lumi-actor-arrive-left {from{opacity:0;translate:-12px 0}to{opacity:1;translate:0 0}}
@@ -293,3 +303,6 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
  .lumi-paywall[data-chapter-ending="true"] .lumi-chapter-notice{padding:8px;gap:5px}
  .lumi-paywall[data-chapter-ending="true"] .lumi-primary{min-height:44px;padding-block:9px}
 }
+
+/* Hold the authored composition at a decision; no extra camera reset. */
+.lumi-camera[data-choice-hold="true"] {animation-play-state:paused!important;}
