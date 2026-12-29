@@ -11,6 +11,7 @@ const EPISODES = [
   'memory-for-two-s1-e3',
   'midnight-pulse-s1-e1',
   'midnight-pulse-s1-e2',
+  'midnight-pulse-s1-e3',
   'white-noise-s1-e1',
   'white-noise-s1-e2',
 ];

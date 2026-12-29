@@ -1,6 +1,6 @@
 // @vitest-environment node
 import {expect,it} from 'vitest';
-import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled} from '../../supabase/functions/lumi-api/continuation-release';
+import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled,pulseE3ReleaseEnabled} from '../../supabase/functions/lumi-api/continuation-release';
 import {saleReady,SEASON_PRICE_CATALOG} from '../../supabase/functions/lumi-api/season-pricing-catalog';
 import {WN_E1,WN_E2,validWnE2,verifiedWnE1Terminal,whiteNoiseE2Guard} from '../../supabase/functions/_shared/whiteNoise/contract';
 import {seasonEntitlement,seasonPurchaseEligible,seasonAccess,seasonProductId} from '../../supabase/functions/lumi-api/routes/payments';
@@ -65,8 +65,12 @@ it('WN E2 analytics sees starts/finishes without adding Roses S2E2 or first chap
  expect(report.total.startedFirst).toBe(0);
 });
 
-it('stages only Memory E3 closed; explicit opt-in cannot reset the active WN release',()=>{
- expect(memoryE3ReleaseEnabled(()=>undefined)).toBe(false);
+it('stages only Pulse E3 closed, with active Memory E3 and WN preserved',()=>{
+ expect(memoryE3ReleaseEnabled(()=>undefined)).toBe(true);
+ expect(pulseE3ReleaseEnabled(()=>undefined)).toBe(false);
+ expect(pulseE3ReleaseEnabled(key=>key==='LUMI_PULSE_E3_ENABLED'?'true':undefined)).toBe(true);
+ expect(pulseE3ReleaseEnabled(key=>key==='LUMI_MEMORY_E3_ENABLED'?'true':undefined)).toBe(false);
+ expect(memoryE3ReleaseEnabled(key=>key==='LUMI_PULSE_E3_ENABLED'?'false':undefined)).toBe(true);
  expect(memoryE3ReleaseEnabled(key=>key==='LUMI_MEMORY_E3_ENABLED'?'true':undefined)).toBe(true);
  expect(memoryE3ReleaseEnabled(()=> 'false')).toBe(false);
  expect(configuredContinuations(key=>key==='LUMI_MEMORY_E3_ENABLED'?'false':undefined)).toEqual({whiteNoiseS1E2:true});

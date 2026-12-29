@@ -25,7 +25,7 @@ import { createChapterDispatchStore, handleChapterDispatch, sendChapterTelegramM
 import { createChapterSubscriptionStore, handleChapterSubscription } from './routes/chapter-subscriptions.ts';
 import { createSeason2Store, handleSeason2 } from './routes/season2.ts';
 import { createRosesSeason2Store, handleRosesSeason2 } from './routes/roses-season2-draft.ts';
-import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled} from './continuation-release.ts';
+import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled,pulseE3ReleaseEnabled} from './continuation-release.ts';
 import { handleProgress,createWhiteNoiseE2Commit } from './routes/progress.ts';
 import { handleTelegramWebhook,createWhiteNoiseE1RewindPreapproval } from './routes/telegram-webhook.ts';
 
@@ -84,12 +84,13 @@ Deno.serve(async (request: Request) => {
 
   const configuredEarly=configuredContinuations(name=>Deno.env.get(name));
   const memoryE3Enabled=memoryE3ReleaseEnabled(name=>Deno.env.get(name));
+  const pulseE3Enabled=pulseE3ReleaseEnabled(name=>Deno.env.get(name));
   if (url.pathname.endsWith('/health')) {
     let configuredPrice:number|null=null;
     try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
     return jsonResponse({
       ok: true,
-      memoryE3Enabled,
+      memoryE3Enabled,pulseE3Enabled,
       earlyContinuations:{migrationReady:continuationMigrationReady,configured:configuredEarly,enabled:effectiveContinuations(configuredEarly,continuationMigrationReady)},
       telegramConfigured: Boolean(botToken),
       databaseConfigured: Boolean(
@@ -248,7 +249,7 @@ Deno.serve(async (request: Request) => {
       botToken,
       nowSeconds,
       repository,
-      memoryE3Enabled,whiteNoiseE2Enabled,commitWhiteNoiseE2:createWhiteNoiseE2Commit(credentials.supabaseUrl,credentials.secretKey),
+      memoryE3Enabled,pulseE3Enabled,whiteNoiseE2Enabled,commitWhiteNoiseE2:createWhiteNoiseE2Commit(credentials.supabaseUrl,credentials.secretKey),
       hasLegacyPilotEpisodeAccess:async(playerId,storyId)=>Boolean(await prices.hasLegacyPilotEpisodeAccess?.(playerId,storyId)),
       canAccessSeason: async (player, storyId, seasonId) => (
         await seasonEntitlement(player, storyId, seasonId, {

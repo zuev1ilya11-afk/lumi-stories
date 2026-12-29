@@ -186,6 +186,59 @@ const LATER_PUBLISHED:Readonly<Partial<Record<keyof typeof PILOTS,readonly Pilot
       "mem_ep3_29"
     ]
   }],
+  "midnight-pulse": [
+    {
+      "episodeId": "midnight-pulse-s1-e3",
+      "previous": "midnight-pulse-s1-e2",
+      "previousTerminal": "e2_end",
+      "start": "e3_cashier",
+      "scenes": [
+        "e3_cashier",
+        "e3_reflection",
+        "e3_rescue_choice",
+        "e3_rescue_choice_part1_branch0",
+        "e3_rescue_choice_part1_branch1",
+        "e3_rescue_choice_part1_branch2",
+        "e3_rescue_choice_part2",
+        "e3_voice",
+        "e3_mara",
+        "e3_pixie",
+        "e3_double",
+        "e3_explain",
+        "e3_nika_memory",
+        "e3_evidence",
+        "e3_evidence_part1_branch0",
+        "e3_evidence_part1_branch1",
+        "e3_evidence_part1_branch2",
+        "e3_evidence_part1_branch3",
+        "e3_evidence_part2",
+        "e3_record_room",
+        "e3_tape_choice",
+        "e3_tape_nika",
+        "e3_tape_leya",
+        "e3_tape_cashier",
+        "e3_cassette",
+        "e3_cassette_part1_branch0",
+        "e3_cassette_part1_branch1",
+        "e3_cassette_part2",
+        "e3_mara_shift",
+        "e3_rest",
+        "e3_bond_choice",
+        "e3_bond_noel",
+        "e3_bond_mara",
+        "e3_bond_friends",
+        "e3_inscription",
+        "e3_pixie_origin",
+        "e3_register",
+        "e3_witness_choice",
+        "e3_witness_leya",
+        "e3_witness_other",
+        "e3_witness_crew",
+        "e3_exit_map",
+        "e3_end"
+      ]
+    }
+  ]
 };
 function pilotChain(storyId:keyof typeof PILOTS):readonly PilotContinuation[]{
   return [PILOTS[storyId],...(LATER_PUBLISHED[storyId]??[])];

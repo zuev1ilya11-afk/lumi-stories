@@ -312,7 +312,7 @@ Deno.test('priced pilot continuations require entitlement and preserved prior en
     paid=true;
     assert((await put(story+'-s1-e2',start)).status===200,'paid E2 starts');
     assert((await put(story+'-s1-e2',start)).status===200,'idempotent retry');
-    assert((await put(story+'-s1-e3','any')).status===400,'unpublished E3 stays closed');
+    assert((await put(story+'-s1-e4','any')).status===400,'unpublished chapter stays closed');
     assert(repo.saves===3,'only valid writes recorded');
   }
 });
@@ -367,4 +367,24 @@ Deno.test('Memory E3 stage false is fail-closed, E2 remains writable; only expli
  for(const stage of [undefined,false]){const before=repo.saves;const r=await put(e3,stage);assert(r.status===409,'stage blocks E3 before activation');assert((await r.json()).error==='MEMORY_E3_NOT_RELEASED','explicit closed-stage error');assert(repo.saves===before,'stage writes no progress');}
  assert((await put(e2,false)).status===200,'E2 remains available with stage false');
  assert((await put(e3,true)).status===200,'only approved exact continuation after activation');
+});
+
+Deno.test('Pulse E3 stage separately closes its first write without affecting active Memory E3 or legacy E2',async()=>{
+ const init=await validInitData(),repo=createProgressRepository();const checkpoints:unknown[]=[];
+ repo.saveEpisodeCheckpoint=async(playerId,input)=>{checkpoints.push(structuredClone(input));return {playerId,...input,updatedAt:''};};
+ const pulseE2={storyId:'midnight-pulse',seasonId:'season-1',episodeId:'midnight-pulse-s1-e2',sceneId:'e2_end',junhoScore:1,taeyunScore:2,truthScore:3,riskScore:4,flags:{choice:'preserved'}};
+ const pulseE3={...pulseE2,episodeId:'midnight-pulse-s1-e3',sceneId:'e3_cashier'};
+ const memE2={...pulseE2,storyId:'memory-for-two',episodeId:'memory-for-two-s1-e2',sceneId:'mem_ep2_29'};
+ const memE3={...memE2,episodeId:'memory-for-two-s1-e3',sceneId:'mem_ep3_01'};
+ const deps={botToken:BOT_TOKEN,nowSeconds:NOW,repository:repo,memoryE3Enabled:true,canAccessSeason:async()=>true};
+ const put=(dto:typeof pulseE2,pulseE3Enabled?:boolean)=>handleProgress(new Request('https://example.test/progress',{method:'PUT',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify(dto)}),{...deps,pulseE3Enabled});
+ await repo.saveProgress('player-555111',pulseE2);
+ for(const stage of [undefined,false]){const before=repo.saves;const r=await put(pulseE3,stage);assert(r.status===409,'Pulse stage blocks new write');assert((await r.json()).error==='PULSE_E3_NOT_RELEASED','explicit closed-stage error');assert(repo.saves===before,'stage writes no progress');assert(checkpoints.length===0,'stage creates no checkpoint');}
+ assert((await put(pulseE2,false)).status===200,'Pulse E2 remains writable');
+ await repo.saveProgress('player-555111',memE2);
+ assert((await put(memE3,false)).status===200,'active Memory E3 remains writable while Pulse stage false');
+ await repo.saveProgress('player-555111',pulseE2);
+ assert((await put({...pulseE3,truthScore:99},true)).status===409,'forged inherited state still closed');
+ assert((await put({...pulseE3,storyId:'memory-for-two'},true)).status===409,'cross-story alias is rejected');
+ assert((await put(pulseE3,true)).status===200,'explicit stage open allows exact Pulse continuation');
 });

@@ -36,7 +36,7 @@ async function open(page:Page,store:ReturnType<typeof createStore>){
  await page.goto('/');await page.getByRole('button',{name:'Истории',exact:true}).click();
  await page.getByRole('button',{name:'Открыть историю «Пульс полуночи»',exact:true}).click();
  await expect(page.locator('.lumi-episode')).toHaveCount(5);
- await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(3);
+ await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(2);
  await expect(page.getByText('Сезон открыт для вашего аккаунта.')).toBeVisible();
  await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
  await page.locator('.lumi-season').getByRole('button',{name:store.progress&&store.progress.sceneId!==ep.startSceneId?'Продолжить':'Начать',exact:true}).click();
@@ -116,7 +116,7 @@ for (const [lang,title] of [['ru','Пульс полуночи'],['en','Midnight
   await setup(page,store,true);
   await page.goto('/');
   await expect(page.locator('.lumi-season h1')).toHaveText(title);
-  await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(3);
+  await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(2);
   await page.locator('.lumi-season__play').click();
   await expect(page.locator('[data-testid=story-stage]')).toHaveAttribute('data-translation',lang==='ru'?'original':'reviewed');
   await expect(page.locator('[data-testid=story-stage]')).toHaveAttribute('data-calm','true');

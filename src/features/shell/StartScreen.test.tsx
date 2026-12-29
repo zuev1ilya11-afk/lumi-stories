@@ -129,7 +129,7 @@ it('shows published episode counts, genres and only the active story progress in
   render(<StartScreen onStart={vi.fn()} onOpenStory={vi.fn()} hasProgress currentStoryId="house-of-black-roses" currentEpisodeId="house-of-black-roses-s1-e3" />);
   fireEvent.click(screen.getByRole('button', { name: 'Истории' }));
   const library = screen.getByRole('region', { name: 'Истории' });
-  expect(library).toHaveTextContent('5 историй · 19 эпизодов');
+  expect(library).toHaveTextContent('5 историй · 20 эпизодов');
   const whiteNoise = screen.getByRole('button', { name: 'Открыть историю «Белый шум»' });
   expect(whiteNoise.closest('.lumi-bookshelf')).toHaveTextContent('18+');
   expect(whiteNoise).toHaveTextContent('2 эпизода');

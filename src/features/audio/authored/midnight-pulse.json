@@ -150,57 +150,80 @@
     "e3_voice": {
       "ambient": "room",
       "beats": {
+        "0": "click",
         "5": "footstep"
       }
     },
     "e3_mara": {
+      "ambient": "hall",
       "beats": {
-        "2": "footstep"
+        "0": "clatter",
+        "2": "click"
       }
     },
     "e3_pixie": {
+      "ambient": "hall",
       "beats": {
-        "5": "footstep"
+        "1": "click",
+        "5": "door"
       }
     },
     "e3_record_room": {
-      "ambient": "room"
+      "ambient": "room",
+      "beats": {
+        "1": "clatter"
+      }
     },
     "e3_tape_choice": {
       "ambient": "room"
     },
     "e3_tape_nika": {
-      "ambient": "room"
+      "ambient": "room",
+      "beats": {
+        "0": "click"
+      }
     },
     "e3_tape_leya": {
-      "ambient": "room"
+      "ambient": "room",
+      "beats": {
+        "0": "chime"
+      }
     },
     "e3_tape_cashier": {
-      "ambient": "room"
+      "ambient": "room",
+      "beats": {
+        "0": "click"
+      }
     },
     "e3_mara_shift": {
       "ambient": "room",
       "beats": {
-        "1": "door"
+        "1": "creak"
       }
     },
     "e3_bond_mara": {
       "ambient": "room"
     },
     "e3_register": {
-      "ambient": "room",
+      "ambient": "hall",
       "beats": {
-        "0": null
+        "0": "creak"
       }
     },
     "e3_witness_choice": {
       "ambient": "room"
     },
     "e3_witness_leya": {
-      "ambient": "room"
+      "ambient": "hall",
+      "beats": {
+        "1": "click"
+      }
     },
     "e3_witness_other": {
-      "ambient": "room"
+      "ambient": "hall",
+      "beats": {
+        "0": "click"
+      }
     },
     "e3_witness_crew": {
       "ambient": "room"
@@ -209,9 +232,11 @@
       "ambient": "room"
     },
     "e3_end": {
+      "ambient": "hall",
       "beats": {
+        "0": "creak",
         "3": "footstep",
-        "5": null
+        "5": "clatter"
       }
     },
     "sign": {
@@ -222,6 +247,24 @@
     "e2_corridor_part2": {
       "beats": {
         "2": "footstep"
+      }
+    },
+    "e3_cashier": {
+      "ambient": "hall",
+      "beats": {
+        "5": "creak"
+      }
+    },
+    "e3_nika_memory": {
+      "ambient": "room",
+      "beats": {
+        "6": "click"
+      }
+    },
+    "e3_cassette_part2": {
+      "ambient": "room",
+      "beats": {
+        "1": "click"
       }
     }
   }

@@ -1,4 +1,4 @@
-// WN is already active. Preserve the staged, separate Memory E3 release gate.
+// WN and Memory E3 are already active for this successor release. Pulse E3 is staged separately.
 // Explicit env false overrides a true default. No Roses release controls here.
 export const WHITE_NOISE_E2_DEFAULT_ENABLED=true;
 export function configuredContinuations(readEnv:(name:string)=>string|undefined){
@@ -14,8 +14,14 @@ export function effectiveContinuations(configured:ReturnType<typeof configuredCo
  return {whiteNoiseS1E2:configured.whiteNoiseS1E2&&migrationReady};
 }
 
-// Stage API first. The exact approved frontend must be live before activation.
-export const MEMORY_E3_DEFAULT_ENABLED=false;
+// Preserve the previously activated Memory E3 default in the successor.
+export const MEMORY_E3_DEFAULT_ENABLED=true;
 export function memoryE3ReleaseEnabled(readEnv:(name:string)=>string|undefined):boolean{
  return (readEnv('LUMI_MEMORY_E3_ENABLED')??String(MEMORY_E3_DEFAULT_ENABLED))==='true';
+}
+
+// Stage API first; do not activate Pulse E3 until the approved frontend is live.
+export const PULSE_E3_DEFAULT_ENABLED=false;
+export function pulseE3ReleaseEnabled(readEnv:(name:string)=>string|undefined):boolean{
+ return (readEnv('LUMI_PULSE_E3_ENABLED')??String(PULSE_E3_DEFAULT_ENABLED))==='true';
 }

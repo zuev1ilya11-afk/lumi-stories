@@ -3,7 +3,7 @@ import {RELEASE_SCHEDULE,upcomingRelease,plannedEpisodeLabel,formatReleaseDate} 
 const NOW=Date.parse('2026-12-29T12:00:00+03:00');
 describe('planned release labels',()=>{
  it('reflects all approved weekly slots with one chapter per story each week',()=>{
-  expect(RELEASE_SCHEDULE).toHaveLength(18);
+  expect(RELEASE_SCHEDULE).toHaveLength(17);
   expect(upcomingRelease('white-noise',1,2,NOW)).toBeUndefined();
   expect(upcomingRelease('white-noise',1,3,NOW)?.at).toBe('2027-01-12T18:00:00+03:00');
   expect(upcomingRelease('white-noise',1,5,NOW)?.at).toBe('2027-01-26T18:00:00+03:00');
@@ -12,7 +12,7 @@ describe('planned release labels',()=>{
   expect(upcomingRelease('last-online',2,2,NOW)?.at).toBe('2027-01-04T18:00:00+03:00');
   expect(upcomingRelease('house-of-black-roses',2,3,NOW)?.at).toBe('2027-01-13T18:00:00+03:00');
   expect(upcomingRelease('memory-for-two',1,3,NOW)).toBeUndefined();
-  expect(upcomingRelease('midnight-pulse',1,3,NOW)?.at).toBe('2027-01-10T18:00:00+03:00');
+  expect(upcomingRelease('midnight-pulse',1,3,NOW)).toBeUndefined();
   expect(new Set(RELEASE_SCHEDULE.map(x=>x.storyId+':'+x.season+':'+x.episode)).size).toBe(RELEASE_SCHEDULE.length);
  });
  it('never promotes an elapsed date or unknown future season to a published chapter',()=>{

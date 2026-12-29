@@ -21,6 +21,7 @@ export type ProgressDependencies = {
   canAccessSeason?(player: Player, storyId: string, seasonId: string): Promise<boolean>;
   whiteNoiseE2Enabled?:boolean;
   memoryE3Enabled?:boolean;
+  pulseE3Enabled?:boolean;
   commitWhiteNoiseE2?(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>;
   hasLegacyPilotEpisodeAccess?(playerId:string,storyId:string):Promise<boolean>;
 };
@@ -134,6 +135,7 @@ export async function handleProgress(
   if(!whiteE2&&!validWhiteNoiseProgress(input))return jsonResponse({error:'INVALID_WHITE_NOISE_PROGRESS'},400);
   const pilot=isPilotStory(input.storyId);
   if(input.episodeId==='memory-for-two-s1-e3'&&(input.storyId!=='memory-for-two'||dependencies.memoryE3Enabled!==true))return jsonResponse({error:'MEMORY_E3_NOT_RELEASED'},409);
+  if(input.episodeId==='midnight-pulse-s1-e3'&&(input.storyId!=='midnight-pulse'||dependencies.pulseE3Enabled!==true))return jsonResponse({error:'PULSE_E3_NOT_RELEASED'},409);
   const previous = await dependencies.repository.getProgress(player.id, input.storyId, input.seasonId);
   if(input.storyId==='white-noise'&&previous?.episodeId===WN_E2&&!whiteE2)return jsonResponse({error:'STALE_PROGRESS'},409);
   if(whiteE2){
