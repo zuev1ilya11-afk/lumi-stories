@@ -48,7 +48,7 @@ async function openS2(page:Page,id:string,transitions:Record<string,string>){
   await r.fulfill({status:options?204:200,headers:{'Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'Content-Type,X-Telegram-Init-Data'},...(options?{}:{json:{status:'ready',episodePreviewFree:true,season2Owned:false,origin,current,revision,completed:false}})});
  });
  await page.goto('/');await page.getByRole('button',{name:'Сезон 2',exact:true}).click();
- await page.getByRole('button',{name:'Продолжить',exact:false}).click();await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',id);
+ await page.getByRole('button',{name:'Продолжить →',exact:true}).click();await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',id);
  return store;
 }
 async function enable(page:Page){

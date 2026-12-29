@@ -66,9 +66,9 @@ test('owner configures early-season sale and compact editor persists after reope
  let rows=[
   {storyId:'last-online',seasonId:'season-1',priceStars:149 as number|null,version:1,publishedEpisodes:5,totalEpisodes:5,saleReady:true},
   {storyId:'house-of-black-roses',seasonId:'season-1',priceStars:249 as number|null,version:1,publishedEpisodes:5,totalEpisodes:5,saleReady:true},
-  {storyId:'memory-for-two',seasonId:'season-1',priceStars:null as number|null,version:1,publishedEpisodes:2,totalEpisodes:5,saleReady:false},
-  {storyId:'midnight-pulse',seasonId:'season-1',priceStars:null as number|null,version:1,publishedEpisodes:2,totalEpisodes:5,saleReady:false},
-  {storyId:'last-online',seasonId:'season-2',priceStars:null as number|null,version:1,publishedEpisodes:1,totalEpisodes:5,saleReady:false},
+  {storyId:'memory-for-two',seasonId:'season-1',priceStars:null as number|null,version:1,publishedEpisodes:3,totalEpisodes:5,saleReady:false},
+  {storyId:'midnight-pulse',seasonId:'season-1',priceStars:null as number|null,version:1,publishedEpisodes:3,totalEpisodes:5,saleReady:false},
+  {storyId:'last-online',seasonId:'season-2',priceStars:null as number|null,version:1,publishedEpisodes:2,totalEpisodes:5,saleReady:false},
  ];
  const priceCors={...cors,'Access-Control-Allow-Methods':'GET,PUT,OPTIONS'};
  await page.route('http://lumi.test/admin/prices',async route=>{

@@ -4,7 +4,7 @@ describe('Last Online published scene visual continuity',()=>{
  it('shows the named Mina/Han speakers and fixes actual missing actors',()=>{
   for(const i of [3,4,5]) expect(p('ep2_archive_mina',i).characters?.map(c=>c.id)).toEqual(['lera','mina']);
   for(const [id,i,actor] of [['ep2_archive_permission',1,'han'],['ep2_archive_permission',3,'han'],['ep2_archive_deep',2,'han'],['ep2_card_choice',2,'mina']] as const)expect(p(id,i).characters?.some(c=>c.id===actor)).toBe(true);
-  expect(p('ep2_archive_permission',2).cg).toContain('han-archive.webp');expect(p('ep3_stop_argument',1).cg).toContain('lift-trio.webp');expect(p('ep1_building',2).cg).toContain('suitcase-threshold.webp');
+  expect(p('ep2_archive_permission',2).cg).toContain('canon-han-archive.webp');expect(p('ep3_stop_argument',1).cg).toContain('canon-lift-trio.webp');expect(p('ep1_building',2).cg).toContain('canon-suitcase-threshold.webp');
  });
  it('addresses direct in-frame speaker mismatches without inserting remote calls into local scenes',()=>{
   const names:Record<string,string>={'Лера':'lera','Кан Джунхо':'junho','Джунхо':'junho','Тэюн':'taeyun','Мина':'mina','Хан':'han'};
@@ -27,6 +27,6 @@ describe('Last Online physical continuity',()=>{
   expect(p('ep2_mina',0).cg).toContain('cafe-badge.webp');
  });
  it('keeps canonical prop actions and grounded seat/desk staging at the exact scripted beats',()=>{
-  for(const [scene,i,cg] of [['ep2_event',3,'event-han-call-sheet'],['ep2_photo_refuse',2,'practice-coat-chair'],['ep2_photo_refuse',4,'practice-distance-chair'],['ep3_mina_archive',3,'cafe-notebook'],['ep3_mina_other',3,'cafe-lera-cup'],['ep3_keep_evidence',3,'archive-mina-seated'],['ep3_breathing',0,'room-phone-rest'],['ep5_archive_arrival',1,'e5-archive-seated'],['ep5_junho_romance',0,'e5-junho-seated'],['ep5_taeyun_romance',0,'e5-taeyun-cups'],['ep5_taeyun_romance',3,'e5-taeyun-share-cup'],['ep5_self_epilogue',0,'e5-self-papers']] as const)expect(p(scene,i).cg,scene).toContain(cg+'.webp');
+  for(const [scene,i,cg] of [['ep2_event',3,'event-han-call-sheet'],['ep2_photo_refuse',2,'practice-coat-chair'],['ep2_photo_refuse',4,'practice-distance-chair'],['ep3_mina_archive',3,'cafe-notebook'],['ep3_mina_other',3,'cafe-lera-cup'],['ep3_keep_evidence',3,'canon-archive-mina-seated'],['ep3_breathing',0,'room-phone-rest'],['ep5_archive_arrival',1,'canon-e5-archive-seated'],['ep5_junho_romance',0,'canon-e5-junho-seated'],['ep5_taeyun_romance',0,'e5-taeyun-cups'],['ep5_taeyun_romance',3,'e5-taeyun-share-cup'],['ep5_self_epilogue',0,'e5-self-papers']] as const)expect(p(scene,i).cg,scene).toContain(cg+'.webp');
  });
 });

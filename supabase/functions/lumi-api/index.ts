@@ -29,6 +29,8 @@ import { createRosesContinuationStore,handleRosesContinuation,verifiedRosesPremi
 import {configuredRosesE2,rosesE2SchemaReady} from './roses-continuation-release.ts';
 import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled,pulseE3ReleaseEnabled,whiteNoiseE3Configured,whiteNoiseE3Effective,whiteNoiseE3SchemaReady} from './continuation-release.ts';
 import { handleProgress,createWhiteNoiseE2Commit,createWhiteNoiseE3Commit } from './routes/progress.ts';
+import {configuredLastOnlineContinuation,lastOnlineContinuationSchemaReady,effectiveLastOnlineContinuation} from './last-online-continuation-release.ts';
+import {handleLastOnlineContinuation,createLastOnlineContinuationStore,verifiedLastOnlinePremiere,createLastOnlineS2Preapproval} from './routes/last-online-season2-continuation.ts';
 import { handleTelegramWebhook,createWhiteNoiseE1RewindPreapproval } from './routes/telegram-webhook.ts';
 
 const STORY_ID = 'last-online';
@@ -77,6 +79,7 @@ function runtimePaymentStore(): StarPaymentStore {
 let continuationMigrationReady=false;
 let wnE3SchemaReady=false;
 let rosesMigrationReady=false;
+let lastOnlineMigrationReady=false;
 Deno.serve(async (request: Request) => {
   if (request.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: corsHeaders });
@@ -91,15 +94,17 @@ Deno.serve(async (request: Request) => {
   const pulseE3Enabled=pulseE3ReleaseEnabled(name=>Deno.env.get(name));
   const wnE3Configured=whiteNoiseE3Configured(name=>Deno.env.get(name));
   const configuredRoses=configuredRosesE2(name=>Deno.env.get(name));
+  const configuredLastOnline=configuredLastOnlineContinuation(name=>Deno.env.get(name));
   if (url.pathname.endsWith('/health')) {
     let configuredPrice:number|null=null;
-    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,rosesMigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
+    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,rosesMigrationReady,lastOnlineMigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineContinuationSchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
     return jsonResponse({
       ok: true,
       memoryE3Enabled,pulseE3Enabled,
       whiteNoiseE3:{configured:wnE3Configured,migrationReady:wnE3SchemaReady,enabled:whiteNoiseE3Effective(wnE3Configured,wnE3SchemaReady,effectiveContinuations(configuredEarly,continuationMigrationReady).whiteNoiseS1E2)},
       rosesContinuation:{migrationReady:rosesMigrationReady,configured:configuredRoses,enabled:configuredRoses&&rosesMigrationReady},
       earlyContinuations:{migrationReady:continuationMigrationReady,configured:configuredEarly,enabled:effectiveContinuations(configuredEarly,continuationMigrationReady)},
+      lastOnlineContinuation:{migrationReady:lastOnlineMigrationReady,configured:configuredLastOnline,enabled:effectiveLastOnlineContinuation(configuredLastOnline,lastOnlineMigrationReady)},
       telegramConfigured: Boolean(botToken),
       databaseConfigured: Boolean(
         supabaseUrl &&
@@ -152,7 +157,12 @@ Deno.serve(async (request: Request) => {
   const readRosesPreview=createRosesSeason2Store(credentials.supabaseUrl,credentials.secretKey).get;
   const hasCompletedRosesS2Preview=async(playerId:string)=>verifiedRosesPremiere(await readRosesPreview(playerId));
   const rosesPreapprove=createRosesS2Preapproval(credentials.supabaseUrl,credentials.secretKey);
-  const releaseEnabled=(story:string,season:string)=>story==='white-noise'&&season==='season-1'?whiteNoiseE2Enabled:story==='house-of-black-roses'&&season==='season-2'?rosesS2E2Enabled:true;
+  if(!lastOnlineMigrationReady&&configuredLastOnline)lastOnlineMigrationReady=await lastOnlineContinuationSchemaReady(credentials.supabaseUrl,credentials.secretKey);
+  const lastOnlineS2E2Enabled=effectiveLastOnlineContinuation(configuredLastOnline,lastOnlineMigrationReady);
+  const lastOnlinePreview=createSeason2Store(credentials.supabaseUrl,credentials.secretKey);
+  const hasCompletedLastOnlineS2Preview=async(playerId:string)=>lastOnlineS2E2Enabled&&verifiedLastOnlinePremiere(await lastOnlinePreview.get(playerId));
+
+  const releaseEnabled=(story:string,season:string)=>story==='white-noise'&&season==='season-1'?whiteNoiseE2Enabled:story==='house-of-black-roses'&&season==='season-2'?rosesS2E2Enabled:story==='last-online'&&season==='season-2'?lastOnlineS2E2Enabled:true;
 
   if (url.pathname.endsWith('/telegram/webhook')) {
     const webhookSecret = await deriveTelegramWebhookSecret(botToken);
@@ -167,6 +177,16 @@ Deno.serve(async (request: Request) => {
         if(!verifiedRosesPremiere(preview))return false;
         const price=await readSeasonPrice('house-of-black-roses','season-2');
         return price!==null&&await rosesPreapprove(order,queryId,preview,price);
+      },
+      lastOnlineS2E2Enabled,hasCompletedLastOnlineS2Preview,
+      approveLastOnlineS2Season:async(order,queryId)=>{
+        // Signed duplicate of a previously accepted checkout stays idempotent.
+        if(order.status==='approved'&&order.preCheckoutQueryId===queryId)return true;
+        if(!lastOnlineS2E2Enabled)return false;
+        const preview=await lastOnlinePreview.get(order.playerId);
+        if(!verifiedLastOnlinePremiere(preview))return false;
+        const price=await readSeasonPrice('last-online','season-2');
+        return price!==null&&createLastOnlineS2Preapproval(credentials.supabaseUrl,credentials.secretKey)(order,queryId,preview,price);
       },
       approveWhiteNoiseE1Rewind:createWhiteNoiseE1RewindPreapproval(credentials.supabaseUrl,credentials.secretKey),
       readSeasonPrice,
@@ -184,6 +204,9 @@ Deno.serve(async (request: Request) => {
     return handleRosesContinuation(request,{enabled:rosesS2E2Enabled,botToken,nowSeconds,repository,readPreview:readRosesPreview,
       canAccess:async(player)=>(await seasonEntitlement(player,'house-of-black-roses','season-2',{store:paymentStore})).owned,
       store:createRosesContinuationStore(credentials.supabaseUrl,credentials.secretKey)});
+  }
+  if(url.pathname.endsWith('/last-online-season2-continuation')){
+    return handleLastOnlineContinuation(request,{enabled:lastOnlineS2E2Enabled,botToken,nowSeconds,repository,readPreview:lastOnlinePreview.get,store:createLastOnlineContinuationStore(credentials.supabaseUrl,credentials.secretKey),canAccess:async player=>(await seasonEntitlement(player,'last-online','season-2',{store:paymentStore,seasonFree:false})).owned});
   }
   if(url.pathname.endsWith('/roses-season2-premiere')) {
     return handleRosesSeason2(request,{enabled:ROSES_S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_ROSES_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createRosesSeason2Store(credentials.supabaseUrl,credentials.secretKey)});
@@ -244,6 +267,7 @@ Deno.serve(async (request: Request) => {
     whiteNoiseE2Enabled,whiteNoiseE3Enabled,
     rosesS2E2Enabled,
     hasCompletedRosesS2Preview,
+    lastOnlineS2E2Enabled,hasCompletedLastOnlineS2Preview,
     readSeasonPrice,
     repository,
     store: paymentStore,

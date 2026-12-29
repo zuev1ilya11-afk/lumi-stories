@@ -214,7 +214,7 @@ describe('Episode 2 visual and continuity contract', () => {
       }
     }
     expect(states).toEqual(new Set(['neutral', 'stage', 'amused', 'guarded', 'serious', 'surprised', 'vulnerable']));
-    expect([...cgs].map(path => path.split('/').at(-1)).sort()).toEqual(['archive-0226.webp', 'cafe-badge.webp', 'cafe-lera-reading.webp', 'cafe-mina-react.webp', 'cafe-mina-talk.webp', 'elevator-cliffhanger.webp', 'elevator-hand.webp', 'event-han-call-sheet.webp', 'han-archive-wide.webp', 'han-archive.webp', 'junho-car-call.webp', 'night-access-v2.webp', 'practice-coat-chair.webp', 'practice-distance-chair.webp', 'recognized-number-v2.webp', 'room-morning-reading.webp', 'room-morning-reflect.webp', 'room-morning-seated.webp']);
+    expect([...cgs].map(path => path.split('/').at(-1)).sort()).toEqual(['archive-0226.webp', 'cafe-badge.webp', 'cafe-lera-reading.webp', 'cafe-mina-react.webp', 'cafe-mina-talk.webp', 'canon-han-archive-wide.webp', 'canon-han-archive.webp', 'elevator-cliffhanger.webp', 'elevator-hand.webp', 'event-han-call-sheet.webp', 'junho-car-call.webp', 'night-access-v2.webp', 'practice-coat-chair.webp', 'practice-distance-chair.webp', 'recognized-number-v2.webp', 'room-morning-reading.webp', 'room-morning-reflect.webp', 'room-morning-seated.webp']);
     for (const path of assets) {
       expect(path).toMatch(/^assets\/last-online\/(?:(?:v2|ep2|ep5)\/(?:backgrounds|characters|cg)\/|visual-qa\/)[a-z0-9/-]+\.webp$/);
       // Episode 2 art is produced independently; its delivery is asserted by the asset manifest suite.

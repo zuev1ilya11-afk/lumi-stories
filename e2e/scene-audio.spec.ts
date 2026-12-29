@@ -134,7 +134,7 @@ test('second season cinema plays native ambience without starting or changing ea
  const current={...origin,sceneId:'s2e1_14'};
  await page.route('http://lumi.test/season2-premiere',async r=>r.fulfill({status:r.request().method()==='OPTIONS'?204:200,headers:{'Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'Content-Type,X-Telegram-Init-Data'},...(r.request().method()==='OPTIONS'?{}:{json:{status:'ready',episodePreviewFree:true,season2Owned:false,origin,current,revision:0,completed:false}})}));
  await page.goto('/');await page.getByRole('button',{name:'Сезон 2',exact:true}).click();
- await page.getByRole('button',{name:'Продолжить',exact:false}).click();await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id','s2e1_14');
+ await page.getByRole('button',{name:'Продолжить →',exact:true}).click();await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id','s2e1_14');
  await enable(page);await waitSound(page,'/ambience/cinema.m4a');
  expect(store.saves).toEqual([]);
 });

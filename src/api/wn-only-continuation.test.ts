@@ -26,7 +26,7 @@ it('preserves WN paid continuation and 7 planned chapters; Roses E2 product regi
  expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='house-of-black-roses'&&x.seasonId==='season-2')).toEqual({storyId:'house-of-black-roses',seasonId:'season-2',publishedEpisodes:2,totalEpisodes:5});
  expect(saleReady('white-noise','season-1')).toBe(true);
  expect(saleReady('house-of-black-roses','season-2')).toBe(true);
- expect(saleReady('last-online','season-2')).toBe(false);
+ expect(saleReady('last-online','season-2')).toBe(true);
  expect(seasonProductId('house-of-black-roses','season-2')).toBe('season:house-of-black-roses:season-2');
  expect(seasonProductId('white-noise','season-2')).toBe(null);
  expect(isRewindEpisodeId('white-noise-s1-e2')).toBe(false);

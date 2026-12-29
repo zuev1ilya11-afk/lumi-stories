@@ -666,7 +666,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -692,7 +692,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -777,7 +777,7 @@
             "motion": "slow-zoom",
             "characters": [],
             "position": "center",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "mode": "cinematic",
             "transition": "cut"
           }
@@ -873,7 +873,7 @@
             "motion": "slow-zoom",
             "characters": [],
             "position": "center",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "mode": "cinematic",
             "transition": "cut"
           }
@@ -941,7 +941,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -953,7 +953,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1079,7 +1079,7 @@
             "motion": "slow-zoom",
             "characters": [],
             "position": "center",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "mode": "cinematic",
             "transition": "cut"
           }
@@ -1237,7 +1237,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1252,7 +1252,7 @@
             "motion": "none",
             "characters": [],
             "position": "center",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "mode": "cinematic",
             "transition": "cut"
           }
@@ -1332,7 +1332,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1344,7 +1344,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1427,7 +1427,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1536,7 +1536,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1619,7 +1619,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1689,7 +1689,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1701,7 +1701,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1812,7 +1812,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1840,7 +1840,7 @@
             "motion": "slow-zoom",
             "characters": [],
             "position": "center",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "mode": "cinematic",
             "transition": "cut"
           }
@@ -1887,7 +1887,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1912,7 +1912,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1960,7 +1960,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -1975,7 +1975,7 @@
             "motion": "none",
             "characters": [],
             "position": "center",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "mode": "cinematic",
             "transition": "cut"
           }
@@ -2066,7 +2066,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2078,7 +2078,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2171,7 +2171,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2228,7 +2228,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2240,7 +2240,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2369,7 +2369,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2450,7 +2450,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2474,7 +2474,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2543,7 +2543,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-archive-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -2555,7 +2555,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "slow-zoom",
-            "cg": "assets/last-online/visual-qa/e5-archive-reaction.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-archive-reaction.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3084,7 +3084,7 @@
             "motion": "none",
             "effect": "dark-pulse",
             "haptic": "light",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3179,7 +3179,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3191,7 +3191,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3361,7 +3361,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3373,7 +3373,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3430,7 +3430,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3442,7 +3442,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3499,7 +3499,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3535,7 +3535,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-legal-phone.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-legal-phone.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3691,7 +3691,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-junho-piano.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-junho-piano.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3777,7 +3777,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-junho-piano.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-junho-piano.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3864,7 +3864,7 @@
           "presentation": {
             "camera": "wide",
             "motion": "none",
-            "cg": "assets/last-online/visual-qa/e5-junho-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-junho-seated.webp",
             "characters": [],
             "mode": "cinematic",
             "position": "center",
@@ -3879,7 +3879,7 @@
             "motion": "none",
             "characters": [],
             "position": "center",
-            "cg": "assets/last-online/visual-qa/e5-junho-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-junho-seated.webp",
             "mode": "cinematic",
             "transition": "cut"
           }
@@ -3892,7 +3892,7 @@
             "motion": "none",
             "characters": [],
             "position": "center",
-            "cg": "assets/last-online/visual-qa/e5-junho-seated.webp",
+            "cg": "assets/last-online/visual-qa/canon-e5-junho-seated.webp",
             "mode": "cinematic",
             "transition": "cut"
           }

@@ -24,8 +24,8 @@ test('second season published premiere stays distinct from planned dates; no new
  await installMockLumiApi(page,store);let mutations=0;
  await page.route('http://lumi.test/season2-premiere',async r=>{if(r.request().method()==='OPTIONS')return r.fulfill({status:204,headers:h});if(r.request().method()!=='GET')mutations++;return r.fulfill({headers:h,json:{status:'eligible',episodePreviewFree:true,season2Owned:false}})});
  await page.goto('/');await page.getByRole('button',{name:'Сезон 2',exact:true}).click();await expect(page.locator('[data-season-id=season-2]')).toBeVisible();
- await expect(page.locator('.lumi-episode[data-episode-id="last-online-s2-e1"]')).toHaveCount(1);const rows=page.locator('.lumi-episode[data-state=planned]');await expect(rows).toHaveCount(4);
- await expect(rows.first()).toContainText('04.01.2027');await expect(rows.last()).toContainText('25.01.2027');
+ await expect(page.locator('.lumi-episode[data-episode-id="last-online-s2-e1"]')).toHaveCount(1);const rows=page.locator('.lumi-episode[data-state=planned]');await expect(page.locator('.lumi-episode[data-episode-id="last-online-s2-e2"]')).toHaveAttribute('data-state','locked');await expect(rows).toHaveCount(3);
+ await expect(rows.first()).toContainText('11.01.2027');await expect(rows.last()).toContainText('25.01.2027');
  await rows.first().scrollIntoViewIfNeeded();await page.screenshot({path:test.info().outputPath('last-online-s2-dates.png'),animations:'disabled'});
  expect(mutations).toBe(0);expect(store.saves).toHaveLength(0);
 });

@@ -16,7 +16,7 @@ for(const width of [320,390])test('free S2 reread follows the independent saved 
  const ep=parseEpisode(premiereRaw);const story:StoryRuntime={id:'last-online',seasonId:'season-2',firstEpisode:ep,episodes:[ep],free:true};
  const {saved,chosen,scenePath}=await savedRoute(story,1,{initial:progressFromDto(result.origin,ep)});
  const store=createMockApiStore();store.progress=source;await installTelegram(page,await signTelegramInitData());await installMockLumiApi(page,store);
- const mutations:string[]=[];page.on('request',req=>{if(req.url().includes('http://lumi.test')&&(req.method()==='PUT'||req.url().includes('/payments/invoice')||req.url().includes('/payments/rewind/invoice')||req.url().includes('/season2-premiere')&&req.method()==='POST'))mutations.push(req.url());});
+ const mutations:string[]=[];page.on('request',req=>{if(req.url().includes('http://lumi.test')&&(req.method()==='PUT'||req.url().includes('/payments/invoice')||req.url().includes('/payments/rewind/invoice')||(req.url().includes('/season2-premiere')||req.url().includes('/last-online-season2-continuation'))&&req.method()==='POST'))mutations.push(req.url());});
  const record={status:'ready',episodePreviewFree:true,season2Owned:false,origin:result.origin,current:saved,revision:scenePath.length-1,completed:true};
  const original=JSON.stringify(record);
  await page.route('http://lumi.test/season2-premiere',async r=>{
@@ -25,10 +25,17 @@ for(const width of [320,390])test('free S2 reread follows the independent saved 
   if(r.request().method()!=='GET')return r.fulfill({status:409,json:{error:'NO_WRITE'},headers});
   return r.fulfill({json:record,headers});
  });
+ // The newly registered E2 remains staged off; E1 canonical reread still works
+ // independently and must never call a paid or mutable route.
+ await page.route('http://lumi.test/last-online-season2-continuation',async r=>{
+  const headers={'Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'Content-Type,X-Telegram-Init-Data','Access-Control-Allow-Methods':'GET,POST,OPTIONS'};
+  return r.request().method()==='OPTIONS'?r.fulfill({status:204,headers}):r.fulfill({status:404,json:{error:'NOT_FOUND'},headers});
+ });
  await page.goto('/');await page.getByRole('button',{name:'Продолжить историю',exact:true}).click();
  await page.getByRole('button',{name:'Сезон 2',exact:true}).click();
- await expect(page.getByText('Доступен только сохранённый маршрут. Изменение событий второго сезона пока недоступно.')).toBeVisible();
- await page.getByRole('button',{name:/Перечитать с начала/}).click();
+ await expect(page.locator('[data-episode-id="last-online-s2-e2"]')).toHaveAttribute('data-state','locked');
+ await expect(page.getByRole('button',{name:/Изменить сюжет/})).toHaveCount(0);
+ await page.getByRole('button',{name:/Перечитать — Эпизод 1/}).click();
  await expect(page.locator('[data-replay="true"][data-scene-id]')).toHaveAttribute('data-scene-id',ep.startSceneId);
  let previous:string|undefined,seen:string[]=[],screenshot=false;
  for(let i=0;i<350&&await marker(page)!=='offer';i++){

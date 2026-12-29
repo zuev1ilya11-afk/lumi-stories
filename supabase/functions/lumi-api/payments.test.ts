@@ -749,7 +749,7 @@ Deno.test('admin stores early sale price and keeps season two locked before chap
   if(!current||current.version!==version)return null;
   updates++;const next={...current,priceStars,version:version+1};rows=rows.map(r=>r===current?next:r);return next;
  }};
- const deps={botToken:BOT_TOKEN,nowSeconds:NOW,authorize:async()=>true,store,releaseEnabled:(storyId:string,seasonId:string)=>!(storyId==='house-of-black-roses'&&seasonId==='season-2')};
+ const deps={botToken:BOT_TOKEN,nowSeconds:NOW,authorize:async()=>true,store,releaseEnabled:(storyId:string,seasonId:string)=>seasonId!=='season-2'};
  const headers={'X-Telegram-Init-Data':await validInitData()};
  const get=await handleAdminPrices(new Request('https://example.test/admin/prices',{headers}),deps);
  const body=await get.json();assert(body.seasons.length===5&&body.seasons.find((r:{storyId:string})=>r.storyId==='memory-for-two').saleReady===false,'draft must not be sellable');
@@ -942,4 +942,48 @@ Deno.test('Roses S2 preapproval uses atomic scoped callback, preserves approved 
  const paid=await handleTelegramWebhook(success(),deps);assert(paid.status===200&&Number(store.paidCalls)===1&&!store.ownership,'honor approved stored quote, no legacy S1 ownership');
  assert((await handleTelegramWebhook(success(),deps)).status===200&&Number(store.paidCalls)===1,'idempotent paid replay');
  assert((await handleTelegramWebhook(success('wrong-charge'),deps)).status===409&&Number(store.paidCalls)===1,'wrong charge conflict');
+});
+
+Deno.test('Last Online second-season payment requires verified premiere; legacy S1 owner, public promotion and referral do not grant paid S2',async()=>{
+ const existing=order({productId:'season:last-online:season-2',amount:199}),store=storeMock(existing);let created=0;
+ const deps=paymentDependencies(store);
+ deps.repository.getOrCreatePlayer=async id=>({id:'player-'+id,telegramUserId:id,season1Owned:true,createdAt:'now'});
+ deps.telegram.createInvoiceLink=async(_payload,amount)=>{created++;assert(amount===199,'exact owner quote');return 'https://t.me/$test';};
+ const headers={'X-Telegram-Init-Data':await validInitData()};
+ const req=()=>new Request('https://example.test/payments/invoice',{method:'POST',headers,body:JSON.stringify({storyId:'last-online',seasonId:'season-2'})});
+ const common={...deps,seasonFree:true,hasReferralReward:async()=>true,readSeasonPrice:async()=>199};
+ assert((await handleCreateSeasonInvoice(req(),{...common,lastOnlineS2E2Enabled:false,hasCompletedLastOnlineS2Preview:async()=>true})).status===409&&created===0,'staged off');
+ assert((await handleCreateSeasonInvoice(req(),{...common,lastOnlineS2E2Enabled:true,hasCompletedLastOnlineS2Preview:async()=>false})).status===409&&created===0,'verified S2E1 only');
+ assert((await handleCreateSeasonInvoice(req(),{...common,lastOnlineS2E2Enabled:true,hasCompletedLastOnlineS2Preview:async()=>true,readSeasonPrice:async()=>null})).status===409&&created===0,'no S2 fallback price');
+ const paid=await handleCreateSeasonInvoice(req(),{...common,lastOnlineS2E2Enabled:true,hasCompletedLastOnlineS2Preview:async()=>true});
+ assert(paid.status===200&&Number(created)===1,'new scope invoice only after preview');
+ const body=await paid.json();assert(body.storyId==='last-online'&&body.seasonId==='season-2'&&body.season1Owned===false,'scoped entitlement not legacy S1');
+});
+Deno.test('approved Last Online S2 order settles after release disable, pending order does not approve',async()=>{
+ const productId='season:last-online:season-2',existing=order({productId,amount:199,invoicePayload:'qa-lo-s2'}),store=storeMock(existing);let approved=false;
+ const deps={...paymentDependencies(store),webhookSecret:'secret',readSeasonPrice:async()=>199,hasCompletedLastOnlineS2Preview:async()=>true,lastOnlineS2E2Enabled:false,approveLastOnlineS2Season:async(o:StarPaymentOrder,id:string)=>Boolean(await store.approveOrder(o,id)),answerPreCheckout:async(_id:string,ok:boolean)=>{approved=ok;},sendMessage:async()=>{}};
+ const headers={'X-Telegram-Bot-Api-Secret-Token':'secret'};
+ const query={id:'q',from:{id:555111},currency:'XTR',total_amount:199,invoice_payload:existing.invoicePayload};
+ const req=()=>new Request('https://example.test/webhook',{method:'POST',headers,body:JSON.stringify({pre_checkout_query:query})});
+ await handleTelegramWebhook(req(),deps);assert(!approved,'disabled pending denied');
+ await handleTelegramWebhook(req(),{...deps,lastOnlineS2E2Enabled:true,hasCompletedLastOnlineS2Preview:async()=>false});assert(!approved,'incomplete preview denied');
+ await handleTelegramWebhook(req(),{...deps,lastOnlineS2E2Enabled:true,hasCompletedLastOnlineS2Preview:async()=>true});assert(approved,'exact preview and scope approve');
+ const paidStore=storeMock({...existing,status:'approved',preCheckoutQueryId:'q'});
+ const message=()=>new Request('https://example.test/webhook',{method:'POST',headers,body:JSON.stringify({message:{from:{id:555111},successful_payment:{currency:'XTR',total_amount:199,invoice_payload:existing.invoicePayload,telegram_payment_charge_id:'valid-lo-charge'}}})});
+ const pendingStore=storeMock(existing);
+ assert((await handleTelegramWebhook(message(),{...deps,store:pendingStore})).status===409&&pendingStore.paidCalls===0,'pending LO scoped success cannot settle');
+ const settled=await handleTelegramWebhook(message(),{...deps,store:paidStore,readSeasonPrice:async()=>999});
+ assert(settled.status===200&&await paidStore.hasPaidProduct(existing.playerId,productId),'accepted order amount settles even disabled');
+ assert(!paidStore.ownership,'S2 settlement must never set S1 legacy ownership');
+ const status=await handlePaymentStatus(new Request('https://example.test/payments/status?storyId=last-online&seasonId=season-2',{headers:{'X-Telegram-Init-Data':await validInitData()}}),{...deps,store:paidStore});
+ const body=await status.json();assert(body.season1Owned===true&&body.continuationAvailable===false&&body.seasonSaleAvailable===false,'disabled ownership preserved');
+});
+
+Deno.test('Last Online S2 precheckout fails closed without scoped atomic approval',async()=>{
+ const existing=order({productId:'season:last-online:season-2',amount:199,invoicePayload:'qa-lo-atomic'}),store=storeMock(existing);let generic=0,approved=false;
+ store.approveOrder=async()=>{generic++;throw Error('GENERIC_APPROVAL_FORBIDDEN');};
+ const deps={...paymentDependencies(store),webhookSecret:'secret',readSeasonPrice:async()=>199,hasCompletedLastOnlineS2Preview:async()=>true,lastOnlineS2E2Enabled:true,answerPreCheckout:async(_id:string,ok:boolean)=>{approved=ok;},sendMessage:async()=>{}};
+ const req=()=>new Request('https://example.test/webhook',{method:'POST',headers:{'X-Telegram-Bot-Api-Secret-Token':'secret'},body:JSON.stringify({pre_checkout_query:{id:'q',from:{id:555111},currency:'XTR',total_amount:199,invoice_payload:existing.invoicePayload}})});
+ await handleTelegramWebhook(req(),deps);assert(!approved&&generic===0,'missing callback denied');
+ await handleTelegramWebhook(req(),{...deps,approveLastOnlineS2Season:async(o,id)=>o.id===existing.id&&id==='q'});assert(approved&&generic===0,'only scoped callback approves');
 });

@@ -32,8 +32,9 @@ for(const width of [320,390]) {
     if(completed){
       await expect(season2).toBeEnabled();
       await season2.click();
-      await expect(page.getByRole('button',{name:'Начать',exact:false})).toBeVisible();
+      await expect(page.getByRole('button',{name:'Начать →',exact:true})).toBeVisible();
       await expect(page.locator('[data-season-id="season-2"]')).toBeVisible();
+      await expect(page.getByRole('button',{name:'Эпизод 1: Премьера. Начать',exact:true})).toBeVisible();
     }else{
       await expect(page.getByText('После завершения первого сезона')).toBeVisible();
       await expect(season2).toBeDisabled();

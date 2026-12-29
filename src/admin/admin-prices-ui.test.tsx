@@ -8,9 +8,9 @@ const metrics={opened:0,startedFirst:0,finishedFirst:0,payingReaders:0,purchases
 const rows=[
  {storyId:'last-online',seasonId:'season-1',priceStars:149,version:1,publishedEpisodes:5,totalEpisodes:5,saleReady:true},
  {storyId:'house-of-black-roses',seasonId:'season-1',priceStars:249,version:1,publishedEpisodes:5,totalEpisodes:5,saleReady:true},
- {storyId:'memory-for-two',seasonId:'season-1',priceStars:null,version:1,publishedEpisodes:2,totalEpisodes:5,saleReady:false},
- {storyId:'midnight-pulse',seasonId:'season-1',priceStars:null,version:1,publishedEpisodes:2,totalEpisodes:5,saleReady:false},
- {storyId:'last-online',seasonId:'season-2',priceStars:null,version:1,publishedEpisodes:1,totalEpisodes:5,saleReady:false},
+ {storyId:'memory-for-two',seasonId:'season-1',priceStars:null,version:1,publishedEpisodes:3,totalEpisodes:5,saleReady:false},
+ {storyId:'midnight-pulse',seasonId:'season-1',priceStars:null,version:1,publishedEpisodes:3,totalEpisodes:5,saleReady:false},
+ {storyId:'last-online',seasonId:'season-2',priceStars:null,version:1,publishedEpisodes:2,totalEpisodes:5,saleReady:false},
 ];
 beforeEach(()=>{setLanguage('ru');vi.resetAllMocks();mocks.getAdminAnalytics.mockResolvedValue({updatedAt:'2026-12-29T00:00:00Z',registered:0,registeredToday:0,excludedTests:1,today:metrics,total:metrics,episodes:[],readers:[],readerCount:0});mocks.getAdminPrices.mockResolvedValue({seasons:rows});});
 afterEach(cleanup);
@@ -19,7 +19,7 @@ it('shows per-season prices and saves a draft only after explicit confirmation',
  fireEvent.click(screen.getByRole('button',{name:'Цены'}));
  const draft=await screen.findByRole('region',{name:'Память на двоих · Сезон 1'});
  fireEvent.click(within(draft).getByRole('button',{name:/Изменить цену/}));
- expect(within(draft).getByText(/2 из 5/)).toBeVisible();
+ expect(within(draft).getByText(/3 из 5/)).toBeVisible();
  expect(within(draft).getByText(/Продажа ещё закрыта/)).toBeVisible();
  fireEvent.change(within(draft).getByRole('spinbutton',{name:'Цена в Stars'}),{target:{value:'199'}});
  fireEvent.click(within(draft).getByRole('button',{name:'Сохранить цену'}));

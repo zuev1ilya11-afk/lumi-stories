@@ -325,3 +325,10 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 .lumi-cutaway.is-playing {opacity:1;}
 .lumi-story[data-calm="true"] .lumi-cutaway {display:none!important;}
 @media(prefers-reduced-motion:reduce){.lumi-cutaway{display:none!important;}}
+
+/* Last Online S2 E2 portrait and landscape editorial CGs: retain full composition. */
+.lumi-story[data-scene-id^="s2e2_"] .lumi-story__backdrop[src*="/season-2/ep2/"] { object-fit: contain; object-position: center 21%; }
+@media (max-height:650px) {
+  .lumi-story[data-scene-id^="s2e2_"]:has(.lumi-choice) .lumi-stage-layers[data-cg="true"] .lumi-framing { bottom: 60%; }
+  .lumi-story[data-scene-id^="s2e2_"]:has(.lumi-choice) .lumi-story__backdrop[src*="/season-2/ep2/"] { object-fit: cover; object-position: center 30%; }
+}
