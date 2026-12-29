@@ -95,7 +95,7 @@ for(const [width,height] of [[320,568],[390,844]])test('six art frames and choic
   await open(page,store);
   await page.locator('img').evaluateAll(imgs=>Promise.all(imgs.map(i=>(i as HTMLImageElement).decode())));
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
-  expect(await page.locator('.lumi-dialogue__copy').evaluate(el=>el.scrollHeight<=el.clientHeight+1)).toBe(true);
+  expect(await page.locator('.lumi-dialogue__copy').evaluate(el=>el.scrollHeight<=el.clientHeight+1),id+' dialogue must fit without internal scrolling').toBe(true);
   if(id==='ticket_choice'||id==='search'){
     const scene=ep.scenes.find(s=>s.id===id)!;
     for(let i=1;i<(scene.beats?.length??1);i++)await page.locator('.lumi-dialogue__advance').click();

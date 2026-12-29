@@ -36,6 +36,18 @@ for(const {story,episode,id,atmosphere,keyframes} of [
   await page.goto('/');await page.getByRole('button',{name:id===episode.startSceneId?'Начать':'Продолжить',exact:true}).click();
   await expect(page.locator('[data-testid="story-stage"]')).toHaveAttribute('data-story-id',story);
   const particles=page.locator('.lumi-scene-particles');
+  if(id==='gothic_ep1_arrival'){
+    // Evelyn is inside the car for beats 0–1. Foreground rain starts when she exits at beat 2.
+    for(const beat of [0,1]){
+      await expect(page.locator('[data-beat-index]')).toHaveAttribute('data-beat-index',String(beat));
+      await expect(page.locator('.lumi-scene-particles[data-atmosphere="rain"]')).toHaveCount(0);
+      const advance=page.locator('.lumi-dialogue__advance');
+      if(await page.locator('.lumi-dialogue').getAttribute('data-complete')==='false')await advance.click();
+      await expect(page.locator('.lumi-dialogue')).toHaveAttribute('data-complete','true');
+      await advance.click();
+    }
+    await expect(page.locator('[data-beat-index]')).toHaveAttribute('data-beat-index','2');
+  }
   await expect(particles).toHaveAttribute('data-atmosphere',atmosphere);
   const dot=particles.locator('i').first();
   expect(await dot.evaluate(n=>getComputedStyle(n).animationName)).toBe(keyframes);

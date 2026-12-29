@@ -70,24 +70,47 @@ async function open(page:Page,story:string,id:string,episode=episodeOne){
  await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',id);
  return store;
 }
-for(const width of [320,390])test('rain is audible, changes to indoor hall, and stops on mute at '+width,async({page})=>{
+for(const width of [320,390])test('muffled bus rain starts at the rainy beat, changes to indoor hall, and stops on mute at '+width,async({page})=>{
  await page.setViewportSize({width,height:844});
  const store=await open(page,'last-online','ep1_arrival');
  expect((await trace(page)).started).toEqual([]);
- await enable(page);await waitSound(page,'/ambience/rain-v2.m4a');await waitSound(page,'/music/last-online.m4a');
- const {started}=await trace(page);const r=started.find(x=>x.path.endsWith('/rain-v2.m4a'))!,m=started.find(x=>x.path.endsWith('/last-online.m4a'))!;
- // Native decoded signal times actual scheduled volume, before protective limiter.
- expect(r.rms*r.gain).toBeGreaterThan(m.rms*m.gain);
+ await enable(page);await waitSound(page,'/music/last-online.m4a');
+ // First beat is abstract narration; the following beat explicitly describes rain behind the bus window.
+ expect((await trace(page)).started.filter(x=>x.path.includes('/ambience/rain'))).toHaveLength(0);
+ await page.getByRole('button',{name:'Продолжить',exact:true}).click();
+ await expect(page.locator('[data-beat-index]')).toHaveAttribute('data-beat-index','1');
+ await waitSound(page,'/ambience/rain-indoor.m4a');
+ const {started}=await trace(page);const r=started.find(x=>x.path.endsWith('/rain-indoor.m4a'))!,m=started.find(x=>x.path.endsWith('/last-online.m4a'))!;
+ expect(started.filter(x=>x.path.endsWith('/rain-v2.m4a'))).toHaveLength(0);
+ // Require a genuine, audible decoded signal; indoor rain is intentionally muffled, not louder than the music.
+ expect(r.rms*r.gain).toBeGreaterThan(.005);
  for(let i=0;i<15&&await page.locator('[data-scene-id]').getAttribute('data-scene-id')==='ep1_arrival';i++)await page.getByRole('button',{name:'Продолжить',exact:true}).click();
  await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id','ep1_building');
  await waitSound(page,'/ambience/hall.m4a');
- await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/rain-v2.m4a'))).toBe(true);
+ await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/rain-indoor.m4a'))).toBe(true);
  expect((await trace(page)).started.filter(x=>x.path.endsWith('/music/last-online.m4a'))).toHaveLength(1);
  await page.getByRole('button',{name:'Настройки звука'}).click();
  await page.getByRole('button',{name:/Звук Вкл/}).click();
  await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/music/last-online.m4a'))).toBe(true);
  expect(store.saves).toEqual(['ep1_building']);
  console.log('native mobile mix',width,JSON.stringify({rain:r,music:m}));
+});
+test('rain is muffled inside the car and becomes stronger only when Evelyn exits',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ const store=await open(page,'house-of-black-roses','gothic_ep1_arrival',parseEpisode(rosesRaw));
+ await enable(page);await waitSound(page,'/ambience/rain-indoor.m4a');
+ expect((await trace(page)).started.filter(x=>x.path.endsWith('/rain-v2.m4a'))).toHaveLength(0);
+ await page.getByRole('button',{name:'Продолжить',exact:true}).click();
+ await expect(page.locator('[data-beat-index]')).toHaveAttribute('data-beat-index','1');
+ expect((await trace(page)).started.filter(x=>x.path.endsWith('/rain-v2.m4a'))).toHaveLength(0);
+ await page.getByRole('button',{name:'Продолжить',exact:true}).click();
+ await expect(page.locator('[data-beat-index]')).toHaveAttribute('data-beat-index','2');
+ await waitSound(page,'/ambience/rain-v2.m4a');
+ await expect.poll(async()=> (await trace(page)).stopped.some(p=>p.endsWith('/rain-indoor.m4a'))).toBe(true);
+ const {started}=await trace(page);
+ const inside=started.find(x=>x.path.endsWith('/rain-indoor.m4a'))!,outside=started.find(x=>x.path.endsWith('/rain-v2.m4a'))!;
+ expect(outside.rms*outside.gain).toBeGreaterThan(inside.rms*inside.gain);
+ expect(store.saves).toEqual([]);
 });
 for(const {story,id,episode,expected} of [
  {story:'last-online',id:'ep1_campus_cafe',episode:episodeOne,expected:'/ambience/cafe.m4a'},
