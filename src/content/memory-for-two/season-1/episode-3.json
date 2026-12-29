@@ -1,0 +1,2542 @@
+{
+  "id": "memory-for-two-s1-e3",
+  "title": "Архив 2086",
+  "startSceneId": "mem_ep3_01",
+  "requiredSceneIds": [
+    "mem_ep3_01",
+    "mem_ep3_02",
+    "mem_ep3_03",
+    "mem_ep3_07",
+    "mem_ep3_08",
+    "mem_ep3_09",
+    "mem_ep3_10",
+    "mem_ep3_11",
+    "mem_ep3_15",
+    "mem_ep3_16",
+    "mem_ep3_17",
+    "mem_ep3_18",
+    "mem_ep3_22",
+    "mem_ep3_23",
+    "mem_ep3_24",
+    "mem_ep3_28",
+    "mem_ep3_29"
+  ],
+  "scenes": [
+    {
+      "id": "mem_ep3_01_case1",
+      "kind": "narrative",
+      "text": "После вчерашней подачи приложение предлагает время встречи с инспектором. Лия сохраняет подтверждение регистрации запроса и отменяет только автоматически предложенное время.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Астера · северный корпус",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep2/northline-lia-phone.webp"
+      },
+      "beats": [
+        {
+          "text": "После вчерашней подачи приложение предлагает время встречи с инспектором. Лия сохраняет подтверждение регистрации запроса и отменяет только автоматически предложенное время.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/northline-lia-phone.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_01_after"
+    },
+    {
+      "id": "mem_ep3_01_case2",
+      "kind": "narrative",
+      "text": "На руках обезличенный бланк. Она делает пометку: до выяснения владельца ключа не выдавать статистику за свой личный журнал.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Астера · северный корпус",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep2/north-corpus.webp"
+      },
+      "beats": [
+        {
+          "text": "На руках обезличенный бланк. Она делает пометку: до выяснения владельца ключа не выдавать статистику за свой личный журнал.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/north-corpus.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_01_after"
+    },
+    {
+      "id": "mem_ep3_01_case3",
+      "kind": "narrative",
+      "text": "Рей присылает копию вызова на проверку. Лия просит его не считать, что теперь он обязан сопровождать её.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Астера · северный корпус",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep2/northline-lia-phone.webp"
+      },
+      "beats": [
+        {
+          "text": "Рей присылает копию вызова на проверку. Лия просит его не считать, что теперь он обязан сопровождать её.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/northline-lia-phone.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_01_after"
+    },
+    {
+      "id": "mem_ep3_01",
+      "kind": "narrative",
+      "text": "Одно окно в К-17 всё ещё горит. Лия стоит на противоположном берегу. Если за ним ждут именно её, кто-то уже связал вчерашнюю проверку с ней.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Астера · северный корпус",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep2/north-corpus.webp"
+      },
+      "beats": [
+        {
+          "text": "Одно окно в К-17 всё ещё горит. Лия стоит на противоположном берегу. Если за ним ждут именно её, кто-то уже связал вчерашнюю проверку с ней.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/north-corpus.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem2_registry",
+              "value": "official"
+            }
+          ],
+          "nextSceneId": "mem_ep3_01_case1"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem2_registry",
+              "value": "masked"
+            }
+          ],
+          "nextSceneId": "mem_ep3_01_case2"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem2_registry",
+              "value": "witness"
+            }
+          ],
+          "nextSceneId": "mem_ep3_01_case3"
+        }
+      ],
+      "nextSceneId": "mem_ep3_01_after"
+    },
+    {
+      "id": "mem_ep3_01_after",
+      "kind": "narrative",
+      "text": "У неизвестного отправителя было два предупреждения. Ни одного доказательства. Лия записывает номер корпуса на бумаге и звонит человеку, который способен подтвердить, куда она ушла.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Астера · северный корпус",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep2/station-call-firm.webp"
+      },
+      "beats": [
+        {
+          "text": "У неизвестного отправителя было два предупреждения. Ни одного доказательства. Лия записывает номер корпуса на бумаге и звонит человеку, который способен подтвердить, куда она ушла.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/station-call-firm.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_02"
+    },
+    {
+      "id": "mem_ep3_02",
+      "kind": "narrative",
+      "text": "Каэль уже стоит у трамвайного кольца. Рей приходит с двумя бумажными пропусками.\n\n— Старый корпус закрыт для обычных посетителей, — говорит Рей. — Но с восточной стороны есть публичный зал для бывших участников. Я позвонил туда сам. Нас ждут на стойке приёма.\n\nКаэль касается браслета.\n\n— Могу подождать снаружи.\n\nЛия смотрит на дверь, на два лица, на дождь. Ей нужна помощь, но не ценой собственной свободы. Никто не должен рисковать больше, чем готов, а её согласие не бывает платой за поддержку.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Астера · северный корпус",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/tram-meeting.webp"
+      },
+      "beats": [
+        {
+          "text": "Каэль уже стоит у трамвайного кольца. Рей приходит с двумя бумажными пропусками.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/tram-meeting.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Старый корпус закрыт для обычных посетителей, — говорит Рей. — Но с восточной стороны есть публичный зал для бывших участников. Я позвонил туда сам. Нас ждут на стойке приёма.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/bridge-rey-speaking.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Каэль касается браслета.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/kael-station.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Могу подождать снаружи.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/kael.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия смотрит на дверь, на два лица, на дождь. Ей нужна помощь, но не ценой собственной свободы. Никто не должен рисковать больше, чем готов, а её согласие не бывает платой за поддержку.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/tram-meeting.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_03"
+    },
+    {
+      "id": "mem_ep3_03",
+      "kind": "narrative",
+      "text": "Как Лия войдёт в северный корпус?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Астера · северный корпус",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/tram-meeting.webp"
+      },
+      "beats": [
+        {
+          "text": "Как Лия войдёт в северный корпус?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/tram-meeting.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "mem_ep3_04",
+          "text": "Войти с Каэлем как участник с участником",
+          "nextSceneId": "mem_ep3_04",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_access",
+              "value": "kael"
+            },
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep3_05",
+          "text": "Войти с Реем и запросить техническое дело",
+          "nextSceneId": "mem_ep3_05",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_access",
+              "value": "rey"
+            },
+            {
+              "kind": "inc",
+              "score": "taeyunScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep3_06",
+          "text": "Оставить обоих свидетелями у входа и запросить своё дело",
+          "nextSceneId": "mem_ep3_06",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_access",
+              "value": "self"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep3_04",
+      "kind": "narrative",
+      "text": "В зале посетителей Каэль прикладывает браслет к считывателю. На экране загораются два имени. Его имя зелёное, у Лии — белая строка без фотографии.\n\nСистема предлагает восстановить связь участников.\n\n— Нет, — говорит Лия прежде, чем Каэль успевает убрать руку.\n\nОн отступает от стойки, позволяя ей выбрать другую кнопку. «Просмотреть данные договора».\n\nВ договоре значится, что участники могли сохранять совместные фрагменты, но каждый распоряжался своим экземпляром отдельно. Ни один не имел права распоряжаться памятью второго.\n\nЛия получает копию этого пункта.\n\n— Я не хочу, чтобы слово «совместный» означало, что у нас одна воля на двоих.\n\nКаэль отвечает спокойно:\n\n— Тогда хорошо, что в договоре их две.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · холл посетителей",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/kael-scanner.webp"
+      },
+      "beats": [
+        {
+          "text": "В зале посетителей Каэль прикладывает браслет к считывателю. На экране загораются два имени. Его имя зелёное, у Лии — белая строка без фотографии.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/kael-scanner.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Система предлагает восстановить связь участников.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/kael-scanner.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Нет, — говорит Лия прежде, чем Каэль успевает убрать руку.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он отступает от стойки, позволяя ей выбрать другую кнопку. «Просмотреть данные договора».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В договоре значится, что участники могли сохранять совместные фрагменты, но каждый распоряжался своим экземпляром отдельно. Ни один не имел права распоряжаться памятью второго.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия получает копию этого пункта.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Я не хочу, чтобы слово «совместный» означало, что у нас одна воля на двоих.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Каэль отвечает спокойно:",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/kael.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Тогда хорошо, что в договоре их две.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_07"
+    },
+    {
+      "id": "mem_ep3_05",
+      "kind": "narrative",
+      "text": "Рей показывает на стойке просроченный пропуск. Вместо него достаёт новое приглашение, подписанное нынешним администратором.\n\n— Я подтверждаю только, что работал над системой сверки, — говорит он. — Ничего о согласии Лии.\n\nСотрудник выдаёт распечатку обязанностей персонала. Среди них — сопоставление технических журналов. Права запускать операции удаления у Рея не было.\n\n— Это не значит, что я был хорошим человеком, — говорит Рей, увидев её взгляд. — Это значит ровно то, что написано.\n\nЛия сохраняет лист. Он впервые не пытается объяснить, что документ говорит о нём как о человеке.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · холл посетителей",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep2/certification-rey-counter.webp"
+      },
+      "beats": [
+        {
+          "text": "Рей показывает на стойке просроченный пропуск. Вместо него достаёт новое приглашение, подписанное нынешним администратором.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/certification-rey-counter.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Я подтверждаю только, что работал над системой сверки, — говорит он. — Ничего о согласии Лии.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/rey.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сотрудник выдаёт распечатку обязанностей персонала. Среди них — сопоставление технических журналов. Права запускать операции удаления у Рея не было.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/certification-printer.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Это не значит, что я был хорошим человеком, — говорит Рей, увидев её взгляд. — Это значит ровно то, что написано.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/rey.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия сохраняет лист. Он впервые не пытается объяснить, что документ говорит о нём как о человеке.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_07"
+    },
+    {
+      "id": "mem_ep3_06",
+      "kind": "narrative",
+      "text": "Лия просит выделить отдельный переговорный стол. Каэль и Рей остаются за стеклом общей зоны.\n\nСотрудник сверяет её документы.\n\n— У вас две записи об участии. А подтверждение прохода относится к старой должности.\n\n— Я не прошу восстановить память. Покажите, кем я была зарегистрирована.\n\nНа принтере выходит карточка: «Внешний наблюдатель. Участник по отдельному договору». Значит, она не только обслуживала записи, но и исследовала их как пользователь.\n\nЛия просит оставить в журнале точную формулировку её сегодняшнего запроса.\n\nЗа дверью двое мужчин встают одновременно. Она показывает им карточку, не передавая пропуск.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · холл посетителей",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/lobby.webp"
+      },
+      "beats": [
+        {
+          "text": "Лия просит выделить отдельный переговорный стол. Каэль и Рей остаются за стеклом общей зоны.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сотрудник сверяет её документы.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/certification-office.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— У вас две записи об участии. А подтверждение прохода относится к старой должности.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Я не прошу восстановить память. Покажите, кем я была зарегистрирована.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На принтере выходит карточка: «Внешний наблюдатель. Участник по отдельному договору». Значит, она не только обслуживала записи, но и исследовала их как пользователь.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/certification-printer.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия просит оставить в журнале точную формулировку её сегодняшнего запроса.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "За дверью двое мужчин встают одновременно. Она показывает им карточку, не передавая пропуск.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_07"
+    },
+    {
+      "id": "mem_ep3_07",
+      "kind": "narrative",
+      "text": "Лия встречает Каэля и Рея у общего прохода. Они могут подождать рядом, а вопросы Мареку она будет задавать сама. Вдоль коридора остались следы от рамок; под некоторыми — даты закрытия подразделений.\n\nНавстречу выходит доктор Марек, бывший руководитель «Синхрона». Сухое лицо, серебристая щетина, на пальцах следы чернил.\n\n— Я ожидал вас раньше. Вы с Каэлем были нашей самой убедительной парой.\n\n— Мы были людьми, — отвечает Лия.\n\n— Разумеется. Но общая запись показала, что два разных человека могут стабилизировать эмоции друг друга. Мы хотели вернуть пациентам опору.\n\nОн произносит слово «опора», как название медицинского прибора.\n\n— Тогда почему я её трижды потеряла?\n\n— Есть объяснение. Сначала посмотрите, на что соглашались.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · коридор атриума",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/lobby.webp"
+      },
+      "beats": [
+        {
+          "text": "Лия встречает Каэля и Рея у общего прохода. Они могут подождать рядом, а вопросы Мареку она будет задавать сама. Вдоль коридора остались следы от рамок; под некоторыми — даты закрытия подразделений.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Навстречу выходит доктор Марек, бывший руководитель «Синхрона». Сухое лицо, серебристая щетина, на пальцах следы чернил.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Я ожидал вас раньше. Вы с Каэлем были нашей самой убедительной парой.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek-grave.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Мы были людьми, — отвечает Лия.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Разумеется. Но общая запись показала, что два разных человека могут стабилизировать эмоции друг друга. Мы хотели вернуть пациентам опору.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он произносит слово «опора», как название медицинского прибора.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek-grave.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Тогда почему я её трижды потеряла?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Есть объяснение. Сначала посмотрите, на что соглашались.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_08"
+    },
+    {
+      "id": "mem_ep3_08",
+      "kind": "narrative",
+      "text": "Марек ставит планшет перед Лией. На нём её подпись под согласием на эксперимент. Рядом обобщённая формулировка: «Возможность очистки при несовместимости субъективных записей».\n\n— Вот документ.\n\nЛия читает дату, номер, каждый пункт. Подпись стоит на согласии участвовать в исследовании. Но раздел с очисткой выделен серым, как будто вставлен позже.\n\n— Покажите историю версий.\n\nМарек качает головой.\n\n— Вы устали. Сначала поймите, что мы пытались сделать.\n\nЗа стеклом коридора проходит женщина с биркой «участник». Она оборачивается на слово «Синхрон» и останавливается.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · коридор атриума",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "Марек ставит планшет перед Лией. На нём её подпись под согласием на эксперимент. Рядом обобщённая формулировка: «Возможность очистки при несовместимости субъективных записей».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Вот документ.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия читает дату, номер, каждый пункт. Подпись стоит на согласии участвовать в исследовании. Но раздел с очисткой выделен серым, как будто вставлен позже.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Покажите историю версий.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Марек качает головой.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Вы устали. Сначала поймите, что мы пытались сделать.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek-grave.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "За стеклом коридора проходит женщина с биркой «участник». Она оборачивается на слово «Синхрон» и останавливается.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_09"
+    },
+    {
+      "id": "mem_ep3_09",
+      "kind": "narrative",
+      "text": "— Не надо смотреть их демонстрацию первой, — говорит женщина, когда Марек уходит за документами. — Они показывают то, что проще всего принять за благополучный результат.\n\nОна представляется Норой. После закрытия корпуса Нора забыла, что обещала сестре переехать к ней. Сестра ждала у вокзала, а Нора так и не пришла: она уже не помнила обещания.\n\n— Я не знаю, вырезали ли тот день. Но у меня есть билет сестры и квитанция о проверке, назначенной без моего подтверждения.\n\nЛия не спрашивает, что именно было в потерянных воспоминаниях.\n\n— Можно использовать только даты и номера?\n\n— Если вы сможете доказать, что было со мной, не доказывая, кто была моя сестра, — да.\n\nНора оставляет запечатанную бумагу с разрешением на сверку обезличенного следа.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · зимний двор",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/nora.webp"
+      },
+      "beats": [
+        {
+          "text": "— Не надо смотреть их демонстрацию первой, — говорит женщина, когда Марек уходит за документами. — Они показывают то, что проще всего принять за благополучный результат.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/nora.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она представляется Норой. После закрытия корпуса Нора забыла, что обещала сестре переехать к ней. Сестра ждала у вокзала, а Нора так и не пришла: она уже не помнила обещания.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/nora.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— Я не знаю, вырезали ли тот день. Но у меня есть билет сестры и квитанция о проверке, назначенной без моего подтверждения.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/nora.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лия не спрашивает, что именно было в потерянных воспоминаниях.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Можно использовать только даты и номера?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— Если вы сможете доказать, что было со мной, не доказывая, кто была моя сестра, — да.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/nora.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Нора оставляет запечатанную бумагу с разрешением на сверку обезличенного следа.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_10"
+    },
+    {
+      "id": "mem_ep3_10",
+      "kind": "narrative",
+      "text": "В демонстрационной комнате запись воспроизводит два вида одного момента. На одном человек слышит музыку, на другом видит, как собеседник отворачивается.\n\n— Так возникает общая память, — говорит Марек. — Мы устраняем противоречия и сохраняем то, на что опираются оба.\n\n— Устраняете или скрываете?\n\n— Иногда восстановление требуют ограничить. Иначе получатель живёт сразу в двух версиях события.\n\nМарек предлагает показать Лии её индивидуальный итог исследования. У неё есть другие способы проверить его объяснение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · демонстрационная комната",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/demo.webp"
+      },
+      "beats": [
+        {
+          "text": "В демонстрационной комнате запись воспроизводит два вида одного момента. На одном человек слышит музыку, на другом видит, как собеседник отворачивается.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/demo.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Так возникает общая память, — говорит Марек. — Мы устраняем противоречия и сохраняем то, на что опираются оба.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Устраняете или скрываете?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Иногда восстановление требуют ограничить. Иначе получатель живёт сразу в двух версиях события.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Марек предлагает показать Лии её индивидуальный итог исследования. У неё есть другие способы проверить его объяснение.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/demo.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_11"
+    },
+    {
+      "id": "mem_ep3_11",
+      "kind": "narrative",
+      "text": "Лия решает, какой источник проверить независимо от версии Марека.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · демонстрационная комната",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/lia.webp"
+      },
+      "beats": [
+        {
+          "text": "Лия решает, какой источник проверить независимо от версии Марека.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "mem_ep3_12",
+          "text": "Сравнить историю версий договора",
+          "nextSceneId": "mem_ep3_12",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_source",
+              "value": "contract"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep3_13",
+          "text": "Сверить обезличенное свидетельство Норы",
+          "nextSceneId": "mem_ep3_13",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_source",
+              "value": "nora"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep3_14",
+          "text": "Сопоставить аппаратный журнал со старой копией",
+          "nextSceneId": "mem_ep3_14",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_source",
+              "value": "hardware"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep3_12",
+      "kind": "narrative",
+      "text": "Лия требует картотеку договоров до изменения условий. Хранитель достаёт из сейфа сертификационный экземпляр.\n\nНомер тот же. Пункт об очистке отсутствует. На последней странице чёткая строка: «Удаление биографической памяти требует отдельного подтверждения непосредственно перед процедурой».\n\nЛия просит показать, есть ли подтверждение каждой из трёх операций. В ответ — только поле «служебное согласование».\n\nМарек смотрит на страницу дольше, чем на Лию.\n\n— Случались исключения.\n\n— Тогда это не вариант моего согласия. Это ваше исключение.\n\nХранитель выдаёт выписку с номером версии, не передавая чужие договоры.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · комната сверки",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "Лия требует картотеку договоров до изменения условий. Хранитель достаёт из сейфа сертификационный экземпляр.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Номер тот же. Пункт об очистке отсутствует. На последней странице чёткая строка: «Удаление биографической памяти требует отдельного подтверждения непосредственно перед процедурой».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лия просит показать, есть ли подтверждение каждой из трёх операций. В ответ — только поле «служебное согласование».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Марек смотрит на страницу дольше, чем на Лию.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Случались исключения.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— Тогда это не вариант моего согласия. Это ваше исключение.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Хранитель выдаёт выписку с номером версии, не передавая чужие договоры.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_15"
+    },
+    {
+      "id": "mem_ep3_13",
+      "kind": "narrative",
+      "text": "Нора даёт сотруднице собственный пропуск. Лия отворачивается, пока проверяют имя. Ей не нужен доступ к чужим личным данным.\n\nЛия сверяет обезличенный бланк Норы со своей копией журнала, сохранённой в лаборатории ещё до утреннего разговора с матерью. Код операции совпадает. Сотрудница отдельно подтверждает, что у служебных согласований одна функция и один момент создания.\n\n— Мы обращались в разные месяцы, — говорит Нора. — Почему подтверждение составлено одновременно?\n\nСотрудница проверяет исходный журнал. Ответ: при закрытии корпуса пакет согласований был сформирован одной служебной процедурой.\n\nЛия записывает номер процедуры.\n\nНора забирает свой оригинал. Теперь у Лии есть свидетельство закономерности, но не чужая история.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · комната сверки",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/lobby.webp"
+      },
+      "beats": [
+        {
+          "text": "Нора даёт сотруднице собственный пропуск. Лия отворачивается, пока проверяют имя. Ей не нужен доступ к чужим личным данным.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия сверяет обезличенный бланк Норы со своей копией журнала, сохранённой в лаборатории ещё до утреннего разговора с матерью. Код операции совпадает. Сотрудница отдельно подтверждает, что у служебных согласований одна функция и один момент создания.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Мы обращались в разные месяцы, — говорит Нора. — Почему подтверждение составлено одновременно?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сотрудница проверяет исходный журнал. Ответ: при закрытии корпуса пакет согласований был сформирован одной служебной процедурой.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия записывает номер процедуры.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Нора забирает свой оригинал. Теперь у Лии есть свидетельство закономерности, но не чужая история.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_15"
+    },
+    {
+      "id": "mem_ep3_14_case1",
+      "kind": "narrative",
+      "text": "Рей помогает архивному специалисту вынести сводку аппаратного журнала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · комната сверки",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/rey.webp"
+      },
+      "beats": [
+        {
+          "text": "Рей помогает архивному специалисту вынести сводку аппаратного журнала.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/rey.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_14_after"
+    },
+    {
+      "id": "mem_ep3_14_otherwise",
+      "kind": "narrative",
+      "text": "Архивный специалист выносит сводку аппаратного журнала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · комната сверки",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "Архивный специалист выносит сводку аппаратного журнала.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_14_after"
+    },
+    {
+      "id": "mem_ep3_14",
+      "kind": "narrative",
+      "text": "Лия просит предъявить сводку аппаратного журнала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · комната сверки",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "Лия просит предъявить сводку аппаратного журнала.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_access",
+              "value": "rey"
+            }
+          ],
+          "nextSceneId": "mem_ep3_14_case1"
+        }
+      ],
+      "nextSceneId": "mem_ep3_14_otherwise"
+    },
+    {
+      "id": "mem_ep3_14_after",
+      "kind": "narrative",
+      "text": "В ней нет образов воспоминаний — только время выполнения, статус операции, служебные подписи.\n\nЛия сверяет аппаратные отметки с датой из своей сохранённой копии журнала. Удаление было завершено за два часа до регистрации предполагаемого согласия.\n\n— Может быть, отставали часы?\n\nСпециалист показывает независимый журнал электроснабжения и отметку о синхронизации: обе системы совпадают.\n\nОперация завершилась раньше, чем появилось «согласие».\n\nЛия получает подписанную выписку с этим единственным фактом. Если завтра Марек покажет ей ещё более красивое воспоминание, оно не изменит последовательность этих двух отметок.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · комната сверки",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "В ней нет образов воспоминаний — только время выполнения, статус операции, служебные подписи.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия сверяет аппаратные отметки с датой из своей сохранённой копии журнала. Удаление было завершено за два часа до регистрации предполагаемого согласия.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— Может быть, отставали часы?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Специалист показывает независимый журнал электроснабжения и отметку о синхронизации: обе системы совпадают.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/demo.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Операция завершилась раньше, чем появилось «согласие».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия получает подписанную выписку с этим единственным фактом. Если завтра Марек покажет ей ещё более красивое воспоминание, оно не изменит последовательность этих двух отметок.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_15"
+    },
+    {
+      "id": "mem_ep3_15",
+      "kind": "narrative",
+      "text": "Марек возвращается. Перед ним лежит копия того свидетельства, которое добыла Лия.\n\n— Это след ошибки при закрытии проекта, — говорит он.\n\n— Одной ошибки — и три удаления?\n\n— Мы не можем установить без восстановления данных.\n\n— Можем проверить, было ли подтверждение от меня, а не только служебная отметка. Для этого не надо открывать мою память.\n\nМарек молчит. Впервые он не отвечает сразу.\n\n— Четвёртый архив не проходил через очистку. Это объединённый экземпляр данных расследования. Мы не знаем, что успели сохранить вы с Каэлем.\n\nОн предлагает процедуру восстановления. Лия замечает в описании, что она активирует не только копию, но и текущую биографическую связь.\n\n— То есть вы хотите снова поставить меня внутрь вашего эксперимента?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · комната заседаний",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/marek.webp"
+      },
+      "beats": [
+        {
+          "text": "Марек возвращается. Перед ним лежит копия того свидетельства, которое добыла Лия.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Это след ошибки при закрытии проекта, — говорит он.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek-grave.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Одной ошибки — и три удаления?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Мы не можем установить без восстановления данных.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Можем проверить, было ли подтверждение от меня, а не только служебная отметка. Для этого не надо открывать мою память.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Марек молчит. Впервые он не отвечает сразу.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek-grave.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Четвёртый архив не проходил через очистку. Это объединённый экземпляр данных расследования. Мы не знаем, что успели сохранить вы с Каэлем.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он предлагает процедуру восстановления. Лия замечает в описании, что она активирует не только копию, но и текущую биографическую связь.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— То есть вы хотите снова поставить меня внутрь вашего эксперимента?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_16"
+    },
+    {
+      "id": "mem_ep3_16",
+      "kind": "narrative",
+      "text": "Марек открывает не личные файлы, а каталог дел. Среди них — заявка с пометкой «Внешний наблюдатель».\n\nТам описано расследование: Лия обнаружила изменения согласий после того, как люди подписали первоначальную форму. Каэль собирал независимые свидетельства. Рей обслуживал сверку записей.\n\nПервый акт проверки был назначен за сутки до свадьбы. Второй перенесён на вечер церемонии.\n\nЛия смотрит на дату. Они действительно договорились пожениться, а не использовали свадьбу как прикрытие. Просто даже в этот день не могли перестать работать.\n\n— Почему мы не передали данные раньше?\n\n— Потому что часть наших сотрудников считала вас угрозой всему исследованию.\n\n— И вы?\n\nМарек не отвечает.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · комната заседаний",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "Марек открывает не личные файлы, а каталог дел. Среди них — заявка с пометкой «Внешний наблюдатель».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Там описано расследование: Лия обнаружила изменения согласий после того, как люди подписали первоначальную форму. Каэль собирал независимые свидетельства. Рей обслуживал сверку записей.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Первый акт проверки был назначен за сутки до свадьбы. Второй перенесён на вечер церемонии.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лия смотрит на дату. Они действительно договорились пожениться, а не использовали свадьбу как прикрытие. Просто даже в этот день не могли перестать работать.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep1/wedding.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Почему мы не передали данные раньше?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Потому что часть наших сотрудников считала вас угрозой всему исследованию.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— И вы?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Марек не отвечает.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/marek.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_17"
+    },
+    {
+      "id": "mem_ep3_17",
+      "kind": "narrative",
+      "text": "Появляется объявление о временном закрытии некоторых помещений. Сотрудники начинают собирать бумаги. Марек просит Лию подождать для «дополнительной проверки».\n\nКаэль видит, как она быстро убирает документы. Рей находит стойку регистрации.\n\nНора пишет, что её вызвали в соседний кабинет. «Пожалуйста, не говорите им, о чём мы разговаривали».\n\nЛия может отдать часть свидетельств доверенному человеку или унести всё сама. Главное — не потерять независимый оригинал.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · холл",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/lobby.webp"
+      },
+      "beats": [
+        {
+          "text": "Появляется объявление о временном закрытии некоторых помещений. Сотрудники начинают собирать бумаги. Марек просит Лию подождать для «дополнительной проверки».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Каэль видит, как она быстро убирает документы. Рей находит стойку регистрации.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Нора пишет, что её вызвали в соседний кабинет. «Пожалуйста, не говорите им, о чём мы разговаривали».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Лия может отдать часть свидетельств доверенному человеку или унести всё сама. Главное — не потерять независимый оригинал.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_18"
+    },
+    {
+      "id": "mem_ep3_18",
+      "kind": "narrative",
+      "text": "Как сохранить найденные свидетельства?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · холл",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/lia.webp"
+      },
+      "beats": [
+        {
+          "text": "Как сохранить найденные свидетельства?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "mem_ep3_19",
+          "text": "Передать запечатанную копию Каэлю, оставить оригинал у себя",
+          "nextSceneId": "mem_ep3_19",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_custody",
+              "value": "kael"
+            },
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep3_20",
+          "text": "Попросить Рея зарегистрировать техническую копию без личных данных",
+          "nextSceneId": "mem_ep3_20",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_custody",
+              "value": "rey"
+            },
+            {
+              "kind": "inc",
+              "score": "taeyunScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep3_21",
+          "text": "Передать свой обезличенный факт в независимый отдел сертификации",
+          "nextSceneId": "mem_ep3_21",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_custody",
+              "value": "independent"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep3_19",
+      "kind": "narrative",
+      "text": "Лия отдаёт Каэлю запечатанную копию.\n\n— Не открывай. Если я перестану отвечать, не решай сам, кому показать. Передай в отдел сертификации вместе с моей запиской.\n\nОн пересчитывает страницы через прозрачную обложку.\n\n— Три листа. Печать целая.\n\n— Запомни только это.\n\nОн не прячет копию от неё и не обещает невозможного. А затем просит у Лии номер, по которому можно сообщить о получении. Она записывает его на обороте карточки.\n\nДокумент уходит из её сумки. Решение о его раскрытии остаётся у неё.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · холл",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "Лия отдаёт Каэлю запечатанную копию.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Не открывай. Если я перестану отвечать, не решай сам, кому показать. Передай в отдел сертификации вместе с моей запиской.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он пересчитывает страницы через прозрачную обложку.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Три листа. Печать целая.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— Запомни только это.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он не прячет копию от неё и не обещает невозможного. А затем просит у Лии номер, по которому можно сообщить о получении. Она записывает его на обороте карточки.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Документ уходит из её сумки. Решение о его раскрытии остаётся у неё.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_22"
+    },
+    {
+      "id": "mem_ep3_20",
+      "kind": "narrative",
+      "text": "Рей создаёт экземпляр, где виден технический факт, но нет личной памяти Лии или Норы. Он просит её проверить каждую строку перед сохранением.\n\n— Ты опять оставишь на этом след?\n\n— Да. Но это будет след о том, что я видел документ. Не разрешение на твои операции.\n\nЛия читает квитанцию. Рей не добавил туда ни её фото, ни ссылку на капсулу.\n\nОн убирает собственную копию в отдельный конверт. В дальнейшем этот след сможет подтвердить именно он, даже если его снова попросят замолчать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · холл",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "Рей создаёт экземпляр, где виден технический факт, но нет личной памяти Лии или Норы. Он просит её проверить каждую строку перед сохранением.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Ты опять оставишь на этом след?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Да. Но это будет след о том, что я видел документ. Не разрешение на твои операции.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия читает квитанцию. Рей не добавил туда ни её фото, ни ссылку на капсулу.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он убирает собственную копию в отдельный конверт. В дальнейшем этот след сможет подтвердить именно он, даже если его снова попросят замолчать.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_22"
+    },
+    {
+      "id": "mem_ep3_21",
+      "kind": "narrative",
+      "text": "На стойке публичного приёма Лия оформляет обезличенное сообщение о расхождении. Она не включает историю Норы и не раскрывает личный фрагмент свадьбы.\n\nСотрудница ставит печать: «Принято, рассмотрение вне К-17».\n\n— Вы понимаете, что отдел не сможет расследовать ваше персональное дело без другого заявления?\n\n— Понимаю. Сейчас я регистрирую факт.\n\nЭто не победа на площади. Всего одна отметка в журнале, которую нельзя будет незаметно стереть внутри старого корпуса.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · холл",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep2/certification-office.webp"
+      },
+      "beats": [
+        {
+          "text": "На стойке публичного приёма Лия оформляет обезличенное сообщение о расхождении. Она не включает историю Норы и не раскрывает личный фрагмент свадьбы.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/certification-office.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сотрудница ставит печать: «Принято, рассмотрение вне К-17».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Вы понимаете, что отдел не сможет расследовать ваше персональное дело без другого заявления?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep2/certification-office.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Понимаю. Сейчас я регистрирую факт.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Это не победа на площади. Всего одна отметка в журнале, которую нельзя будет незаметно стереть внутри старого корпуса.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_22"
+    },
+    {
+      "id": "mem_ep3_22",
+      "kind": "narrative",
+      "text": "Объявление меняется: посетителям разрешено покинуть этаж. Нора выходит последней. Она показывает Лии угол своей бумаги: печать на месте.\n\n— Мы думали, если удалят воспоминания, ничего доказать будет нельзя.\n\n— Можно доказать, что запись удалили. Необязательно рассказывать каждому, что было внутри.\n\nНора впервые улыбается.\n\nОни договариваются, что личное свидетельство Норы останется у неё. Лия сможет получить его только с новым разрешением. Нора обещает прийти в независимый отдел завтра, если решится.\n\nНа скамье кто-то оставил служебную карту с адресом отдельного хранилища и надписью «Архив 2086». Рей узнаёт формат: не кабинет восстановления, а помещение резервного хранения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "К-17 · оранжерея",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/nora.webp"
+      },
+      "beats": [
+        {
+          "text": "Объявление меняется: посетителям разрешено покинуть этаж. Нора выходит последней. Она показывает Лии угол своей бумаги: печать на месте.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/nora.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Мы думали, если удалят воспоминания, ничего доказать будет нельзя.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/nora.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— Можно доказать, что запись удалили. Необязательно рассказывать каждому, что было внутри.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Нора впервые улыбается.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/nora-smile.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Они договариваются, что личное свидетельство Норы останется у неё. Лия сможет получить его только с новым разрешением. Нора обещает прийти в независимый отдел завтра, если решится.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/nora-smile.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На скамье кто-то оставил служебную карту с адресом отдельного хранилища и надписью «Архив 2086». Рей узнаёт формат: не кабинет восстановления, а помещение резервного хранения.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_23"
+    },
+    {
+      "id": "mem_ep3_23_case1",
+      "kind": "narrative",
+      "text": "В первый день Лия уже закрыла личный фрагмент. Эта дверь не открывается сама только потому, что теперь у неё больше сведений.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "В первый день Лия уже закрыла личный фрагмент. Эта дверь не открывается сама только потому, что теперь у неё больше сведений.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_23_after"
+    },
+    {
+      "id": "mem_ep3_23_case2",
+      "kind": "narrative",
+      "text": "В первый день она доверила Рею техническую проверку, не личные переживания. То разрешение не распространяется на четвёртый архив.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "В первый день она доверила Рею техническую проверку, не личные переживания. То разрешение не распространяется на четвёртый архив.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_23_after"
+    },
+    {
+      "id": "mem_ep3_23_case3",
+      "kind": "narrative",
+      "text": "В первый день Каэль подтвердил метку, не её чувства. Его согласие на свой экземпляр не создаёт согласия на её.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "В первый день Каэль подтвердил метку, не её чувства. Его согласие на свой экземпляр не создаёт согласия на её.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_23_after"
+    },
+    {
+      "id": "mem_ep3_23",
+      "kind": "narrative",
+      "text": "Сотрудник резервного отдела проводит их в открытую консультационную зону. Он показывает одну ячейку, закрытую двойной дверцей.\n\n— Четвёртый пакет заведён как совместный. Для его эмоциональной части нужно независимое согласие каждого владельца. Технический каталог можно изучить без неё.\n\nКаэль медленно убирает браслет в карман.\n\n— Я могу сказать «да» своей части. Не твоей.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "Сотрудник резервного отдела проводит их в открытую консультационную зону. Он показывает одну ячейку, закрытую двойной дверцей.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Четвёртый пакет заведён как совместный. Для его эмоциональной части нужно независимое согласие каждого владельца. Технический каталог можно изучить без неё.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Каэль медленно убирает браслет в карман.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Я могу сказать «да» своей части. Не твоей.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem_disclosure",
+              "value": "private"
+            }
+          ],
+          "nextSceneId": "mem_ep3_23_case1"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem_disclosure",
+              "value": "rey"
+            }
+          ],
+          "nextSceneId": "mem_ep3_23_case2"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem_disclosure",
+              "value": "kael"
+            }
+          ],
+          "nextSceneId": "mem_ep3_23_case3"
+        }
+      ],
+      "nextSceneId": "mem_ep3_23_after"
+    },
+    {
+      "id": "mem_ep3_23_after",
+      "kind": "narrative",
+      "text": "Лия вспоминает предупреждение на терминале. «Не восстанавливай» и «не открывай технический каталог» — разные действия.\n\nОна выбирает предел сегодняшнего чтения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "Лия вспоминает предупреждение на терминале. «Не восстанавливай» и «не открывай технический каталог» — разные действия.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она выбирает предел сегодняшнего чтения.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_24"
+    },
+    {
+      "id": "mem_ep3_24",
+      "kind": "narrative",
+      "text": "Какую часть четвёртого архива Лия готова проверить сегодня?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "Какую часть четвёртого архива Лия готова проверить сегодня?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "mem_ep3_25",
+          "text": "Открыть только технический каталог",
+          "nextSceneId": "mem_ep3_25",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_limit",
+              "value": "catalog"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep3_26",
+          "text": "Прочитать защищённое заявление прошлой Лии без воспроизведения эмоций",
+          "nextSceneId": "mem_ep3_26",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_limit",
+              "value": "statement"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            },
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "mem_ep3_27",
+          "text": "Не открывать содержимое, получить независимый номер хранения",
+          "nextSceneId": "mem_ep3_27",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem3_limit",
+              "value": "sealed"
+            },
+            {
+              "kind": "inc",
+              "score": "taeyunScore",
+              "by": 1
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep3_25",
+      "kind": "narrative",
+      "text": "На экране три каталожные строки. Первая — материалы расследования. Вторая — совместные воспоминания. Третья — резервные обращения участников.\n\nСтатус первых двух различается. Воспоминания требуют согласия. Материалы расследования подготовлены к передаче без личных подробностей.\n\nЛия замечает маршрут предыдущей обработки архива: служебная операция «L» пыталась объявить её исходный ключ недействительным.\n\n— То есть их задача была не только убрать память, — говорит она. — Они хотели, чтобы я больше не могла подтвердить собственное заявление.\n\nСотрудник даёт копию каталога с этим фактом.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/demo.webp"
+      },
+      "beats": [
+        {
+          "text": "На экране три каталожные строки. Первая — материалы расследования. Вторая — совместные воспоминания. Третья — резервные обращения участников.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/demo.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Статус первых двух различается. Воспоминания требуют согласия. Материалы расследования подготовлены к передаче без личных подробностей.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия замечает маршрут предыдущей обработки архива: служебная операция «L» пыталась объявить её исходный ключ недействительным.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/demo.webp",
+            "camera": "wide",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— То есть их задача была не только убрать память, — говорит она. — Они хотели, чтобы я больше не могла подтвердить собственное заявление.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сотрудник даёт копию каталога с этим фактом.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_28"
+    },
+    {
+      "id": "mem_ep3_26",
+      "kind": "narrative",
+      "text": "Сотрудник выводит текстовое заявление прошлой Лии. Ни звука, ни запаха, ни чужих эмоций.\n\n«Я согласилась собирать свидетельства. Я не согласилась на удаление памяти. Если я вернусь без этой записи, не считайте мой прежний страх согласием на новые действия».\n\nЛия читает строку дважды.\n\n— Это всё?\n\n— Всё, что можно прочитать в этом разделе без активации остальной записи.\n\nОна не чувствует внезапного узнавания. Зато фраза написана так, как она сама написала бы её сегодня. Лия сохраняет отдельную копию текста.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "medium",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/docs.webp"
+      },
+      "beats": [
+        {
+          "text": "Сотрудник выводит текстовое заявление прошлой Лии. Ни звука, ни запаха, ни чужих эмоций.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "«Я согласилась собирать свидетельства. Я не согласилась на удаление памяти. Если я вернусь без этой записи, не считайте мой прежний страх согласием на новые действия».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лия читает строку дважды.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Это всё?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— Всё, что можно прочитать в этом разделе без активации остальной записи.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она не чувствует внезапного узнавания. Зато фраза написана так, как она сама написала бы её сегодня. Лия сохраняет отдельную копию текста.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_28"
+    },
+    {
+      "id": "mem_ep3_27",
+      "kind": "narrative",
+      "text": "Лия не открывает ни одного раздела. Сотрудник выдаёт удостоверение хранения двойного экземпляра: даты, номер, типы доступа, состояние пломб. Содержание остаётся запечатанным.\n\n— Это будет намного медленнее, — предупреждает он.\n\n— Медленнее, чем снова проснуться без года жизни?\n\nОн не спорит.\n\nКаэль ждёт, пока она сама заберёт лист. Рей отмечает, что номер можно предъявить независимому отделу без демонстрации содержимого.\n\nЛия убирает удостоверение хранения. В её руках не доказательство содержания, а право потребовать сохранности.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "Лия не открывает ни одного раздела. Сотрудник выдаёт удостоверение хранения двойного экземпляра: даты, номер, типы доступа, состояние пломб. Содержание остаётся запечатанным.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Это будет намного медленнее, — предупреждает он.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "— Медленнее, чем снова проснуться без года жизни?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он не спорит.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lobby.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Каэль ждёт, пока она сама заберёт лист. Рей отмечает, что номер можно предъявить независимому отделу без демонстрации содержимого.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия убирает удостоверение хранения. В её руках не доказательство содержания, а право потребовать сохранности.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_28"
+    },
+    {
+      "id": "mem_ep3_28",
+      "kind": "narrative",
+      "text": "Сотрудник закрывает ячейку. На его служебном мониторе появляется внеочередное сообщение: «Согласие получено — экземпляр № 04. Ожидается активация в 10:00».\n\n— Но я ничего не подтверждала.\n\nОн проверяет журнал и поворачивает экран к Лии. От имени «Лия» уже записан ответ.\n\nНа маленьком видео женщина с её лицом кивает, когда спрашивают, согласна ли она на замену источника памяти.\n\nКаэль делает шаг вперёд и останавливается.\n\n— Это записано вчера?\n\n— Служебный пакет был сформирован три недели назад, — отвечает сотрудник. — Сегодня его поставили в очередь на активацию завтра в десять утра.\n\nЛия сверяет заголовок: операция L. Запись с её образом пытаются принять за живое решение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "Сотрудник закрывает ячейку. На его служебном мониторе появляется внеочередное сообщение: «Согласие получено — экземпляр № 04. Ожидается активация в 10:00».",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "tension",
+            "transition": "crossfade",
+            "sound": "door"
+          }
+        },
+        {
+          "text": "— Но я ничего не подтверждала.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он проверяет журнал и поворачивает экран к Лии. От имени «Лия» уже записан ответ.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/demo.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На маленьком видео женщина с её лицом кивает, когда спрашивают, согласна ли она на замену источника памяти.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/double.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Каэль делает шаг вперёд и останавливается.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Это записано вчера?",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Служебный пакет был сформирован три недели назад, — отвечает сотрудник. — Сегодня его поставили в очередь на активацию завтра в десять утра.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/double.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия сверяет заголовок: операция L. Запись с её образом пытаются принять за живое решение.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mem_ep3_29"
+    },
+    {
+      "id": "mem_ep3_29",
+      "kind": "terminal",
+      "text": "Сотрудник регистрирует возражение, не давая обещания об отмене, пока запрос не рассмотрят. Марек звонит в ту же минуту.\n\n— Это испытательная запись. Вам не о чем волноваться.\n\n— Тогда подпишите, что она не имеет права принимать решения за меня.\n\nВ трубке тишина.\n\nЛия смотрит на видео: женщина с её лицом готова согласиться на то, чего она сама никогда не хочет.\n\nВ служебном журнале, рядом с видеозаписью, видна дата подписи старого заявления: та же, когда они поженились.\n\nОна закрывает своё отражение ладонью.\n\n— Я хочу вернуть себе голос. Не дать ему говорить вместо меня.\n\nВ десять утра система может принять ответ двойника за её волю. Чтобы остановить активацию, осталось несколько часов. Конец главы.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив 2086 · резервное хранение",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade",
+        "cg": "assets/memory-for-two/ep3/archive-door.webp"
+      },
+      "beats": [
+        {
+          "text": "Сотрудник регистрирует возражение, не давая обещания об отмене, пока запрос не рассмотрят. Марек звонит в ту же минуту.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "— Это испытательная запись. Вам не о чем волноваться.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Тогда подпишите, что она не имеет права принимать решения за меня.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В трубке тишина.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лия смотрит на видео: женщина с её лицом готова согласиться на то, чего она сама никогда не хочет.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/double.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В служебном журнале, рядом с видеозаписью, видна дата подписи старого заявления: та же, когда они поженились.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/docs.webp",
+            "camera": "close",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она закрывает своё отражение ладонью.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/double.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "— Я хочу вернуть себе голос. Не дать ему говорить вместо меня.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/lia.webp",
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В десять утра система может принять ответ двойника за её волю. Чтобы остановить активацию, осталось несколько часов. Конец главы.",
+          "presentation": {
+            "cg": "assets/memory-for-two/ep3/archive-door.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ]
+    }
+  ]
+}

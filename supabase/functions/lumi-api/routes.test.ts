@@ -301,7 +301,7 @@ Deno.test('priced pilot continuations require entitlement and preserved prior en
     const repo = createProgressRepository();
     const initData = await validInitData();
     let paid=false;
-    const dependencies = { botToken: BOT_TOKEN, nowSeconds: NOW, repository: repo, async canAccessSeason(){return paid;} };
+    const dependencies = { botToken: BOT_TOKEN, nowSeconds: NOW, repository: repo, memoryE3Enabled:true, async canAccessSeason(){return paid;} };
     const common = {storyId:story,seasonId:'season-1',junhoScore:1,taeyunScore:2,truthScore:3,riskScore:0,flags:{choice:'preserved',number:1}};
     const put = (episodeId:string,sceneId:string,extra={}) => handleProgress(new Request('https://example.test/progress', {method:'PUT',headers:{'Content-Type':'application/json','X-Telegram-Init-Data':initData},body:JSON.stringify({...common,episodeId,sceneId,...extra})}),dependencies);
     assert((await put(story+'-s1-e2',start)).status===409, 'cannot skip E1');
@@ -321,9 +321,50 @@ Deno.test('only snapshotted pre-monetization E2 readers retain that chapter with
  const initial={storyId,seasonId:'season-1',episodeId:'memory-for-two-s1-e2',sceneId:'mem_ep2_02',junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{}};
  await repo.saveProgress('player-555111',initial);
  const init=await validInitData();let legacy=false;
- const deps={botToken:BOT_TOKEN,nowSeconds:NOW,repository:repo,canAccessSeason:async()=>false,hasLegacyPilotEpisodeAccess:async(playerId:string,story:string)=>playerId==='player-555111'&&story===storyId&&legacy};
+ const deps={botToken:BOT_TOKEN,nowSeconds:NOW,repository:repo,memoryE3Enabled:true,canAccessSeason:async()=>false,hasLegacyPilotEpisodeAccess:async(playerId:string,story:string)=>playerId==='player-555111'&&story===storyId&&legacy};
  const put=(dto:typeof initial)=>handleProgress(new Request('https://example.test/progress',{method:'PUT',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify(dto)}),deps);
  assert((await put({...initial,sceneId:'mem_ep2_03'})).status===403,'existing progress alone must not grant access');
  legacy=true;assert((await put({...initial,sceneId:'mem_ep2_03'})).status===200,'legacy chapter continues');
  assert((await put({...initial,episodeId:'memory-for-two-s1-e3',sceneId:'invented'})).status===400,'legacy does not open future chapter');
+});
+Deno.test('Memory E3 exact predecessor, entitlement, legacy-only E2 and checkpoint isolation',async()=>{
+ const storyId='memory-for-two';const init=await validInitData();
+ for(const access of ['paid','personal-free','legacy-only','unowned'] as const){
+  const repo=createProgressRepository();const checkpoints:unknown[]=[];
+  repo.saveEpisodeCheckpoint=async(playerId,input)=>{checkpoints.push(structuredClone(input));return {playerId,...input,updatedAt:""};};
+  const owned=access==='paid'||access==='personal-free';
+  const deps={botToken:BOT_TOKEN,nowSeconds:NOW,repository:repo,memoryE3Enabled:true,canAccessSeason:async()=>owned,hasLegacyPilotEpisodeAccess:async()=>access==='legacy-only'};
+  const e2={storyId,seasonId:'season-1',episodeId:storyId+'-s1-e2',sceneId:'mem_ep2_02',junhoScore:4,taeyunScore:2,truthScore:3,riskScore:1,flags:{mem2_registry:'masked',mem_disclosure:'private'}};
+  const e3={...e2,episodeId:storyId+'-s1-e3',sceneId:'mem_ep3_01'};
+  const put=(dto:typeof e2)=>handleProgress(new Request('https://example.test/progress',{method:'PUT',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify(dto)}),deps);
+  assert((await put(e3)).status===409,access+' no direct entry');
+  await repo.saveProgress('player-555111',e2);
+  assert((await put(e3)).status===409,access+' E2 not complete');
+  if(access==='legacy-only')assert((await put({...e2,sceneId:'mem_ep2_03'})).status===200,'legacy E2 preserved');
+  if(access==='unowned')assert((await put({...e2,sceneId:'mem_ep2_03'})).status===403,'no unowned E2 mutation');
+  await repo.saveProgress('player-555111',{...e2,sceneId:'mem_ep2_29'});
+  const before=await repo.getProgress('player-555111',storyId,'season-1');
+  for(const forged of [{...e3,sceneId:'mem_ep3_29'},{...e3,truthScore:99},{...e3,flags:{mem2_registry:'official',mem_disclosure:'private'}}])assert((await put(forged)).status===409,'no forged continuation');
+  assert((await put({...e3,sceneId:'invented'})).status===400,'scene closed');
+  assert((await put({...e3,episodeId:storyId+'-s1-e4',sceneId:'mem_ep4_01'})).status===400,'unpublished E4 closed');
+  assert(JSON.stringify(await repo.getProgress('player-555111',storyId,'season-1'))===JSON.stringify(before),'failed requests preserve all state');
+  assert((await put(e3)).status===(owned?200:403),access+' entitlement strictly enforced');
+  assert(checkpoints.length===(owned?1:0),'only valid transition checkpoints');
+  if(owned){
+   assert(JSON.stringify(checkpoints[0])===JSON.stringify(e3),'exact inherited checkpoint payload');
+   assert((await put({...e3,sceneId:'mem_ep3_02'})).status===200,'resume valid E3');
+  }
+ }
+});
+
+Deno.test('Memory E3 stage false is fail-closed, E2 remains writable; only explicit activation allows exact E3 entry',async()=>{
+ const storyId='memory-for-two',init=await validInitData(),repo=createProgressRepository();
+ const e2={storyId,seasonId:'season-1',episodeId:storyId+'-s1-e2',sceneId:'mem_ep2_29',junhoScore:4,taeyunScore:2,truthScore:3,riskScore:1,flags:{mem2_registry:'masked'}};
+ const e3={...e2,episodeId:storyId+'-s1-e3',sceneId:'mem_ep3_01'};
+ await repo.saveProgress('player-555111',e2);
+ const deps={botToken:BOT_TOKEN,nowSeconds:NOW,repository:repo,canAccessSeason:async()=>true};
+ const put=(dto:typeof e2,memoryE3Enabled?:boolean)=>handleProgress(new Request('https://example.test/progress',{method:'PUT',headers:{'X-Telegram-Init-Data':init},body:JSON.stringify(dto)}),{...deps,memoryE3Enabled});
+ for(const stage of [undefined,false]){const before=repo.saves;const r=await put(e3,stage);assert(r.status===409,'stage blocks E3 before activation');assert((await r.json()).error==='MEMORY_E3_NOT_RELEASED','explicit closed-stage error');assert(repo.saves===before,'stage writes no progress');}
+ assert((await put(e2,false)).status===200,'E2 remains available with stage false');
+ assert((await put(e3,true)).status===200,'only approved exact continuation after activation');
 });

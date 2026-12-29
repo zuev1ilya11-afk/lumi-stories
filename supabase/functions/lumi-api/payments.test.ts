@@ -890,3 +890,21 @@ Deno.test('WN-only invoice requires verified E1 final and release gate; Roses S2
  const good=await handleCreateSeasonInvoice(req(),{...deps,readSeasonPrice:async()=>199,whiteNoiseE2Enabled:true});
  assert(good.status===200&&Number(created)===1,'only verified WN E1 finale opens paid season');
 });
+
+Deno.test('Memory E3 rewind keeps existing 49 Stars contract, requires completion and real checkpoint', async()=>{
+ const episodeId='memory-for-two-s1-e3';
+ const store=storeMock(order({productId:'episode-rewind:'+episodeId,amount:49}));
+ const deps=paymentDependencies(store);
+ const flags={mem2_registry:'masked',mem_disclosure:'private'};
+ let completed=false,checkpoint=false,saves=0;
+ deps.repository.getProgress=async(playerId,storyId,seasonId)=>({playerId,storyId,seasonId,episodeId,sceneId:completed?'mem_ep3_29':'mem_ep3_03',junhoScore:9,taeyunScore:8,truthScore:7,riskScore:1,flags:{...flags,mem3_limit:'catalog'},updatedAt:''});
+ deps.repository.getEpisodeCheckpoint=async(playerId,storyId,seasonId,id)=>checkpoint?{playerId,storyId,seasonId,episodeId:id,sceneId:'mem_ep3_01',junhoScore:3,taeyunScore:2,truthScore:1,riskScore:0,flags,updatedAt:''}:null;
+ deps.repository.saveProgress=async(playerId,input)=>{saves++;return {playerId,...input,updatedAt:''}};
+ const invoice=async()=>handleCreateEpisodeRewindInvoice(new Request('https://example.test/payments/rewind/invoice',{method:'POST',headers:{'X-Telegram-Init-Data':await validInitData(),'Content-Type':'application/json'},body:JSON.stringify({episodeId})}),deps);
+ assert((await invoice()).status===409,'uncompleted E3 cannot rewind');completed=true;
+ assert((await invoice()).status===409,'missing E3 checkpoint must fail closed');checkpoint=true;
+ const quote=await invoice();assert(quote.status===200,'completed E3 can request rewind');
+ const data=await quote.json();assert(data.priceStars===49&&data.invoiceUrl&&!data.applied&&saves===0,'separate paid rewind, no mutation on invoice creation');
+ const restored=await episodeRewindInput('player-555111',episodeId,deps.repository);
+ assert(restored.sceneId==='mem_ep3_01'&&restored.episodeId===episodeId&&JSON.stringify(restored.flags)===JSON.stringify(flags)&&restored.junhoScore===3,'trusted checkpoint restored exactly');
+});

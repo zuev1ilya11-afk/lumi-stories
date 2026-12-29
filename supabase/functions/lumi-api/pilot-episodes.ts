@@ -134,24 +134,87 @@ function equalInherited(previous:Progress,input:SaveProgressInput):boolean {
     Object.keys(input.flags).length===clean(input.flags).length &&
     JSON.stringify(clean(previous.flags))===JSON.stringify(clean(input.flags));
 }
-export function pilotEpisodeGuard(input:SaveProgressInput,previous:Progress|null):{allowed:boolean;error?:'INVALID_PILOT_EPISODE'|'INVALID_PILOT_SCENE'|'PILOT_CONTINUATION_REQUIRED';status?:400|409} {
-  if(!isPilotStory(input.storyId)) return {allowed:false};
-  const contract=PILOTS[input.storyId];
-  if(input.seasonId!=='season-1'||(input.episodeId!==contract.previous&&input.episodeId!==contract.episodeId)) return {allowed:false,error:'INVALID_PILOT_EPISODE',status:400};
-  // Keep the original free first episode and its existing signed workflow.
-  if(input.episodeId===contract.previous) return {allowed:true};
-  if(!(contract.scenes as readonly string[]).includes(input.sceneId)) return {allowed:false,error:'INVALID_PILOT_SCENE',status:400};
-  if(previous?.episodeId===contract.episodeId) return {allowed:true}; // existing same-episode signed progress contract
+export type PilotContinuation={episodeId:string;previous:string;previousTerminal:string;start:string;scenes:readonly string[]};
+// Empty until an actual weekly chapter passes release QA. Each continuation
+// is generated from that exact published graph, not a prospective draft.
+const LATER_PUBLISHED:Readonly<Partial<Record<keyof typeof PILOTS,readonly PilotContinuation[]>>>={
+  "memory-for-two": [{
+    "episodeId": "memory-for-two-s1-e3",
+    "previous": "memory-for-two-s1-e2",
+    "previousTerminal": "mem_ep2_29",
+    "start": "mem_ep3_01",
+    "scenes": [
+      "mem_ep3_01_case1",
+      "mem_ep3_01_case2",
+      "mem_ep3_01_case3",
+      "mem_ep3_01",
+      "mem_ep3_01_after",
+      "mem_ep3_02",
+      "mem_ep3_03",
+      "mem_ep3_04",
+      "mem_ep3_05",
+      "mem_ep3_06",
+      "mem_ep3_07",
+      "mem_ep3_08",
+      "mem_ep3_09",
+      "mem_ep3_10",
+      "mem_ep3_11",
+      "mem_ep3_12",
+      "mem_ep3_13",
+      "mem_ep3_14_case1",
+      "mem_ep3_14_otherwise",
+      "mem_ep3_14",
+      "mem_ep3_14_after",
+      "mem_ep3_15",
+      "mem_ep3_16",
+      "mem_ep3_17",
+      "mem_ep3_18",
+      "mem_ep3_19",
+      "mem_ep3_20",
+      "mem_ep3_21",
+      "mem_ep3_22",
+      "mem_ep3_23_case1",
+      "mem_ep3_23_case2",
+      "mem_ep3_23_case3",
+      "mem_ep3_23",
+      "mem_ep3_23_after",
+      "mem_ep3_24",
+      "mem_ep3_25",
+      "mem_ep3_26",
+      "mem_ep3_27",
+      "mem_ep3_28",
+      "mem_ep3_29"
+    ]
+  }],
+};
+function pilotChain(storyId:keyof typeof PILOTS):readonly PilotContinuation[]{
+  return [PILOTS[storyId],...(LATER_PUBLISHED[storyId]??[])];
+}
+type PilotGuardResult={allowed:boolean;error?:'INVALID_PILOT_EPISODE'|'INVALID_PILOT_SCENE'|'PILOT_CONTINUATION_REQUIRED';status?:400|409};
+export function pilotEpisodeChainGuard(chain:readonly PilotContinuation[],input:SaveProgressInput,previous:Progress|null):PilotGuardResult{
+  if(input.seasonId!=='season-1'||!chain.length)return {allowed:false,error:'INVALID_PILOT_EPISODE',status:400};
+  // Original free E1 workflow remains unchanged.
+  if(input.episodeId===chain[0].previous)return {allowed:true};
+  const contract=chain.find(entry=>entry.episodeId===input.episodeId);
+  if(!contract)return {allowed:false,error:'INVALID_PILOT_EPISODE',status:400};
+  if(!contract.scenes.includes(input.sceneId)) return {allowed:false,error:'INVALID_PILOT_SCENE',status:400};
+  if(previous?.episodeId===contract.episodeId)return {allowed:true};
   if(!previous||previous.storyId!==input.storyId||previous.seasonId!==input.seasonId||
     previous.episodeId!==contract.previous||previous.sceneId!==contract.previousTerminal||
-    input.sceneId!==contract.start||!equalInherited(previous,input)) return {allowed:false,error:'PILOT_CONTINUATION_REQUIRED',status:409};
+    input.sceneId!==contract.start||!equalInherited(previous,input))return {allowed:false,error:'PILOT_CONTINUATION_REQUIRED',status:409};
   return {allowed:true};
 }
-export function pilotPublishedSceneIds(storyId:keyof typeof PILOTS):readonly string[]{return PILOTS[storyId].scenes;}
+export function pilotEpisodeGuard(input:SaveProgressInput,previous:Progress|null):PilotGuardResult{
+  if(!isPilotStory(input.storyId)) return {allowed:false};
+  return pilotEpisodeChainGuard(pilotChain(input.storyId),input,previous);
+}
+export function pilotPublishedSceneIds(storyId:keyof typeof PILOTS,episodeId?:string):readonly string[]{return episodeId?pilotChain(storyId).find(c=>c.episodeId===episodeId)?.scenes??[]:PILOTS[storyId].scenes;}
 
+export function pilotChainPurchaseEligible(chain:readonly PilotContinuation[],progress:Progress):boolean{
+  return Boolean(chain.length&&((progress.episodeId===chain[0].previous&&progress.sceneId===chain[0].previousTerminal)||
+    chain.some(entry=>progress.episodeId===entry.episodeId&&entry.scenes.includes(progress.sceneId))));
+}
 export function pilotPurchaseEligible(storyId:string,progress:Progress|null):boolean{
- if(!isPilotStory(storyId)||!progress||progress.storyId!==storyId||progress.seasonId!=='season-1')return false;
- const contract=PILOTS[storyId];
- return (progress.episodeId===contract.previous&&progress.sceneId===contract.previousTerminal)||
-   (progress.episodeId===contract.episodeId&&(contract.scenes as readonly string[]).includes(progress.sceneId));
+  if(!isPilotStory(storyId)||!progress||progress.storyId!==storyId||progress.seasonId!=='season-1')return false;
+  return pilotChainPurchaseEligible(pilotChain(storyId),progress);
 }

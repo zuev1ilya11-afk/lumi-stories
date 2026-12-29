@@ -30,9 +30,11 @@ const groups:Record<string,{mystery:string;warm:string}>={
  },
  'memory-for-two':{
   mystery:`mem_ep1_verify mem_ep1_quarantine mem_ep1_cooldown mem_ep1_proof mem_ep1_proof_choice mem_ep1_save_private mem_ep1_share_rey mem_ep1_share_kael mem_ep1_signature mem_ep1_warning mem_ep1_end
-     mem_ep2_16      mem_ep2_22 mem_ep2_23 mem_ep2_24 mem_ep2_25 mem_ep2_26 mem_ep2_27 mem_ep2_28 mem_ep2_29`,
+     mem_ep2_16      mem_ep2_22 mem_ep2_23 mem_ep2_24 mem_ep2_25 mem_ep2_26 mem_ep2_27 mem_ep2_28 mem_ep2_29
+     mem_ep3_01 mem_ep3_01_case1 mem_ep3_01_case2 mem_ep3_01_case3 mem_ep3_01_after mem_ep3_07 mem_ep3_08 mem_ep3_10 mem_ep3_11 mem_ep3_12 mem_ep3_13 mem_ep3_14 mem_ep3_14_after mem_ep3_15 mem_ep3_16 mem_ep3_17 mem_ep3_18 mem_ep3_23 mem_ep3_23_case1 mem_ep3_23_case2 mem_ep3_23_case3 mem_ep3_23_after mem_ep3_24 mem_ep3_25 mem_ep3_26 mem_ep3_27 mem_ep3_28 mem_ep3_29`,
   warm:`mem_ep1_wedding mem_ep1_first mem_ep1_restore mem_ep1_kael_detail mem_ep1_kael_choice mem_ep1_listen mem_ep1_show_proof mem_ep1_leave
- mem_ep2_10_listen mem_ep2_10_evidence mem_ep2_10_distance mem_ep2_10 mem_ep2_10_after mem_ep2_11 mem_ep2_12 mem_ep2_13 mem_ep2_14 mem_ep2_15`
+ mem_ep2_10_listen mem_ep2_10_evidence mem_ep2_10_distance mem_ep2_10 mem_ep2_10_after mem_ep2_11 mem_ep2_12 mem_ep2_13 mem_ep2_14 mem_ep2_15
+ mem_ep3_04 mem_ep3_05 mem_ep3_06 mem_ep3_09 mem_ep3_19 mem_ep3_20 mem_ep3_21 mem_ep3_22`
  },
  'white-noise':{mystery:`wn_birthday wn_candle wn_c1b wn_school wn_father wn_company wn_light wn_debt wn_pressure wn_c3 wn_c3c wn_bus wn_warning wn_c5 wn_c5a wn_c5b wn_c5c wn_goodbye wn_last_message wn_end wn2_lab_portrait wn2_lab_public wn2_lab_private wn2_lab_shared wn2_lab_thought wn2_lab_memory1 wn2_lab_memory2 wn2_choice6 wn2_c6c wn2_apartment wn2_choice9 wn2_c9a wn2_c9b wn2_c9c wn2_reflect_accept wn2_reflect_refuse wn2_reflect_stay wn2_evening wn2_evening_known wn2_evening_new wn2_evening_mark wn2_decision wn2_choice8 wn2_c8a wn2_c8b wn2_pool_debt wn2_home_call wn2_pool_end wn2_home_end wn2_pool_final wn2_home_final`,warm:`wn_angelina wn_c1 wn_c1a wn_cake wn_ribbon wn_bus_stop wn_friend_boundary wn_shelf wn_makeup wn_self_image wn_c2 wn_c2a wn_c2b wn_c2c wn_gul wn_mark wn_photo_talk wn_c3a wn_c3b wn_walk_offer wn_c4 wn_c4a wn_c4b wn_c4c wn_contact wn2_morning wn2_morning_a wn2_morning_b wn2_morning_c wn2_call_friend wn2_friend_c1a wn2_friend_c1b wn2_friend_c5a wn2_friend_c5n wn2_plate wn2_lab wn2_lab_arrival wn2_lab_mark wn2_c6a wn2_c6b wn2_studio wn2_studio_old wn2_studio_q wn2_studio_confession wn2_studio_c4a wn2_studio_c4b wn2_studio_c4c wn2_studio_close wn2_choice7 wn2_c7a wn2_c7b wn2_c7c wn2_c7stay wn2_c7leave wn2_pool wn2_home`},
  'midnight-pulse':{

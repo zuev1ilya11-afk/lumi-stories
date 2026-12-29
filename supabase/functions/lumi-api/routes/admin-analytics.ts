@@ -8,6 +8,7 @@ const EPISODES = [
   'house-of-black-roses-s2-e1',
   'memory-for-two-s1-e1',
   'memory-for-two-s1-e2',
+  'memory-for-two-s1-e3',
   'midnight-pulse-s1-e1',
   'midnight-pulse-s1-e2',
   'white-noise-s1-e1',

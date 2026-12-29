@@ -1,6 +1,6 @@
 // @vitest-environment node
 import {expect,it} from 'vitest';
-import {configuredContinuations,continuationSchemaReady,effectiveContinuations} from '../../supabase/functions/lumi-api/continuation-release';
+import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled} from '../../supabase/functions/lumi-api/continuation-release';
 import {saleReady,SEASON_PRICE_CATALOG} from '../../supabase/functions/lumi-api/season-pricing-catalog';
 import {WN_E1,WN_E2,validWnE2,verifiedWnE1Terminal,whiteNoiseE2Guard} from '../../supabase/functions/_shared/whiteNoise/contract';
 import {seasonEntitlement,seasonPurchaseEligible,seasonAccess,seasonProductId} from '../../supabase/functions/lumi-api/routes/payments';
@@ -11,9 +11,9 @@ import type {Progress,Player} from '../../supabase/functions/_shared/repository'
 import type {StarPaymentStore} from '../../supabase/functions/_shared/payments';
 const first:Progress={playerId:'p',storyId:'white-noise',seasonId:'season-1',episodeId:WN_E1,sceneId:'wn_end',flags:{wn_c1:'A',wn_c2:'A',wn_c3:'A',wn_c4:'A',wn_c5:'A'},junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,updatedAt:'2026-12-29T00:00:00Z'};
 const next:Progress={...first,episodeId:WN_E2,sceneId:'wn2_morning'};
-it('requires both WN migrations and exact explicit release opt in, not Roses',async()=>{
- expect(configuredContinuations(()=>undefined)).toEqual({whiteNoiseS1E2:false});
- expect(configuredContinuations(key=>key==='LUMI_ROSES_S2_CONTINUATION_ENABLED'?'true':undefined)).toEqual({whiteNoiseS1E2:false});
+it('preserves the live WN default while still requiring exact migration readiness, not Roses',async()=>{
+ expect(configuredContinuations(()=>undefined)).toEqual({whiteNoiseS1E2:true});
+ expect(configuredContinuations(key=>key==='LUMI_ROSES_S2_CONTINUATION_ENABLED'?'true':undefined)).toEqual({whiteNoiseS1E2:true});
  const explicit=configuredContinuations(()=> 'true');
  expect(effectiveContinuations(explicit,false)).toEqual({whiteNoiseS1E2:false});
  expect(effectiveContinuations(explicit,true)).toEqual({whiteNoiseS1E2:true});
@@ -63,4 +63,11 @@ it('WN E2 analytics sees starts/finishes without adding Roses S2E2 or first chap
  expect(report.episodes.find(e=>e.episodeId==='white-noise-s1-e2')).toMatchObject({started:1,finished:1});
  expect(report.episodes.find(e=>e.episodeId==='house-of-black-roses-s2-e2')).toBeUndefined();
  expect(report.total.startedFirst).toBe(0);
+});
+
+it('stages only Memory E3 closed; explicit opt-in cannot reset the active WN release',()=>{
+ expect(memoryE3ReleaseEnabled(()=>undefined)).toBe(false);
+ expect(memoryE3ReleaseEnabled(key=>key==='LUMI_MEMORY_E3_ENABLED'?'true':undefined)).toBe(true);
+ expect(memoryE3ReleaseEnabled(()=> 'false')).toBe(false);
+ expect(configuredContinuations(key=>key==='LUMI_MEMORY_E3_ENABLED'?'false':undefined)).toEqual({whiteNoiseS1E2:true});
 });

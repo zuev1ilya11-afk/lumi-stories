@@ -310,13 +310,13 @@ test('library shows actual published counts and opens all five stories without c
   await page.goto('/');
   await page.getByRole('button',{name:'Истории',exact:true}).click();
   const library=page.getByRole('region',{name:'Истории'});
-  await expect(library).toContainText('5 историй · 18 эпизодов');
+  await expect(library).toContainText('5 историй · 19 эпизодов');
   const current=page.getByRole('button',{name:'Открыть историю «Последний онлайн»'});
   await expect(current).toHaveAttribute('data-reading','true');
   await expect(current).toContainText('Эпизод 2');
   await expect(current).toContainText('Продолжить');
   await expect(library.locator('[data-reading="true"]')).toHaveCount(1);
-  await expect(page.getByRole('button',{name:'Открыть историю «Память на двоих»'})).toContainText('2 эпизода');
+  await expect(page.getByRole('button',{name:'Открыть историю «Память на двоих»'})).toContainText('3 эпизода');
   await library.locator('img').evaluateAll(imgs=>Promise.all(imgs.map(img=>(img as HTMLImageElement).decode())));
   const nav=await page.getByRole('navigation').boundingBox();
   for(const card of await library.locator('.lumi-story-card').all()){
@@ -352,7 +352,7 @@ test('cold library never assumes other stories unread; Roses resumes and an unpr
   await page.goto('/');
   const library=page.getByRole('region',{name:'Истории'});
   await page.getByRole('button',{name:'Истории',exact:true}).click();
-  await expect(library).toContainText('5 историй · 18 эпизодов');
+  await expect(library).toContainText('5 историй · 19 эпизодов');
   await expect(library).not.toContainText('Не начато');
   await expect(library.locator('[data-reading="true"]')).toHaveCount(0);
   await page.getByRole('button',{name:'Открыть историю «Дом чёрных роз»'}).click();
@@ -364,7 +364,7 @@ test('cold library never assumes other stories unread; Roses resumes and an unpr
   await page.getByRole('button',{name:'Истории',exact:true}).click();
   await page.getByRole('button',{name:'Открыть историю «Память на двоих»'}).click();
   await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',pilot.storyId);
-  await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(3);
+  await expect(page.locator('.lumi-episode[data-state=planned]')).toHaveCount(2);
   await expect(page.getByText(/Полный сезон —/)).toHaveCount(0);
   await expect(page.locator('[data-episode-id="memory-for-two-s1-e1"]')).toContainText('Завершён');
   await page.getByRole('button',{name:'Назад',exact:true}).click();
