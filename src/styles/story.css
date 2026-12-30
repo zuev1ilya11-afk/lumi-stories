@@ -373,3 +373,99 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
   & .lumi-dialogue { min-height: 124px; padding-block: 10px 1px; }
   & .lumi-dialogue p { margin-block: 0; font-size: .9rem; line-height: 1.35; }
 }
+/* Verified RU compact viewport framing. Recheck actual graph + 4 locales before release. */
+@media(max-height:650px){
+  .lumi-story[data-scene-id="br2e4_start"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/start.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_start"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/start.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_start"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/start.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_yard"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/yard-pair.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_yard"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/yard-lookback.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_yard"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/yard-pair.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_evidence_gate"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-evening-evidence.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_evidence_gate"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:33%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_evidence_copy"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-evening-copy.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_evidence_copy"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-evening-backup.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_evidence_copy"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:33%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_evidence_remove"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-evening-form.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_evidence_remove"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-evening-form.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_evidence_leave"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-evening-memory.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_evidence_leave"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:33%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_evidence_leave"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-evening-memory.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_witness_gate"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/witness-gate.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_witness_log"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/witness-log.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_witness_log"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:33%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_witness_mark"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/witness-mark.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_witness_mark"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:33%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_clock_room"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/clock-drawer.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_clock_room"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/clock-drawing.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_clock_room"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:30%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_clock_room"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/clock-drawing.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_clue_choice"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/clock-drawing.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_clock_clue"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/clock-drawing.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_clock_clue"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/clock-drawing.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_order_clue"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/order-ledger.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_order_clue"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/order-scan.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_invitation"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-invitation.webp"]{object-position:center 25%;}
+  .lumi-story[data-scene-id="br2e4_invitation"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-invitation.webp"]{object-position:center 25%;}
+  .lumi-story[data-scene-id="br2e4_invitation"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-invitation.webp"]{object-position:center 25%;}
+  .lumi-story[data-scene-id="br2e4_choice"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-invitation.webp"]{object-position:center 18%;}
+  .lumi-story[data-scene-id="br2e4_choice"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:55%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_choice"][data-beat-index="0"] .lumi-dialogue{min-height:110px;padding-block:8px 2px;}
+  .lumi-story[data-scene-id="br2e4_choice"][data-beat-index="0"] .lumi-dialogue p{line-height:1.35;margin-block:0;}
+  .lumi-story[data-scene-id="br2e4_choice"][data-beat-index="0"] .lumi-dialogue__footer{min-height:28px;}
+  .lumi-story[data-scene-id="br2e4_adrian_history"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-library-arrival.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_adrian_conflict"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-key-close.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_adrian_conflict"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-key-close.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_adrian_conflict"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-key-close.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_adrian_conflict"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-key-close.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_adrian_boundary"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-boundary-copy.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_adrian_accept"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-holdhands.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_adrian_private"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-private-touch.webp"]{object-position:center 35%;}
+  .lumi-story[data-scene-id="br2e4_adrian_private"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:37%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_adrian_private"][data-beat-index="0"] .lumi-dialogue{min-height:124px;padding-block:8px 2px;}
+  .lumi-story[data-scene-id="br2e4_adrian_private"][data-beat-index="0"] .lumi-dialogue p{line-height:1.35;margin-block:0;}
+  .lumi-story[data-scene-id="br2e4_adrian_private"][data-beat-index="0"] .lumi-dialogue__footer{min-height:28px;}
+  .lumi-story[data-scene-id="br2e4_adrian_morning"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-morning-wake.webp"]{object-position:center 35%;}
+  .lumi-story[data-scene-id="br2e4_adrian_morning"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-morning-wake.webp"]{object-position:center 35%;}
+  .lumi-story[data-scene-id="br2e4_adrian_friend"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/adrian-friend.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_lucian_history"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-arrival.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_lucian_same"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-talk.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_lucian_same"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-talk.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_lucian_prior"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-talk.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_lucian_prior"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-talk.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_lucian_other"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-talk.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_lucian_other"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-talk.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_lucian_new"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-talk.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_lucian_new"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-garden-talk.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_lucian_conflict"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-letter-close.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_lucian_conflict"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-letter-close.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_lucian_conflict"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-letter-close.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_lucian_conflict"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-letter-close.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_lucian_boundary"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-boundary-copy.webp"]{object-position:center 35%;}
+  .lumi-story[data-scene-id="br2e4_lucian_boundary"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:45%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_lucian_boundary"][data-beat-index="0"] .lumi-dialogue{min-height:124px;padding-block:8px 2px;}
+  .lumi-story[data-scene-id="br2e4_lucian_boundary"][data-beat-index="0"] .lumi-dialogue p{line-height:1.35;margin-block:0;}
+  .lumi-story[data-scene-id="br2e4_lucian_boundary"][data-beat-index="0"] .lumi-dialogue__footer{min-height:28px;}
+  .lumi-story[data-scene-id="br2e4_lucian_stay"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-stay.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_lucian_morning"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-morning-wake.webp"]{object-position:center 50%;}
+  .lumi-story[data-scene-id="br2e4_lucian_morning"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-morning-sign.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_lucian_morning"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:33%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_lucian_friend"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/lucian-friend.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_morning"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-proof.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_morning"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-proof.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_morning"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:33%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_morning"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-proof.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_proof_gate"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-proof.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_proof_clock"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/proof-clock-photo.webp"]{object-position:center 65%;}
+  .lumi-story[data-scene-id="br2e4_proof_order"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/proof-order.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_proof_order"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:33%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_proof"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-lock-proof.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_proof"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-lock-proof.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_proof"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-lock-proof.webp"]{object-position:center bottom;}
+  .lumi-story[data-scene-id="br2e4_proof"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:30%;transform:none;}
+  .lumi-story[data-scene-id="br2e4_proof"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-lock-proof.webp"]{object-position:center 60%;}
+  .lumi-story[data-scene-id="br2e4_end"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-door-cliff.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_end"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/cliff-photo.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_end"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-door-cliff.webp"]{object-position:center 55%;}
+  .lumi-story[data-scene-id="br2e4_end"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/archive-door-cliff.webp"]{object-position:center 55%;}
+}

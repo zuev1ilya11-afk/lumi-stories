@@ -42,7 +42,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
   {
     id: 'house-of-black-roses',
     order: 2,
-    additionalPublishedEpisodes: 3,
+    additionalPublishedEpisodes: 4,
     title: 'Дом чёрных роз',
     genre: 'Готическая мистика',
     contentRating: '18+',

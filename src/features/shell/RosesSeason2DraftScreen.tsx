@@ -2,6 +2,8 @@ import {useEffect,useRef,useState} from 'react';
 import {rosesSeason2Request,type RosesS2Action,type RosesS2Snapshot} from '../../api/rosesSeason2Draft';
 import {rosesSeason2ContinuationRequest,continuationMatchesPremiere,type RosesS2ContinuationAction,type RosesS2ContinuationSnapshot} from '../../api/rosesSeason2Continuation';
 import {rosesSeason2Episode3Request,episode3MatchesPredecessor,type RosesS2Episode3Action,type RosesS2Episode3Snapshot} from '../../api/rosesSeason2Episode3';
+import {rosesSeason2Episode4Request,episode4MatchesPredecessor,type RosesS2Episode4Action,type RosesS2Episode4Snapshot} from '../../api/rosesSeason2Episode4';
+import {ROSES_E4_FRONTEND_READY,rosesE4ClientCapability} from './rosesE4Gate';
 import {getPaymentStatus} from '../../api/client';
 import type {PaymentStatusResponse,ProgressDto} from '../../api/types';
 import {tr,useLanguage} from '../../i18n/language';
@@ -21,15 +23,20 @@ type ReadyPremiere=Extract<RosesS2Snapshot,{status:'ready'}>;
 type ScopedPrice=PaymentStatusResponse&{continuationAvailable?:boolean};
 type ReadySecond=Extract<RosesS2ContinuationSnapshot,{status:'ready'}>;
 type ReadyThird=Extract<RosesS2Episode3Snapshot,{status:'ready'}>;
-type Mode='premiere'|'continuation'|'episode3'|'replay-premiere'|'replay-continuation'|'replay-episode3'|'paywall'|null;
+type ReadyFourth=Extract<RosesS2Episode4Snapshot,{status:'ready'}>;
+type Mode='premiere'|'continuation'|'episode3'|'episode4'|'replay-premiere'|'replay-continuation'|'replay-episode3'|'replay-episode4'|'paywall'|null;
 const STORY='house-of-black-roses',SEASON='season-2';
 const rating=getStoryCatalogEntry(STORY).contentRating;
 const access=(v:RosesS2ContinuationSnapshot|null|undefined)=>v?.status==='ready'||v?.status==='eligible';
 const paidOffer=(v:RosesS2ContinuationSnapshot|null,quote:ScopedPrice|null)=>v?.status==='blocked'&&v.reason==='SEASON_REQUIRED'&&quote?.season1Owned===false&&quote.seasonSaleAvailable===true&&quote.continuationAvailable===true&&Number.isSafeInteger(quote.priceStars)&&quote.priceStars>0;
 const runtime=(episode:Episode):StoryRuntime=>({id:STORY,seasonId:SEASON,firstEpisode:episode,episodes:[episode],free:true});
 /** Separate signed progress, immutable E1 finale, server-only continuation entitlement. */
-export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,third,onOpenLibrary,onInitialReady}:{initData:string;onBack():void;premiere:Episode;continuation:Episode;third?:Episode;onOpenLibrary():void;onInitialReady?():void}){
+export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,third,fourth:fourthContent,onOpenLibrary,onInitialReady}:{initData:string;onBack():void;premiere:Episode;continuation:Episode;third?:Episode;fourth?:Episode;onOpenLibrary():void;onInitialReady?():void}){
  const lang=useLanguage(),title=episodeTextVariant(premiere,lang).episode.title,continuationText=episodeTextVariant(continuation,lang).episode;
+ // No canonical E4 bundle is present in this HOLD. A future narrow approved release supplies fourth.
+ const fourth=ROSES_E4_FRONTEND_READY?fourthContent:undefined;
+ const fourthText=fourth?episodeTextVariant(fourth,lang).episode:undefined;
+ const [fourthSnapshot,setFourth]=useState<RosesS2Episode4Snapshot|null>(null),[fourthError,setFourthError]=useState(false),[fourthUncertain,setFourthUncertain]=useState(false),[fourthEnabled,setFourthEnabled]=useState(false);
  const thirdText=third?episodeTextVariant(third,lang).episode:undefined;
  const [thirdSnapshot,setThird]=useState<RosesS2Episode3Snapshot|null>(null),[thirdError,setThirdError]=useState(false),[thirdUncertain,setThirdUncertain]=useState(false);
  const [first,setFirst]=useState<RosesS2Snapshot|null>(null),[second,setSecond]=useState<RosesS2ContinuationSnapshot|null>(null),[quote,setQuote]=useState<ScopedPrice|null>(null);
@@ -42,6 +49,9 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
  const finishedSecond=firstCompleted&&second?.status==='ready'&&second.completed?second:null;
  const thirdCompleted=thirdSnapshot?.status==='ready'&&thirdSnapshot.completed;
  const thirdAccessible=!!third&&!!finishedSecond&&(thirdSnapshot?.status==='eligible'||thirdSnapshot?.status==='ready');
+ const finishedThird=finishedSecond&&thirdSnapshot?.status==='ready'&&thirdSnapshot.completed?thirdSnapshot:null;
+ const fourthCompleted=fourthSnapshot?.status==='ready'&&fourthSnapshot.completed;
+ const fourthAccessible=!!fourth&&!!finishedThird&&fourthEnabled&&(fourthSnapshot?.status==='eligible'||fourthSnapshot?.status==='ready');
  const purchasable=firstCompleted&&paidOffer(second,quote);
  useEffect(()=>{if(first||firstError)onInitialReady?.();},[first,firstError,onInitialReady]);
  function validateFirst(v:RosesS2Snapshot){
@@ -59,6 +69,20 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
   const v=validateThird(await rosesSeason2Episode3Request(initData,undefined,signal),frozen.current);
   if(mounted.current&&!signal?.aborted){setThird(v);setThirdUncertain(false);if(v.status==='blocked')setMode(m=>m==='episode3'||m==='replay-episode3'?null:m);}return v;
  }
+ function validateFourth(v:RosesS2Episode4Snapshot,frozen:ProgressDto){
+  if(!fourth)throw Error('ROSES_E4_NOT_AVAILABLE');
+  if(v.status==='ready'){progressFromDto(v.origin,fourth);progressFromDto(v.current,fourth);if(v.origin.sceneId!==fourth.startSceneId||!episode4MatchesPredecessor(v.origin,frozen)||v.completed!==(getScene(fourth,v.current.sceneId).kind==='terminal'))throw Error('ROSES_S2_EPISODE4_INVALID');}return v;
+ }
+ async function refreshFourth(frozen:ReadyThird,signal?:AbortSignal){
+  if(!fourth||!frozen.completed)throw Error('ROSES_S2_THIRD_REQUIRED');
+  const payment=await getPaymentStatus(initData,STORY,SEASON);
+  if(!mounted.current||signal?.aborted)return null;
+  if(!rosesE4ClientCapability(payment.episode4ContinuationAvailable,payment.season1Owned,payment.storyId,payment.seasonId)){
+    setFourthEnabled(false);setFourth(null);setFourthUncertain(false);setMode(m=>m==='episode4'||m==='replay-episode4'?null:m);return null;
+  }
+  const v=validateFourth(await rosesSeason2Episode4Request(initData,undefined,signal),frozen.current);
+  if(mounted.current&&!signal?.aborted){setFourthEnabled(true);setFourth(v);setFourthUncertain(false);if(v.status==='blocked')setMode(m=>m==='episode4'||m==='replay-episode4'?null:m);}return v;
+ }
  function updateSecond(v:RosesS2ContinuationSnapshot){setSecond(v);setSecondUncertain(false);if(!access(v))setMode(m=>m==='continuation'||m==='replay-continuation'?null:m);}
  async function refreshSecond(frozen:ReadyPremiere,signal?:AbortSignal){
   if(!frozen.completed)throw Error('ROSES_S2_FIRST_REQUIRED');
@@ -71,7 +95,8 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
  useEffect(()=>{mounted.current=true;const abort=new AbortController();rosesSeason2Request(initData,undefined,abort.signal).then(v=>{if(!abort.signal.aborted){setFirst(validateFirst(v));setFirstUncertain(false);}}).catch(()=>{if(!abort.signal.aborted)setFirstError(true)});return()=>{mounted.current=false;abort.abort();};},[initData]);
  useEffect(()=>{if(!finished){setSecond(null);setQuote(null);return;}const abort=new AbortController();setSecondError(false);void refreshSecond(finished,abort.signal).catch(()=>{if(!abort.signal.aborted)setSecondError(true)});return()=>abort.abort();},[initData,finished?.revision]);
  useEffect(()=>{if(!third||!finishedSecond){setThird(null);setThirdError(false);return;}const abort=new AbortController();setThirdError(false);void refreshThird(finishedSecond,abort.signal).catch(()=>{if(!abort.signal.aborted)setThirdError(true)});return()=>abort.abort();},[initData,third?.id,finishedSecond?.revision]);
- function enter(m:'premiere'|'continuation'|'episode3',snapshot:ReadyPremiere|ReadySecond|ReadyThird){setMode(m);void trackEvent('episode_started',{episodeId:snapshot.current.episodeId,sceneId:snapshot.current.sceneId});}
+ useEffect(()=>{if(!fourth||!finishedThird){setFourth(null);setFourthError(false);setFourthEnabled(false);return;}const abort=new AbortController();setFourthError(false);void refreshFourth(finishedThird,abort.signal).catch(()=>{if(!abort.signal.aborted){setFourthEnabled(false);setFourthError(true);setFourthUncertain(true);}});return()=>abort.abort();},[initData,fourth?.id,finishedThird?.revision]);
+ function enter(m:'premiere'|'continuation'|'episode3'|'episode4',snapshot:ReadyPremiere|ReadySecond|ReadyThird|ReadyFourth){setMode(m);void trackEvent('episode_started',{episodeId:snapshot.current.episodeId,sceneId:snapshot.current.sceneId});}
  async function performFirst(action?:RosesS2Action,open=false){
   if(lock.current)return;if(action&&action.kind!=='start'&&(!first||first.status!=='ready'||first.completed||firstUncertain))throw Error('ROSES_S2_FIRST_BLOCKED');
   lock.current=true;setBusy(true);setFirstError(false);
@@ -95,6 +120,14 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
   catch{if(action)try{await refreshThird(finishedSecond);}catch{if(mounted.current)setThirdUncertain(true);}else if(mounted.current)setThirdUncertain(true);if(mounted.current)setThirdError(true);if(action)throw Error('ROSES_S2_EPISODE3_SAVE_UNCERTAIN');}
   finally{lock.current=false;if(mounted.current)setBusy(false);}
  }
+ async function performFourth(action?:RosesS2Episode4Action,open=false){
+  if(lock.current)return;if(!fourth||!finishedThird)throw Error('ROSES_S2_THIRD_REQUIRED');
+  if(action&&(fourthUncertain||!fourthAccessible||action.kind!=='start'&&(fourthSnapshot?.status!=='ready'||fourthSnapshot.completed)))throw Error('ROSES_S2_EPISODE4_BLOCKED');
+  lock.current=true;setBusy(true);setFourthError(false);
+  try{if(!action){await refreshFourth(finishedThird);return;}const v=validateFourth(await rosesSeason2Episode4Request(initData,action),finishedThird.current);if(v.status!=='ready'||(action.kind!=='start'&&v.revision!==action.revision+1))throw Error('ROSES_E4_INVALID_REVISION');if(mounted.current){setFourth(v);setFourthUncertain(false);if(open)enter('episode4',v);}}
+  catch{if(action)try{await refreshFourth(finishedThird);}catch{if(mounted.current)setFourthUncertain(true);}else if(mounted.current)setFourthUncertain(true);if(mounted.current)setFourthError(true);if(action)throw Error('ROSES_S2_EPISODE4_SAVE_UNCERTAIN');}
+  finally{lock.current=false;if(mounted.current)setBusy(false);}
+ }
  async function refreshOwnership():Promise<boolean>{
   if(!finished)return false;setSecondError(false);
   try{const result=await refreshSecond(finished);if(access(result.snapshot))return true;if(result.payment?.season1Owned)throw Error('ROSES_S2_CONTINUATION_PENDING');return false;}
@@ -103,11 +136,13 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
  function launchFirst(){if(first?.status==='eligible')void performFirst({kind:'start'},true).catch(()=>undefined);else if(first?.status==='ready'&&!firstUncertain)enter('premiere',first);}
  async function launchSecond(){if(!firstCompleted||secondUncertain)return;if(second?.status==='eligible')await performSecond({kind:'start'},true);else if(second?.status==='ready')enter('continuation',second);else if(purchasable)setMode('paywall');}
  async function launchThird(){if(!thirdAccessible||thirdUncertain)return;if(thirdSnapshot?.status==='eligible')await performThird({kind:'start'},true);else if(thirdSnapshot?.status==='ready')enter('episode3',thirdSnapshot);}
+ async function launchFourth(){if(!fourthAccessible||fourthUncertain)return;if(fourthSnapshot?.status==='eligible')await performFourth({kind:'start'},true);else if(fourthSnapshot?.status==='ready')enter('episode4',fourthSnapshot);}
  function exit(){setMode(null);}
  const saveError=(retry:()=>void)=><aside className="lumi-save-error" role="alert">{tr('Не удалось сохранить.')}<button type="button" onClick={retry}>{tr('Повторить')}</button></aside>;
  if(mode==='replay-premiere'&&finished)return <RereadScreen story={runtime(premiere)} canonical={progressFromDto(finished.current,premiere)} origin={progressFromDto(finished.origin,premiere)} onExit={exit}/>;
  if(mode==='replay-continuation'&&finished&&second?.status==='ready'&&second.completed&&!secondUncertain)return <RereadScreen story={runtime(continuation)} canonical={progressFromDto(second.current,continuation)} origin={progressFromDto(second.origin,continuation)} onExit={exit}/>;
  if(mode==='replay-episode3'&&third&&finishedSecond&&thirdSnapshot?.status==='ready'&&thirdSnapshot.completed&&!thirdUncertain)return <RereadScreen story={runtime(third)} canonical={progressFromDto(thirdSnapshot.current,third)} origin={progressFromDto(thirdSnapshot.origin,third)} onExit={exit}/>;
+ if(mode==='replay-episode4'&&fourth&&finishedThird&&fourthAccessible&&fourthSnapshot?.status==='ready'&&fourthSnapshot.completed&&!fourthUncertain)return <RereadScreen story={runtime(fourth)} canonical={progressFromDto(fourthSnapshot.current,fourth)} origin={progressFromDto(fourthSnapshot.origin,fourth)} onExit={exit}/>;
  if(mode==='premiere'&&first?.status==='ready'){
   const p=progressFromDto(first.current,premiere);
   return <div data-reader-season="season-2" data-reader-episode={premiere.id}><StoryScreen storyId={STORY} seasonId={SEASON} episode={premiere} sceneId={p.sceneId} state={p.storyState} disabled={busy||firstUncertain} onChoose={id=>performFirst({kind:'choose',choiceId:id,revision:first.revision})} onAdvance={()=>performFirst({kind:'advance',revision:first.revision})} onMenu={exit} onOpenLibrary={onOpenLibrary} analytics nextEpisode={continuationText} onNextEpisode={launchSecond} season1Owned={secondAccessible} seasonSaleAvailable={purchasable} season1PriceStars={purchasable?quote!.priceStars:0} onRefreshOwnership={refreshOwnership}/>{firstError&&saveError(()=>void performFirst())}{secondError&&<aside className="lumi-save-error" role="alert">{tr('Не удалось загрузить историю.')}<button type="button" onClick={()=>void performSecond()}>{tr('Повторить')}</button></aside>}</div>;
@@ -118,7 +153,11 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
  }
  if(mode==='episode3'&&third&&finishedSecond&&thirdSnapshot?.status==='ready'){
   const p=progressFromDto(thirdSnapshot.current,third);
-  return <div data-reader-season="season-2" data-reader-episode={third.id}><StoryScreen storyId={STORY} seasonId={SEASON} episode={third} sceneId={p.sceneId} state={p.storyState} disabled={busy||thirdUncertain} onChoose={id=>performThird({kind:'choose',choiceId:id,revision:thirdSnapshot.revision})} onAdvance={()=>performThird({kind:'advance',revision:thirdSnapshot.revision})} onMenu={exit} onOpenLibrary={onOpenLibrary} season1Owned analytics/>{thirdError&&saveError(()=>void performThird())}</div>;
+  return <div data-reader-season="season-2" data-reader-episode={third.id}><StoryScreen storyId={STORY} seasonId={SEASON} episode={third} sceneId={p.sceneId} state={p.storyState} disabled={busy||thirdUncertain} onChoose={id=>performThird({kind:'choose',choiceId:id,revision:thirdSnapshot.revision})} onAdvance={()=>performThird({kind:'advance',revision:thirdSnapshot.revision})} onMenu={exit} onOpenLibrary={onOpenLibrary} season1Owned analytics nextEpisode={fourthAccessible?fourthText:undefined} onNextEpisode={fourthAccessible?launchFourth:undefined}/>{thirdError&&saveError(()=>void performThird())}</div>;
+ }
+ if(mode==='episode4'&&fourth&&finishedThird&&fourthAccessible&&fourthSnapshot?.status==='ready'){
+  const p=progressFromDto(fourthSnapshot.current,fourth);
+  return <div data-reader-season="season-2" data-reader-episode={fourth.id}><StoryScreen storyId={STORY} seasonId={SEASON} episode={fourth} sceneId={p.sceneId} state={p.storyState} disabled={busy||fourthUncertain} onChoose={id=>performFourth({kind:'choose',choiceId:id,revision:fourthSnapshot.revision})} onAdvance={()=>performFourth({kind:'advance',revision:fourthSnapshot.revision})} onMenu={exit} onOpenLibrary={onOpenLibrary} season1Owned analytics/>{fourthError&&saveError(()=>void performFourth())}</div>;
  }
  if(mode==='paywall'&&finished&&purchasable)return <PrototypePaywall storyId={STORY} seasonId={SEASON} episodeId={premiere.id} sceneId={finished.current.sceneId} episodeNumber={1} nextEpisodeTitle={continuationText.title} imageSrc={publicAsset('assets/house-of-black-roses/season-2/ep1/ash-rose.webp')} priceStars={quote!.priceStars} onPurchased={async()=>{if(!await refreshOwnership())throw Error('ROSES_S2_CONTINUATION_PENDING');exit();}} onMenu={exit}/>;
  const firstState=firstCompleted?'completed':first?.status==='ready'?'current':first?.status==='eligible'?'available':'locked';
@@ -126,27 +165,33 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
  const secondLabel=secondCompleted?tr('Завершён'):secondState==='current'?tr('Текущий эпизод'):secondAccessible?tr('Доступно'):purchasable?tr('Купить за {0} ⭐',quote!.priceStars):!firstCompleted?tr('После Эпизода {0}',1):tr('Покупка скоро');
  const thirdState=thirdCompleted?'completed':thirdAccessible&&thirdSnapshot?.status==='ready'?'current':thirdAccessible?'available':'locked';
  const thirdLabel=thirdCompleted?tr('Завершён'):thirdState==='current'?tr('Текущий эпизод'):thirdAccessible?tr('Доступно'):!secondCompleted?tr('После Эпизода {0}',2):tr('Проверить доступ');
+ const fourthState=fourthCompleted?'completed':fourthAccessible&&fourthSnapshot?.status==='ready'?'current':fourthAccessible?'available':'locked';
+ const fourthLabel=fourthCompleted?tr('Завершён'):fourthState==='current'?tr('Текущий эпизод'):fourthAccessible?tr('Доступно'):!thirdCompleted?tr('После Эпизода {0}',3):tr('Проверить доступ');
  const firstAvailable=first?.status==='ready'||first?.status==='eligible',secondAvailable=secondAccessible||purchasable;
  function rowAction(enabled:boolean,uncertain:boolean,callback:()=>void){return {role:enabled?'button':undefined,tabIndex:enabled?0:undefined,'aria-disabled':enabled?busy||uncertain:undefined,onClick:()=>{if(enabled&&!busy&&!uncertain)callback();},onKeyDown:(e:React.KeyboardEvent)=>{if(enabled&&!busy&&!uncertain&&(e.key==='Enter'||e.key===' ')){e.preventDefault();callback();}}};}
  return <main className="lumi-season lumi-season2" data-story-id={STORY} data-season-id={SEASON}><header className="lumi-topbar lumi-season__topbar"><button className="lumi-icon-button" type="button" onClick={onBack} aria-label={tr('Назад')}>‹</button><strong>LUMI</strong><span>{tr('Сезон 2')}</span></header>
  <section className="lumi-season__hero"><nav className="lumi-season-tabs" aria-label={tr('Выбор сезона')}><button type="button" aria-pressed="false" onClick={onBack}>{tr('Сезон 1')}</button><button type="button" aria-pressed="true" disabled>{tr('Сезон 2')}</button></nav>
- <div className="lumi-season__feature"><img className="lumi-season__cover" alt="" src={publicAsset('assets/house-of-black-roses/season-2/ep1/ash-rose.webp')}/><div className="lumi-season__identity"><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h1 aria-label={rating?tr('Дом чёрных роз'):undefined} aria-describedby={rating?'lumi-roses-s2-rating':undefined}>{tr('Дом чёрных роз')} {rating&&<span id="lumi-roses-s2-rating" className="lumi-content-rating" aria-label={`${tr('Возрастная категория')} ${rating}`}>{rating}</span>}</h1><p className="lumi-season__genre">{secondCompleted&&thirdText?thirdText.title:firstCompleted?continuationText.title:title}</p><p className="lumi-season__meta">{tr('Эпизод 1 — бесплатно')}</p></div></div><p className="lumi-season__description">{tr('История продолжается с проверенного финала первого сезона. Его прогресс и покупки не меняются.')}</p>
+ <div className="lumi-season__feature"><img className="lumi-season__cover" alt="" src={publicAsset('assets/house-of-black-roses/season-2/ep1/ash-rose.webp')}/><div className="lumi-season__identity"><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h1 aria-label={rating?tr('Дом чёрных роз'):undefined} aria-describedby={rating?'lumi-roses-s2-rating':undefined}>{tr('Дом чёрных роз')} {rating&&<span id="lumi-roses-s2-rating" className="lumi-content-rating" aria-label={`${tr('Возрастная категория')} ${rating}`}>{rating}</span>}</h1><p className="lumi-season__genre">{thirdCompleted&&fourthText?fourthText.title:secondCompleted&&thirdText?thirdText.title:firstCompleted?continuationText.title:title}</p><p className="lumi-season__meta">{tr('Эпизод 1 — бесплатно')}</p></div></div><p className="lumi-season__description">{tr('История продолжается с проверенного финала первого сезона. Его прогресс и покупки не меняются.')}</p>
  {!first&&!firstError&&<p role="status">{tr('Загружаем историю…')}</p>}{first?.status==='blocked'&&<p role="status">{tr('Сначала нужен подтверждённый завершённый финал первого сезона.')}</p>}
  {!firstCompleted&&firstAvailable&&<button className="lumi-primary lumi-season__play" type="button" disabled={busy||firstUncertain} onClick={launchFirst}>{first?.status==='ready'?tr('Продолжить'):tr('Начать')} →</button>}
  {firstCompleted&&!second&&!secondError&&<p role="status">{tr('Загружаем историю…')}</p>}
  {firstCompleted&&secondAvailable&&!thirdAccessible&&<button className="lumi-primary lumi-season__play" type="button" disabled={busy||secondUncertain} onClick={()=>void launchSecond().catch(()=>undefined)}>{secondCompleted?tr('Открыть финал'):second?.status==='ready'?tr('Продолжить'):purchasable?tr('Купить за {0} ⭐',quote!.priceStars):tr('Начать')} →</button>}
- {thirdAccessible&&<button className="lumi-primary lumi-season__play" type="button" disabled={busy||thirdUncertain} onClick={()=>void launchThird().catch(()=>undefined)}>{thirdCompleted?tr('Открыть финал'):thirdSnapshot?.status==='ready'?tr('Продолжить'):tr('Начать')} →</button>}
+ {thirdAccessible&&!fourthAccessible&&<button className="lumi-primary lumi-season__play" type="button" disabled={busy||thirdUncertain} onClick={()=>void launchThird().catch(()=>undefined)}>{thirdCompleted?tr('Открыть финал'):thirdSnapshot?.status==='ready'?tr('Продолжить'):tr('Начать')} →</button>}
+ {fourthAccessible&&<button className="lumi-primary lumi-season__play" type="button" disabled={busy||fourthUncertain} onClick={()=>void launchFourth().catch(()=>undefined)}>{fourthCompleted?tr('Открыть финал'):fourthSnapshot?.status==='ready'?tr('Продолжить'):tr('Начать')} →</button>}
+ {fourth&&thirdCompleted&&fourthError&&<div role="alert"><p>{tr('Не удалось загрузить историю.')}</p><button className="lumi-reread-action" type="button" disabled={busy} onClick={()=>void performFourth()}>{tr('Проверить доступ')}</button></div>}
  {third&&secondCompleted&&thirdError&&<div role="alert"><p>{tr('Не удалось загрузить историю.')}</p><button className="lumi-reread-action" type="button" disabled={busy} onClick={()=>void performThird()}>{tr('Проверить доступ')}</button></div>}
  {firstCompleted&&second?.status==='blocked'&&!purchasable&&<p role="status">{tr('Покупка продолжения пока недоступна')}</p>}
  {firstError&&<div role="alert"><p>{tr('Не удалось загрузить историю.')}</p><button className="lumi-reread-action" type="button" disabled={busy} onClick={()=>void performFirst()}>{tr('Повторить')}</button></div>}
  {firstCompleted&&(secondError||second?.status==='blocked'&&!purchasable)&&<div role={secondError?'alert':undefined}>{secondError&&<p>{tr('Не удалось загрузить историю.')}</p>}<button className="lumi-reread-action" type="button" disabled={busy} onClick={()=>void performSecond()}>{tr('Проверить доступ')}</button></div>}</section>
- <section className="lumi-episodes" aria-label={tr('Эпизоды сезона')}><header className="lumi-episodes__heading"><div><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h2>{tr('Эпизоды')}</h2></div><p>{tr('{0} из {1} прочитано',Number(firstCompleted)+Number(!!secondCompleted)+Number(!!thirdCompleted),third?3:2)}</p></header>
- <div className="lumi-episodes__progress" aria-hidden="true"><span data-completed={firstCompleted}/><span data-completed={!!secondCompleted}/>{third&&<span data-completed={!!thirdCompleted}/>}</div>
+ <section className="lumi-episodes" aria-label={tr('Эпизоды сезона')}><header className="lumi-episodes__heading"><div><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h2>{tr('Эпизоды')}</h2></div><p>{tr('{0} из {1} прочитано',Number(firstCompleted)+Number(!!secondCompleted)+Number(!!thirdCompleted)+Number(!!fourthCompleted),fourth?4:third?3:2)}</p></header>
+ <div className="lumi-episodes__progress" aria-hidden="true"><span data-completed={firstCompleted}/><span data-completed={!!secondCompleted}/>{third&&<span data-completed={!!thirdCompleted}/>} {fourth&&<span data-completed={!!fourthCompleted}/>}</div>
  <article className={`lumi-episode${firstAvailable?'':' lumi-episode--locked'}`} data-episode-id={premiere.id} data-state={firstState} {...rowAction(firstAvailable,firstUncertain,launchFirst)} aria-label={firstAvailable?tr('Эпизод {0}: {1}. {2}',1,title,firstCompleted?tr('Открыть финал'):tr('Продолжить')):undefined}><span className="lumi-episode__number">01</span><div><strong>{title}</strong><small>{firstCompleted?tr('Завершён'):first?.status==='ready'?tr('Текущий эпизод'):firstAvailable?tr('Бесплатно'):tr('После завершения первого сезона')}</small></div><span aria-hidden="true">{firstAvailable?(firstCompleted?'✓':'›'):'⌑'}</span></article>
  {firstCompleted&&<button className="lumi-reread-action" type="button" disabled={busy||firstUncertain} onClick={()=>setMode('replay-premiere')}>{tr('Перечитать — Эпизод {0}',1)} ↻</button>}
  <article className={`lumi-episode${secondAvailable?'':' lumi-episode--locked'}`} data-episode-id={continuation.id} data-state={secondState} {...rowAction(secondAvailable,secondUncertain,()=>void launchSecond().catch(()=>undefined))} aria-label={secondAvailable?tr('Эпизод {0}: {1}. {2}',2,continuationText.title,secondLabel):undefined}><span className="lumi-episode__number">02</span><div><strong>{continuationText.title}</strong><small>{secondLabel}</small></div><span aria-hidden="true">{secondAvailable?(secondCompleted?'✓':'›'):'⌑'}</span></article>
  {secondCompleted&&secondAccessible&&<button className="lumi-reread-action" type="button" disabled={busy||secondUncertain} onClick={()=>setMode('replay-continuation')}>{tr('Перечитать — Эпизод {0}',2)} ↻</button>}
  {third&&thirdText&&<article className={`lumi-episode${thirdAccessible?'':' lumi-episode--locked'}`} data-episode-id={third.id} data-state={thirdState} {...rowAction(thirdAccessible,thirdUncertain,()=>void launchThird().catch(()=>undefined))} aria-label={thirdAccessible?tr('Эпизод {0}: {1}. {2}',3,thirdText.title,thirdLabel):undefined}><span className="lumi-episode__number">03</span><div><strong>{thirdText.title}</strong><small>{thirdLabel}</small></div><span aria-hidden="true">{thirdAccessible?(thirdCompleted?'✓':'›'):'⌑'}</span></article>}
  {thirdCompleted&&thirdAccessible&&<button className="lumi-reread-action" type="button" disabled={busy||thirdUncertain} onClick={()=>setMode('replay-episode3')}>{tr('Перечитать — Эпизод {0}',3)} ↻</button>}
- <UpcomingSeasonEpisodes storyId={STORY} published={third?3:2}/></section></main>;
+ {fourth&&fourthText&&<article className={`lumi-episode${fourthAccessible?'':' lumi-episode--locked'}`} data-episode-id={fourth.id} data-state={fourthState} {...rowAction(fourthAccessible,fourthUncertain,()=>void launchFourth().catch(()=>undefined))} aria-label={fourthAccessible?tr('Эпизод {0}: {1}. {2}',4,fourthText.title,fourthLabel):undefined}><span className="lumi-episode__number">04</span><div><strong>{fourthText.title}</strong><small>{fourthLabel}</small></div><span aria-hidden="true">{fourthAccessible?(fourthCompleted?'✓':'›'):'⌑'}</span></article>}
+ {fourthCompleted&&fourthAccessible&&<button className="lumi-reread-action" type="button" disabled={busy||fourthUncertain} onClick={()=>setMode('replay-episode4')}>{tr('Перечитать — Эпизод {0}',4)} ↻</button>}
+ <UpcomingSeasonEpisodes storyId={STORY} published={fourth?4:third?3:2}/></section></main>;
 }

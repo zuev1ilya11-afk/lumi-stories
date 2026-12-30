@@ -129,7 +129,7 @@ it('shows published episode counts, genres and only the active story progress in
   render(<StartScreen onStart={vi.fn()} onOpenStory={vi.fn()} hasProgress currentStoryId="house-of-black-roses" currentEpisodeId="house-of-black-roses-s1-e3" />);
   fireEvent.click(screen.getByRole('button', { name: 'Истории' }));
   const library = screen.getByRole('region', { name: 'Истории' });
-  expect(library).toHaveTextContent('5 историй · 23 эпизода');
+  expect(library).toHaveTextContent('5 историй · 24 эпизода');
   const whiteNoise = screen.getByRole('button', { name: 'Открыть историю «Белый шум»' });
   expect(whiteNoise.closest('.lumi-bookshelf')).toHaveTextContent('18+');
   expect(whiteNoise).toHaveTextContent('2 эпизода');
@@ -139,7 +139,7 @@ it('shows published episode counts, genres and only the active story progress in
   expect(library.querySelectorAll('.lumi-content-rating')).toHaveLength(2);
   expect(current).toHaveTextContent('Эпизод 3');
   expect(current).toHaveTextContent('Продолжить');
-  expect(current.closest('.lumi-bookshelf')).toHaveTextContent('8 эпизодов');
+  expect(current.closest('.lumi-bookshelf')).toHaveTextContent('9 эпизодов');
   expect(current).toHaveTextContent('5 эпизодов');
   expect(current).toHaveAttribute('data-reading','true');
   const pilot = screen.getByRole('button', {name:'Открыть историю «Память на двоих»'});
@@ -217,4 +217,4 @@ it('performs one short book-opening animation, cancels navigation on tab change,
   } finally {vi.useRealTimers();}
 });
 
-it('counts White Noise chapter three only after the explicit release capability',()=>{render(<StartScreen onStart={vi.fn()} whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 24 эпизода');expect(screen.getByRole('button',{name:'Открыть историю «Белый шум»'})).toHaveTextContent('3 эпизода');});
+it('counts White Noise chapter three only after the explicit release capability',()=>{render(<StartScreen onStart={vi.fn()} whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 25 эпизодов');expect(screen.getByRole('button',{name:'Открыть историю «Белый шум»'})).toHaveTextContent('3 эпизода');});

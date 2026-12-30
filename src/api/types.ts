@@ -37,6 +37,9 @@ export type PaymentStatusResponse = {
   /** Optional staged-release capability for selected continuations. */
   continuationAvailable?:boolean;
   whiteNoiseE3Available?:boolean;
+  episode4ContinuationAvailable?:boolean;
+  storyId?:string;
+  seasonId?:string;
   seasonSaleAvailable?:boolean;
   priceStars: number;
   episodeRewindPriceStars?: number;

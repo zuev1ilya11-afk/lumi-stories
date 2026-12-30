@@ -6,16 +6,17 @@ import s2E2Raw from '../content/last-online/season-2/episode-2.json';
 import rosesS2Raw from '../content/house-of-black-roses/season-2/episode-1.json';
 import rosesS2E2Raw from '../content/house-of-black-roses/season-2/episode-2.json';
 import rosesS2E3Raw from '../content/house-of-black-roses/season-2/episode-3.json';
+import rosesS2E4Raw from '../content/house-of-black-roses/season-2/episode-4.json';
 import {parseEpisode} from '../story/schema';
 describe('editorial preview completeness',()=>{
  const approved=import.meta.glob<EpisodeTranslation>('./approved/*.json',{eager:true,import:'default'});
  const previews=import.meta.glob<EpisodeTranslation>('./preview/*.json',{eager:true,import:'default'});
  const packs=Object.keys(approved).length?approved:previews;
- if(Object.keys(approved).length)it('release contains all 72 language packs',()=>expect(Object.keys(approved)).toHaveLength(72));
+ if(Object.keys(approved).length)it('release contains all 75 language packs',()=>expect(Object.keys(approved)).toHaveLength(75));
  it('source graph count is stable',()=>expect(getStoryRuntime('last-online').firstEpisode.scenes.length).toBe(44));
  for(const [path,pack] of Object.entries(packs)){
   it(path+' preserves all canonical graph and text field IDs',()=>{
-   const source=pack.episodeId==='house-of-black-roses-s2-e3'?parseEpisode(rosesS2E3Raw):pack.episodeId==='last-online-s2-e2'?parseEpisode(s2E2Raw):pack.episodeId==='last-online-s2-e1'?parseEpisode(s2Raw):pack.episodeId==='house-of-black-roses-s2-e1'?parseEpisode(rosesS2Raw):pack.episodeId==='house-of-black-roses-s2-e2'?parseEpisode(rosesS2E2Raw):getStoryEpisode(storyIdForEpisode(pack.episodeId),pack.episodeId);
+   const source=pack.episodeId==='house-of-black-roses-s2-e4'?parseEpisode(rosesS2E4Raw):pack.episodeId==='house-of-black-roses-s2-e3'?parseEpisode(rosesS2E3Raw):pack.episodeId==='last-online-s2-e2'?parseEpisode(s2E2Raw):pack.episodeId==='last-online-s2-e1'?parseEpisode(s2Raw):pack.episodeId==='house-of-black-roses-s2-e1'?parseEpisode(rosesS2Raw):pack.episodeId==='house-of-black-roses-s2-e2'?parseEpisode(rosesS2E2Raw):getStoryEpisode(storyIdForEpisode(pack.episodeId),pack.episodeId);
    const variant=applyEpisodeTranslation(source,pack);
    expect(Object.keys(pack.strings).sort()).toEqual(Object.keys(extractEpisodeStrings(source)).sort());
    expect(variant.scenes.map(s=>s.id)).toEqual(source.scenes.map(s=>s.id));

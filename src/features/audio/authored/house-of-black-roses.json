@@ -1283,6 +1283,354 @@
     },
     "br2e3_lucian_morning_callback": {
       "ambient": "rain-indoor"
+    },
+    "br2e4_start": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_yard": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_outside": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_evidence_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_evidence_copy": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_evidence_remove": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_evidence_leave": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_witness_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_witness_log": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_witness_mark": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_clock_room": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_clue_choice": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_clock_clue": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_order_clue": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_invitation": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_choice": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_adrian_history": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_adrian_same": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_prior": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_other": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_new": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_conflict": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e4_adrian_boundary": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_accept": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_adrian_private": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_adrian_stay": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_morning": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_adrian_rest": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_history": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_lucian_same": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_prior": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_other": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_new": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_conflict": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e4_lucian_boundary": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_lucian_accept": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_lucian_private": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_lucian_stay": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_morning": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e4_lucian_rest": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_independent": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_morning": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_proof_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_proof_clock": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_proof_order": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_proof": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e4_end": {
+      "ambient": null,
+      "beats": {
+        "0": "phone",
+        "1": null,
+        "2": null,
+        "3": null
+      }
     }
   }
 }
