@@ -332,3 +332,13 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
   .lumi-story[data-scene-id^="s2e2_"]:has(.lumi-choice) .lumi-stage-layers[data-cg="true"] .lumi-framing { bottom: 60%; }
   .lumi-story[data-scene-id^="s2e2_"]:has(.lumi-choice) .lumi-story__backdrop[src*="/season-2/ep2/"] { object-fit: cover; object-position: center 30%; }
 }
+/* Roses S2E3 portrait CGs: on a short phone, lower the crop window so the
+   phone, envelope and hands remain above the dialogue card. Full-width art;
+   leave all previous chapters and 390-tall framing untouched. */
+@media (max-height:650px) {
+ .lumi-story[data-scene-id^="br2e3_"] .lumi-story__backdrop:is([src$="/morning-archive-duo.webp"],[src$="/adrian-window-callback.webp"],[src$="/lucian-window-callback.webp"],[src$="/final-door-phone.webp"]) { object-position:center 80%; }
+}
+@media (max-height:650px) {
+ .lumi-story[data-scene-id^="br2e3_"] .lumi-story__backdrop[src$="/morning-archive-duo.webp"] {object-position:center 100%;}
+ .lumi-story[data-scene-id^="br2e3_"] .lumi-story__backdrop[src$="/adrian-window-callback.webp"] {object-position:center 52%;}
+}

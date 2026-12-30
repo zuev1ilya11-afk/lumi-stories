@@ -27,6 +27,8 @@ import { createSeason2Store, handleSeason2 } from './routes/season2.ts';
 import { createRosesSeason2Store, handleRosesSeason2 } from './routes/roses-season2-draft.ts';
 import { createRosesContinuationStore,handleRosesContinuation,verifiedRosesPremiere,createRosesS2Preapproval } from './routes/roses-season2-continuation.ts';
 import {configuredRosesE2,rosesE2SchemaReady} from './roses-continuation-release.ts';
+import {configuredRosesE3,rosesE3SchemaReady,effectiveRosesE3} from './roses-episode3-release.ts';
+import {handleRosesE3,createRosesE3Store} from './routes/roses-season2-episode3-continuation.ts';
 import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled,pulseE3ReleaseEnabled,whiteNoiseE3Configured,whiteNoiseE3Effective,whiteNoiseE3SchemaReady} from './continuation-release.ts';
 import { handleProgress,createWhiteNoiseE2Commit,createWhiteNoiseE3Commit } from './routes/progress.ts';
 import {configuredLastOnlineContinuation,lastOnlineContinuationSchemaReady,effectiveLastOnlineContinuation} from './last-online-continuation-release.ts';
@@ -79,6 +81,7 @@ function runtimePaymentStore(): StarPaymentStore {
 let continuationMigrationReady=false;
 let wnE3SchemaReady=false;
 let rosesMigrationReady=false;
+let rosesE3MigrationReady=false;
 let lastOnlineMigrationReady=false;
 Deno.serve(async (request: Request) => {
   if (request.method === 'OPTIONS') {
@@ -94,15 +97,17 @@ Deno.serve(async (request: Request) => {
   const pulseE3Enabled=pulseE3ReleaseEnabled(name=>Deno.env.get(name));
   const wnE3Configured=whiteNoiseE3Configured(name=>Deno.env.get(name));
   const configuredRoses=configuredRosesE2(name=>Deno.env.get(name));
+  const configuredRoses3=configuredRosesE3(name=>Deno.env.get(name));
   const configuredLastOnline=configuredLastOnlineContinuation(name=>Deno.env.get(name));
   if (url.pathname.endsWith('/health')) {
     let configuredPrice:number|null=null;
-    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,rosesMigrationReady,lastOnlineMigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineContinuationSchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
+    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,rosesMigrationReady,lastOnlineMigrationReady,rosesE3MigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineContinuationSchemaReady(c.supabaseUrl,c.secretKey),rosesE3SchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
     return jsonResponse({
       ok: true,
       memoryE3Enabled,pulseE3Enabled,
       whiteNoiseE3:{configured:wnE3Configured,migrationReady:wnE3SchemaReady,enabled:whiteNoiseE3Effective(wnE3Configured,wnE3SchemaReady,effectiveContinuations(configuredEarly,continuationMigrationReady).whiteNoiseS1E2)},
       rosesContinuation:{migrationReady:rosesMigrationReady,configured:configuredRoses,enabled:configuredRoses&&rosesMigrationReady},
+      rosesS2E3:{configured:configuredRoses3,migrationReady:rosesE3MigrationReady,enabled:effectiveRosesE3(configuredRoses3,rosesE3MigrationReady,configuredRoses&&rosesMigrationReady)},
       earlyContinuations:{migrationReady:continuationMigrationReady,configured:configuredEarly,enabled:effectiveContinuations(configuredEarly,continuationMigrationReady)},
       lastOnlineContinuation:{migrationReady:lastOnlineMigrationReady,configured:configuredLastOnline,enabled:effectiveLastOnlineContinuation(configuredLastOnline,lastOnlineMigrationReady)},
       telegramConfigured: Boolean(botToken),
@@ -127,7 +132,14 @@ Deno.serve(async (request: Request) => {
       const credentials=runtimeCredentials();
       return handleChapterDispatch(request,{
         enabled,operatorSecret,store:createChapterDispatchStore(credentials.supabaseUrl,credentials.secretKey),
-        verify:verifyReleasedChapter,send:(id,text)=>sendChapterTelegramMessage(botToken,id,text),
+        verify:async release=>{
+          if(release.chapterId==='house-of-black-roses-s2-e3'){
+            if(!configuredRoses3||!configuredRoses)return false;
+            const [e2Ready,e3Ready]=await Promise.all([rosesE2SchemaReady(credentials.supabaseUrl,credentials.secretKey),rosesE3SchemaReady(credentials.supabaseUrl,credentials.secretKey)]);
+            if(!effectiveRosesE3(configuredRoses3,e3Ready,configuredRoses&&e2Ready))return false;
+          }
+          return verifyReleasedChapter(release);
+        },send:(id,text)=>sendChapterTelegramMessage(botToken,id,text),
       });
     }catch{return jsonResponse({error:'SERVER_NOT_CONFIGURED'},500);}
   }
@@ -154,6 +166,8 @@ Deno.serve(async (request: Request) => {
   const whiteNoiseE3Enabled=whiteNoiseE3Effective(wnE3Configured,wnE3SchemaReady,whiteNoiseE2Enabled);
   if(!rosesMigrationReady&&configuredRoses)rosesMigrationReady=await rosesE2SchemaReady(credentials.supabaseUrl,credentials.secretKey);
   const rosesS2E2Enabled=configuredRoses&&rosesMigrationReady;
+  if(!rosesE3MigrationReady&&configuredRoses3&&rosesS2E2Enabled)rosesE3MigrationReady=await rosesE3SchemaReady(credentials.supabaseUrl,credentials.secretKey);
+  const rosesS2E3Enabled=effectiveRosesE3(configuredRoses3,rosesE3MigrationReady,rosesS2E2Enabled);
   const readRosesPreview=createRosesSeason2Store(credentials.supabaseUrl,credentials.secretKey).get;
   const hasCompletedRosesS2Preview=async(playerId:string)=>verifiedRosesPremiere(await readRosesPreview(playerId));
   const rosesPreapprove=createRosesS2Preapproval(credentials.supabaseUrl,credentials.secretKey);
@@ -200,6 +214,11 @@ Deno.serve(async (request: Request) => {
   }
 
   const nowSeconds = Math.floor(Date.now() / 1000);
+  if(url.pathname.endsWith('/roses-season2-episode3-continuation')) {
+    return handleRosesE3(request,{enabled:rosesS2E3Enabled,botToken,nowSeconds,repository,readPrevious:createRosesContinuationStore(credentials.supabaseUrl,credentials.secretKey).read,
+      canAccess:async player=>(await seasonEntitlement(player,'house-of-black-roses','season-2',{store:paymentStore,seasonFree:false})).owned,
+      store:createRosesE3Store(credentials.supabaseUrl,credentials.secretKey)});
+  }
   if(url.pathname.endsWith('/roses-season2-continuation')) {
     return handleRosesContinuation(request,{enabled:rosesS2E2Enabled,botToken,nowSeconds,repository,readPreview:readRosesPreview,
       canAccess:async(player)=>(await seasonEntitlement(player,'house-of-black-roses','season-2',{store:paymentStore})).owned,
@@ -265,7 +284,7 @@ Deno.serve(async (request: Request) => {
     nowSeconds,
     ...ACCESS_POLICY,
     whiteNoiseE2Enabled,whiteNoiseE3Enabled,
-    rosesS2E2Enabled,
+    rosesS2E2Enabled,rosesS2E3Enabled,
     hasCompletedRosesS2Preview,
     lastOnlineS2E2Enabled,hasCompletedLastOnlineS2Preview,
     readSeasonPrice,

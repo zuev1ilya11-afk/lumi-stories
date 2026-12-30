@@ -6,9 +6,11 @@ import { Season2Screen } from './features/shell/Season2Screen';
 import { RosesSeason2DraftScreen } from './features/shell/RosesSeason2DraftScreen';
 import rosesDraft from './content/house-of-black-roses/season-2/episode-1.json';
 import rosesContinuation from './content/house-of-black-roses/season-2/episode-2.json';
+import rosesEpisode3 from './content/house-of-black-roses/season-2/episode-3.json';
 import { parseEpisode } from './story/schema';
 const rosesPremiereEpisode=parseEpisode(rosesDraft);
 const rosesContinuationEpisode=parseEpisode(rosesContinuation);
+const rosesThirdEpisode=parseEpisode(rosesEpisode3);
 import { SeasonScreen } from './features/shell/SeasonScreen';
 import { BookOpening, bookOpenDuration, StartScreen, type OpeningBook } from './features/shell/StartScreen';
 import { AdminAnalyticsScreen } from './features/shell/AdminAnalyticsScreen';
@@ -140,7 +142,7 @@ function StoryFrame(props: StoryFrameProps) {
     seasonSaleAvailable={props.seasonSaleAvailable}
     whiteNoiseE3Available={props.whiteNoiseE3Available}
   />;
-  if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
+  if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} third={rosesThirdEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
     storyId={props.storyId}

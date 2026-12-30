@@ -68,6 +68,9 @@ jobs:
         with:
           deno-version: v2.x
 
+      - name: Roses S2 E3 canonical continuation tests
+        run: node --experimental-transform-types --test supabase/functions/_shared/rosesSeason2E3/contract.test.ts supabase/functions/_shared/rosesSeason2E3/route.test.ts
+
       - name: Backend Deno typecheck
         run: deno check supabase/functions/lumi-api/index.ts
 

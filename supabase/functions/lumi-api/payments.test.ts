@@ -987,3 +987,19 @@ Deno.test('Last Online S2 precheckout fails closed without scoped atomic approva
  await handleTelegramWebhook(req(),deps);assert(!approved&&generic===0,'missing callback denied');
  await handleTelegramWebhook(req(),{...deps,approveLastOnlineS2Season:async(o,id)=>o.id===existing.id&&id==='q'});assert(approved&&generic===0,'only scoped callback approves');
 });
+
+Deno.test('Roses E3 status is informational and scoped; E2 entitlement/price/offer unchanged, no E3 product',async()=>{
+ const store=storeMock(order({productId:'season:house-of-black-roses:season-2',status:'paid'}));const deps=paymentDependencies(store);
+ const headers={'X-Telegram-Init-Data':await validInitData()};const req=(storyId:string,seasonId:string)=>new Request('https://example.test/payments/status?storyId='+storyId+'&seasonId='+seasonId,{headers});
+ const scoped={...deps,readSeasonPrice:async()=>199,hasCompletedRosesS2Preview:async()=>true,rosesS2E2Enabled:true};
+ const off=await (await handlePaymentStatus(req('house-of-black-roses','season-2'),{...scoped,rosesS2E3Enabled:false})).json();
+ const on=await (await handlePaymentStatus(req('house-of-black-roses','season-2'),{...scoped,rosesS2E3Enabled:true})).json();
+ assert(off.episode3ContinuationAvailable===false&&on.episode3ContinuationAvailable===true,'independent E3 switch');
+ assert(off.season1Owned===on.season1Owned&&off.season1Owned===true&&off.priceStars===on.priceStars&&off.seasonSaleAvailable===on.seasonSaleAvailable&&on.continuationAvailable===true,'E2 purchase unchanged');
+ const e2off=await (await handlePaymentStatus(req('house-of-black-roses','season-2'),{...scoped,rosesS2E2Enabled:false,rosesS2E3Enabled:true})).json();
+ assert(e2off.episode3ContinuationAvailable===false&&e2off.season1Owned===true&&e2off.seasonSaleAvailable===false,'parent gate and preserved entitlement');
+ const other=await (await handlePaymentStatus(req('last-online','season-1'),{...scoped,rosesS2E3Enabled:true})).json();
+ assert(!Object.hasOwn(other,'episode3ContinuationAvailable'),'E3 flag must not leak other scopes');
+ const invalid=await handleCreateSeasonInvoice(new Request('https://example.test/payments/invoice',{method:'POST',headers,body:JSON.stringify({storyId:'house-of-black-roses',seasonId:'season-2',episodeId:'house-of-black-roses-s2-e3'})}),{...scoped,rosesS2E3Enabled:true});
+ const already=await invalid.json();assert(invalid.status===200&&already.season1Owned===true&&!already.invoiceUrl,'episode hint creates no new invoice for owned S2');
+});

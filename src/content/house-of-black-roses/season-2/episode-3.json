@@ -1,0 +1,2875 @@
+{
+  "id": "house-of-black-roses-s2-e3",
+  "title": "Цена близости",
+  "startSceneId": "br2e3_morning",
+  "requiredSceneIds": [
+    "br2e3_morning",
+    "br2e3_prep_gate",
+    "br2e3_prep_copy",
+    "br2e3_prep_exit",
+    "br2e3_prep_verify",
+    "br2e3_answer_gate",
+    "br2e3_answer_record",
+    "br2e3_answer_refuse",
+    "br2e3_answer_break",
+    "br2e3_answer_unknown",
+    "br2e3_theory",
+    "br2e3_approach",
+    "br2e3_witness",
+    "br2e3_mark",
+    "br2e3_gate",
+    "br2e3_route_gate",
+    "br2e3_adrian",
+    "br2e3_adrian_memory",
+    "br2e3_adrian_kiss_callback",
+    "br2e3_adrian_space_callback",
+    "br2e3_adrian_choice",
+    "br2e3_adrian_near_result",
+    "br2e3_adrian_truth_result",
+    "br2e3_adrian_confession",
+    "br2e3_lucian",
+    "br2e3_lucian_memory",
+    "br2e3_lucian_kiss_callback",
+    "br2e3_lucian_space_callback",
+    "br2e3_lucian_choice",
+    "br2e3_lucian_near_result",
+    "br2e3_lucian_truth_result",
+    "br2e3_lucian_confession",
+    "br2e3_independent",
+    "br2e3_solo_gate",
+    "br2e3_solo_follow",
+    "br2e3_solo_list",
+    "br2e3_solo_neutral",
+    "br2e3_solo_choice",
+    "br2e3_solo_log_result",
+    "br2e3_solo_friends_result",
+    "br2e3_house",
+    "br2e3_house_gate",
+    "br2e3_house_bound",
+    "br2e3_house_test",
+    "br2e3_house_neutral",
+    "br2e3_house_choice",
+    "br2e3_house_boundary_result",
+    "br2e3_house_probe_result",
+    "br2e3_gallery_meet",
+    "br2e3_mirror",
+    "br2e3_witness_gate",
+    "br2e3_witness_check",
+    "br2e3_mark_check",
+    "br2e3_folio",
+    "br2e3_companion_gate",
+    "br2e3_adrian_response",
+    "br2e3_lucian_response",
+    "br2e3_independent_response",
+    "br2e3_house_response",
+    "br2e3_price_choice",
+    "br2e3_price_copy_result",
+    "br2e3_price_remove_result",
+    "br2e3_price_leave_result",
+    "br2e3_exit_gate",
+    "br2e3_exit_witness",
+    "br2e3_exit_mark",
+    "br2e3_exit_companion_gate",
+    "br2e3_exit_adrian",
+    "br2e3_exit_lucian",
+    "br2e3_ending",
+    "br2e3_end"
+  ],
+  "scenes": [
+    {
+      "id": "br2e3_morning",
+      "kind": "narrative",
+      "text": "В том же музейном архиве Эвелин снова открывает сообщение со своим именем. Указанная дата — сегодня. Отметка 23:59 уже знакома. Но почему теперь возле даты стоит её имя?\n\nИзабель: Эвелин, выпей хоть глоток. Руки у тебя ледяные. Потом разберёмся, кто и почему написал это.\n\nЭвелин: Я только что прочитала собственную дату смерти, Изабель. Но это сообщение — ещё не приговор.",
+      "beats": [
+        {
+          "text": "В том же музейном архиве Эвелин снова открывает сообщение со своим именем. Указанная дата — сегодня. Отметка 23:59 уже знакома. Но почему теперь возле даты стоит её имя?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Эвелин, выпей хоть глоток. Руки у тебя ледяные. Потом разберёмся, кто и почему написал это.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep2/archive-isabelle-focus.webp"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Я только что прочитала собственную дату смерти, Изабель. Но это сообщение — ещё не приговор.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep2/archive-evelyn.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/morning-archive-duo.webp"
+      },
+      "nextSceneId": "br2e3_prep_gate"
+    },
+    {
+      "id": "br2e3_prep_gate",
+      "kind": "narrative",
+      "text": "Изабель спрашивает, как они вышли из часовой комнаты. Ей важно, какие доказательства уже защищены от подмены.",
+      "beats": [
+        {
+          "text": "Изабель спрашивает, как они вышли из часовой комнаты. Ей важно, какие доказательства уже защищены от подмены.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+      },
+      "nextSceneId": "br2e3_prep_verify",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_prep_copy",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_plan",
+              "value": "copy"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_prep_exit",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_plan",
+              "value": "exit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_prep_copy",
+      "kind": "narrative",
+      "text": "Резервная копия, отправленная Изабель, пришла в независимый архив в полночь. Отчёт фиксирует именно время получения.\n\nИзабель: Чужой сервер не принадлежит дому. Пока у нас есть хотя бы одна версия, которую мы можем проверить независимо.",
+      "beats": [
+        {
+          "text": "Резервная копия, отправленная Изабель, пришла в независимый архив в полночь. Отчёт фиксирует именно время получения.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Чужой сервер не принадлежит дому. Пока у нас есть хотя бы одна версия, которую мы можем проверить независимо.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/archive-pair.webp"
+      },
+      "nextSceneId": "br2e3_answer_gate"
+    },
+    {
+      "id": "br2e3_prep_exit",
+      "kind": "narrative",
+      "text": "Они вышли через найденный Эвелин запасной выход. Но вчерашнее предупреждение пока лежит только на её телефоне.\n\nЭвелин: Не хочу снова рисковать единственной копией. Сохрани её сейчас.\n\nИзабель: Изабель делает копию сегодня, честно отмечая: доказательства вчерашнего времени получения у них нет.",
+      "beats": [
+        {
+          "text": "Они вышли через найденный Эвелин запасной выход. Но вчерашнее предупреждение пока лежит только на её телефоне.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Не хочу снова рисковать единственной копией. Сохрани её сейчас.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-determined.webp"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Изабель делает копию сегодня, честно отмечая: доказательства вчерашнего времени получения у них нет.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/archive-pair.webp"
+      },
+      "nextSceneId": "br2e3_answer_gate"
+    },
+    {
+      "id": "br2e3_prep_verify",
+      "kind": "narrative",
+      "text": "Они сохраняют всё, что можно подтвердить сейчас. Изабель не заполняет неизвестное догадками.",
+      "beats": [
+        {
+          "text": "Они сохраняют всё, что можно подтвердить сейчас. Изабель не заполняет неизвестное догадками.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+      },
+      "nextSceneId": "br2e3_answer_gate"
+    },
+    {
+      "id": "br2e3_answer_gate",
+      "kind": "narrative",
+      "text": "На обороте музейного плана Изабель чертит две колонки: «доказано» и «возможно». Следующая запись зависит от того, как Эвелин ответила часам.",
+      "beats": [
+        {
+          "text": "На обороте музейного плана Изабель чертит две колонки: «доказано» и «возможно». Следующая запись зависит от того, как Эвелин ответила часам.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-archive.webp"
+      },
+      "nextSceneId": "br2e3_answer_unknown",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_answer_record",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_answer",
+              "value": "record"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_answer_refuse",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_answer",
+              "value": "refuse"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_answer_break",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_answer",
+              "value": "break"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_answer_record",
+      "kind": "narrative",
+      "text": "Эвелин увеличивает снятую в часовой комнате надпись. Слова на старом снимке отличаются от сообщения, появившегося позже.\n\nИзабель: Значит, это не одна неизменная судьба. Оно выбирает слова, которыми проще на нас воздействовать.",
+      "beats": [
+        {
+          "text": "Эвелин увеличивает снятую в часовой комнате надпись. Слова на старом снимке отличаются от сообщения, появившегося позже.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Значит, это не одна неизменная судьба. Оно выбирает слова, которыми проще на нас воздействовать.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/archive-pair.webp"
+      },
+      "nextSceneId": "br2e3_theory"
+    },
+    {
+      "id": "br2e3_answer_refuse",
+      "kind": "narrative",
+      "text": "Эвелин рассказывает о слове «отказ», появившемся после её ответа. Она не давала обещания, но механизм всё равно зарегистрировал решение.\n\nИзабель: Тогда отказ тоже мог стать частью записи. Но запись — не договор.",
+      "beats": [
+        {
+          "text": "Эвелин рассказывает о слове «отказ», появившемся после её ответа. Она не давала обещания, но механизм всё равно зарегистрировал решение.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Тогда отказ тоже мог стать частью записи. Но запись — не договор.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-determined.webp"
+      },
+      "nextSceneId": "br2e3_theory"
+    },
+    {
+      "id": "br2e3_answer_break",
+      "kind": "narrative",
+      "text": "Остановленная стрелка и двигавшееся отражение не могли быть одной и той же физической стрелкой. Изабель просит Эвелин описать это дважды.\n\nЭвелин: Возможно, оно показывает не то, что происходит, а то, что хочет заставить нас сделать.",
+      "beats": [
+        {
+          "text": "Остановленная стрелка и двигавшееся отражение не могли быть одной и той же физической стрелкой. Изабель просит Эвелин описать это дважды.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Возможно, оно показывает не то, что происходит, а то, что хочет заставить нас сделать.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-determined.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+      },
+      "nextSceneId": "br2e3_theory"
+    },
+    {
+      "id": "br2e3_answer_unknown",
+      "kind": "narrative",
+      "text": "Неизвестное остаётся неизвестным. Но одинаковый номер и изменившийся текст сообщения можно проверить независимо.",
+      "beats": [
+        {
+          "text": "Неизвестное остаётся неизвестным. Но одинаковый номер и изменившийся текст сообщения можно проверить независимо.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/archive-pair.webp"
+      },
+      "nextSceneId": "br2e3_theory"
+    },
+    {
+      "id": "br2e3_theory",
+      "kind": "narrative",
+      "text": "Изабель находит в каталогах старую карточку Рейвенхолла: помещение с закрытыми портретами называлось «архивом обещаний».\n\nЭвелин: Я хочу узнать, почему у будущего есть подпись. Но не хочу, чтобы ты отвечала за мой риск.\n\nИзабель: Я решаю риск за себя. Договоримся о времени выхода и запасном месте встречи.",
+      "beats": [
+        {
+          "text": "Изабель находит в каталогах старую карточку Рейвенхолла: помещение с закрытыми портретами называлось «архивом обещаний».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я хочу узнать, почему у будущего есть подпись. Но не хочу, чтобы ты отвечала за мой риск.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-determined.webp"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Я решаю риск за себя. Договоримся о времени выхода и запасном месте встречи.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/archive-pair.webp"
+      },
+      "nextSceneId": "br2e3_approach"
+    },
+    {
+      "id": "br2e3_approach",
+      "kind": "narrative",
+      "text": "Как войти в Рейвенхолл? Это решение определит, кто сможет проверить находку, если память Эвелин начнёт меняться.",
+      "beats": [
+        {
+          "text": "Как войти в Рейвенхолл? Это решение определит, кто сможет проверить находку, если память Эвелин начнёт меняться.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/archive-pair.webp"
+      },
+      "choices": [
+        {
+          "id": "br2e3_approach_witness",
+          "text": "Попросить Изабель записывать всё независимо",
+          "nextSceneId": "br2e3_witness",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_approach",
+              "value": "witness"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "br2e3_approach_mark",
+          "text": "Разметить путь и оставить себе возможность уйти",
+          "nextSceneId": "br2e3_mark",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_approach",
+              "value": "mark"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_witness",
+      "kind": "narrative",
+      "text": "Изабель пишет имя Эвелин в отдельном журнале и соглашается не исправлять записи по её просьбам. Они условливаются: документировать, а не переубеждать друг друга.",
+      "beats": [
+        {
+          "text": "Изабель пишет имя Эвелин в отдельном журнале и соглашается не исправлять записи по её просьбам. Они условливаются: документировать, а не переубеждать друг друга.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-archive.webp"
+      },
+      "nextSceneId": "br2e3_gate"
+    },
+    {
+      "id": "br2e3_mark",
+      "kind": "narrative",
+      "text": "Эвелин подписывает своё имя на старом плане, отмечает два безопасных выхода и договаривается встретиться с Изабель у ворот, если они разойдутся.",
+      "beats": [
+        {
+          "text": "Эвелин подписывает своё имя на старом плане, отмечает два безопасных выхода и договаривается встретиться с Изабель у ворот, если они разойдутся.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив музея · утро",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-determined.webp"
+      },
+      "nextSceneId": "br2e3_gate"
+    },
+    {
+      "id": "br2e3_gate",
+      "kind": "narrative",
+      "text": "К сумеркам Рейвенхолл уже ждёт. В одном окне горит свет, хотя за ним давно нет жилой комнаты.\n\nЭвелин не произносит ни имени, ни клятвы, когда входит в дом.",
+      "beats": [
+        {
+          "text": "К сумеркам Рейвенхолл уже ждёт. В одном окне горит свет, хотя за ним давно нет жилой комнаты.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep1/ravenhall-exterior.webp"
+          }
+        },
+        {
+          "text": "Эвелин не произносит ни имени, ни клятвы, когда входит в дом.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Рейвенхолл · сумерки",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_route_gate"
+    },
+    {
+      "id": "br2e3_route_gate",
+      "kind": "narrative",
+      "text": "Её решение, с кем делить сегодняшний вечер, не принадлежит дому.",
+      "beats": [
+        {
+          "text": "Её решение, с кем делить сегодняшний вечер, не принадлежит дому.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_independent",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_adrian",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "adrian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_lucian",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "lucian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_house",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "house"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_adrian",
+      "kind": "narrative",
+      "text": "Адриан ждёт у входа. На старые ворота он смотрит как на место, куда поклялся больше не возвращаться.\n\nЭвелин: Я не хочу, чтобы ты опять остался здесь из-за меня.\n\nАдриан: Я здесь не потому, что ты меня держишь. И я не попрошу тебя стать другой Эвелин, чтобы мне было легче.",
+      "beats": [
+        {
+          "text": "Адриан ждёт у входа. На старые ворота он смотрит как на место, куда поклялся больше не возвращаться.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не хочу, чтобы ты опять остался здесь из-за меня.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Я здесь не потому, что ты меня держишь. И я не попрошу тебя стать другой Эвелин, чтобы мне было легче.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/adrian-gate.webp"
+          },
+          "speaker": "Адриан"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Рейвенхолл · сумерки",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-gate.webp"
+      },
+      "nextSceneId": "br2e3_adrian_memory"
+    },
+    {
+      "id": "br2e3_adrian_memory",
+      "kind": "narrative",
+      "text": "У окна Адриан на секунду опускает голос. Он помнит вчерашний разговор на балу; Эвелин не обязана повторять ни одного жеста.",
+      "beats": [
+        {
+          "text": "У окна Адриан на секунду опускает голос. Он помнит вчерашний разговор на балу; Эвелин не обязана повторять ни одного жеста.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+      },
+      "nextSceneId": "br2e3_adrian_space_callback",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_adrian_morning_callback",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_night",
+              "value": "adrian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_adrian_kiss_callback",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_kiss",
+              "value": "yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_adrian_morning_callback",
+      "kind": "narrative",
+      "text": "У окна Адриан на мгновение замолкает, вспоминая рассвет в комнате. На этот раз он не просит повторить то утро.\n\nАдриан: Сегодня я не обещаю за тебя. Скажи, что тебе нужно.\n\nЭвелин: Остаться рядом — мой выбор. Не мой долг.",
+      "beats": [
+        {
+          "text": "У окна Адриан на мгновение замолкает, вспоминая рассвет в комнате. На этот раз он не просит повторить то утро.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сегодня я не обещаю за тебя. Скажи, что тебе нужно.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Остаться рядом — мой выбор. Не мой долг.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-window-callback.webp"
+      },
+      "nextSceneId": "br2e3_adrian_choice"
+    },
+    {
+      "id": "br2e3_adrian_kiss_callback",
+      "kind": "narrative",
+      "text": "Эвелин вспоминает короткий поцелуй на балу. Тогда он не был клятвой; сейчас ей хочется, чтобы так и осталось.\n\nЭвелин: То, что я выбрала вчера, не даёт никому права выбирать за меня сегодня.",
+      "beats": [
+        {
+          "text": "Эвелин вспоминает короткий поцелуй на балу. Тогда он не был клятвой; сейчас ей хочется, чтобы так и осталось.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "То, что я выбрала вчера, не даёт никому права выбирать за меня сегодня.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-determined.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-window.webp"
+      },
+      "nextSceneId": "br2e3_adrian_choice"
+    },
+    {
+      "id": "br2e3_adrian_space_callback",
+      "kind": "narrative",
+      "text": "Адриан оставляет между ними расстояние. Он не спрашивает, почему вчера ей хотелось именно так.",
+      "beats": [
+        {
+          "text": "Адриан оставляет между ними расстояние. Он не спрашивает, почему вчера ей хотелось именно так.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-window.webp"
+      },
+      "nextSceneId": "br2e3_adrian_choice"
+    },
+    {
+      "id": "br2e3_adrian_choice",
+      "kind": "narrative",
+      "text": "Он готов рассказать, во что дом превратил его давнее обещание первой Эвелин, но прежде спрашивает, хочет ли Эвелин побыть рядом.",
+      "beats": [
+        {
+          "text": "Он готов рассказать, во что дом превратил его давнее обещание первой Эвелин, но прежде спрашивает, хочет ли Эвелин побыть рядом.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+      },
+      "choices": [
+        {
+          "id": "br2e3_adrian_near",
+          "text": "Попросить его обнять меня, если он хочет",
+          "nextSceneId": "br2e3_adrian_near_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_closeness",
+              "value": "adrian_near"
+            },
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "br2e3_adrian_truth",
+          "text": "Остаться на расстоянии и услышать правду",
+          "nextSceneId": "br2e3_adrian_truth_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_closeness",
+              "value": "adrian_truth"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_adrian_near_result",
+      "kind": "narrative",
+      "text": "Адриан соглашается. Она сама подходит ближе; за высоким окном шумит дождь. Они остаются рядом столько, сколько ей хочется, без обещаний.\n\nЭвелин: Если я забуду этот разговор, спроси меня, что я вижу за окном. Не говори, что я должна чувствовать.\n\nАдриан: Дождь. Стекло. Ты сама выбираешь, останусь ли я рядом. Это я могу помнить, не решая за тебя.",
+      "beats": [
+        {
+          "text": "Адриан соглашается. Она сама подходит ближе; за высоким окном шумит дождь. Они остаются рядом столько, сколько ей хочется, без обещаний.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Если я забуду этот разговор, спроси меня, что я вижу за окном. Не говори, что я должна чувствовать.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Дождь. Стекло. Ты сама выбираешь, останусь ли я рядом. Это я могу помнить, не решая за тебя.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+          },
+          "speaker": "Адриан"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-window.webp"
+      },
+      "nextSceneId": "br2e3_adrian_confession"
+    },
+    {
+      "id": "br2e3_adrian_truth_result",
+      "kind": "narrative",
+      "text": "Адриан: Адриан кивает и садится напротив, не приближаясь. «Спасибо, что сказала прямо».\n\nОн кладёт между ними лист бумаги и записывает точные слова, не исправляя её воспоминания. Они начинают с фактов.",
+      "beats": [
+        {
+          "text": "Адриан кивает и садится напротив, не приближаясь. «Спасибо, что сказала прямо».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Он кладёт между ними лист бумаги и записывает точные слова, не исправляя её воспоминания. Они начинают с фактов.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/adrian-window.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+      },
+      "nextSceneId": "br2e3_adrian_confession"
+    },
+    {
+      "id": "br2e3_adrian_confession",
+      "kind": "narrative",
+      "text": "Адриан: Я обещал, что не оставлю её. Когда она завершила ритуал, дом услышал это обещание. Я всё ещё помню тот вечер, но иногда перестаю верить, что помню его без искажений.\n\nОн долго считал, что повторение прошлого — способ сохранить заботу о ней. Теперь впервые допускает, что дом замкнул его память в одном вечере и лишал возможности жить дальше.\n\nЭвелин: Любовь не даёт никому права держать тебя в одном вечере. Даже если ты сам когда-то дал обещание.\n\nЭвелин просит Адриана подождать у входа в галерею, пока они с Изабель сверят таблички. Он соглашается и остаётся на виду.",
+      "beats": [
+        {
+          "text": "Я обещал, что не оставлю её. Когда она завершила ритуал, дом услышал это обещание. Я всё ещё помню тот вечер, но иногда перестаю верить, что помню его без искажений.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "push-in",
+            "transition": "crossfade"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Он долго считал, что повторение прошлого — способ сохранить заботу о ней. Теперь впервые допускает, что дом замкнул его память в одном вечере и лишал возможности жить дальше.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+          }
+        },
+        {
+          "text": "Любовь не даёт никому права держать тебя в одном вечере. Даже если ты сам когда-то дал обещание.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Эвелин просит Адриана подождать у входа в галерею, пока они с Изабель сверят таблички. Он соглашается и остаётся на виду.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-shame.webp"
+      },
+      "nextSceneId": "br2e3_gallery_meet"
+    },
+    {
+      "id": "br2e3_lucian",
+      "kind": "narrative",
+      "text": "Люциан приносит конверт из семейного архива. Он не открывает его за Эвелин: просто показывает сломанную печать, уже вскрытую им утром.\n\nЛюциан: Я нашёл письмо отца. Не знаю, что хуже: то, что он сделал, или то, как долго я называл это наследием.",
+      "beats": [
+        {
+          "text": "Люциан приносит конверт из семейного архива. Он не открывает его за Эвелин: просто показывает сломанную печать, уже вскрытую им утром.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я нашёл письмо отца. Не знаю, что хуже: то, что он сделал, или то, как долго я называл это наследием.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/lucian-gate.webp"
+          },
+          "speaker": "Люциан"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Рейвенхолл · сумерки",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-gate.webp"
+      },
+      "nextSceneId": "br2e3_lucian_memory"
+    },
+    {
+      "id": "br2e3_lucian_memory",
+      "kind": "narrative",
+      "text": "Люциан не ставит вчерашнюю близость условием сегодняшнего разговора. Он кладёт конверт на подоконник и ждёт её решения.",
+      "beats": [
+        {
+          "text": "Люциан не ставит вчерашнюю близость условием сегодняшнего разговора. Он кладёт конверт на подоконник и ждёт её решения.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-window.webp"
+      },
+      "nextSceneId": "br2e3_lucian_space_callback",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_lucian_morning_callback",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_night",
+              "value": "lucian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_lucian_kiss_callback",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_kiss",
+              "value": "yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_lucian_morning_callback",
+      "kind": "narrative",
+      "text": "Люциан придерживает раскрытый конверт на подоконнике. На мгновение вспоминает чашки чая и тихое утро в гостевой комнате.\n\nЛюциан: Утром я впервые не прятался за шуткой. Сейчас тоже не буду.\n\nЭвелин: Хорошо. Я не жду, что ты всё исправишь. Я хочу услышать правду.",
+      "beats": [
+        {
+          "text": "Люциан придерживает раскрытый конверт на подоконнике. На мгновение вспоминает чашки чая и тихое утро в гостевой комнате.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Утром я впервые не прятался за шуткой. Сейчас тоже не буду.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/lucian-remorse.webp"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Хорошо. Я не жду, что ты всё исправишь. Я хочу услышать правду.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-window-callback.webp"
+      },
+      "nextSceneId": "br2e3_lucian_choice"
+    },
+    {
+      "id": "br2e3_lucian_kiss_callback",
+      "kind": "narrative",
+      "text": "Эвелин вспоминает поцелуй на балконе и то, как он сумел отступить, не требуя продолжения.\n\nЭвелин: Сегодня я хочу оставить между нами место для честного ответа.",
+      "beats": [
+        {
+          "text": "Эвелин вспоминает поцелуй на балконе и то, как он сумел отступить, не требуя продолжения.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сегодня я хочу оставить между нами место для честного ответа.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-determined.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-window.webp"
+      },
+      "nextSceneId": "br2e3_lucian_choice"
+    },
+    {
+      "id": "br2e3_lucian_space_callback",
+      "kind": "narrative",
+      "text": "Люциан: Он замечает, что Эвелин всё ещё хмурится, и не пытается превратить это в шутку. «Мы можем говорить столько, сколько ты захочешь».",
+      "beats": [
+        {
+          "text": "Он замечает, что Эвелин всё ещё хмурится, и не пытается превратить это в шутку. «Мы можем говорить столько, сколько ты захочешь».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/lucian-remorse.webp"
+          },
+          "speaker": "Люциан"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-window.webp"
+      },
+      "nextSceneId": "br2e3_lucian_choice"
+    },
+    {
+      "id": "br2e3_lucian_choice",
+      "kind": "narrative",
+      "text": "Эвелин может доверить ему свою тревогу или оставить между ними расстояние, пока они разбирают письмо.",
+      "beats": [
+        {
+          "text": "Эвелин может доверить ему свою тревогу или оставить между ними расстояние, пока они разбирают письмо.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-remorse.webp"
+      },
+      "choices": [
+        {
+          "id": "br2e3_lucian_near",
+          "text": "Попросить остаться рядом и выслушать меня",
+          "nextSceneId": "br2e3_lucian_near_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_closeness",
+              "value": "lucian_near"
+            },
+            {
+              "kind": "inc",
+              "score": "taeyunScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "br2e3_lucian_truth",
+          "text": "Сначала изучить письмо вместе",
+          "nextSceneId": "br2e3_lucian_truth_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_closeness",
+              "value": "lucian_truth"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_lucian_near_result",
+      "kind": "narrative",
+      "text": "Она говорит, что боится увидеть собственное имя в списке мёртвых. Люциан просит разрешения взять её за руку. Эвелин соглашается.\n\nЛюциан: Я принёс письмо отца. Я мог его сжечь и больше никогда не краснеть за семью. Но я принёс его тебе.\n\nЭвелин: Тогда откроем его вместе. И если тебе станет страшно, не прячься за улыбкой.",
+      "beats": [
+        {
+          "text": "Она говорит, что боится увидеть собственное имя в списке мёртвых. Люциан просит разрешения взять её за руку. Эвелин соглашается.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я принёс письмо отца. Я мог его сжечь и больше никогда не краснеть за семью. Но я принёс его тебе.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/lucian-remorse.webp"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Тогда откроем его вместе. И если тебе станет страшно, не прячься за улыбкой.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-window.webp"
+      },
+      "nextSceneId": "br2e3_lucian_confession"
+    },
+    {
+      "id": "br2e3_lucian_truth_result",
+      "kind": "narrative",
+      "text": "Люциан: Он отодвигает конверт к Эвелин, не касаясь её руки. «Хорошо. Сначала бумага».\n\nОни читают документ рядом. Она замечает, что Люциан больше не пытается объяснить смысл до того, как она закончит строку.",
+      "beats": [
+        {
+          "text": "Он отодвигает конверт к Эвелин, не касаясь её руки. «Хорошо. Сначала бумага».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Они читают документ рядом. Она замечает, что Люциан больше не пытается объяснить смысл до того, как она закончит строку.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/lucian-window.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · дождь за окном",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-reading.webp"
+      },
+      "nextSceneId": "br2e3_lucian_confession"
+    },
+    {
+      "id": "br2e3_lucian_confession",
+      "kind": "narrative",
+      "text": "В письме отец обвиняет отдельных членов Ордена: они записывали чужие обещания так, будто люди сами согласились с их последствиями. Прямых подтверждений в письме нет.\n\nЛюциан: Я не стану заранее оправдывать ни отца, ни Орден. Но письмо само по себе ещё не доказывает, что произошло.\n\nЭвелин: Мы не обязаны расплачиваться за чужую вину. Проверим письмо и покажем то, что можем подтвердить.\n\nЭвелин просит Люциана подождать у входа в галерею, пока они с Изабель сверят таблички. Он складывает письмо и остаётся на виду.",
+      "beats": [
+        {
+          "text": "В письме отец обвиняет отдельных членов Ордена: они записывали чужие обещания так, будто люди сами согласились с их последствиями. Прямых подтверждений в письме нет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не стану заранее оправдывать ни отца, ни Орден. Но письмо само по себе ещё не доказывает, что произошло.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/lucian-remorse.webp"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "Мы не обязаны расплачиваться за чужую вину. Проверим письмо и покажем то, что можем подтвердить.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Эвелин просит Люциана подождать у входа в галерею, пока они с Изабель сверят таблички. Он складывает письмо и остаётся на виду.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/lucian-reading.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-reading.webp"
+      },
+      "nextSceneId": "br2e3_gallery_meet"
+    },
+    {
+      "id": "br2e3_independent",
+      "kind": "narrative",
+      "text": "Эвелин идёт с Изабель, не выбирая романтического спутника. Подруга не задаёт вопросов о том, почему она пришла одна.\n\nЭвелин: Если дом пытается найти человека, через которого меня удержать, он не обязательно ищет возлюбленного.",
+      "beats": [
+        {
+          "text": "Эвелин идёт с Изабель, не выбирая романтического спутника. Подруга не задаёт вопросов о том, почему она пришла одна.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Если дом пытается найти человека, через которого меня удержать, он не обязательно ищет возлюбленного.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_solo_gate"
+    },
+    {
+      "id": "br2e3_solo_gate",
+      "kind": "narrative",
+      "text": "Изабель напоминает о вчерашнем наблюдении в музее.",
+      "beats": [
+        {
+          "text": "Изабель напоминает о вчерашнем наблюдении в музее.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_solo_neutral",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_solo_follow",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_solo",
+              "value": "follow"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_solo_list",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_solo",
+              "value": "list"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_solo_follow",
+      "kind": "narrative",
+      "text": "По номеру ящика Эвелин нашла лист доставки конвертов в Рейвенхолл. Получатель — «архивный смотритель», имя оставлено пустым.",
+      "beats": [
+        {
+          "text": "По номеру ящика Эвелин нашла лист доставки конвертов в Рейвенхолл. Получатель — «архивный смотритель», имя оставлено пустым.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_solo_choice"
+    },
+    {
+      "id": "br2e3_solo_list",
+      "kind": "narrative",
+      "text": "Эвелин сверяет два номера билетов. Один использовала она вчера. Второй числится погашенным сегодня утром, хотя она не использовала этот билет.",
+      "beats": [
+        {
+          "text": "Эвелин сверяет два номера билетов. Один использовала она вчера. Второй числится погашенным сегодня утром, хотя она не использовала этот билет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_solo_choice"
+    },
+    {
+      "id": "br2e3_solo_neutral",
+      "kind": "narrative",
+      "text": "Они ограничиваются подтверждёнными записями. Эвелин не делает вид, будто знает, кто приносит письма.",
+      "beats": [
+        {
+          "text": "Они ограничиваются подтверждёнными записями. Эвелин не делает вид, будто знает, кто приносит письма.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_solo_choice"
+    },
+    {
+      "id": "br2e3_solo_choice",
+      "kind": "narrative",
+      "text": "Эвелин решает, как сохранить собственную независимость даже перед отражением.",
+      "beats": [
+        {
+          "text": "Эвелин решает, как сохранить собственную независимость даже перед отражением.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "choices": [
+        {
+          "id": "br2e3_solo_log",
+          "text": "Записать свои решения в собственный блокнот",
+          "nextSceneId": "br2e3_solo_log_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_independence",
+              "value": "log"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "br2e3_solo_friends",
+          "text": "Попросить Изабель напоминать факты, а не решать",
+          "nextSceneId": "br2e3_solo_friends_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_independence",
+              "value": "witness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_solo_log_result",
+      "kind": "narrative",
+      "text": "Она записывает не обещания, а решения: сегодня пришла сама, никому не принадлежит, вправе уйти. Блокнот остаётся у неё.",
+      "beats": [
+        {
+          "text": "Она записывает не обещания, а решения: сегодня пришла сама, никому не принадлежит, вправе уйти. Блокнот остаётся у неё.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_gallery_meet"
+    },
+    {
+      "id": "br2e3_solo_friends_result",
+      "kind": "narrative",
+      "text": "Изабель: Изабель отвечает спокойно: «Я могу сказать, что было. Но решение останется твоим, даже если ты его изменишь».",
+      "beats": [
+        {
+          "text": "Изабель отвечает спокойно: «Я могу сказать, что было. Но решение останется твоим, даже если ты его изменишь».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-gallery.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_gallery_meet"
+    },
+    {
+      "id": "br2e3_house",
+      "kind": "narrative",
+      "text": "Дом называет её хозяйкой голосом, которого больше никто не слышит. Эвелин отвечает тишиной.\n\nЭвелин: Я не буду собой только потому, что ты называешь меня так.",
+      "beats": [
+        {
+          "text": "Дом называет её хозяйкой голосом, которого больше никто не слышит. Эвелин отвечает тишиной.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не буду собой только потому, что ты называешь меня так.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-determined.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_house_gate"
+    },
+    {
+      "id": "br2e3_house_gate",
+      "kind": "narrative",
+      "text": "Отражение ждёт, как она поведёт себя на этот раз.",
+      "beats": [
+        {
+          "text": "Отражение ждёт, как она поведёт себя на этот раз.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_house_neutral",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_house_bound",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_house_power",
+              "value": "bound"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_house_test",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e2_house_power",
+              "value": "test"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_house_bound",
+      "kind": "narrative",
+      "text": "Вчера Эвелин отказалась пользоваться властью. Сегодня дом не может сослаться на её приказ в музее. Она замечает, что зеркало ждёт другого сигнала.",
+      "beats": [
+        {
+          "text": "Вчера Эвелин отказалась пользоваться властью. Сегодня дом не может сослаться на её приказ в музее. Она замечает, что зеркало ждёт другого сигнала.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_house_choice"
+    },
+    {
+      "id": "br2e3_house_test",
+      "kind": "narrative",
+      "text": "Вчера произнесённое слово изменило отражение. Сегодня зеркало отвечает на её присутствие раньше слова. Эвелин понимает, что власть может оставлять след.",
+      "beats": [
+        {
+          "text": "Вчера произнесённое слово изменило отражение. Сегодня зеркало отвечает на её присутствие раньше слова. Эвелин понимает, что власть может оставлять след.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_house_choice"
+    },
+    {
+      "id": "br2e3_house_neutral",
+      "kind": "narrative",
+      "text": "Она не доверяет отражению и не приписывает ему подлинное воспоминание, пока не найдёт доказательство.",
+      "beats": [
+        {
+          "text": "Она не доверяет отражению и не приписывает ему подлинное воспоминание, пока не найдёт доказательство.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_house_choice"
+    },
+    {
+      "id": "br2e3_house_choice",
+      "kind": "narrative",
+      "text": "Её власть может открыть материалы дома, но даст ему ещё один сигнал. Сохранить границу или провести ограниченную проверку?",
+      "beats": [
+        {
+          "text": "Её власть может открыть материалы дома, но даст ему ещё один сигнал. Сохранить границу или провести ограниченную проверку?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "choices": [
+        {
+          "id": "br2e3_house_boundary",
+          "text": "Не приказывать дому и искать обычный ключ",
+          "nextSceneId": "br2e3_house_boundary_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_house_access",
+              "value": "boundary"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "br2e3_house_probe",
+          "text": "Одно слово, только для открывания двери",
+          "nextSceneId": "br2e3_house_probe_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_house_access",
+              "value": "probe"
+            },
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_house_boundary_result",
+      "kind": "narrative",
+      "text": "Изабель находит в дорожном ящике обычный ключ. Эвелин открывает боковую створку вручную; в отражении ничего не меняется.",
+      "beats": [
+        {
+          "text": "Изабель находит в дорожном ящике обычный ключ. Эвелин открывает боковую створку вручную; в отражении ничего не меняется.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_gallery_meet"
+    },
+    {
+      "id": "br2e3_house_probe_result",
+      "kind": "narrative",
+      "text": "Эвелин произносит одно слово власти. Замок щёлкает, но в зеркале появляется чужое платье. Она замечает связь: он открыл дверь и одновременно подменил её отражение.",
+      "beats": [
+        {
+          "text": "Эвелин произносит одно слово власти. Замок щёлкает, но в зеркале появляется чужое платье. Она замечает связь: он открыл дверь и одновременно подменил её отражение.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "sound": "door"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/mirror-echo.webp"
+      },
+      "nextSceneId": "br2e3_gallery_meet"
+    },
+    {
+      "id": "br2e3_gallery_meet",
+      "kind": "narrative",
+      "text": "В конце галереи Изабель показывает Эвелин снятую с портрета табличку: «Не тот, кто обещает, а тот, кто помнит».\n\nЭвелин смотрит на место, где должна была висеть картина. На стене свежий светлый прямоугольник; кто-то снял её совсем недавно.\n\nИзабель: Первая Эвелин могла оставить здесь не портрет. Возможно, она оставила инструкцию.",
+      "beats": [
+        {
+          "text": "В конце галереи Изабель показывает Эвелин снятую с портрета табличку: «Не тот, кто обещает, а тот, кто помнит».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Эвелин смотрит на место, где должна была висеть картина. На стене свежий светлый прямоугольник; кто-то снял её совсем недавно.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          }
+        },
+        {
+          "text": "Первая Эвелин могла оставить здесь не портрет. Возможно, она оставила инструкцию.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_mirror"
+    },
+    {
+      "id": "br2e3_mirror",
+      "kind": "narrative",
+      "text": "В зеркале напротив висит пустая рама, которой нет на стене. Из отражения смотрит Эвелин в старинном платье. Она двигается отдельно от настоящей Эвелин.\n\n«Я хотела сохранить себя, но остался только мой голос. Я не знала, что дом услышит его обещание тоже». Голос звучит её собственным голосом, но старинные слова — не её.\n\nЭвелин: Эвелин отступает. «Ты действительно первая Эвелин? Или дом опять говорит её голосом?»\n\nОтражение не отвечает. Оно только смотрит на неё так, будто вопрос был важнее ответа.",
+      "beats": [
+        {
+          "text": "В зеркале напротив висит пустая рама, которой нет на стене. Из отражения смотрит Эвелин в старинном платье. Она двигается отдельно от настоящей Эвелин.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "«Я хотела сохранить себя, но остался только мой голос. Я не знала, что дом услышит его обещание тоже». Голос звучит её собственным голосом, но старинные слова — не её.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Эвелин отступает. «Ты действительно первая Эвелин? Или дом опять говорит её голосом?»",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension",
+            "transition": "cut",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-fear.webp"
+          },
+          "speaker": "Эвелин"
+        },
+        {
+          "text": "Отражение не отвечает. Оно только смотрит на неё так, будто вопрос был важнее ответа.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/mirror-echo.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/mirror-echo.webp"
+      },
+      "nextSceneId": "br2e3_witness_gate"
+    },
+    {
+      "id": "br2e3_witness_gate",
+      "kind": "narrative",
+      "text": "Эвелин пытается запомнить, что именно увидела. Её заранее выбранный способ проверки теперь становится важным.",
+      "beats": [
+        {
+          "text": "Эвелин пытается запомнить, что именно увидела. Её заранее выбранный способ проверки теперь становится важным.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_mark_check",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_witness_check",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e3_approach",
+              "value": "witness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_witness_check",
+      "kind": "narrative",
+      "text": "Изабель сверяет независимый журнал. Она видела отражение, но не слышала голоса. У них есть две честные, несовпадающие записи.\n\nИзабель: Мы не будем исправлять одну под другую. Различие само по себе — улика.",
+      "beats": [
+        {
+          "text": "Изабель сверяет независимый журнал. Она видела отражение, но не слышала голоса. У них есть две честные, несовпадающие записи.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мы не будем исправлять одну под другую. Различие само по себе — улика.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_folio"
+    },
+    {
+      "id": "br2e3_mark_check",
+      "kind": "narrative",
+      "text": "Эвелин сверяет карандашные метки пути. Линия к выходу осталась прежней, хотя зеркало показывает коридор, которого нет.\n\nЭвелин: Я верю карте, которую мы проверили, а не коридору, который мне предлагает дом.",
+      "beats": [
+        {
+          "text": "Эвелин сверяет карандашные метки пути. Линия к выходу осталась прежней, хотя зеркало показывает коридор, которого нет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я верю карте, которую мы проверили, а не коридору, который мне предлагает дом.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_folio"
+    },
+    {
+      "id": "br2e3_folio",
+      "kind": "narrative",
+      "text": "Под стеклом в маленьком архиве лежат план поместья и круговой чертёж. Изабель замечает под ними края двух листов. Крышка витрины не заперта.\n\nИзабель приподнимает карту. Первый скрытый лист — перечень имён Ордена; второй — записи о том, кто помнил исчезнувшего человека.\n\nРядом с датой смерти из сообщения Эвелин видит слово «снята». Не умерла. Не спасена. Снята.\n\nИзабель: Изабель не спешит с выводом. «Это запись дома, а не медицинское свидетельство. Нам неизвестно, что означает “снята”».\n\nНа обороте — пустая графа «кто заплатит памятью». Ни одного имени пока нет.",
+      "beats": [
+        {
+          "text": "Под стеклом в маленьком архиве лежат план поместья и круговой чертёж. Изабель замечает под ними края двух листов. Крышка витрины не заперта.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Изабель приподнимает карту. Первый скрытый лист — перечень имён Ордена; второй — записи о том, кто помнил исчезнувшего человека.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-gallery.webp"
+          }
+        },
+        {
+          "text": "Рядом с датой смерти из сообщения Эвелин видит слово «снята». Не умерла. Не спасена. Снята.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-horrified.webp"
+          }
+        },
+        {
+          "text": "Изабель не спешит с выводом. «Это запись дома, а не медицинское свидетельство. Нам неизвестно, что означает “снята”».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-gallery.webp"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "На обороте — пустая графа «кто заплатит памятью». Ни одного имени пока нет.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/archive-case-pair.webp"
+      },
+      "nextSceneId": "br2e3_companion_gate"
+    },
+    {
+      "id": "br2e3_companion_gate",
+      "kind": "narrative",
+      "text": "Она не даёт дому имя. Но может спросить другого человека, что тот готов потерять — и чего не готов.",
+      "beats": [
+        {
+          "text": "Она не даёт дому имя. Но может спросить другого человека, что тот готов потерять — и чего не готов.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-choice.webp"
+      },
+      "nextSceneId": "br2e3_independent_response",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_adrian_response",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "adrian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_lucian_response",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "lucian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_house_response",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "house"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_adrian_response",
+      "kind": "narrative",
+      "text": "Эвелин зовёт Адриана. Он подходит и читает графу. В его лице на миг появляется привычное желание сказать, что он будет платой. Он останавливается сам.\n\nАдриан: Я не хочу снова решать за двоих. И не хочу, чтобы ты согласилась на то, о чём тебя никто не просил.\n\nЭвелин: Тогда мы не будем вписывать сюда человека. Даже если его предложит дом.",
+      "beats": [
+        {
+          "text": "Эвелин зовёт Адриана. Он подходит и читает графу. В его лице на миг появляется привычное желание сказать, что он будет платой. Он останавливается сам.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не хочу снова решать за двоих. И не хочу, чтобы ты согласилась на то, о чём тебя никто не просил.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+          },
+          "speaker": "Адриан"
+        },
+        {
+          "text": "Тогда мы не будем вписывать сюда человека. Даже если его предложит дом.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-shame.webp"
+      },
+      "nextSceneId": "br2e3_price_choice"
+    },
+    {
+      "id": "br2e3_lucian_response",
+      "kind": "narrative",
+      "text": "Эвелин зовёт Люциана. Он подходит и узнаёт обозначение из отцовского письма. Он сжимает губы: запись позволяет владельцу архива представить потерю памяти как добровольную оплату.\n\nЛюциан: В графе нет подписи человека, который действительно отдаёт свою память. Значит, она не может быть доказательством согласия.\n\nЭвелин: И я не стану подписывать её за кого-то.",
+      "beats": [
+        {
+          "text": "Эвелин зовёт Люциана. Он подходит и узнаёт обозначение из отцовского письма. Он сжимает губы: запись позволяет владельцу архива представить потерю памяти как добровольную оплату.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В графе нет подписи человека, который действительно отдаёт свою память. Значит, она не может быть доказательством согласия.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/lucian-reading.webp"
+          },
+          "speaker": "Люциан"
+        },
+        {
+          "text": "И я не стану подписывать её за кого-то.",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-remorse.webp"
+      },
+      "nextSceneId": "br2e3_price_choice"
+    },
+    {
+      "id": "br2e3_independent_response",
+      "kind": "narrative",
+      "text": "Изабель: Изабель читает пустую графу и фыркает: «Дорогой способ назвать принуждение услугой».\n\nЭвелин: Эвелин отвечает: «Я могу любить друзей, не отдавая им свою личность. И они не обязаны отдавать её мне».",
+      "beats": [
+        {
+          "text": "Изабель читает пустую графу и фыркает: «Дорогой способ назвать принуждение услугой».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          },
+          "speaker": "Изабель"
+        },
+        {
+          "text": "Эвелин отвечает: «Я могу любить друзей, не отдавая им свою личность. И они не обязаны отдавать её мне».",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+      },
+      "nextSceneId": "br2e3_price_choice"
+    },
+    {
+      "id": "br2e3_house_response",
+      "kind": "narrative",
+      "text": "Дом шепчет, что хозяйка может заполнить графу одним приказом. Эвелин видит в этом чужую власть, замаскированную под её собственную.\n\nЭвелин: Власть, которой пользуются без согласия другого человека, не становится моей свободой.",
+      "beats": [
+        {
+          "text": "Дом шепчет, что хозяйка может заполнить графу одним приказом. Эвелин видит в этом чужую власть, замаскированную под её собственную.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Власть, которой пользуются без согласия другого человека, не становится моей свободой.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Зеркальная галерея",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/mirror-echo.webp"
+      },
+      "nextSceneId": "br2e3_price_choice"
+    },
+    {
+      "id": "br2e3_price_choice",
+      "kind": "narrative",
+      "text": "Дом требует имя в оплату за знание. Эвелин не соглашается. Но она может выбрать, что делать с самой записью, пока чернила меняются.",
+      "beats": [
+        {
+          "text": "Дом требует имя в оплату за знание. Эвелин не соглашается. Но она может выбрать, что делать с самой записью, пока чернила меняются.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-choice.webp"
+      },
+      "choices": [
+        {
+          "id": "br2e3_price_copy",
+          "text": "Снять копию, не заполняя графу",
+          "nextSceneId": "br2e3_price_copy_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_evidence",
+              "value": "copy"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "br2e3_price_remove",
+          "text": "Изъять только пустой бланк",
+          "nextSceneId": "br2e3_price_remove_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_evidence",
+              "value": "remove"
+            },
+            {
+              "kind": "inc",
+              "score": "riskScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "br2e3_price_leave",
+          "text": "Оставить всё на месте и выйти",
+          "nextSceneId": "br2e3_price_leave_result",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e3_evidence",
+              "value": "leave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_price_copy_result",
+      "kind": "narrative",
+      "text": "Изабель фотографирует оба листа. Эвелин называет вслух только номер страницы, ни одного имени. Копии содержат пустую графу и странную запись о дате.\n\nТеперь есть доказательство ловушки, но оригиналы остались у дома.",
+      "beats": [
+        {
+          "text": "Изабель фотографирует оба листа. Эвелин называет вслух только номер страницы, ни одного имени. Копии содержат пустую графу и странную запись о дате.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Теперь есть доказательство ловушки, но оригиналы остались у дома.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/archive-case-pair.webp"
+      },
+      "nextSceneId": "br2e3_exit_gate"
+    },
+    {
+      "id": "br2e3_price_remove_result",
+      "kind": "narrative",
+      "text": "Эвелин осторожно вытягивает чистый бланк из-под стекла, не трогая лист с датой. Графа на нём начинает темнеть, но остаётся без имени.\n\nОни уносят сам бланк: это вещественная улика. Но запись с датой остаётся в доме, и копии обоих листов у них нет.",
+      "beats": [
+        {
+          "text": "Эвелин осторожно вытягивает чистый бланк из-под стекла, не трогая лист с датой. Графа на нём начинает темнеть, но остаётся без имени.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Они уносят сам бланк: это вещественная улика. Но запись с датой остаётся в доме, и копии обоих листов у них нет.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-choice.webp"
+      },
+      "nextSceneId": "br2e3_exit_gate"
+    },
+    {
+      "id": "br2e3_price_leave_result",
+      "kind": "narrative",
+      "text": "Эвелин закрывает крышку. Она запоминает положение листов, но не пытается вынести их, пока дом подменяет слова.\n\nЭвелин: Запомним, где лежат листы. Не дадим дому ещё одной возможности вмешаться. Сейчас выходим.",
+      "beats": [
+        {
+          "text": "Эвелин закрывает крышку. Она запоминает положение листов, но не пытается вынести их, пока дом подменяет слова.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Запомним, где лежат листы. Не дадим дому ещё одной возможности вмешаться. Сейчас выходим.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/gallery-pair.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Архив Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+      },
+      "nextSceneId": "br2e3_exit_gate"
+    },
+    {
+      "id": "br2e3_exit_gate",
+      "kind": "narrative",
+      "text": "Из-за закрытой двери слышится звук шагов. Изабель проверяет часы: до полуночи ещё есть время.\n\nЭвелин: Не ждём, пока решит за нас.",
+      "beats": [
+        {
+          "text": "Из-за закрытой двери слышится звук шагов. Изабель проверяет часы: до полуночи ещё есть время.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Не ждём, пока решит за нас.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-gallery.webp"
+          },
+          "speaker": "Эвелин"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/exit-pair.webp"
+      },
+      "nextSceneId": "br2e3_exit_mark",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_exit_witness",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e3_approach",
+              "value": "witness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_exit_witness",
+      "kind": "narrative",
+      "text": "Изабель замечает в своём журнале точное время появления отражения. Она просит Эвелин не отвечать снова и выводит её к проверенной двери. Различие двух записей сохраняется.",
+      "beats": [
+        {
+          "text": "Изабель замечает в своём журнале точное время появления отражения. Она просит Эвелин не отвечать снова и выводит её к проверенной двери. Различие двух записей сохраняется.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/exit-pair.webp"
+      },
+      "nextSceneId": "br2e3_exit_companion_gate"
+    },
+    {
+      "id": "br2e3_exit_mark",
+      "kind": "narrative",
+      "text": "Эвелин идёт по отмеченному маршруту, игнорируя отражённый коридор. Она сама находит обычную дверь и зовёт Изабель. Но независимого журнала голосов у них нет.",
+      "beats": [
+        {
+          "text": "Эвелин идёт по отмеченному маршруту, игнорируя отражённый коридор. Она сама находит обычную дверь и зовёт Изабель. Но независимого журнала голосов у них нет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/exit-pair.webp"
+      },
+      "nextSceneId": "br2e3_exit_companion_gate"
+    },
+    {
+      "id": "br2e3_exit_companion_gate",
+      "kind": "narrative",
+      "text": "Эвелин не оставляет никого по другую сторону двери.",
+      "beats": [
+        {
+          "text": "Эвелин не оставляет никого по другую сторону двери.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/exit-pair.webp"
+      },
+      "nextSceneId": "br2e3_ending",
+      "transitions": [
+        {
+          "nextSceneId": "br2e3_exit_adrian",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "adrian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e3_exit_lucian",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "lucian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br2e3_exit_adrian",
+      "kind": "narrative",
+      "text": "Адриан: На этот раз я ухожу по собственной воле.",
+      "beats": [
+        {
+          "text": "На этот раз я ухожу по собственной воле.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          },
+          "speaker": "Адриан"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/adrian-determined.webp"
+      },
+      "nextSceneId": "br2e3_ending"
+    },
+    {
+      "id": "br2e3_exit_lucian",
+      "kind": "narrative",
+      "text": "Люциан: Сегодня дом не получит ни одного из наших имён.",
+      "beats": [
+        {
+          "text": "Сегодня дом не получит ни одного из наших имён.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "transition": "crossfade"
+          },
+          "speaker": "Люциан"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея Рейвенхолла",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/lucian-remorse.webp"
+      },
+      "nextSceneId": "br2e3_ending"
+    },
+    {
+      "id": "br2e3_ending",
+      "kind": "narrative",
+      "text": "У открытой двери, перед последним шагом во двор, Эвелин получает новое уведомление. Вместо имени отправителя на экране теперь пустая строка.\n\n«Ты не внесла плату. Поэтому я оставлю тебе выбор: кто будет помнить тебя после следующего удара часов?»\n\nИзабель: Прости… ты кто?",
+      "beats": [
+        {
+          "text": "У открытой двери, перед последним шагом во двор, Эвелин получает новое уведомление. Вместо имени отправителя на экране теперь пустая строка.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "«Ты не внесла плату. Поэтому я оставлю тебе выбор: кто будет помнить тебя после следующего удара часов?»",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/evelyn-fear.webp"
+          }
+        },
+        {
+          "text": "Прости… ты кто?",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension",
+            "transition": "cut",
+            "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-confused.webp"
+          },
+          "speaker": "Изабель"
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · ночь",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/exit-pair.webp"
+      },
+      "nextSceneId": "br2e3_end"
+    },
+    {
+      "id": "br2e3_end",
+      "kind": "terminal",
+      "text": "Через мгновение Изабель моргает и произносит её имя. «Эвелин. Я помню». Память вернулась — но почему она исчезла? Эвелин ищет имя на бумаге. Оно не изменилось.\n\nДо полуночи ещё есть время. И всё же из дома доносится первый удар часов. На экране появляется новая строка: «Сердце под замком».",
+      "beats": [
+        {
+          "text": "Через мгновение Изабель моргает и произносит её имя. «Эвелин. Я помню». Память вернулась — но почему она исчезла? Эвелин ищет имя на бумаге. Оно не изменилось.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "До полуночи ещё есть время. И всё же из дома доносится первый удар часов. На экране появляется новая строка: «Сердце под замком».",
+          "presentation": {
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade",
+            "cg": "assets/house-of-black-roses/season-2/ep3/final-door-phone.webp"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Галерея · ночь",
+        "ambient": "none",
+        "transition": "crossfade",
+        "motion": "none",
+        "cg": "assets/house-of-black-roses/season-2/ep3/isabelle-relieved.webp"
+      }
+    }
+  ]
+}

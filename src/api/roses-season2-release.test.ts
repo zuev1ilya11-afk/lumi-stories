@@ -4,11 +4,11 @@ import {STORY_CATALOG} from '../story/catalog';
 import {SEASON_PRICE_CATALOG,saleReady} from '../../supabase/functions/lumi-api/season-pricing-catalog';
 import {summarizeAnalytics} from '../../supabase/functions/lumi-api/routes/admin-analytics';
 import {readFileSync,existsSync} from 'node:fs';
-it('registers the published Roses S2 premiere and E2 inventory separately from staged rollout, without changing S1',()=>{
+it('registers the published Roses S2 premiere and E2/E3 inventory separately from staged rollout, without changing S1',()=>{
  const roses=STORY_CATALOG.find(x=>x.id==='house-of-black-roses')!;
  expect(roses.episodes).toHaveLength(5);
- expect(roses.additionalPublishedEpisodes).toBe(2);
- expect(SEASON_PRICE_CATALOG.find(x=>x.storyId===roses.id&&x.seasonId==='season-2')).toEqual({storyId:roses.id,seasonId:'season-2',publishedEpisodes:2,totalEpisodes:5});
+ expect(roses.additionalPublishedEpisodes).toBe(3);
+ expect(SEASON_PRICE_CATALOG.find(x=>x.storyId===roses.id&&x.seasonId==='season-2')).toEqual({storyId:roses.id,seasonId:'season-2',publishedEpisodes:3,totalEpisodes:5});
  expect(saleReady(roses.id,'season-2')).toBe(true);
  expect(readFileSync('supabase/functions/lumi-api/roses-continuation-release.ts','utf8')).toContain('ROSES_S2_E2_DEFAULT_ENABLED=false');
  expect(existsSync('src/content/house-of-black-roses/season-2/episode-1.json')).toBe(true);

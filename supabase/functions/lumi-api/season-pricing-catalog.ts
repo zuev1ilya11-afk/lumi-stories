@@ -3,7 +3,7 @@ export const SEASON_PRICE_CATALOG=[
  {storyId:'last-online',seasonId:'season-1',publishedEpisodes:5,totalEpisodes:5},
  {storyId:'last-online',seasonId:'season-2',publishedEpisodes:2,totalEpisodes:5},
  {storyId:'house-of-black-roses',seasonId:'season-1',publishedEpisodes:5,totalEpisodes:5},
- {storyId:'house-of-black-roses',seasonId:'season-2',publishedEpisodes:2,totalEpisodes:5},
+ {storyId:'house-of-black-roses',seasonId:'season-2',publishedEpisodes:3,totalEpisodes:5},
  {storyId:'memory-for-two',seasonId:'season-1',publishedEpisodes:3,totalEpisodes:5},
  {storyId:'midnight-pulse',seasonId:'season-1',publishedEpisodes:3,totalEpisodes:5},
  {storyId:'white-noise',seasonId:'season-1',publishedEpisodes:3,totalEpisodes:7},

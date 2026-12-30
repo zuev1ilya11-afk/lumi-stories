@@ -8,6 +8,7 @@ const EPISODES = [
   'last-online-s2-e2',
   'house-of-black-roses-s2-e1',
   'house-of-black-roses-s2-e2',
+  'house-of-black-roses-s2-e3',
   'memory-for-two-s1-e1',
   'memory-for-two-s1-e2',
   'memory-for-two-s1-e3',
