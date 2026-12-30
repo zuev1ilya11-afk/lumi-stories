@@ -49,6 +49,26 @@ type Props = {
   onRefreshOwnership?(): Promise<boolean>;
 };
 
+// Measure the title and the safe inset as one box. React 19 cleans up the ref.
+function followReaderHeader(header: HTMLElement | null) {
+  const stage = header?.parentElement;
+  if (!header || !stage) return;
+  const sync = () => {
+    // The topbar normally has 14px of padding above the controls.
+    const inset = parseFloat(getComputedStyle(header).paddingTop) > 14;
+    stage.toggleAttribute('data-inset-header', inset);
+    stage.style.setProperty('--reader-head', (header.offsetHeight + 8) + 'px');
+  };
+  sync();
+  const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(sync);
+  observer?.observe(header, { box: 'border-box' });
+  return () => {
+    observer?.disconnect();
+    stage.style.removeProperty('--reader-head');
+    stage.removeAttribute('data-inset-header');
+  };
+}
+
 export function StoryScreen(props: Props) {
   const audio=useReaderAudio();
   const scene = getScene(props.episode, props.sceneId);
@@ -199,7 +219,7 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
   return <main className={`lumi-story lumi-story--${p.mode}`} data-testid="story-stage" data-story-id={storyId} data-scene-id={scene.id} data-beat-index={playback.index} data-beat-count={getSceneBeats(scene).length}
     data-calm={reduced} data-translation={variantStatus} data-replay={replay} data-presentation={p.mode} data-motion={p.motion} data-camera={p.camera} data-transition={p.transition}>
     <CinematicStage scene={scene} beat={playback.beat} beatIndex={playback.index} presentation={correctVisualWeather(p,audioCue.ambient)} previous={previous} holdMotion={readyChoices.length>0} episodeId={episode.id} calm={reduced} />
-    <header className="lumi-story__topbar"><div><small>{replay ? tr("Перечитывание") : 'LUMI'} · {p.location ?? tr("История")}</small><strong>{tr(viewEpisode.title)}</strong></div><div className="lumi-story__actions"><SoundControl mixer={audio}/>{readingControls && scene.kind !== 'terminal' ? <button className="lumi-auto-reading" type="button" aria-label={tr("Автопродолжение")} aria-pressed={autoReading} onClick={onToggleAuto}>{tr("Авто")}</button> : null}<button className="lumi-icon-button" type="button" onClick={onMenu} aria-label={replay ? tr("Выйти из перечитывания") : tr("Меню")} title={replay ? tr("Выйти из перечитывания") : tr("К эпизодам")}>‹</button></div></header>
+    <header ref={followReaderHeader} className="lumi-story__topbar"><div><small>{replay ? tr("Перечитывание") : 'LUMI'} · {p.location ?? tr("История")}</small><strong>{tr(viewEpisode.title)}</strong></div><div className="lumi-story__actions"><SoundControl mixer={audio}/>{readingControls && scene.kind !== 'terminal' ? <button className="lumi-auto-reading" type="button" aria-label={tr("Автопродолжение")} aria-pressed={autoReading} onClick={onToggleAuto}>{tr("Авто")}</button> : null}<button className="lumi-icon-button" type="button" onClick={onMenu} aria-label={replay ? tr("Выйти из перечитывания") : tr("Меню")} title={replay ? tr("Выйти из перечитывания") : tr("К эпизодам")}>‹</button></div></header>
     <button className="lumi-stage-tap" type="button" aria-label={tr("Продолжить сцену")} disabled={pending || disabled || readyChoices.length > 0} onClick={event => { if (event.detail < 2) tap(); }} tabIndex={-1} />
     <div className="lumi-story__content">
       {variantStatus==="preview" && <div className="lumi-translation-preview">{tr("Черновой перевод · предпросмотр")}</div>}

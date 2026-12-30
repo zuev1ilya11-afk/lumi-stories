@@ -342,3 +342,34 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
  .lumi-story[data-scene-id^="br2e3_"] .lumi-story__backdrop[src$="/morning-archive-duo.webp"] {object-position:center 100%;}
  .lumi-story[data-scene-id^="br2e3_"] .lumi-story__backdrop[src$="/adrian-window-callback.webp"] {object-position:center 52%;}
 }
+
+/* A multiline title and Telegram's insets share the same measured header. */
+.lumi-story__topbar { flex: none; }
+.lumi-story__topbar > div:first-child { grid-template-columns: minmax(0,1fr); overflow-wrap: anywhere; }
+.lumi-story__topbar > div:first-child > strong {
+  max-width: none; white-space: normal; overflow: visible; text-overflow: clip;
+  font-size: .75rem; line-height: 1.25; opacity: 1;
+}
+@media (max-width: 360px) {
+  .lumi-story__topbar small { letter-spacing: .075em; }
+  .lumi-story__topbar .lumi-story__actions { gap: 4px; }
+}
+.lumi-story__actions { position: relative; }
+.lumi-story__actions .lumi-sound-control { position: static; }
+.lumi-story__actions .lumi-sound-panel { right: 0; }
+.lumi-stage-tap { top: max(80px,var(--reader-head,0px)); }
+.lumi-stage-layers[data-cg="true"] .lumi-framing {
+  top: max(76px + var(--lumi-safe-top),var(--reader-head,0px));
+}
+.lumi-stage-layers[data-depth-stage="true"] .lumi-framing {
+  top: max(80px + var(--lumi-safe-top),var(--reader-head,0px));
+}
+.lumi-choice { overflow-wrap: anywhere; }
+.lumi-sound-settings input[type="range"] { min-height: 44px; margin: 0; }
+
+/* First lines over the phone, hands and envelope. Tighten only the text panel. */
+.lumi-story[data-inset-header][data-beat-index="0"]:is([data-scene-id="br2e3_morning"],[data-scene-id="br2e3_lucian_morning_callback"],[data-scene-id="br2e3_adrian_morning_callback"]) {
+  padding-bottom: max(4px,var(--lumi-safe-bottom));
+  & .lumi-dialogue { min-height: 124px; padding-block: 10px 1px; }
+  & .lumi-dialogue p { margin-block: 0; font-size: .9rem; line-height: 1.35; }
+}

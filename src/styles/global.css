@@ -1136,3 +1136,25 @@ button { color: inherit; }
 
 /* Mature content metadata, not age verification. */
 .lumi-content-rating {display:inline-flex;vertical-align:middle;align-items:center;justify-content:center;min-height:20px;padding:2px 6px;border:1px solid #b98e8d88;border-radius:6px;color:#edc2bc;background:#58333855;font:650 .67rem/1.1 system-ui;white-space:nowrap;margin-left:4px;letter-spacing:0;}
+
+/* Existing shell: long localized labels and touch targets. */
+.lumi-start__nav { grid-template-columns: repeat(4, minmax(min-content, 1fr)); }
+.lumi-start__nav button { min-width: 44px; font-size: clamp(11px,3vw,12px); overflow-wrap: break-word; }
+.lumi-settings__row > span, .lumi-bookshelf__heading > div,
+.lumi-start__card, .lumi-book__progress, .lumi-season__identity,
+.lumi-episode > div, .lumi-admin__metric { min-width: 0; overflow-wrap: anywhere; }
+.lumi-admin__switch button, .lumi-language__options button { min-height: 44px; }
+.lumi-admin__retention-method summary { min-height: 44px; padding-block: 13px; }
+.lumi-admin { padding-bottom: max(28px,var(--lumi-safe-bottom)); }
+.lumi-paywall .lumi-primary, .lumi-admin .lumi-primary { color: #100e18; }
+.lumi-paywall:has(.lumi-paywall__offer) { justify-content: safe flex-end; overflow-y: auto; }
+@media (max-height: 620px) {
+  .lumi-profile__avatar { margin: 6px 0 10px; }
+  .lumi-start__cards { gap: 8px; margin-top: 12px; }
+  .lumi-start__card { padding: 10px 14px; gap: 4px; }
+  .lumi-start__panel-action { margin-top: 12px; }
+  .lumi-library__heading { margin-bottom: 10px; }
+  .lumi-story-catalog { gap: 12px; }
+  .lumi-season .lumi-episodes { padding-top: 14px; gap: 6px; }
+  .lumi-season .lumi-episode { padding-block: 7px; min-height: 54px; }
+}
