@@ -20,6 +20,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   seasonSaleAvailable:boolean;
   continuationAvailable:boolean;
   whiteNoiseE3Available:boolean;
+  whiteNoiseE4Available:boolean;
   lastOnlineS2E3Available:boolean;
   rewindPending:boolean;
   episodeRewindPriceStars: number;
@@ -44,6 +45,8 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const [whiteNoiseE3Available,setWhiteNoiseE3Available]=useState(false);
   const [lastOnlineS2E3Available,setLastOnlineS2E3Available]=useState(false);
   const wnE3ReadyRef=useRef(false);
+  const wnE4ReadyRef=useRef(false);
+  const [whiteNoiseE4Available,setWhiteNoiseE4Available]=useState(false);
   const [rewindPending,setRewindPending]=useState(false);
   const rewindPendingRef=useRef(false);
   const continuationReadyRef=useRef(false);
@@ -56,13 +59,14 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const inFlight = useRef<Promise<void> | null>(null);
   const pendingAnalyticsRef = useRef<{ operation: Operation; episodeId: string; sceneId: string; choiceId?: string } | null>(null);
 
-  function configureAccess(payload: { season1Owned: boolean; season1PriceStars?: number; priceStars?: number; seasonSaleAvailable?:boolean; continuationAvailable?:boolean; whiteNoiseE3Available?:boolean; episodeRewindPriceStars?: number }, id:string) {
+  function configureAccess(payload: { season1Owned: boolean; season1PriceStars?: number; priceStars?: number; seasonSaleAvailable?:boolean; continuationAvailable?:boolean; whiteNoiseE3Available?:boolean; whiteNoiseE4Available?:boolean; episodeRewindPriceStars?: number }, id:string) {
     setSeason1Owned(payload.season1Owned);
     setSeason1PriceStars(payload.season1PriceStars ?? payload.priceStars ?? 149);
     setSeasonSaleAvailable(payload.seasonSaleAvailable!==false);
     const ready=id!=='white-noise'||payload.continuationAvailable===true;
     continuationReadyRef.current=ready;setContinuationAvailable(ready);
     const e3Ready=payload.whiteNoiseE3Available===true&&(id!=='white-noise'||ready);wnE3ReadyRef.current=e3Ready;setWhiteNoiseE3Available(e3Ready);
+    const e4Ready=payload.whiteNoiseE4Available===true&&e3Ready;wnE4ReadyRef.current=e4Ready;setWhiteNoiseE4Available(e4Ready);
     setEpisodeRewindPriceStars(payload.episodeRewindPriceStars ?? 49);
   }
 
@@ -100,7 +104,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     setStoryProgress(undefined);
     setState(null);
     setStatus('loading');
-    continuationReadyRef.current=false;setContinuationAvailable(false);wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);setLastOnlineS2E3Available(false);
+    continuationReadyRef.current=false;setContinuationAvailable(false);wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);wnE4ReadyRef.current=false;setWhiteNoiseE4Available(false);setLastOnlineS2E3Available(false);
     rewindPendingRef.current=false;setRewindPending(false);
 
     void (async () => {
@@ -129,7 +133,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
           initial,
           save: saveCheckpoint,
         });
-        configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available},story.id);
+        configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available,whiteNoiseE4Available:story.id==='white-noise'?access.whiteNoiseE4Available:payload.whiteNoiseE4Available},story.id);
         setAdminAnalytics(payload.adminAnalytics===true);
         setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);
         setState(initial);
@@ -156,7 +160,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     setSeasonSaleAvailable(payment.seasonSaleAvailable!==false);
     const ready=story.id!=='white-noise'||payment.continuationAvailable===true;
     continuationReadyRef.current=ready;setContinuationAvailable(ready);
-    if(story.id==='white-noise'){const e3=payment.whiteNoiseE3Available===true&&ready;wnE3ReadyRef.current=e3;setWhiteNoiseE3Available(e3);}
+    if(story.id==='white-noise'){const e3=payment.whiteNoiseE3Available===true&&ready;wnE3ReadyRef.current=e3;setWhiteNoiseE3Available(e3);const e4=payment.whiteNoiseE4Available===true&&e3;wnE4ReadyRef.current=e4;setWhiteNoiseE4Available(e4);}
     setEpisodeRewindPriceStars(payment.episodeRewindPriceStars ?? 49);
     return payment.season1Owned&&ready;
   }, [initData, story.id]);
@@ -174,6 +178,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     if(rewindPendingRef.current)return Promise.reject(new Error('WHITE_NOISE_E1_REWIND_PENDING'));
     if(story.id==='white-noise'&&!continuationReadyRef.current&&(operation==='nextEpisode'||machine.current().episodeId!=='white-noise-s1-e1'||(machine.pending()&&machine.pending()?.episodeId!=='white-noise-s1-e1')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
     if(story.id==='white-noise'&&!wnE3ReadyRef.current&&(machine.current().episodeId==='white-noise-s1-e3'||machine.pending()?.episodeId==='white-noise-s1-e3'||(operation==='nextEpisode'&&machine.current().episodeId==='white-noise-s1-e2')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
+    if(story.id==='white-noise'&&!wnE4ReadyRef.current&&(machine.current().episodeId==='white-noise-s1-e4'||machine.pending()?.episodeId==='white-noise-s1-e4'||(operation==='nextEpisode'&&machine.current().episodeId==='white-noise-s1-e3')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
     if (operation !== 'retry' && machine.pending()) return Promise.reject(new Error('Retry the pending save before continuing'));
     if (operation === 'retry' && !machine.pending()) return Promise.resolve();
     if (operation !== 'retry') {
@@ -206,7 +211,8 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
         if (machineRef.current === machine) {
           if(story.id==='white-noise'&&error instanceof LumiApiError&&error.status===409&&error.message==='WHITE_NOISE_E1_REWIND_PENDING'){rewindPendingRef.current=true;setRewindPending(true);}
           setStatus(machine.pending() ? 'error' : 'ready');
-          if(story.id==='white-noise'&&error instanceof LumiApiError&&error.status===409&&error.message==='WHITE_NOISE_E3_NOT_RELEASED'){wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);}
+          if(story.id==='white-noise'&&error instanceof LumiApiError&&error.status===409&&error.message==='WHITE_NOISE_E3_NOT_RELEASED'){wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);wnE4ReadyRef.current=false;setWhiteNoiseE4Available(false);}
+          if(story.id==='white-noise'&&error instanceof LumiApiError&&error.status===409&&error.message==='WHITE_NOISE_E4_NOT_RELEASED'){wnE4ReadyRef.current=false;setWhiteNoiseE4Available(false);}
           if (!machine.pending()) pendingAnalyticsRef.current = null;
         }
         throw error;
@@ -244,7 +250,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
       });
       pendingAnalyticsRef.current = null;
       rewindPendingRef.current=false;setRewindPending(false);
-      configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available},story.id);
+      configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available,whiteNoiseE4Available:story.id==='white-noise'?access.whiteNoiseE4Available:payload.whiteNoiseE4Available},story.id);
       setAdminAnalytics(payload.adminAnalytics===true);
       setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);
       setState(initial);
@@ -269,7 +275,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     season1PriceStars,
     seasonSaleAvailable,
     continuationAvailable,
-    whiteNoiseE3Available,lastOnlineS2E3Available,
+    whiteNoiseE3Available,whiteNoiseE4Available,lastOnlineS2E3Available,
     rewindPending,
     episodeRewindPriceStars,
     reload,

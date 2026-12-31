@@ -42,6 +42,7 @@ type StoryFrameProps = {
   seasonSaleAvailable?:boolean;
   continuationAvailable?:boolean;
   whiteNoiseE3Available?:boolean;
+  whiteNoiseE4Available?:boolean;
   lastOnlineS2E3Available?:boolean;
   rewindPending?:boolean;
   onReloadContinuation?():Promise<void>;
@@ -73,8 +74,9 @@ function StoryFrame(props: StoryFrameProps) {
   const episodeCompleted = getScene(episode, sceneId).kind === 'terminal';
   const continuationClosed=props.storyId==='white-noise'&&props.continuationAvailable===false;
   const e3Closed=props.storyId==='white-noise'&&props.whiteNoiseE3Available!==true;
-  const e3EntitlementMissing=props.storyId==='white-noise'&&episode.id==='white-noise-s1-e3'&&!props.season1Owned;
-  const savedContinuationClosed=(continuationClosed&&episode.id!=='white-noise-s1-e1')||(e3Closed&&episode.id==='white-noise-s1-e3')||e3EntitlementMissing;
+  const e4Closed=props.storyId==='white-noise'&&(props.whiteNoiseE4Available!==true||e3Closed);
+  const e3EntitlementMissing=props.storyId==='white-noise'&&['white-noise-s1-e3','white-noise-s1-e4'].includes(episode.id)&&!props.season1Owned;
+  const savedContinuationClosed=(continuationClosed&&episode.id!=='white-noise-s1-e1')||(e3Closed&&episode.id==='white-noise-s1-e3')||(e4Closed&&episode.id==='white-noise-s1-e4')||e3EntitlementMissing;
   const directResume = !savedContinuationClosed && props.storyProgress !== undefined && hasProgress && !episodeCompleted;
   const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread' | 'admin' | 'season2'>(
     props.initialScreen === 'story' && !directResume ? 'season' : props.initialScreen ?? 'start'
@@ -146,6 +148,7 @@ function StoryFrame(props: StoryFrameProps) {
     season1PriceStars={props.season1PriceStars}
     seasonSaleAvailable={props.seasonSaleAvailable}
     whiteNoiseE3Available={props.whiteNoiseE3Available}
+    whiteNoiseE4Available={props.whiteNoiseE4Available}
     lastOnlineS2E3Available={props.lastOnlineS2E3Available}
   />;
   if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} third={rosesThirdEpisode} fourth={rosesFourthEpisode} fifth={rosesFifthEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
@@ -160,6 +163,7 @@ function StoryFrame(props: StoryFrameProps) {
     seasonSaleAvailable={props.seasonSaleAvailable}
     continuationAvailable={props.continuationAvailable}
     whiteNoiseE3Available={props.whiteNoiseE3Available}
+    whiteNoiseE4Available={props.whiteNoiseE4Available}
     onPlay={openSavedEpisode}
     onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
@@ -190,7 +194,7 @@ function StoryFrame(props: StoryFrameProps) {
         state={storyState}
         onChoose={props.onChoose}
         onAdvance={props.onAdvance}
-        nextEpisode={continuationClosed||(e3Closed&&episode.id==='white-noise-s1-e2')?undefined:getNextStoryEpisode(props.storyId, episode.id)}
+        nextEpisode={continuationClosed||(e3Closed&&episode.id==='white-noise-s1-e2')||(e4Closed&&episode.id==='white-noise-s1-e3')?undefined:getNextStoryEpisode(props.storyId, episode.id)}
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
         season2InitData={props.readerInitData}
@@ -266,6 +270,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     seasonSaleAvailable={progress.seasonSaleAvailable}
     continuationAvailable={progress.continuationAvailable}
     whiteNoiseE3Available={progress.whiteNoiseE3Available}
+    whiteNoiseE4Available={progress.whiteNoiseE4Available}
     lastOnlineS2E3Available={progress.lastOnlineS2E3Available}
     rewindPending={progress.rewindPending}
     onReloadContinuation={progress.reload}
@@ -303,6 +308,7 @@ function LocalStoryPrototype({ storyId, initialScreen, onOpenStory }: { storyId:
     initialScreen={initialScreen}
     progress={progress}
     whiteNoiseE3Available={true}
+    whiteNoiseE4Available={true}
     season1Owned
     season1PriceStars={story.free ? 0 : story.id === 'house-of-black-roses' ? 249 : 149}
     episodeRewindPriceStars={49}

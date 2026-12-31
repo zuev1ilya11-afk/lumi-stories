@@ -11,6 +11,7 @@ export type BootstrapPayload = {
   telegramUserId: number;
   adminAnalytics?: boolean;
   whiteNoiseE3Available?:boolean;
+  whiteNoiseE4Available?:boolean;
   season1Owned: boolean;
   season1PriceStars: number;
   seasonSaleAvailable?:boolean;

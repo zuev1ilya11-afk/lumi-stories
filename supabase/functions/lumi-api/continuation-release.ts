@@ -33,3 +33,11 @@ export function whiteNoiseE3Effective(configured:boolean,schemaReady:boolean,whi
 export async function whiteNoiseE3SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
  try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e3_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e3-canonical-v1';}catch{return false;}
 }
+
+// New WN E4 gate remains OFF in stage; only explicit activation can enable it.
+export const WHITE_NOISE_E4_DEFAULT_ENABLED=false;
+export function whiteNoiseE4Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_WHITE_NOISE_E4_ENABLED')??String(WHITE_NOISE_E4_DEFAULT_ENABLED))==='true';}
+export function whiteNoiseE4Effective(configured:boolean,schemaReady:boolean,whiteNoiseE3Enabled:boolean):boolean{return configured&&schemaReady&&whiteNoiseE3Enabled;}
+export async function whiteNoiseE4SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e4_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e4-canonical-v1';}catch{return false;}
+}

@@ -1,0 +1,3119 @@
+{
+  "id": "white-noise-s1-e4",
+  "title": "Цена молчания",
+  "startSceneId": "wn4_start",
+  "requiredSceneIds": [
+    "wn4_start",
+    "wn4_amount",
+    "wn4_choice12",
+    "wn4_money_a",
+    "wn4_money_b",
+    "wn4_money_c",
+    "wn4_morning",
+    "wn4_venue",
+    "wn4_old_debt",
+    "wn4_warning_known",
+    "wn4_warning_new",
+    "wn4_money_callback",
+    "wn4_money_venue_a",
+    "wn4_money_venue_b",
+    "wn4_money_venue_c",
+    "wn4_lera",
+    "wn4_irina",
+    "wn4_accuracy_witness",
+    "wn4_accuracy_report",
+    "wn4_accuracy_suspect",
+    "wn4_prior_record",
+    "wn4_prior_a",
+    "wn4_prior_b",
+    "wn4_prior_c",
+    "wn4_choice13",
+    "wn4_correct_start",
+    "wn4_correct_wrong",
+    "wn4_correct_neutral",
+    "wn4_correct_source",
+    "wn4_correct_witness",
+    "wn4_correct_report",
+    "wn4_correct_suspect",
+    "wn4_correct_end",
+    "wn4_defer_start",
+    "wn4_defer_a",
+    "wn4_defer_b",
+    "wn4_defer_c",
+    "wn4_cafe",
+    "wn4_cafe_money_a",
+    "wn4_cafe_money_b",
+    "wn4_cafe_money_c",
+    "wn4_cafe_admit",
+    "wn4_cafe_c9_accept",
+    "wn4_cafe_c9_boundary",
+    "wn4_cafe_c9_skip",
+    "wn4_cafe_end",
+    "wn4_angelina",
+    "wn4_friend_false",
+    "wn4_friend_corrected",
+    "wn4_friend_clear",
+    "wn4_friend_pending",
+    "wn4_choice14",
+    "wn4_friend_a",
+    "wn4_friend_a_false",
+    "wn4_friend_a_fixed",
+    "wn4_friend_a_wait",
+    "wn4_friend_a_clear",
+    "wn4_friend_a_end",
+    "wn4_friend_b",
+    "wn4_friend_c",
+    "wn4_library",
+    "wn4_library_photo_a",
+    "wn4_library_photo_b",
+    "wn4_library_photo_c",
+    "wn4_library_budget_a",
+    "wn4_library_budget_b",
+    "wn4_end"
+  ],
+  "scenes": [
+    {
+      "id": "wn4_start",
+      "kind": "narrative",
+      "text": "Я всё ещё сидела над отпечатками. За окном погасло одно окно, за ним другое. Больше я ничего не успела сделать за этот вечер.\n\nМарк (сообщение): Ну что, Ник? Ты же не спишь?\n\nОн не спросил, как я, и чем закончился разговор с Ангелиной в больнице. Я набрала ответ, стёрла его и спросила, сколько ему нужно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · поздний вечер",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_amount",
+      "beats": [
+        {
+          "text": "Я всё ещё сидела над отпечатками. За окном погасло одно окно, за ним другое. Больше я ничего не успела сделать за этот вечер.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-start-0-released-E3-final.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Ну что, Ник? Ты же не спишь?",
+          "speaker": "Марк (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-incoming-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Он не спросил, как я, и чем закончился разговор с Ангелиной в больнице. Я набрала ответ, стёрла его и спросила, сколько ему нужно.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-outgoing-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_amount",
+      "kind": "narrative",
+      "text": "Марк (сообщение): Тысячи две хотя бы. У Вадима пульт, завтра надо что-то принести. Я до зарплаты, честно.\n\nУ меня было две тысячи восемьсот рублей на печать фотографий и рамки. После письма Леры выставка и так висела в воздухе. Но деньги пока оставались моими.\n\nМарк (сообщение): Ника, ну помоги один раз. Неужели тебе жалко?\n\nИногда я соглашалась на что угодно, лишь бы человек остался ещё ненадолго. Я прекрасно знала это чувство.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · поздний вечер",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_choice12",
+      "beats": [
+        {
+          "text": "Тысячи две хотя бы. У Вадима пульт, завтра надо что-то принести. Я до зарплаты, честно.",
+          "speaker": "Марк (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-incoming-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "У меня было две тысячи восемьсот рублей на печать фотографий и рамки. После письма Леры выставка и так висела в воздухе. Но деньги пока оставались моими.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-amount-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Ника, ну помоги один раз. Неужели тебе жалко?",
+          "speaker": "Марк (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-amount-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Иногда я соглашалась на что угодно, лишь бы человек остался ещё ненадолго. Я прекрасно знала это чувство.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-amount-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_choice12",
+      "kind": "narrative",
+      "text": "Что ответить Марку?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · поздний вечер",
+        "cg": "none",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c12_a",
+          "text": "Отказать. Деньги нужны мне самой.",
+          "nextSceneId": "wn4_money_a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c12",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c12_b",
+          "text": "Одолжить 1 800 рублей из накоплений.",
+          "nextSceneId": "wn4_money_b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c12_c",
+          "text": "Спросить сумму ремонта и срок возврата. Пока не переводить.",
+          "nextSceneId": "wn4_money_c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c12",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn4_money_a",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Нет. У меня эти деньги на печать. Я не давала Вадиму обещаний.\n\nМарк (сообщение): Понял. Не буду больше мешать.\n\nНа минуту мне захотелось отправить деньги хотя бы для того, чтобы он снова заговорил со мной. Но перевод я не сделала. Отложила телефон рядом с фотографиями.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · поздний вечер",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_morning",
+      "beats": [
+        {
+          "text": "Нет. У меня эти деньги на печать. Я не давала Вадиму обещаний.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-outgoing-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Понял. Не буду больше мешать.",
+          "speaker": "Марк (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-money-a-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "На минуту мне захотелось отправить деньги хотя бы для того, чтобы он снова заговорил со мной. Но перевод я не сделала. Отложила телефон рядом с фотографиями.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-money-a-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_money_b",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Могу тысячу восемьсот. Только не забудь, пожалуйста. Мне они нужны до конца недели.\n\nЯ перевела 1 800 рублей. В приложении банка осталось ровно тысяча. Странно: ещё минуту назад это были будущие фотографии, теперь — обещание Марка.\n\nМарк (сообщение): Вот видишь. Я знал, что на тебя можно положиться.\n\nМне на секунду стало тепло. Потом я открыла переписку с Лерой, словно хотела проверить, хватит ли теперь денег на то, о чём мы договаривались.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · поздний вечер",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_morning",
+      "beats": [
+        {
+          "text": "Могу тысячу восемьсот. Только не забудь, пожалуйста. Мне они нужны до конца недели.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-outgoing-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я перевела 1 800 рублей. В приложении банка осталось ровно тысяча. Странно: ещё минуту назад это были будущие фотографии, теперь — обещание Марка.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-money-transfer-B.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Вот видишь. Я знал, что на тебя можно положиться.",
+          "speaker": "Марк (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-money-b-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Мне на секунду стало тепло. Потом я открыла переписку с Лерой, словно хотела проверить, хватит ли теперь денег на то, о чём мы договаривались.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-money-b-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_money_c",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Сколько выставил Вадим? За что конкретно? И когда ты сможешь вернуть деньги?\n\nМарк (сообщение): Да какая разница, Ник. Не начинай. Потом объясню.\n\nНика (сообщение): Разница есть. Пока не перевожу.\n\nОн прочёл сообщение и не ответил. Мне хотелось верить, что он просто занят. Но сумму я по-прежнему не знала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · поздний вечер",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_morning",
+      "beats": [
+        {
+          "text": "Сколько выставил Вадим? За что конкретно? И когда ты сможешь вернуть деньги?",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-outgoing-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Да какая разница, Ник. Не начинай. Потом объясню.",
+          "speaker": "Марк (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-money-c-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Разница есть. Пока не перевожу.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-outgoing-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Он прочёл сообщение и не ответил. Мне хотелось верить, что он просто занят. Но сумму я по-прежнему не знала.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-home-night-money-c-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_morning",
+      "kind": "narrative",
+      "text": "Утром я услышала на кухне оба родительских голоса. Отец уже был одет на работу, но не уходил. Мама развязывала пакет с продуктами.\n\nПапа: Что там с Ангелиной? Её уже домой отпустили?\n\nНика: Пока не знаю. Мама её обещала написать, когда выпишут.\n\nМама: Я вчера была с тобой в больнице. И поняла, что совсем не знаю, с кем ты проводишь столько времени.\n\nПапа: Может, хватит с этой компанией? Ты же сама видишь, чем заканчивается.\n\nНика: А раньше вы видели, где я? Когда я после школы не приходила до ночи, вы знали, во сколько я вернулась?\n\nМама: Ладно. Не будем сейчас ругаться. Напиши, пожалуйста, если задержишься. Не чтобы отчитаться. Чтобы я знала, что с тобой всё в порядке.\n\nПапа посмотрел на часы и всё-таки ушёл. Мама спросила, не нужно ли подвезти меня. Я отказалась. Разговор так и не получился, но на этот раз остался открытым.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кухня · следующее утро",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_venue",
+      "beats": [
+        {
+          "text": "Утром я услышала на кухне оба родительских голоса. Отец уже был одет на работу, но не уходил. Мама развязывала пакет с продуктами.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-morning-0-room-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Что там с Ангелиной? Её уже домой отпустили?",
+          "speaker": "Папа",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-morning-1-2-room-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Пока не знаю. Мама её обещала написать, когда выпишут.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-morning-1-2-room-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я вчера была с тобой в больнице. И поняла, что совсем не знаю, с кем ты проводишь столько времени.",
+          "speaker": "Мама",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-morning-3-room-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Может, хватит с этой компанией? Ты же сама видишь, чем заканчивается.",
+          "speaker": "Папа",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-morning-4-room-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "А раньше вы видели, где я? Когда я после школы не приходила до ночи, вы знали, во сколько я вернулась?",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-morning-5-room-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Ладно. Не будем сейчас ругаться. Напиши, пожалуйста, если задержишься. Не чтобы отчитаться. Чтобы я знала, что с тобой всё в порядке.",
+          "speaker": "Мама",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-morning-6-room-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Папа посмотрел на часы и всё-таки ушёл. Мама спросила, не нужно ли подвезти меня. Я отказалась. Разговор так и не получился, но на этот раз остался открытым.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-morning-7-room-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_venue",
+      "kind": "narrative",
+      "text": "Лера позвала меня в «Гул» после обеда. Музыки за дверью не было. Обычно в этом зале нельзя было говорить тихо; теперь слышно было, как Даня переставляет коробку.\n\nВадим: Пульт привезли с трещиной в корпусе. Два регулятора не работают. Одной стойки нет. Это не я придумал.\n\nДаня: Не знаю, кто последним трогал пульт. Марк говорил, заберёт всё утром.\n\nВадим: А мне утром самому пришлось искать, где всё лежит. Я не буду с людей брать деньги наугад. Сервис сначала посчитает ремонт.\n\nНика: То есть точной суммы ещё нет?\n\nВадим: Нет. Есть старый долг по колонке. И это новое повреждение, отдельно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_old_debt",
+      "beats": [
+        {
+          "text": "Лера позвала меня в «Гул» после обеда. Музыки за дверью не было. Обычно в этом зале нельзя было говорить тихо; теперь слышно было, как Даня переставляет коробку.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-gul-closed-arrival.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Пульт привезли с трещиной в корпусе. Два регулятора не работают. Одной стойки нет. Это не я придумал.",
+          "speaker": "Вадим",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-gul-console-damage.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Не знаю, кто последним трогал пульт. Марк говорил, заберёт всё утром.",
+          "speaker": "Даня",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-venue-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "А мне утром самому пришлось искать, где всё лежит. Я не буду с людей брать деньги наугад. Сервис сначала посчитает ремонт.",
+          "speaker": "Вадим",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-venue-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "То есть точной суммы ещё нет?",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-venue-4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Нет. Есть старый долг по колонке. И это новое повреждение, отдельно.",
+          "speaker": "Вадим",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-venue-5-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_old_debt",
+      "kind": "narrative",
+      "text": "Даня: Помните первую вечеринку? Я уехал с ребятами и телефон сел. На следующий день не знал, что сказать. Тогда колонку вернули с разбитым динамиком.\n\nВадим: Марк обещал заплатить за ремонт. Отдал часть, а остальное переносит месяц. Ты тоже должен был поговорить со мной, Даня, а не пропадать.\n\nДаня: Да. Я не спорю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_warning_new",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_warning_known",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c5",
+              "value": "A"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Помните первую вечеринку? Я уехал с ребятами и телефон сел. На следующий день не знал, что сказать. Тогда колонку вернули с разбитым динамиком.",
+          "speaker": "Даня",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-old-debt-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Марк обещал заплатить за ремонт. Отдал часть, а остальное переносит месяц. Ты тоже должен был поговорить со мной, Даня, а не пропадать.",
+          "speaker": "Вадим",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-old-debt-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Да. Я не спорю.",
+          "speaker": "Даня",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-old-debt-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_warning_known",
+      "kind": "narrative",
+      "text": "Я вспомнила автобус, где Геля пыталась рассказать мне о Дане. Тогда его молчание показалось случайностью. Теперь стало понятно, почему она не хотела туда ехать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_money_callback",
+      "beats": [
+        {
+          "text": "Я вспомнила автобус, где Геля пыталась рассказать мне о Дане. Тогда его молчание показалось случайностью. Теперь стало понятно, почему она не хотела туда ехать.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-warning-known-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_warning_new",
+      "kind": "narrative",
+      "text": "Я впервые услышала, чем закончилась та старая вечеринка. О ней столько раз говорили обрывками, что я привыкла считать это неважным. А для Вадима она не закончилась до сих пор.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_money_callback",
+      "beats": [
+        {
+          "text": "Я впервые услышала, чем закончилась та старая вечеринка. О ней столько раз говорили обрывками, что я привыкла считать это неважным. А для Вадима она не закончилась до сих пор.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-warning-new-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_money_callback",
+      "kind": "narrative",
+      "text": "Вадим наклонился к пульту. Я посмотрела на его лицо и поняла, что он не интересуется тем, сколько Марк сумеет выпросить у меня.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_money_venue_a",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_money_venue_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_money_venue_c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "C"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Вадим наклонился к пульту. Я посмотрела на его лицо и поняла, что он не интересуется тем, сколько Марк сумеет выпросить у меня.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-money-callback-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_money_venue_a",
+      "kind": "narrative",
+      "text": "Я не стала говорить, что Марк просил денег. Мне было неловко даже за то, что я едва не согласилась. Но точно знала: мой отказ не мешал ему самому поговорить с Вадимом.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_lera",
+      "beats": [
+        {
+          "text": "Я не стала говорить, что Марк просил денег. Мне было неловко даже за то, что я едва не согласилась. Но точно знала: мой отказ не мешал ему самому поговорить с Вадимом.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-money-venue-a-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_money_venue_b",
+      "kind": "narrative",
+      "text": "Ника: Марк вчера сказал, что тебе нужно принести хотя бы часть. Он просил две тысячи, а я перевела тысячу восемьсот.\n\nВадим: Мне он пока ничего не принёс. Я не просил его брать деньги у тебя. С ним сама решай, но мой счёт не твой.\n\nВадим не мог знать, куда Марк потратил перевод. Я тоже пока не знала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_lera",
+      "beats": [
+        {
+          "text": "Марк вчера сказал, что тебе нужно принести хотя бы часть. Он просил две тысячи, а я перевела тысячу восемьсот.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-money-venue-b-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Мне он пока ничего не принёс. Я не просил его брать деньги у тебя. С ним сама решай, но мой счёт не твой.",
+          "speaker": "Вадим",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-money-venue-b-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Вадим не мог знать, куда Марк потратил перевод. Я тоже пока не знала.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-money-venue-b-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_money_venue_c",
+      "kind": "narrative",
+      "text": "Ника: Марк вчера сказал, что сегодня тебе нужно принести деньги. Я спросила точную сумму, он не ответил.\n\nВадим: Старый долг он и так знает. За новый ремонт пока никто счёта не выписал.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_lera",
+      "beats": [
+        {
+          "text": "Марк вчера сказал, что сегодня тебе нужно принести деньги. Я спросила точную сумму, он не ответил.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-money-venue-c-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Старый долг он и так знает. За новый ремонт пока никто счёта не выписал.",
+          "speaker": "Вадим",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-money-venue-c-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_lera",
+      "kind": "narrative",
+      "text": "Лера: Ника, насчёт выставки. Андрей пока не назначил дату. Он не может обещать, что зал откроется в ближайшие недели.\n\nЯ посмотрела на пустые крючки. Почти месяц я представляла, как на них будут мои фотографии. Даже спорила сама с собой, какую поставить первой.\n\nЛера: В библиотеке рядом есть маленький стенд. Не полноценная выставка, шесть мест. Я могу спросить, свободны ли они. Только ничего пока не обещаю.\n\nНика: Давай спросим.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_irina",
+      "beats": [
+        {
+          "text": "Ника, насчёт выставки. Андрей пока не назначил дату. Он не может обещать, что зал откроется в ближайшие недели.",
+          "speaker": "Лера",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-lera-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я посмотрела на пустые крючки. Почти месяц я представляла, как на них будут мои фотографии. Даже спорила сама с собой, какую поставить первой.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-lera-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "В библиотеке рядом есть маленький стенд. Не полноценная выставка, шесть мест. Я могу спросить, свободны ли они. Только ничего пока не обещаю.",
+          "speaker": "Лера",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-lera-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Давай спросим.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-lera-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_irina",
+      "kind": "narrative",
+      "text": "Ирина (сообщение): Ника, можно уточнение по вечеру у бассейна? Получила разные ответы. Мне важно только то, что вы действительно видели или от кого узнали.\n\nЯ перечитала прежний ответ, не нажимая на клавиатуру.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_accuracy_suspect",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_accuracy_witness",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_accuracy_report",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c10",
+              "value": "A"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Ника, можно уточнение по вечеру у бассейна? Получила разные ответы. Мне важно только то, что вы действительно видели или от кого узнали.",
+          "speaker": "Ирина (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-gul-irina-receive-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Я перечитала прежний ответ, не нажимая на клавиатуру.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-gul-irina-receive-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_accuracy_witness",
+      "kind": "narrative",
+      "text": "Перед глазами было крыльцо: мокрые ступени, Ангелина на земле, Марк, уходящий к воротам. Я видела только часть того вечера. Я не видела, чтобы он толкал Гелю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_prior_record",
+      "beats": [
+        {
+          "text": "Перед глазами было крыльцо: мокрые ступени, Ангелина на земле, Марк, уходящий к воротам. Я видела только часть того вечера. Я не видела, чтобы он толкал Гелю.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-accuracy-witness-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_accuracy_report",
+      "kind": "narrative",
+      "text": "Я открыла сообщение Дани. Он написал, что видел Марка у крыльца и его уход до приезда помощи. Это не превращало меня в очевидца.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_prior_record",
+      "beats": [
+        {
+          "text": "Я открыла сообщение Дани. Он написал, что видел Марка у крыльца и его уход до приезда помощи. Это не превращало меня в очевидца.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-accuracy-report-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_accuracy_suspect",
+      "kind": "narrative",
+      "text": "Я не была на месте. Оля рассказала о травме, Марк потом попросил не говорить о нём. Где он стоял и когда ушёл, я по-прежнему не знала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_prior_record",
+      "beats": [
+        {
+          "text": "Я не была на месте. Оля рассказала о травме, Марк потом попросил не говорить о нём. Где он стоял и когда ушёл, я по-прежнему не знала.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-accuracy-suspect-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_prior_record",
+      "kind": "narrative",
+      "text": "Ирина не просила меня выбрать, на чьей я стороне. Она просила уточнить ответ.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_prior_c",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_prior_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_prior_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Ирина не просила меня выбрать, на чьей я стороне. Она просила уточнить ответ.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-gul-irina-receive-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_prior_a",
+      "kind": "narrative",
+      "text": "Я уже указала только то, что знала. Не хотелось, чтобы новое сообщение звучало как обвинение, которого я не делала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_choice13",
+      "beats": [
+        {
+          "text": "Я уже указала только то, что знала. Не хотелось, чтобы новое сообщение звучало как обвинение, которого я не делала.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-prior-a-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_prior_b",
+      "kind": "narrative",
+      "text": "Вчера я написала, что Марка у крыльца не было. Никакого спокойного уточнения здесь не получалось: надо было признать, что прежнему ответу нельзя доверять.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_choice13",
+      "beats": [
+        {
+          "text": "Вчера я написала, что Марка у крыльца не было. Никакого спокойного уточнения здесь не получалось: надо было признать, что прежнему ответу нельзя доверять.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-prior-b-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_prior_c",
+      "kind": "narrative",
+      "text": "Я обещала ответить, когда разберусь. Не хотелось вечно держать это сообщение открытым, как будто само время даст мне нужные слова.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_choice13",
+      "beats": [
+        {
+          "text": "Я обещала ответить, когда разберусь. Не хотелось вечно держать это сообщение открытым, как будто само время даст мне нужные слова.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-prior-c-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_choice13",
+      "kind": "narrative",
+      "text": "Как поступить с сообщением Ирине?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c13_a",
+          "text": "Уточнить только то, что знаю. Исправить неверный ответ, если он был.",
+          "nextSceneId": "wn4_correct_start",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c13",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c13_b",
+          "text": "Не отвечать повторно сейчас.",
+          "nextSceneId": "wn4_defer_start",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c13",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn4_correct_start",
+      "kind": "narrative",
+      "text": "Я открыла поле ответа.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_correct_neutral",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_correct_wrong",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Я открыла поле ответа.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-start-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_correct_wrong",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Мой прежний ответ был неверным. Прошу не считать его фактом.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_correct_source",
+      "beats": [
+        {
+          "text": "Мой прежний ответ был неверным. Прошу не считать его фактом.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-wrong-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_correct_neutral",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Уточню только то, что мне известно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_correct_source",
+      "beats": [
+        {
+          "text": "Уточню только то, что мне известно.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-neutral-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_correct_source",
+      "kind": "narrative",
+      "text": "Я написала коротко, чтобы ничего не додумать за девочек или Даню.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_correct_suspect",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_correct_witness",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_correct_report",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c10",
+              "value": "A"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Я написала коротко, чтобы ничего не додумать за девочек или Даню.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-source-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_correct_witness",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Я видела, как Ангелина оступилась. Марк был у крыльца и пошёл к воротам до приезда помощи. Что он делал дальше, я не знаю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_correct_end",
+      "beats": [
+        {
+          "text": "Я видела, как Ангелина оступилась. Марк был у крыльца и пошёл к воротам до приезда помощи. Что он делал дальше, я не знаю.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-source-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_correct_report",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Меня там не было. Даня написал, что видел Марка у крыльца и его уход до приезда помощи. Это сообщение Дани, не мои наблюдения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_correct_end",
+      "beats": [
+        {
+          "text": "Меня там не было. Даня написал, что видел Марка у крыльца и его уход до приезда помощи. Это сообщение Дани, не мои наблюдения.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-source-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_correct_suspect",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Меня там не было. О травме сообщила Оля. Марк позже попросил не говорить о нём, но я не знаю, где он находился.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_correct_end",
+      "beats": [
+        {
+          "text": "Меня там не было. О травме сообщила Оля. Марк позже попросил не говорить о нём, но я не знаю, где он находился.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-source-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_correct_end",
+      "kind": "narrative",
+      "text": "Ирина (сообщение): Поняла, спасибо. Зафиксирую именно так.\n\nЯ закрыла переписку. Никакого торжественного облегчения не было. Просто теперь у Ирины был ответ, за который я могла отвечать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe",
+      "beats": [
+        {
+          "text": "Поняла, спасибо. Зафиксирую именно так.",
+          "speaker": "Ирина (сообщение)",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-end-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я закрыла переписку. Никакого торжественного облегчения не было. Просто теперь у Ирины был ответ, за который я могла отвечать.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-correct-end-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_defer_start",
+      "kind": "narrative",
+      "text": "Я убрала экран. Не хотела снова оказаться между разговором Вадима и сообщениями Марка.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_defer_c",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_defer_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_defer_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Я убрала экран. Не хотела снова оказаться между разговором Вадима и сообщениями Марка.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-defer-start-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_defer_a",
+      "kind": "narrative",
+      "text": "Мой точный ответ уже был отправлен. Дополнять его догадками я не стала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe",
+      "beats": [
+        {
+          "text": "Мой точный ответ уже был отправлен. Дополнять его догадками я не стала.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-defer-neutral-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_defer_b",
+      "kind": "narrative",
+      "text": "Но мой прежний ответ оставался тем, что я сама написала. Молчание его не исправляло.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe",
+      "beats": [
+        {
+          "text": "Но мой прежний ответ оставался тем, что я сама написала. Молчание его не исправляло.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-defer-neutral-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_defer_c",
+      "kind": "narrative",
+      "text": "Я так и не вернулась к вопросу, хотя обещала уточнить. У Ирины всё ещё не было моего полного ответа.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "«Гул» · после обеда",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe",
+      "beats": [
+        {
+          "text": "Я так и не вернулась к вопросу, хотя обещала уточнить. У Ирины всё ещё не было моего полного ответа.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-defer-neutral-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe",
+      "kind": "narrative",
+      "text": "На следующий день Марк предложил встретиться днём. Он сидел в кафе у остановки, пока посетители ели обед, и мял бумажную салфетку. От куртки пахло вчерашним дымом.\n\nМарк: Ты к Вадиму ходила? Он мне уже написал. Только не надо теперь делать вид, что всё из-за меня.\n\nНика: Я пришла к Лере. Выставка отложена без даты. Вадим пока не знает стоимость нового ремонта.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe_money_a",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_cafe_money_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_cafe_money_c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "C"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "На следующий день Марк предложил встретиться днём. Он сидел в кафе у остановки, пока посетители ели обед, и мял бумажную салфетку. От куртки пахло вчерашним дымом.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-napkin-two-shot.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Ты к Вадиму ходила? Он мне уже написал. Только не надо теперь делать вид, что всё из-за меня.",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я пришла к Лере. Выставка отложена без даты. Вадим пока не знает стоимость нового ремонта.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe_money_a",
+      "kind": "narrative",
+      "text": "Марк: Я сам найду. Просто думал, ты поймёшь.\n\nНика: Понять тебя и отдать мои деньги — не одно и то же.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe_admit",
+      "beats": [
+        {
+          "text": "Я сам найду. Просто думал, ты поймёшь.",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-money-a-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Понять тебя и отдать мои деньги — не одно и то же.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-money-a-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe_money_b",
+      "kind": "narrative",
+      "text": "Ника: Я спросила Вадима. Он говорит, ты ничего не принёс. Где деньги?\n\nМарк: Я часть отдал знакомому, он давно ждал. Остальное у меня. Ну Ник, не начинай, верну.\n\nОн не назвал точной суммы и не показал перевод. Я не могла проверить его слова. Но понимала, что мои 1 800 рублей уже не были обещанным платежом Вадиму.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe_admit",
+      "beats": [
+        {
+          "text": "Я спросила Вадима. Он говорит, ты ничего не принёс. Где деньги?",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-money-b-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я часть отдал знакомому, он давно ждал. Остальное у меня. Ну Ник, не начинай, верну.",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-money-b-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Он не назвал точной суммы и не показал перевод. Я не могла проверить его слова. Но понимала, что мои 1 800 рублей уже не были обещанным платежом Вадиму.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-money-b-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe_money_c",
+      "kind": "narrative",
+      "text": "Марк: И что, теперь я должен тебе каждый счёт показывать?\n\nНика: Если просишь мои деньги, то я вправе знать, для чего. Если не хочешь говорить — это тоже ответ.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe_admit",
+      "beats": [
+        {
+          "text": "И что, теперь я должен тебе каждый счёт показывать?",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-money-c-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Если просишь мои деньги, то я вправе знать, для чего. Если не хочешь говорить — это тоже ответ.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-money-c-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe_admit",
+      "kind": "narrative",
+      "text": "Ника: Ты ушёл оттуда до приезда помощи? Скажи сам.\n\nМарк: Да. Я испугался Вадима и Ирины. Думал, что там и так много народу. Я не хотел, чтобы Геля упала.\n\nНика: Я не говорю, что ты её толкнул. Но ты ушёл. Это разные вещи.\n\nЭто было первое прямое признание Марка мне самой. Оно не меняло того, что я знала в ту ночь, и не превращало его слова в мои наблюдения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe_c9_skip",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_cafe_c9_accept",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_cafe_c9_boundary",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_cafe_c9_boundary",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "C"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Ты ушёл оттуда до приезда помощи? Скажи сам.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-admit-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Да. Я испугался Вадима и Ирины. Думал, что там и так много народу. Я не хотел, чтобы Геля упала.",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-admit-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я не говорю, что ты её толкнул. Но ты ушёл. Это разные вещи.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-admit-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Это было первое прямое признание Марка мне самой. Оно не меняло того, что я знала в ту ночь, и не превращало его слова в мои наблюдения.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-admit-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe_c9_accept",
+      "kind": "narrative",
+      "text": "Марк: А ведь тогда у нас всё нормально было. Неужели ты теперь будешь меня так допрашивать?\n\nНика: То, что я хотела быть с тобой тогда, не значит, что я обещала соглашаться со всем потом.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe_end",
+      "beats": [
+        {
+          "text": "А ведь тогда у нас всё нормально было. Неужели ты теперь будешь меня так допрашивать?",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-c9-accept-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "То, что я хотела быть с тобой тогда, не значит, что я обещала соглашаться со всем потом.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-c9-neutral-reply-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe_c9_boundary",
+      "kind": "narrative",
+      "text": "Марк: Ты и тогда в квартире всё усложнила. Я же не чужой тебе человек.\n\nНика: Нет. Но я вправе сказать, когда мне что-то не подходит. И сейчас тоже.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe_end",
+      "beats": [
+        {
+          "text": "Ты и тогда в квартире всё усложнила. Я же не чужой тебе человек.",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-c9-boundary-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Нет. Но я вправе сказать, когда мне что-то не подходит. И сейчас тоже.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-c9-neutral-reply-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe_c9_skip",
+      "kind": "narrative",
+      "text": "Марк: Думал, мы друг друга понимаем.\n\nНика: Я хочу понимать тебя. Но мне нужно слышать, что ты действительно делаешь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_cafe_end",
+      "beats": [
+        {
+          "text": "Думал, мы друг друга понимаем.",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-c9-skip-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я хочу понимать тебя. Но мне нужно слышать, что ты действительно делаешь.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-c9-neutral-reply-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_cafe_end",
+      "kind": "narrative",
+      "text": "Марк: Ладно. Поговорю с ним. Сегодня.\n\nОн ушёл первым. Я осталась с остывшим чаем. Не знала, с кем он действительно поговорит. На этот раз я не стала писать за него.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_angelina",
+      "beats": [
+        {
+          "text": "Ладно. Поговорю с ним. Сегодня.",
+          "speaker": "Марк",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-end-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Он ушёл первым. Я осталась с остывшим чаем. Не знала, с кем он действительно поговорит. На этот раз я не стала писать за него.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-cafe-end-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_angelina",
+      "kind": "narrative",
+      "text": "Через день Ангелину выписали. Я принесла ей чай и помогла поставить чашку на тумбочку. Она смеялась, что теперь даже завязать шнурки одной рукой — приключение.\n\nАнгелина: Даня написал. Извинился. Пока не знаю, хочу ли с ним разговаривать. Я устала от того, что все обсуждают меня, словно меня самой нет.\n\nНика: Марк сам подтвердил, что ушёл до помощи. Он говорил это мне вчера, не в ту ночь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_friend_pending",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_friend_false",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c13",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_friend_corrected",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c13",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_friend_clear",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_friend_clear",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "C"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c13",
+              "value": "A"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Через день Ангелину выписали. Я принесла ей чай и помогла поставить чашку на тумбочку. Она смеялась, что теперь даже завязать шнурки одной рукой — приключение.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-angelina-home-tea.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Даня написал. Извинился. Пока не знаю, хочу ли с ним разговаривать. Я устала от того, что все обсуждают меня, словно меня самой нет.",
+          "speaker": "Ангелина",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-angelina-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Марк сам подтвердил, что ушёл до помощи. Он говорил это мне вчера, не в ту ночь.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-angelina-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_false",
+      "kind": "narrative",
+      "text": "Ангелина: Ирина спрашивала, откуда ты знаешь, что Марка у крыльца не было. Ты так и написала? Ник, почему я узнаю это не от тебя?\n\nОна не повысила голос. Я сама услышала, как неприятно звучал мой прежний ответ.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_choice14",
+      "beats": [
+        {
+          "text": "Ирина спрашивала, откуда ты знаешь, что Марка у крыльца не было. Ты так и написала? Ник, почему я узнаю это не от тебя?",
+          "speaker": "Ангелина",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-false-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Она не повысила голос. Я сама услышала, как неприятно звучал мой прежний ответ.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-false-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_corrected",
+      "kind": "narrative",
+      "text": "Ангелина: Ирина сказала, что ты исправила прежний ответ. Я это ценю. Но мне всё ещё обидно, что сначала он оказался важнее.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_choice14",
+      "beats": [
+        {
+          "text": "Ирина сказала, что ты исправила прежний ответ. Я это ценю. Но мне всё ещё обидно, что сначала он оказался важнее.",
+          "speaker": "Ангелина",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-neutral-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_clear",
+      "kind": "narrative",
+      "text": "Ангелина: Спасибо, что не стала выдумывать. Но я не хочу, чтобы ты теперь каждый день приносила мне его слова. Мне нужно время, чтобы самой понять, что делать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_choice14",
+      "beats": [
+        {
+          "text": "Спасибо, что не стала выдумывать. Но я не хочу, чтобы ты теперь каждый день приносила мне его слова. Мне нужно время, чтобы самой понять, что делать.",
+          "speaker": "Ангелина",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-neutral-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_pending",
+      "kind": "narrative",
+      "text": "Ангелина: Ты хотела уточнить свой ответ Ирине, помнишь? Я понимаю, что это неприятно. Но мне трудно говорить с тобой, когда я не знаю, что ты скрываешь, а чего действительно не знаешь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_choice14",
+      "beats": [
+        {
+          "text": "Ты хотела уточнить свой ответ Ирине, помнишь? Я понимаю, что это неприятно. Но мне трудно говорить с тобой, когда я не знаю, что ты скрываешь, а чего действительно не знаешь.",
+          "speaker": "Ангелина",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-neutral-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_choice14",
+      "kind": "narrative",
+      "text": "Как ответить Ангелине?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c14_a",
+          "text": "Признать свою часть и не требовать немедленного прощения.",
+          "nextSceneId": "wn4_friend_a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c14",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c14_b",
+          "text": "Дать ей время и спросить, когда она захочет увидеться.",
+          "nextSceneId": "wn4_friend_b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c14",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c14_c",
+          "text": "Оборвать разговор: мне кажется, она всё равно против Марка.",
+          "nextSceneId": "wn4_friend_c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c14",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_a",
+      "kind": "narrative",
+      "text": "Ника: Я не хочу делать вид, что всё прошло хорошо. Ты пострадала. А я столько времени думала о том, что Марк обо мне подумает.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_friend_a_clear",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_friend_a_false",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c13",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_friend_a_fixed",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c13",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_friend_a_wait",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "C"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c13",
+              "value": "B"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "Я не хочу делать вид, что всё прошло хорошо. Ты пострадала. А я столько времени думала о том, что Марк обо мне подумает.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-a-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_a_false",
+      "kind": "narrative",
+      "text": "Ника: Я написала неправду про Марка и пока не исправила ответ. Не буду обещать, что уже всё сделала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_friend_a_end",
+      "beats": [
+        {
+          "text": "Я написала неправду про Марка и пока не исправила ответ. Не буду обещать, что уже всё сделала.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-a-reply-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_a_fixed",
+      "kind": "narrative",
+      "text": "Ника: Я исправила свой ответ, но понимаю, что это не стирает первые слова.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_friend_a_end",
+      "beats": [
+        {
+          "text": "Я исправила свой ответ, но понимаю, что это не стирает первые слова.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-a-reply-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_a_wait",
+      "kind": "narrative",
+      "text": "Ника: Я ещё не дала полный ответ. Мне надо разобраться с этим самой, не перекладывая на тебя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_friend_a_end",
+      "beats": [
+        {
+          "text": "Я ещё не дала полный ответ. Мне надо разобраться с этим самой, не перекладывая на тебя.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-a-reply-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_a_clear",
+      "kind": "narrative",
+      "text": "Ника: Я в итоге написала Ирине то, что знала. Но понимаю, что ты не обязана обсуждать его со мной.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_friend_a_end",
+      "beats": [
+        {
+          "text": "Я в итоге написала Ирине то, что знала. Но понимаю, что ты не обязана обсуждать его со мной.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-a-reply-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_a_end",
+      "kind": "narrative",
+      "text": "Ангелина: Я услышала. Не знаю, сколько мне нужно времени. Давай сегодня просто допьём чай.\n\nЯ кивнула. Это не было прощением. Но её чашка всё ещё стояла рядом с моей.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_library",
+      "beats": [
+        {
+          "text": "Я услышала. Не знаю, сколько мне нужно времени. Давай сегодня просто допьём чай.",
+          "speaker": "Ангелина",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-a-end-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я кивнула. Это не было прощением. Но её чашка всё ещё стояла рядом с моей.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-a-end-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_b",
+      "kind": "narrative",
+      "text": "Ника: Давай не будем превращать это в очередную ссору. Напиши сама, когда захочешь увидеться.\n\nАнгелина: Хорошо. Мне правда нужна тишина.\n\nОна не провожала меня до двери. На улице я хотела написать ей ещё одно длинное сообщение, но убрала телефон. На этот раз пауза была буквально тем, что она попросила.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_library",
+      "beats": [
+        {
+          "text": "Давай не будем превращать это в очередную ссору. Напиши сама, когда захочешь увидеться.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-b-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Хорошо. Мне правда нужна тишина.",
+          "speaker": "Ангелина",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-b-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Она не провожала меня до двери. На улице я хотела написать ей ещё одно длинное сообщение, но убрала телефон. На этот раз пауза была буквально тем, что она попросила.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-b-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_friend_c",
+      "kind": "narrative",
+      "text": "Ника: Ты всегда была против него. Может, поэтому всё так остро.\n\nАнгелина: Ника, я пострадала. Не от того, что он тебе нравится. Не нужно превращать мои слова в ревность.\n\nЯ почувствовала, что ошиблась, но уже не смогла остановиться. Сказала, что мы поговорим потом. Она отвернулась к окну. Я ушла, не допив чай.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Ангелины · после выписки",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_library",
+      "beats": [
+        {
+          "text": "Ты всегда была против него. Может, поэтому всё так остро.",
+          "speaker": "Ника",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-c-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Ника, я пострадала. Не от того, что он тебе нравится. Не нужно превращать мои слова в ревность.",
+          "speaker": "Ангелина",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-c-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я почувствовала, что ошиблась, но уже не смогла остановиться. Сказала, что мы поговорим потом. Она отвернулась к окну. Я ушла, не допив чай.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-friend-c-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_library",
+      "kind": "narrative",
+      "text": "В субботу Лера прислала сообщение: заведующая библиотекой согласилась показать свободный стенд. Не даты, не приглашения — только десять минут посмотреть место.\n\nЛера: Смотри. Шесть мест. Мне нужно до среды показать ей подборку. Если согласится, выделит неделю. Печать — самая простая, рамки попробую занять.\n\nЯ посмотрела на пустую стену. Она не походила на сцену и не обещала толпы. Но здесь хотя бы никто не должен был сначала вернуть чужой пульт.\n\nЛера: Пробные отпечатки уже есть. Шесть новых, для стенда, — примерно две тысячи четыреста. Можно сэкономить на размерах, но мне надо знать заранее.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · суббота",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_library_photo_c",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_library_photo_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn4_library_photo_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "B"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "text": "В субботу Лера прислала сообщение: заведующая библиотекой согласилась показать свободный стенд. Не даты, не приглашения — только десять минут посмотреть место.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Смотри. Шесть мест. Мне нужно до среды показать ей подборку. Если согласится, выделит неделю. Печать — самая простая, рамки попробую занять.",
+          "speaker": "Лера",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-six-empty-hooks.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Я посмотрела на пустую стену. Она не походила на сцену и не обещала толпы. Но здесь хотя бы никто не должен был сначала вернуть чужой пульт.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Пробные отпечатки уже есть. Шесть новых, для стенда, — примерно две тысячи четыреста. Можно сэкономить на размерах, но мне надо знать заранее.",
+          "speaker": "Лера",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_library_photo_a",
+      "kind": "narrative",
+      "text": "Я не стала прятать работу по просьбе Марка. Андрей уже видел подборку, а теперь я могла показать её и здесь, не прося ничьего разрешения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · суббота",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я не стала прятать работу по просьбе Марка. Андрей уже видел подборку, а теперь я могла показать её и здесь, не прося ничьего разрешения.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-photo-a-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ],
+      "nextSceneId": "wn4_library_budget_a",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_library_budget_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn4_library_photo_b",
+      "kind": "narrative",
+      "text": "Я открыла папку, которую обещала собрать сама. Даже если зал сменился, отбор оставался моей работой.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · суббота",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я открыла папку, которую обещала собрать сама. Даже если зал сменился, отбор оставался моей работой.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-photo-b-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ],
+      "nextSceneId": "wn4_library_budget_a",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_library_budget_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn4_library_photo_c",
+      "kind": "narrative",
+      "text": "Я нашла пробный отпечаток снимка, который скрыла из профиля по просьбе Марка. В телефоне он больше не был виден другим. На бумаге — всё ещё мой.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · суббота",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я нашла пробный отпечаток снимка, который скрыла из профиля по просьбе Марка. В телефоне он больше не был виден другим. На бумаге — всё ещё мой.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-photo-c-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ],
+      "nextSceneId": "wn4_library_budget_a",
+      "transitions": [
+        {
+          "nextSceneId": "wn4_library_budget_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn4_library_budget_a",
+      "kind": "narrative",
+      "text": "Деньги пока были у меня. Я не платила за расположение Марка и могла оплатить шесть снимков. Или оставить часть на будущее. Впервые это был снова мой выбор.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · суббота",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_end",
+      "beats": [
+        {
+          "text": "Деньги пока были у меня. Я не платила за расположение Марка и могла оплатить шесть снимков. Или оставить часть на будущее. Впервые это был снова мой выбор.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-budget-a-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_library_budget_b",
+      "kind": "narrative",
+      "text": "Я вспомнила остаток в банке: тысяча. Не хватало тысячи четырёхсот. Я попросила Леру подождать с заказом. Впервые пришлось объяснять человеку, который не имел к этому долгу никакого отношения, почему не могу заплатить за свою работу.\n\nЛера: Ладно. Только скажи до среды. Я за тебя обещать не буду.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · суббота",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn4_end",
+      "beats": [
+        {
+          "text": "Я вспомнила остаток в банке: тысяча. Не хватало тысячи четырёхсот. Я попросила Леру подождать с заказом. Впервые пришлось объяснять человеку, который не имел к этому долгу никакого отношения, почему не могу заплатить за свою работу.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-budget-b-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        },
+        {
+          "text": "Ладно. Только скажи до среды. Я за тебя обещать не буду.",
+          "speaker": "Лера",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-budget-b-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wn4_end",
+      "kind": "terminal",
+      "text": "Телефон включил экран. Марк написал: «Я сейчас у Дани. Надо поговорить, пока ты всё не испортила».\n\nЯ посмотрела на шесть крючков, на папку со снимками и снова на его сообщение. Впервые за несколько дней у меня был план, который не зависел от Марка. И он уже пытался выбрать за меня, как закончится этот день.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · суббота",
+        "cg": "none",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Телефон включил экран. Марк написал: «Я сейчас у Дани. Надо поговорить, пока ты всё не испортила».",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-end-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Я посмотрела на шесть крючков, на папку со снимками и снова на его сообщение. Впервые за несколько дней у меня был план, который не зависел от Марка. И он уже пытался выбрать за меня, как закончится этот день.",
+          "presentation": {
+            "mode": "cinematic",
+            "cg": "assets/white-noise/ep4/approved/WN-E4-library-end-1-phone-only-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut",
+            "ambient": "none"
+          }
+        }
+      ]
+    }
+  ]
+}
