@@ -5,9 +5,9 @@ type Condition={kind:'scoreAtLeast';score:'junhoScore'|'taeyunScore'|'truthScore
 type Choice={id:string;nextSceneId:string;conditions?:Condition[];effects?:{kind:'setFlag';flag:string;value:Flag}[]};
 type Scene={id:string;kind:string;nextSceneId?:string;choices?:Choice[];transitions?:{nextSceneId:string;conditions?:Condition[]}[]};
 type Episode={id:string;startSceneId:string;scenes:Scene[]};
-const [e1,e2,e3,e4,e5]=raw.episodes as Episode[];
-export const WN_E1=e1.id,WN_E2=e2.id,WN_E3=e3.id,WN_E4=e4.id,WN_E5=e5.id,WN_START=e2.startSceneId;
-const byEpisode=new Map([e1,e2,e3,e4,e5].map(ep=>[ep.id,new Map(ep.scenes.map(s=>[s.id,s]))]));
+const [e1,e2,e3,e4,e5,e6]=raw.episodes as Episode[];
+export const WN_E1=e1.id,WN_E2=e2.id,WN_E3=e3.id,WN_E4=e4.id,WN_E5=e5.id,WN_E6=e6.id,WN_START=e2.startSceneId;
+const byEpisode=new Map([e1,e2,e3,e4,e5,e6].map(ep=>[ep.id,new Map(ep.scenes.map(s=>[s.id,s]))]));
 const zero={junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0};
 const valid=(p:SaveProgressInput)=>p.storyId==='white-noise'&&p.seasonId==='season-1'&&Object.keys(zero).every(key=>p[key as keyof typeof zero]===0)&&p.flags!==null&&typeof p.flags==='object'&&!Array.isArray(p.flags)&&Object.values(p.flags).every(v=>typeof v==='string');
 const flagsEqual=(a:Record<string,unknown>,b:Record<string,unknown>)=>Object.keys(a).length===Object.keys(b).length&&Object.keys(a).every(k=>Object.hasOwn(b,k)&&a[k]===b[k]);
@@ -36,7 +36,7 @@ function reachable(target:SaveProgressInput,start:SaveProgressInput):boolean{
  };return visit(start,new Set());
 }
 export function verifiedWnE1Terminal(p:Progress|SaveProgressInput|null):boolean{return Boolean(p&&p.episodeId===WN_E1&&p.sceneId==='wn_end'&&reachable(p,origin(e1)));}
-export function canPurchaseWhiteNoise(p:Progress|null):boolean{return verifiedWnE1Terminal(p)||Boolean(p?.episodeId===WN_E2&&validWnE2(p))||Boolean(p?.episodeId===WN_E3&&validWnE3(p))||Boolean(p?.episodeId===WN_E4&&validWnE4(p))||Boolean(p?.episodeId===WN_E5&&validWnE5(p));}
+export function canPurchaseWhiteNoise(p:Progress|null):boolean{return verifiedWnE1Terminal(p)||Boolean(p?.episodeId===WN_E2&&validWnE2(p))||Boolean(p?.episodeId===WN_E3&&validWnE3(p))||Boolean(p?.episodeId===WN_E4&&validWnE4(p))||Boolean(p?.episodeId===WN_E5&&validWnE5(p))||Boolean(p?.episodeId===WN_E6&&validWnE6(p));}
 function inherited(p:SaveProgressInput){return Object.fromEntries(Object.entries(p.flags).filter(([k])=>/^wn_c[1-5]$/.test(k)));}
 export function validWnE2(p:SaveProgressInput):boolean{
  const from=inherited(p);
@@ -95,4 +95,19 @@ export function whiteNoiseE5Guard(previous:Progress|null,input:SaveProgressInput
  if(equal(previous,input))return 'same';
  const scene=byEpisode.get(WN_E5)?.get(previous.sceneId);
  return scene&&available(scene,previous).some(p=>equal(p,input))&&validWnE5(input)?'next':null;
+}
+
+export function verifiedWnE5Terminal(p:Progress|SaveProgressInput|null):boolean{return Boolean(p&&p.sceneId==='wn5_end'&&validWnE5(p));}
+function inheritedE5(p:SaveProgressInput){return Object.fromEntries(Object.entries(p.flags).filter(([k])=>/^wn_c(?:[1-9]|1[0-7])$/.test(k)));}
+export function validWnE6(p:SaveProgressInput):boolean{
+ const from=inheritedE5(p);
+ return p.episodeId===WN_E6&&verifiedWnE5Terminal({...origin(e5,from),sceneId:'wn5_end'})&&reachable(p,origin(e6,from));
+}
+export function whiteNoiseE6Guard(previous:Progress|null,input:SaveProgressInput):'next'|'same'|null{
+ if(!previous||input.episodeId!==WN_E6||!valid(input))return null;
+ if(verifiedWnE5Terminal(previous)&&equal(input,origin(e6,previous.flags)))return 'next';
+ if(!validWnE6(previous))return null;
+ if(equal(previous,input))return 'same';
+ const scene=byEpisode.get(WN_E6)?.get(previous.sceneId);
+ return scene&&available(scene,previous).some(p=>equal(p,input))&&validWnE6(input)?'next':null;
 }

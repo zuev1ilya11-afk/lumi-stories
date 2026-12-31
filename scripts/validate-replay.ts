@@ -46,7 +46,7 @@ for (const file of episodeFiles) {
   }
   // WN E2–E4 use canonical local reread and a scoped CAS checkpoint. The
   // generic paid rewind RPC must never be enabled before atomic settlement.
-  if(storyId==='white-noise'&&seasonId==='season-1'&&['white-noise-s1-e2','white-noise-s1-e3','white-noise-s1-e4','white-noise-s1-e5'].includes(episode.id)){
+  if(storyId==='white-noise'&&seasonId==='season-1'&&['white-noise-s1-e2','white-noise-s1-e3','white-noise-s1-e4','white-noise-s1-e5','white-noise-s1-e6'].includes(episode.id)){
     if(episode.id in EPISODE_REWIND_TARGETS)throw new Error(episode.id + ': must not offer generic paid rewind');
     if(!(episode.id in EPISODE_RECAPS))throw new Error(episode.id + ': missing canonical recap');
     if (episode.id === 'white-noise-s1-e4') {
@@ -61,6 +61,13 @@ for (const file of episodeFiles) {
       const terminals = episode.scenes.filter(scene => scene.kind === 'terminal');
       if (episode.startSceneId !== 'wn5_start' || !episode.scenes.some(scene => scene.id === episode.startSceneId)
         || terminals.length !== 1 || terminals[0].id !== 'wn5_end' || EPISODE_RECAPS[episode.id].number !== 5) {
+        throw new Error(episode.id + ': invalid canonical replay boundaries or recap number');
+      }
+    }
+    if (episode.id === 'white-noise-s1-e6') {
+      const terminals = episode.scenes.filter(scene => scene.kind === 'terminal');
+      if (episode.startSceneId !== 'wn6_start' || !episode.scenes.some(scene => scene.id === episode.startSceneId)
+        || terminals.length !== 1 || terminals[0].id !== 'wn6_end' || EPISODE_RECAPS[episode.id].number !== 6) {
         throw new Error(episode.id + ': invalid canonical replay boundaries or recap number');
       }
     }

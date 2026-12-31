@@ -73,3 +73,11 @@ export function pulseE5Effective(configured:boolean,schemaReady:boolean,pulseE4E
 export async function pulseE5SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
  try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_pulse_e5_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-pulse-e5-canonical-v1';}catch{return false;}
 }
+
+// New WN E6 gate remains OFF in stage; only explicit activation can enable it.
+export const WHITE_NOISE_E6_DEFAULT_ENABLED=false;
+export function whiteNoiseE6Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_WHITE_NOISE_E6_ENABLED')??String(WHITE_NOISE_E6_DEFAULT_ENABLED))==='true';}
+export function whiteNoiseE6Effective(configured:boolean,schemaReady:boolean,whiteNoiseE5Enabled:boolean):boolean{return configured&&schemaReady&&whiteNoiseE5Enabled;}
+export async function whiteNoiseE6SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e6_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e6-canonical-v1';}catch{return false;}
+}
