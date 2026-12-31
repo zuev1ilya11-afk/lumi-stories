@@ -6,6 +6,7 @@ const EPISODES = [
   ...Array.from({ length: 5 }, (_, i) => `house-of-black-roses-s1-e${i + 1}`),
   'last-online-s2-e1',
   'last-online-s2-e2',
+  'last-online-s2-e3',
   'house-of-black-roses-s2-e1',
   'house-of-black-roses-s2-e2',
   'house-of-black-roses-s2-e3',

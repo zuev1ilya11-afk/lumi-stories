@@ -20,6 +20,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   seasonSaleAvailable:boolean;
   continuationAvailable:boolean;
   whiteNoiseE3Available:boolean;
+  lastOnlineS2E3Available:boolean;
   rewindPending:boolean;
   episodeRewindPriceStars: number;
   adminAnalytics:boolean;
@@ -41,6 +42,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const [seasonSaleAvailable,setSeasonSaleAvailable]=useState(true);
   const [continuationAvailable,setContinuationAvailable]=useState(false);
   const [whiteNoiseE3Available,setWhiteNoiseE3Available]=useState(false);
+  const [lastOnlineS2E3Available,setLastOnlineS2E3Available]=useState(false);
   const wnE3ReadyRef=useRef(false);
   const [rewindPending,setRewindPending]=useState(false);
   const rewindPendingRef=useRef(false);
@@ -98,7 +100,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     setStoryProgress(undefined);
     setState(null);
     setStatus('loading');
-    continuationReadyRef.current=false;setContinuationAvailable(false);wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);
+    continuationReadyRef.current=false;setContinuationAvailable(false);wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);setLastOnlineS2E3Available(false);
     rewindPendingRef.current=false;setRewindPending(false);
 
     void (async () => {
@@ -129,6 +131,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
         });
         configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available},story.id);
         setAdminAnalytics(payload.adminAnalytics===true);
+        setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);
         setState(initial);
         setStoryProgress(updateSummary(summary, story.id, rawProgress));
         setLoadedStoryId(story.id);
@@ -243,6 +246,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
       rewindPendingRef.current=false;setRewindPending(false);
       configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available},story.id);
       setAdminAnalytics(payload.adminAnalytics===true);
+      setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);
       setState(initial);
       setStoryProgress(updateSummary(summary, story.id, rawProgress));
       setLoadedStoryId(story.id);
@@ -265,7 +269,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     season1PriceStars,
     seasonSaleAvailable,
     continuationAvailable,
-    whiteNoiseE3Available,
+    whiteNoiseE3Available,lastOnlineS2E3Available,
     rewindPending,
     episodeRewindPriceStars,
     reload,

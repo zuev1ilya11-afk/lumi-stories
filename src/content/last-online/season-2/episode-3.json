@@ -1,0 +1,3173 @@
+{
+  "id": "last-online-s2-e3",
+  "title": "Чужая правда",
+  "startSceneId": "s2e3_01",
+  "requiredSceneIds": [
+    "s2e3_01",
+    "s2e3_01_restore",
+    "s2e3_02",
+    "s2e3_03",
+    "s2e3_04",
+    "s2e3_05",
+    "s2e3_06",
+    "s2e3_07",
+    "s2e3_08",
+    "s2e3_08_restore",
+    "s2e3_08_junho",
+    "s2e3_08_taeyun",
+    "s2e3_08_self",
+    "s2e3_09",
+    "s2e3_09_verified",
+    "s2e3_09_readable",
+    "s2e3_09_chain",
+    "s2e3_10",
+    "s2e3_11",
+    "s2e3_11_brief",
+    "s2e3_11_private",
+    "s2e3_11_director",
+    "s2e3_11_context",
+    "s2e3_12",
+    "s2e3_13",
+    "s2e3_14",
+    "s2e3_15",
+    "s2e3_16",
+    "s2e3_16_context",
+    "s2e3_17",
+    "s2e3_18",
+    "s2e3_19",
+    "s2e3_19_document",
+    "s2e3_19_testimony",
+    "s2e3_19_boundary",
+    "s2e3_20",
+    "s2e3_21",
+    "s2e3_22",
+    "s2e3_23",
+    "s2e3_24",
+    "s2e3_25",
+    "s2e3_26",
+    "s2e3_26_restore",
+    "s2e3_27",
+    "s2e3_27_shared",
+    "s2e3_27_space",
+    "s2e3_27_honest",
+    "s2e3_27_context",
+    "s2e3_28",
+    "s2e3_28_shared",
+    "s2e3_28_space",
+    "s2e3_28_honest",
+    "s2e3_28_context",
+    "s2e3_29",
+    "s2e3_29_shared",
+    "s2e3_29_space",
+    "s2e3_29_honest",
+    "s2e3_29_context",
+    "s2e3_30"
+  ],
+  "scenes": [
+    {
+      "id": "s2e3_01",
+      "kind": "narrative",
+      "text": "21:01. Лера принимает входящий звонок. На экране ещё светится надпись тизера: «Близкие Леры подтверждают её осведомлённость». Пока она слушает, под роликом множатся чужие пересказы.\n\nМина присылает два примера пересказов, не загружая весь поток комментариев.\n\nМина: Один канал уже написал, что ты якобы знала о деле три года. Но в самом тизере этого даже не сказано.\n\nЛера гасит экран на секунду. Три года чужих догадок о Соа уже однажды вытеснили правду; теперь под чужой подписью стоит её собственное имя.",
+      "beats": [
+        {
+          "text": "21:01. Лера принимает входящий звонок. На экране ещё светится надпись тизера: «Близкие Леры подтверждают её осведомлённость». Пока она слушает, под роликом множатся чужие пересказы.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-night-lera-listen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мина присылает два примера пересказов, не загружая весь поток комментариев.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Один канал уже написал, что ты якобы знала о деле три года. Но в самом тизере этого даже не сказано.",
+          "speaker": "Мина",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-night-lera-listen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера гасит экран на секунду. Три года чужих догадок о Соа уже однажды вытеснили правду; теперь под чужой подписью стоит её собственное имя.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Дом · 21:01",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_01_restore",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_02",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_03",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_04",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "self"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_02",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_03",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_04",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_01_restore",
+      "kind": "narrative",
+      "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+      "beats": [
+        {
+          "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Дом · 21:01",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "s2e3_01_restore_junho",
+          "text": "Лера осталась с Джунхо",
+          "nextSceneId": "s2e3_02",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_01_restore_taeyun",
+          "text": "Лера выбрала Тэюна",
+          "nextSceneId": "s2e3_03",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_01_restore_self",
+          "text": "Лера выбрала собственный путь",
+          "nextSceneId": "s2e3_04",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_02",
+      "kind": "narrative",
+      "text": "Джунхо спросил по телефону, можно ли зайти на несколько минут. В 21:20 он стучит ровно один раз и отходит от порога.\n\nДжунхо: Я видел тизер. Там мой голос.\n\nЛера открывает дверь и делает шаг в сторону. Он ждёт, пока она сама предложит войти.\n\nДжунхо: Я записывал для фильма короткое интервью. Согласился рассказать о своей подписи под старыми показаниями, не о тебе. Письмо режиссёра и моя копия согласия у меня.\n\nЛера: Почему ты не сказал мне об интервью?\n\nДжунхо: Я думал, что это моё прошлое. Но фильм сделал его твоим. Надо было предупредить тебя. Прости.",
+      "beats": [
+        {
+          "text": "Джунхо спросил по телефону, можно ли зайти на несколько минут. В 21:20 он стучит ровно один раз и отходит от порога.",
+          "presentation": {
+            "sound": "knock-once",
+            "cg": "assets/last-online/season-2/ep3/cg/b02-v3-junho-closed.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я видел тизер. Там мой голос.",
+          "speaker": "Джунхо",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b02-junho-voice-closed-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера открывает дверь и делает шаг в сторону. Он ждёт, пока она сама предложит войти.",
+          "presentation": {
+            "sound": "door",
+            "cg": "assets/last-online/season-2/ep3/cg/b02-v3-junho-open.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я записывал для фильма короткое интервью. Согласился рассказать о своей подписи под старыми показаниями, не о тебе. Письмо режиссёра и моя копия согласия у меня.",
+          "speaker": "Джунхо",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b02-junho-interview-confession.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Почему ты не сказал мне об интервью?",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b02-lera-interview-question.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я думал, что это моё прошлое. Но фильм сделал его твоим. Надо было предупредить тебя. Прости.",
+          "speaker": "Джунхо",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b02-junho-apology-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Квартира Леры · 21:20",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_05"
+    },
+    {
+      "id": "s2e3_03",
+      "kind": "narrative",
+      "text": "На другом конце звонка Тэюн выходит из переговорной на пустую террасу. Ветер касается микрофона; Лера слышит, как он прикрывает его ладонью.\n\nТэюн: Они использовали фрагмент моего публичного заявления. Я не говорил, что ты знала о случившемся в ночь исчезновения.\n\nОн присылает дату открытой записи, где рассказал о зарегистрированном адвокатом дополнении к своим показаниям, и предлагает сохранить официальную ссылку, не искать слитые репетиции.\n\nЛера: В тизере ты звучишь так, будто говоришь обо мне.\n\nТэюн: Тогда проверим. Я не хочу, чтобы у тебя остался только мой голос по телефону.\n\nЕму нужно через полчаса вернуться на рабочую встречу. Он предлагает отправить источник сейчас, не требует немедленного ответа.",
+      "beats": [
+        {
+          "text": "На другом конце звонка Тэюн выходит из переговорной на пустую террасу. Ветер касается микрофона; Лера слышит, как он прикрывает его ладонью.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b03-taeyun-terrace-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Они использовали фрагмент моего публичного заявления. Я не говорил, что ты знала о случившемся в ночь исчезновения.",
+          "speaker": "Тэюн",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b03-taeyun-conversation.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он присылает дату открытой записи, где рассказал о зарегистрированном адвокатом дополнении к своим показаниям, и предлагает сохранить официальную ссылку, не искать слитые репетиции.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В тизере ты звучишь так, будто говоришь обо мне.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b03-lera-phone-challenge-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Тогда проверим. Я не хочу, чтобы у тебя остался только мой голос по телефону.",
+          "speaker": "Тэюн",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b03-taeyun-verifies-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ему нужно через полчаса вернуться на рабочую встречу. Он предлагает отправить источник сейчас, не требует немедленного ответа.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b03-taeyun-verifies-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Звонок · терраса · 21:01",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_05"
+    },
+    {
+      "id": "s2e3_04",
+      "kind": "narrative",
+      "text": "После звонка Мина спрашивает, можно ли зайти к Лере. Через двадцать минут она ставит ноутбук на кухонный стол.\n\nМина: Хочешь, пошлём обоим один вопрос? Без встреч и романтики.\n\nЛера пишет Джунхо и Тэюну отдельно: «В тизере есть фраза от вашего имени. Можете прислать источник и контекст? Не нужно оправдываться и писать мне всю ночь».\n\nОба подтверждают получение. Джунхо указывает интервью, Тэюн — публичное заявление. Они не пытаются превратить её вопрос в приглашение на свидание.",
+      "beats": [
+        {
+          "text": "После звонка Мина спрашивает, можно ли зайти к Лере. Через двадцать минут она ставит ноутбук на кухонный стол.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-mina-arrival.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Хочешь, пошлём обоим один вопрос? Без встреч и романтики.",
+          "speaker": "Мина",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-mina-conversation.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера пишет Джунхо и Тэюну отдельно: «В тизере есть фраза от вашего имени. Можете прислать источник и контекст? Не нужно оправдываться и писать мне всю ночь».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Оба подтверждают получение. Джунхо указывает интервью, Тэюн — публичное заявление. Они не пытаются превратить её вопрос в приглашение на свидание.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Квартира Леры · 21:20",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_05"
+    },
+    {
+      "id": "s2e3_05",
+      "kind": "narrative",
+      "text": "Лера хочет знать, что произошло, и не потерять право на собственные чувства. Как поступить?",
+      "beats": [
+        {
+          "text": "Лера хочет знать, что произошло, и не потерять право на собственные чувства. Как поступить?",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "s2e3_trust_shared",
+          "text": "Проверить источники вместе с тем, кто сегодня рядом, сохранив свои границы",
+          "nextSceneId": "s2e3_06",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_trust",
+              "value": "shared"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_trust_space",
+          "text": "Попросить материалы и проверить самостоятельно, поговорить позже",
+          "nextSceneId": "s2e3_07",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_trust",
+              "value": "space"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_trust_honest",
+          "text": "Сказать, что злюсь и не готова обещать доверие; проверку запустить через юриста",
+          "nextSceneId": "s2e3_08",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_trust",
+              "value": "honest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_06",
+      "kind": "narrative",
+      "text": "Лера открывает только согласованные материалы. Кто бы ни участвовал в разговоре — рядом или по связи, — она останавливает объяснение на середине.\n\nЛера: Подожди. Я хочу дослушать.\n\nСобеседник замолкает. В блокноте появляются две колонки: факты и чувства. В первой — время и текст. Во второй Лера пишет: «Я хочу услышать правду не из динамиков».\n\nСлушать друг друга оказывается возможным, даже если ни один ответ ещё не устраивает.",
+      "beats": [
+        {
+          "text": "Лера открывает только согласованные материалы. Кто бы ни участвовал в разговоре — рядом или по связи, — она останавливает объяснение на середине.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-interrupts-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Подожди. Я хочу дослушать.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-interrupts-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Собеседник замолкает. В блокноте появляются две колонки: факты и чувства. В первой — время и текст. Во второй Лера пишет: «Я хочу услышать правду не из динамиков».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-notes-two-columns-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Слушать друг друга оказывается возможным, даже если ни один ответ ещё не устраивает.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_09"
+    },
+    {
+      "id": "s2e3_07",
+      "kind": "narrative",
+      "text": "Лера заканчивает разговор и остаётся с материалами одна. Она открывает только письмо о записи, разрешение и официальные ссылки.\n\nЛера (сообщение): Я отвечу после проверки. Сегодня мне нужно пространство.\n\nОтвет: «Хорошо». Никто не присылает второго напоминания.\n\nПозже Мина пишет: «Я рядом, если понадобится просто компания». Это не условие расследования.",
+      "beats": [
+        {
+          "text": "Лера заканчивает разговор и остаётся с материалами одна. Она открывает только письмо о записи, разрешение и официальные ссылки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-notes.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я отвечу после проверки. Сегодня мне нужно пространство.",
+          "speaker": "Лера (сообщение)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ответ: «Хорошо». Никто не присылает второго напоминания.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Позже Мина пишет: «Я рядом, если понадобится просто компания». Это не условие расследования.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Квартира Леры · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_09"
+    },
+    {
+      "id": "s2e3_08",
+      "kind": "narrative",
+      "text": "Лера называет своё чувство прежде, чем начинает обсуждать документы.",
+      "beats": [
+        {
+          "text": "Лера называет своё чувство прежде, чем начинает обсуждать документы.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_08_restore",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_08_junho",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_08_taeyun",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_08_self",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "self"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_08_junho",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_08_taeyun",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_08_self",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_08_restore",
+      "kind": "narrative",
+      "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+      "beats": [
+        {
+          "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "s2e3_08_restore_junho",
+          "text": "Лера осталась с Джунхо",
+          "nextSceneId": "s2e3_08_junho",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_08_restore_taeyun",
+          "text": "Лера выбрала Тэюна",
+          "nextSceneId": "s2e3_08_taeyun",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_08_restore_self",
+          "text": "Лера выбрала собственный путь",
+          "nextSceneId": "s2e3_08_self",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_08_junho",
+      "kind": "narrative",
+      "text": "Лера: Я злюсь. Пока ничего не доказано, не стану обвинять тебя. Но не могу сейчас сделать вид, что всё как прежде.\n\nДжунхо понимает: материалы передаются юристу, объяснения не вытесняют проверку.\n\nЛера: Давай сегодня просто не требовать друг от друга решений.",
+      "beats": [
+        {
+          "text": "Я злюсь. Пока ничего не доказано, не стану обвинять тебя. Но не могу сейчас сделать вид, что всё как прежде.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-anger-junho-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Джунхо понимает: материалы передаются юристу, объяснения не вытесняют проверку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-junho-accepts-legal-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Давай сегодня просто не требовать друг от друга решений.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-boundary-junho-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_09"
+    },
+    {
+      "id": "s2e3_08_taeyun",
+      "kind": "narrative",
+      "text": "Лера: Я злюсь. Пока ничего не доказано, не стану обвинять тебя. Но не могу сейчас сделать вид, что всё как прежде.\n\nТэюн понимает: материалы передаются юристу, объяснения не вытесняют проверку.\n\nЛера: Давай сегодня просто не требовать друг от друга решений.",
+      "beats": [
+        {
+          "text": "Я злюсь. Пока ничего не доказано, не стану обвинять тебя. Но не могу сейчас сделать вид, что всё как прежде.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-anger-taeyun-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Тэюн понимает: материалы передаются юристу, объяснения не вытесняют проверку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-taeyun-accepts-legal-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Давай сегодня просто не требовать друг от друга решений.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-boundary-taeyun-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_09"
+    },
+    {
+      "id": "s2e3_08_self",
+      "kind": "narrative",
+      "text": "Лера: Я злюсь. Не на кого-то конкретно. На то, что моё имя опять напечатано под чужим выводом.\n\nМина понимает: материалы передаются юристу, объяснения не вытесняют проверку.\n\nЛера: Сегодня хочу сверить факты, а не угадывать, что чувствует каждый из них.",
+      "beats": [
+        {
+          "text": "Я злюсь. Не на кого-то конкретно. На то, что моё имя опять напечатано под чужим выводом.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-anger-self-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мина понимает: материалы передаются юристу, объяснения не вытесняют проверку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-mina-accepts-legal-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Сегодня хочу сверить факты, а не угадывать, что чувствует каждый из них.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b04-lera-boundary-self-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_09"
+    },
+    {
+      "id": "s2e3_09",
+      "kind": "narrative",
+      "text": "К 22:10 Джунхо предоставил свою копию согласованного интервью. Полное заявление Тэюна Лера сохранила по официальной ссылке. Она ставит записи рядом и включает звук.\n\nДжунхо (оригинал): Мы рассказали ей всё, что могли подтвердить. Она знала, что показания надо проверять.\n\nТэюн (оригинал): Мы рассказали ей всё по документам. Она знала, что прежние объяснения пришлось исправить.\n\nОба высказывания записаны после разоблачения VANTA. Тизер вырезал слова между «всё» и «она знала». Теперь Лера может показать именно разрыв смысла, а не гадать, зачем его сделали.",
+      "beats": [
+        {
+          "text": "К 22:10 Джунхо предоставил свою копию согласованного интервью. Полное заявление Тэюна Лера сохранила по официальной ссылке. Она ставит записи рядом и включает звук.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-night-source-detail-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мы рассказали ей всё, что могли подтвердить. Она знала, что показания надо проверять.",
+          "speaker": "Джунхо (оригинал)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-night-source-playing-v1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мы рассказали ей всё по документам. Она знала, что прежние объяснения пришлось исправить.",
+          "speaker": "Тэюн (оригинал)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-night-source-playing-v1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Оба высказывания записаны после разоблачения VANTA. Тизер вырезал слова между «всё» и «она знала». Теперь Лера может показать именно разрыв смысла, а не гадать, зачем его сделали.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-notes.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Квартира Леры · 22:10",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_10",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_09_verified",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_proof",
+              "value": "verified"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_09_readable",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_proof",
+              "value": "readable"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_09_chain",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_proof",
+              "value": "chain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_09_verified",
+      "kind": "narrative",
+      "text": "Лера прикладывает отметки Дживона к двум новым цитатам: начало вопроса, слова о документах, окончание ответа. Тот же метод показывает новый разрыв.\n\nВ письме юристу она отмечает точные места, а не пишет, что показала подделку наверняка.",
+      "beats": [
+        {
+          "text": "Лера прикладывает отметки Дживона к двум новым цитатам: начало вопроса, слова о документах, окончание ответа. Тот же метод показывает новый разрыв.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-verified-timestamps-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В письме юристу она отмечает точные места, а не пишет, что показала подделку наверняка.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-verified-email-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Квартира Леры · ночь",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_10"
+    },
+    {
+      "id": "s2e3_09_readable",
+      "kind": "narrative",
+      "text": "Лера открывает вчерашнюю таблицу Мины. Вторая колонка уже заполнена новыми полными фразами. Две строки могут стать понятным объяснением читателю — без публикации чужого интервью.\n\nОна оставляет заметку: сравнение с доступным источником, не вывод о технологии обработки.",
+      "beats": [
+        {
+          "text": "Лера открывает вчерашнюю таблицу Мины. Вторая колонка уже заполнена новыми полными фразами. Две строки могут стать понятным объяснением читателю — без публикации чужого интервью.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-readable-two-row-table-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она оставляет заметку: сравнение с доступным источником, не вывод о технологии обработки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-readable-note-v1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Квартира Леры · ночь",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_10"
+    },
+    {
+      "id": "s2e3_09_chain",
+      "kind": "narrative",
+      "text": "Лера не делает новых копий. Отправляет юристу две официальные ссылки и просит приложить их к ранее полученному файлу хранителя.\n\nЧерез несколько минут приходит подтверждение: материалы сохранены отдельно, происхождение каждой записи отмечено.",
+      "beats": [
+        {
+          "text": "Лера не делает новых копий. Отправляет юристу две официальные ссылки и просит приложить их к ранее полученному файлу хранителя.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b01-legal-email-v1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Через несколько минут приходит подтверждение: материалы сохранены отдельно, происхождение каждой записи отмечено.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Квартира Леры · ночь",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_10"
+    },
+    {
+      "id": "s2e3_10",
+      "kind": "narrative",
+      "text": "Следующее утро. Перед выходом Лера меняет вчерашнюю одежду на светлый свитер и тёмные брюки. У ворот кампуса незнакомая студентка преграждает ей путь.\n\nСтудентка: Это вы сказали в фильме? Меня просто удивило, что дата не совпадает.\n\nЛера уже готовится к обвинению. Но девушка ждёт ответа, а не скандала.\n\nЛера: Нет. Мы как раз проверяем запись. Спасибо, что заметили дату.\n\nУ ворот всё ещё висит афиша её факультетского проекта. Её имя не исчезло. Лера впервые за сутки улыбается — совсем немного.",
+      "beats": [
+        {
+          "text": "Следующее утро. Перед выходом Лера меняет вчерашнюю одежду на светлый свитер и тёмные брюки. У ворот кампуса незнакомая студентка преграждает ей путь.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05-campus-approach.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Это вы сказали в фильме? Меня просто удивило, что дата не совпадает.",
+          "speaker": "Студентка",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05-campus-question.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера уже готовится к обвинению. Но девушка ждёт ответа, а не скандала.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05-campus-lera-reaction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Нет. Мы как раз проверяем запись. Спасибо, что заметили дату.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05-campus-lera-answer.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "У ворот всё ещё висит афиша её факультетского проекта. Её имя не исчезло. Лера впервые за сутки улыбается — совсем немного.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05-campus-poster.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Утро · университетские ворота",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_11"
+    },
+    {
+      "id": "s2e3_11",
+      "kind": "narrative",
+      "text": "В читальном зале Мина уже разложила материалы редакции. Редактор подходит, уточняет вчерашние решения и спрашивает, что теперь можно публиковать.",
+      "beats": [
+        {
+          "text": "В читальном зале Мина уже разложила материалы редакции. Редактор подходит, уточняет вчерашние решения и спрашивает, что теперь можно публиковать.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05b-reading-editor-approach.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_11_context",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_11_brief",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_public",
+              "value": "brief"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_11_private",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_public",
+              "value": "private"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_11_director",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_public",
+              "value": "director"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_11_brief",
+      "kind": "narrative",
+      "text": "Редактор показывает опубликованную после закрытого показа точную цитату Леры. Она уже попала в три обсуждения и мешает чужому заголовку стать единственной версией.\n\nЛера видит, что осторожность и публичность имеют разные выгоды, но обе оставляют ей следующий шаг.",
+      "beats": [
+        {
+          "text": "Редактор показывает опубликованную после закрытого показа точную цитату Леры. Она уже попала в три обсуждения и мешает чужому заголовку стать единственной версией.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05b-reading-brief-quote-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера видит, что осторожность и публичность имеют разные выгоды, но обе оставляют ей следующий шаг.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-reflect-neutral-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_12"
+    },
+    {
+      "id": "s2e3_11_private",
+      "kind": "narrative",
+      "text": "Редактор получил несколько просьб о комментарии, но пока не повторял домыслы. Лера должна выбрать короткую фразу сейчас или продолжить паузу.\n\nЛера видит, что осторожность и публичность имеют разные выгоды, но обе оставляют ей следующий шаг.",
+      "beats": [
+        {
+          "text": "Редактор получил несколько просьб о комментарии, но пока не повторял домыслы. Лера должна выбрать короткую фразу сейчас или продолжить паузу.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05b-reading-private-v4.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера видит, что осторожность и публичность имеют разные выгоды, но обе оставляют ей следующий шаг.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-reflect-neutral-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_12"
+    },
+    {
+      "id": "s2e3_11_director",
+      "kind": "narrative",
+      "text": "Ерин пересылает номер своего запроса прокатчику и подтверждает, что запрет на публикацию фильма был отправлен до тизера. Тизер всё же разрешён отдельной ведомостью.\n\nЛера видит, что осторожность и публичность имеют разные выгоды, но обе оставляют ей следующий шаг.",
+      "beats": [
+        {
+          "text": "Ерин пересылает номер своего запроса прокатчику и подтверждает, что запрет на публикацию фильма был отправлен до тизера. Тизер всё же разрешён отдельной ведомостью.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05b-reading-director-msg.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера видит, что осторожность и публичность имеют разные выгоды, но обе оставляют ей следующий шаг.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-reflect-neutral-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_12"
+    },
+    {
+      "id": "s2e3_11_context",
+      "kind": "narrative",
+      "text": "Редактор предлагает сначала проверить источники и не повторять домыслы. Что сказать сейчас, решит Лера.",
+      "beats": [
+        {
+          "text": "Редактор предлагает сначала проверить источники и не повторять домыслы. Что сказать сейчас, решит Лера.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-editor-context-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_12"
+    },
+    {
+      "id": "s2e3_12",
+      "kind": "narrative",
+      "text": "Контекст мужских слов установлен. Как Лера хочет объяснить свою позицию?",
+      "beats": [
+        {
+          "text": "Контекст мужских слов установлен. Как Лера хочет объяснить свою позицию?",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-reflect-neutral-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "s2e3_reply_article",
+          "text": "Попросить редактора опубликовать сравнение полных цитат без адресов и личных данных",
+          "nextSceneId": "s2e3_13",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_reply",
+              "value": "article"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_reply_brief",
+          "text": "Коротко заявить, что два фрагмента не подтверждают утверждение тизера",
+          "nextSceneId": "s2e3_14",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_reply",
+              "value": "brief"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_reply_sealed",
+          "text": "Подготовить документальный ответ для юриста и временно не обсуждать фильм публично",
+          "nextSceneId": "s2e3_15",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_reply",
+              "value": "sealed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_13",
+      "kind": "narrative",
+      "text": "Лера пишет заметку с датами, ссылками на разрешённые записи и условием, что вывод о способе обработки ещё не сделан.\n\nМина зачёркивает фразу про «преступников» и поворачивает лист к Лере.\n\nЛера: Да. Не подменяем чужой монтаж своим. Пишем только то, что можем проверить.\n\nРедактор принимает материал и публикует его с пометкой «сравнение источников». В обсуждении появляются вопросы к создателям тизера, не только обвинения в адрес героев.",
+      "beats": [
+        {
+          "text": "Лера пишет заметку с датами, ссылками на разрешённые записи и условием, что вывод о способе обработки ещё не сделан.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05c-reading-article-write-ots-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мина зачёркивает фразу про «преступников» и поворачивает лист к Лере.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05b-reading-strikeout-ots.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Да. Не подменяем чужой монтаж своим. Пишем только то, что можем проверить.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-lera-confirms-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Редактор принимает материал и публикует его с пометкой «сравнение источников». В обсуждении появляются вопросы к создателям тизера, не только обвинения в адрес героев.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-editor-publication-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_16"
+    },
+    {
+      "id": "s2e3_14",
+      "kind": "narrative",
+      "text": "Лера (публичный текст): Представленные записи сделаны после завершения событий в VANTA. Они не подтверждают, что в ночь исчезновения я знала о случившемся. Исходные материалы мы проверяем.\n\nОна не вставляет кадры с лицами зрителей и не показывает чужие сообщения.\n\nПод сообщением впервые появляется вопрос о полной записи. Другие требуют «больше доказательств». Лера закрывает комментарии: обещать сенсацию она не будет.",
+      "beats": [
+        {
+          "text": "Представленные записи сделаны после завершения событий в VANTA. Они не подтверждают, что в ночь исчезновения я знала о случившемся. Исходные материалы мы проверяем.",
+          "speaker": "Лера (публичный текст)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-public-compose-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она не вставляет кадры с лицами зрителей и не показывает чужие сообщения.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-public-compose-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Под сообщением впервые появляется вопрос о полной записи. Другие требуют «больше доказательств». Лера закрывает комментарии: обещать сенсацию она не будет.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05c-public-comment-close.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_16"
+    },
+    {
+      "id": "s2e3_15",
+      "kind": "narrative",
+      "text": "Лера складывает две расшифровки в пакет юриста. Нового публичного заявления она не делает.\n\nРедактор сообщает, что пока ответ не вышел, в обсуждениях чаще цитируют тизер. Лера ощущает цену паузы — но решает сохранить её до проверки.\n\nМина: Если вдруг передумаешь, текст можно выпустить позже. Не нужно насильно держаться своего первого решения.",
+      "beats": [
+        {
+          "text": "Лера складывает две расшифровки в пакет юриста. Нового публичного заявления она не делает.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05b-reading-lawyer-packet.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Редактор сообщает, что пока ответ не вышел, в обсуждениях чаще цитируют тизер. Лера ощущает цену паузы — но решает сохранить её до проверки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05c-private-cost-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Если вдруг передумаешь, текст можно выпустить позже. Не нужно насильно держаться своего первого решения.",
+          "speaker": "Мина",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b05d-reading-mina-reassures-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Читальный зал",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_16"
+    },
+    {
+      "id": "s2e3_16",
+      "kind": "narrative",
+      "text": "В коридоре Северного кадра пахнет нагретой пластмассой. Ерин встречает Леру у двери переговорной, а не у рабочего компьютера.\n\nЕрин: Я попросила монтажный пакет. Ответили, что он принадлежит заказчику и выдаётся только по официальной процедуре.\n\nОна показывает собственный черновой сценарий. Там есть глава о том, как свидетели исправляли слова. Ни одного обвинения в адрес Леры.\n\nЛера: Кто вставил эту главу в готовый фильм?\n\nЕрин: Не знаю, чьи руки работали. Но правка пришла с утверждения продюсера. Если её не остановить, он останется единственным человеком, который знает, что именно заказал.",
+      "beats": [
+        {
+          "text": "В коридоре Северного кадра пахнет нагретой пластмассой. Ерин встречает Леру у двери переговорной, а не у рабочего компьютера.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b06-erin-corridor-meet.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я попросила монтажный пакет. Ответили, что он принадлежит заказчику и выдаётся только по официальной процедуре.",
+          "speaker": "Ерин",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b06-erin-corridor-explain-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она показывает собственный черновой сценарий. Там есть глава о том, как свидетели исправляли слова. Ни одного обвинения в адрес Леры.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b06-erin-corridor-script.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кто вставил эту главу в готовый фильм?",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b06-lera-questions-erin-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Не знаю, чьи руки работали. Но правка пришла с утверждения продюсера. Если её не остановить, он останется единственным человеком, который знает, что именно заказал.",
+          "speaker": "Ерин",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b06-erin-explains-approval-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Студия · 13:15",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_16_context",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_17",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_studio",
+              "value": "erin"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_18",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_studio",
+              "value": "producer"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_studio",
+              "value": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_16_context",
+      "kind": "narrative",
+      "text": "Ерин соглашается письменно подтвердить, что происхождение спорной фразы требует проверки.",
+      "beats": [
+        {
+          "text": "Ерин соглашается письменно подтвердить, что происхождение спорной фразы требует проверки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b06-erin-context-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Студия · 13:15",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_20",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_19_document",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "document"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19_testimony",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "testimony"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19_boundary",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "boundary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_17",
+      "kind": "narrative",
+      "text": "У Ерин есть номер отзыва согласования. Она просит прокатчика сохранить его и выпустить исправление к тизеру. Документ создаёт основание остановить повторное размещение.\n\nЛера: Не обещайте мне, что всё исчезнет из интернета.\n\nЕрин: Не обещаю. Снимем с официального канала, если прокатчик подтвердит.\n\nОна показывает квитанцию, и Лера записывает её номер.",
+      "beats": [
+        {
+          "text": "У Ерин есть номер отзыва согласования. Она просит прокатчика сохранить его и выпустить исправление к тизеру. Документ создаёт основание остановить повторное размещение.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-erin-withdrawal-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Не обещайте мне, что всё исчезнет из интернета.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-lera-refuses-promises-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Не обещаю. Снимем с официального канала, если прокатчик подтвердит.",
+          "speaker": "Ерин",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-erin-conditional-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она показывает квитанцию, и Лера записывает её номер.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-lera-receipt-number-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Северный кадр · коридор",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_20",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_19_document",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "document"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19_testimony",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "testimony"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19_boundary",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "boundary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_18",
+      "kind": "narrative",
+      "text": "Лера спрашивает про прежний отдел коммуникаций VANTA. Ерин находит публичную справку о продюсере: прежняя должность указана только в полной биографии, из краткой версии её убрали.\n\nЕрин: Он говорил, что знает индустрию изнутри. Не говорил, что его отдел составлял те сводки.\n\nЛера не делает вывода, что создатель фильма лично скрывал жалобы Соа. Просит сохранить справку для проверки конфликта интересов.",
+      "beats": [
+        {
+          "text": "Лера спрашивает про прежний отдел коммуникаций VANTA. Ерин находит публичную справку о продюсере: прежняя должность указана только в полной биографии, из краткой версии её убрали.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-erin-public-biography.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он говорил, что знает индустрию изнутри. Не говорил, что его отдел составлял те сводки.",
+          "speaker": "Ерин",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-lera-conflict-check-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера не делает вывода, что создатель фильма лично скрывал жалобы Соа. Просит сохранить справку для проверки конфликта интересов.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-lera-conflict-check-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Северный кадр · коридор",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_20",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_19_document",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "document"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19_testimony",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "testimony"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19_boundary",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "boundary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_19",
+      "kind": "narrative",
+      "text": "Ерин открывает зарегистрированный запрос NC-07. Там появился ответ подрядчика: использован «материал, адаптированный по запросу продюсера», полный проект пока не предоставлен.\n\nЛера: Адаптированный — не ответ на вопрос о правах.\n\nЕрин ставит вторую подпись: сведения о разрешении не подтверждены.\n\nЛера получает не признание, а письменное основание дальнейшего требования.",
+      "beats": [
+        {
+          "text": "Ерин открывает зарегистрированный запрос NC-07. Там появился ответ подрядчика: использован «материал, адаптированный по запросу продюсера», полный проект пока не предоставлен.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-erin-registered-request-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Адаптированный — не ответ на вопрос о правах.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-lera-rights-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ерин ставит вторую подпись: сведения о разрешении не подтверждены.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-erin-second-signature.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера получает не признание, а письменное основание дальнейшего требования.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-written-ground-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Северный кадр · коридор",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_20",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_19_document",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "document"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19_testimony",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "testimony"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_19_boundary",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e2_han",
+              "value": "boundary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_19_document",
+      "kind": "narrative",
+      "text": "Юрист подтверждает регистрацию запроса к хранителю по номеру Хан. Из ответа пока нельзя сделать вывод о действиях продюсера; но теперь у них есть проверяемая точка, где искать сопроводительный лист.",
+      "beats": [
+        {
+          "text": "Юрист подтверждает регистрацию запроса к хранителю по номеру Хан. Из ответа пока нельзя сделать вывод о действиях продюсера; но теперь у них есть проверяемая точка, где искать сопроводительный лист.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-han-document-branch-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Северный кадр · коридор",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_20"
+    },
+    {
+      "id": "s2e3_19_testimony",
+      "kind": "narrative",
+      "text": "Юрист напоминает о подписанном пояснении Хан: она видела подпись, но не присутствовала при создании внешнего текста. Лера решает не показывать студии этот документ без разрешения.",
+      "beats": [
+        {
+          "text": "Юрист напоминает о подписанном пояснении Хан: она видела подпись, но не присутствовала при создании внешнего текста. Лера решает не показывать студии этот документ без разрешения.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-han-testimony-branch-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Северный кадр · коридор",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_20"
+    },
+    {
+      "id": "s2e3_19_boundary",
+      "kind": "narrative",
+      "text": "Лера сохраняет публичный список ответственных за сводки VANTA. Она не просит Хан вернуться к показаниям и не расширяет поиск за пределы её согласия.",
+      "beats": [
+        {
+          "text": "Лера сохраняет публичный список ответственных за сводки VANTA. Она не просит Хан вернуться к показаниям и не расширяет поиск за пределы её согласия.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b07-han-boundary-branch-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Северный кадр · коридор",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_20"
+    },
+    {
+      "id": "s2e3_20",
+      "kind": "narrative",
+      "text": "В 15:20 Лера ждёт Дживонова контакта у речного трамвая. К скамейке подходит женщина в длинном пальто; держит в руке визитку и останавливается на почтительном расстоянии.\n\nНезнакомка: Чон Ара. Я работала со звуковыми материалами фильма. Дживон сказал, ты проверяешь только свои исходники.\n\nАра кладёт визитку на скамейку и прикрывает пальцем чужую подпись на номере рабочего договора.\n\nАра: Я видела замену. Часть звука не совпадает ни с одним сданным интервью. А в рабочем задании есть ваша фамилия.",
+      "beats": [
+        {
+          "text": "В 15:20 Лера ждёт Дживонова контакта у речного трамвая. К скамейке подходит женщина в длинном пальто; держит в руке визитку и останавливается на почтительном расстоянии.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-river-casting-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Чон Ара. Я работала со звуковыми материалами фильма. Дживон сказал, ты проверяешь только свои исходники.",
+          "speaker": "Незнакомка",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-introduction.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ара кладёт визитку на скамейку и прикрывает пальцем чужую подпись на номере рабочего договора.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-card-covered-signature.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я видела замену. Часть звука не совпадает ни с одним сданным интервью. А в рабочем задании есть ваша фамилия.",
+          "speaker": "Ара",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-witness-statement.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Лавка у набережной · 15:20",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_21"
+    },
+    {
+      "id": "s2e3_21",
+      "kind": "narrative",
+      "text": "Лера: Вы хотите рассказать, кто это сделал?\n\nАра: Хочу, чтобы это объяснили те, кто утвердил работу. У меня копия рабочих замечаний. Но там чужие голоса и имена. Не могу выложить их просто так.\n\nОна смотрит на реку.\n\nАра: Я тоже была стажёркой VANTA. Ушла задолго до фильма. Когда услышала слова про «реконструкцию», поняла, что опять подписываю чужую версию. Если отдам всё без согласия, отвечать придётся другим людям.\n\nЛера больше не смотрит на телефон. У Ары собственная история, не продолжение дела Соа.",
+      "beats": [
+        {
+          "text": "Вы хотите рассказать, кто это сделал?",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-questions-ara.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Хочу, чтобы это объяснили те, кто утвердил работу. У меня копия рабочих замечаний. Но там чужие голоса и имена. Не могу выложить их просто так.",
+          "speaker": "Ара",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-witness-statement.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она смотрит на реку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-river-gaze.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я тоже была стажёркой VANTA. Ушла задолго до фильма. Когда услышала слова про «реконструкцию», поняла, что опять подписываю чужую версию. Если отдам всё без согласия, отвечать придётся другим людям.",
+          "speaker": "Ара",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-past-confession.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера больше не смотрит на телефон. У Ары собственная история, не продолжение дела Соа.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-listens-neutral-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Набережная · день",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_22"
+    },
+    {
+      "id": "s2e3_22",
+      "kind": "narrative",
+      "text": "Если Ара исчезнет из разговора, источник может пропасть. Но если Лера надавит, то поступит с ней так же, как студия поступила с самой Лерой. Как предложить безопасный выход?",
+      "beats": [
+        {
+          "text": "Если Ара исчезнет из разговора, источник может пропасть. Но если Лера надавит, то поступит с ней так же, как студия поступила с самой Лерой. Как предложить безопасный выход?",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-listens-neutral-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Набережная · день",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "s2e3_witness_legal",
+          "text": "Предложить независимого юриста и закрытую передачу исходников",
+          "nextSceneId": "s2e3_23",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_witness",
+              "value": "legal"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_witness_director",
+          "text": "Предложить встречу с Ерин в присутствии нейтрального хранителя",
+          "nextSceneId": "s2e3_24",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_witness",
+              "value": "director"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_witness_consent",
+          "text": "Не брать файлы; попросить Ару самой решать, когда готова говорить",
+          "nextSceneId": "s2e3_25",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e3_witness",
+              "value": "consent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_23",
+      "kind": "narrative",
+      "text": "Лера пишет контакт на чистой карточке. Объясняет, что юрист сначала проверит права Ары на передачу, а потом определит, какие данные показывать.\n\nАра: Мне важно, чтобы никто не публиковал мои старые стажёрские документы.\n\nЛера: Они не нужны, чтобы доказать правку моего голоса.\n\nАра записывает номер самостоятельно. Она соглашается на предварительный закрытый разговор.",
+      "beats": [
+        {
+          "text": "Лера пишет контакт на чистой карточке. Объясняет, что юрист сначала проверит права Ары на передачу, а потом определит, какие данные показывать.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-writes-contact.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мне важно, чтобы никто не публиковал мои старые стажёрские документы.",
+          "speaker": "Ара",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-intern-boundary.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Они не нужны, чтобы доказать правку моего голоса.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-respects-boundary.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ара записывает номер самостоятельно. Она соглашается на предварительный закрытый разговор.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-records-contact-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Набережная · день",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_26"
+    },
+    {
+      "id": "s2e3_24",
+      "kind": "narrative",
+      "text": "Лера предлагает переговорную факультета, где можно пригласить хранителя и режиссёра без съёмки.\n\nАра: Если Ерин придёт, пусть не требует назвать все имена перед ней.\n\nЛера: Хорошо. Предмет встречи — файлы, связанные с моим голосом.\n\nАра просит сначала подтвердить состав участников. Лера обещает никого не добавлять без её согласия.",
+      "beats": [
+        {
+          "text": "Лера предлагает переговорную факультета, где можно пригласить хранителя и режиссёра без съёмки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-proposes-meeting.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Если Ерин придёт, пусть не требует назвать все имена перед ней.",
+          "speaker": "Ара",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-meeting-conditions.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Хорошо. Предмет встречи — файлы, связанные с моим голосом.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-proposes-meeting.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ара просит сначала подтвердить состав участников. Лера обещает никого не добавлять без её согласия.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-meeting-conditions.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Набережная · день",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_26"
+    },
+    {
+      "id": "s2e3_25",
+      "kind": "narrative",
+      "text": "Лера оставляет визитку Аре.\n\nЛера: Я не хочу, чтобы ты рисковала из-за моей срочности. Скажи, что мы можем проверить без твоих файлов.\n\nАра называет номер рабочего задания NC-A17 и дату утверждения. Этого недостаточно для полного опровержения, но помогает составить запрос.\n\nАра: Я напишу, когда буду готова.\n\nЛера не спрашивает, где она живёт или работает сейчас.",
+      "beats": [
+        {
+          "text": "Лера оставляет визитку Аре.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-leaves-card.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не хочу, чтобы ты рисковала из-за моей срочности. Скажи, что мы можем проверить без твоих файлов.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-no-pressure.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ара называет номер рабочего задания NC-A17 и дату утверждения. Этого недостаточно для полного опровержения, но помогает составить запрос.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-verbal-number-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я напишу, когда буду готова.",
+          "speaker": "Ара",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-ara-verbal-number-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера не спрашивает, где она живёт или работает сейчас.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b08-lera-respect-silence.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Набережная · день",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_26"
+    },
+    {
+      "id": "s2e3_26",
+      "kind": "narrative",
+      "text": "Уже вечер. Лера идёт вдоль реки. Вдалеке звенит речной трамвай; город постепенно зажигается. Телефон снова вибрирует, но Лера не открывает каждое уведомление.\n\nДва пропущенных звонка от редактора и один личный. Лера отходит от толпы и отвечает только на тот, на который хочет.",
+      "beats": [
+        {
+          "text": "Уже вечер. Лера идёт вдоль реки. Вдалеке звенит речной трамвай; город постепенно зажигается. Телефон снова вибрирует, но Лера не открывает каждое уведомление.",
+          "presentation": {
+            "sound": "phone",
+            "cg": "assets/last-online/season-2/ep3/cg/b09-lera-evening-river-walk.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Два пропущенных звонка от редактора и один личный. Лера отходит от толпы и отвечает только на тот, на который хочет.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-lera-evening-selective-call.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_26_restore",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_27",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_28",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_29",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "self"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_27",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_28",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_29",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_26_restore",
+      "kind": "narrative",
+      "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+      "beats": [
+        {
+          "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-lera-evening-restore-neutral.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Хансу · вечер",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "s2e3_26_restore_junho",
+          "text": "Лера осталась с Джунхо",
+          "nextSceneId": "s2e3_27",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_26_restore_taeyun",
+          "text": "Лера выбрала Тэюна",
+          "nextSceneId": "s2e3_28",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "id": "s2e3_26_restore_self",
+          "text": "Лера выбрала собственный путь",
+          "nextSceneId": "s2e3_29",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_27",
+      "kind": "narrative",
+      "text": "Джунхо репетирует у пустой сцены. Лера входит с разрешения владельца. Он доигрывает аккорд и без слов освобождает место рядом.",
+      "beats": [
+        {
+          "text": "Джунхо репетирует у пустой сцены. Лера входит с разрешения владельца. Он доигрывает аккорд и без слов освобождает место рядом.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-rehearsal-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "музыкальный клуб",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_27_context",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_27_shared",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "shared"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_27_space",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "space"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_27_honest",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "honest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_27_shared",
+      "kind": "narrative",
+      "text": "Джунхо: Хочу, чтобы так было и дальше: если что-то касается нас обоих, мы проверяем вместе.\n\nЛера слушает недописанную мелодию. Это их жизнь, не комментарий к фильму.",
+      "beats": [
+        {
+          "text": "Хочу, чтобы так было и дальше: если что-то касается нас обоих, мы проверяем вместе.",
+          "speaker": "Джунхо",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-shared-v3.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера слушает недописанную мелодию. Это их жизнь, не комментарий к фильму.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-melody-common.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "музыкальный клуб",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_27_space",
+      "kind": "narrative",
+      "text": "Джунхо: Я слышал твою просьбу. Можем просто посидеть.\n\nЛера слушает недописанную мелодию. Это их жизнь, не комментарий к фильму.",
+      "beats": [
+        {
+          "text": "Я слышал твою просьбу. Можем просто посидеть.",
+          "speaker": "Джунхо",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-space-v4.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера слушает недописанную мелодию. Это их жизнь, не комментарий к фильму.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-melody-common.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "музыкальный клуб",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_27_honest",
+      "kind": "narrative",
+      "text": "Джунхо: Я не жду, что ты сразу перестанешь злиться. Спасибо, что сказала прямо.\n\nЛера слушает недописанную мелодию. Это их жизнь, не комментарий к фильму.",
+      "beats": [
+        {
+          "text": "Я не жду, что ты сразу перестанешь злиться. Спасибо, что сказала прямо.",
+          "speaker": "Джунхо",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-honest.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера слушает недописанную мелодию. Это их жизнь, не комментарий к фильму.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-melody-common.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "музыкальный клуб",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_27_context",
+      "kind": "narrative",
+      "text": "Сегодня рядом можно просто побыть. Никто не требует нового решения о прошлом.\n\nЛера слушает недописанную мелодию. Это их жизнь, не комментарий к фильму.",
+      "beats": [
+        {
+          "text": "Сегодня рядом можно просто побыть. Никто не требует нового решения о прошлом.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-space-v4.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера слушает недописанную мелодию. Это их жизнь, не комментарий к фильму.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-junho-melody-common.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "музыкальный клуб",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_28",
+      "kind": "narrative",
+      "text": "Тэюн ждёт у полки с горячим чаем. На секунду становится просто высоким парнем в помятой куртке.",
+      "beats": [
+        {
+          "text": "Тэюн ждёт у полки с горячим чаем. На секунду становится просто высоким парнем в помятой куртке.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-tea-store.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "магазин у станции",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_28_context",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_28_shared",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "shared"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_28_space",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "space"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_28_honest",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "honest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_28_shared",
+      "kind": "narrative",
+      "text": "Тэюн: Не хочу больше узнавать о важном из чужих титров. Спросим друг друга, если что-то касается нас обоих.\n\nЛера предлагает прогуляться до станции. У киоска с тёплым чаем она сама берёт Тэюна под руку.",
+      "beats": [
+        {
+          "text": "Не хочу больше узнавать о важном из чужих титров. Спросим друг друга, если что-то касается нас обоих.",
+          "speaker": "Тэюн",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-shared-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера предлагает прогуляться до станции. У киоска с тёплым чаем она сама берёт Тэюна под руку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-walk-common-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "магазин у станции",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_28_space",
+      "kind": "narrative",
+      "text": "Тэюн: Ты просила время. Я принёс чай, не объяснения.\n\nЛера предлагает прогуляться до станции. У киоска с тёплым чаем она сама берёт Тэюна под руку.",
+      "beats": [
+        {
+          "text": "Ты просила время. Я принёс чай, не объяснения.",
+          "speaker": "Тэюн",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-space-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера предлагает прогуляться до станции. У киоска с тёплым чаем она сама берёт Тэюна под руку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-walk-common-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "магазин у станции",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_28_honest",
+      "kind": "narrative",
+      "text": "Тэюн: Мне трудно не оправдываться. Но я не буду требовать, чтобы ты закрыла вопрос сейчас.\n\nЛера предлагает прогуляться до станции. У киоска с тёплым чаем она сама берёт Тэюна под руку.",
+      "beats": [
+        {
+          "text": "Мне трудно не оправдываться. Но я не буду требовать, чтобы ты закрыла вопрос сейчас.",
+          "speaker": "Тэюн",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-honest-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера предлагает прогуляться до станции. У киоска с тёплым чаем она сама берёт Тэюна под руку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-walk-common-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "магазин у станции",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_28_context",
+      "kind": "narrative",
+      "text": "Сегодня рядом можно просто побыть. Никто не требует нового решения о прошлом.\n\nЛера предлагает прогуляться до станции. У киоска с тёплым чаем она сама берёт Тэюна под руку.",
+      "beats": [
+        {
+          "text": "Сегодня рядом можно просто побыть. Никто не требует нового решения о прошлом.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-context-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера предлагает прогуляться до станции. У киоска с тёплым чаем она сама берёт Тэюна под руку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-taeyun-walk-common-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "магазин у станции",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_29",
+      "kind": "narrative",
+      "text": "Мина ждёт на подоконнике. У Леры остаётся час, чтобы поработать над собственной университетской полосой.",
+      "beats": [
+        {
+          "text": "Мина ждёт на подоконнике. У Леры остаётся час, чтобы поработать над собственной университетской полосой.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-mina-classroom-window.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "пустая аудитория",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_29_context",
+      "transitions": [
+        {
+          "nextSceneId": "s2e3_29_shared",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "shared"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_29_space",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "space"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e3_29_honest",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e3_trust",
+              "value": "honest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e3_29_shared",
+      "kind": "narrative",
+      "text": "Мина тихо ставит рядом ноутбук. «Могу проверить даты, а мысли будут твоими».\n\nЛера включает настольную лампу и смотрит, как пустой лист постепенно заполняется её собственными словами.",
+      "beats": [
+        {
+          "text": "Мина тихо ставит рядом ноутбук. «Могу проверить даты, а мысли будут твоими».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-mina-laptop-shared-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера включает настольную лампу и смотрит, как пустой лист постепенно заполняется её собственными словами.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-lera-writing-common-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "пустая аудитория",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_29_space",
+      "kind": "narrative",
+      "text": "Мина: Иди пиши. Если понадобится выговориться, позвонишь сама.\n\nЛера включает настольную лампу и смотрит, как пустой лист постепенно заполняется её собственными словами.",
+      "beats": [
+        {
+          "text": "Иди пиши. Если понадобится выговориться, позвонишь сама.",
+          "speaker": "Мина",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-mina-space-context-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера включает настольную лампу и смотрит, как пустой лист постепенно заполняется её собственными словами.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-lera-writing-common-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "пустая аудитория",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_29_honest",
+      "kind": "narrative",
+      "text": "Мина: Сердиться можно. Не нужно превращать это в ответ на вопрос, кого любишь.\n\nЛера включает настольную лампу и смотрит, как пустой лист постепенно заполняется её собственными словами.",
+      "beats": [
+        {
+          "text": "Сердиться можно. Не нужно превращать это в ответ на вопрос, кого любишь.",
+          "speaker": "Мина",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-mina-honest-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера включает настольную лампу и смотрит, как пустой лист постепенно заполняется её собственными словами.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-lera-writing-common-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "пустая аудитория",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_29_context",
+      "kind": "narrative",
+      "text": "Сегодня рядом можно просто побыть. Никто не требует нового решения о прошлом.\n\nЛера включает настольную лампу и смотрит, как пустой лист постепенно заполняется её собственными словами.",
+      "beats": [
+        {
+          "text": "Сегодня рядом можно просто побыть. Никто не требует нового решения о прошлом.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-mina-space-context-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера включает настольную лампу и смотрит, как пустой лист постепенно заполняется её собственными словами.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b09-lera-writing-common-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "пустая аудитория",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "nextSceneId": "s2e3_30"
+    },
+    {
+      "id": "s2e3_30",
+      "kind": "terminal",
+      "text": "Поздно вечером, уже дома, Лера получает сообщение от Ары через согласованный канал: «Я готова показать рабочее задание NC-A17. Завтра, 10:00. Не публикуй запись без моего согласия».\n\nСледующая строка: «На самом деле там было три варианта голоса. Утвердили последний. В задании он называется \"свидетель не возражает\"».\n\nЛера выводит на экран присланный студией снимок формы, обрезанный ровно над строкой о целях использования.\n\n«Свидетель не возражает». Лера перечитывает эти три слова. Что, если её молчание заранее оформили как согласие?\n\nКОНЕЦ ЭПИЗОДА 3 · «ЧУЖАЯ ПРАВДА»",
+      "beats": [
+        {
+          "text": "Поздно вечером, уже дома, Лера получает сообщение от Ары через согласованный канал: «Я готова показать рабочее задание NC-A17. Завтра, 10:00. Не публикуй запись без моего согласия».",
+          "presentation": {
+            "sound": "phone",
+            "cg": "assets/last-online/season-2/ep3/cg/b10-lera-message-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Следующая строка: «На самом деле там было три варианта голоса. Утвердили последний. В задании он называется \"свидетель не возражает\"».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b10-lera-message-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера выводит на экран присланный студией снимок формы, обрезанный ровно над строкой о целях использования.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b10-lera-form-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "«Свидетель не возражает». Лера перечитывает эти три слова. Что, если её молчание заранее оформили как согласие?",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b10-lera-realization-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "КОНЕЦ ЭПИЗОДА 3 · «ЧУЖАЯ ПРАВДА»",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep3/cg/b10-lera-realization-v2.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "standard",
+        "location": "Квартира Леры · ночь",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      }
+    }
+  ]
+}

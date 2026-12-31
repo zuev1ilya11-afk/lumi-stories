@@ -218,3 +218,7 @@ it('performs one short book-opening animation, cancels navigation on tab change,
 });
 
 it('counts White Noise chapter three only after the explicit release capability',()=>{render(<StartScreen onStart={vi.fn()} whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 26 эпизодов');expect(screen.getByRole('button',{name:'Открыть историю «Белый шум»'})).toHaveTextContent('3 эпизода');});
+
+it('counts Last Online S2 chapter three only after the explicit E3 release capability',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 26 эпизодов');expect(screen.getByRole('button',{name:'Последний онлайн · Сезон 2'})).toHaveTextContent('3 эпизода');});
+
+it('counts both independently released chapters without losing the previously published Roses finale',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 27 эпизодов');expect(screen.getByRole('button',{name:'Последний онлайн · Сезон 2'})).toHaveTextContent('3 эпизода');expect(screen.getByRole('button',{name:'Дом чёрных роз · Сезон 2'})).toHaveTextContent('5 эпизодов');});

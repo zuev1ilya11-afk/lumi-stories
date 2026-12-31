@@ -42,6 +42,7 @@ type StoryFrameProps = {
   seasonSaleAvailable?:boolean;
   continuationAvailable?:boolean;
   whiteNoiseE3Available?:boolean;
+  lastOnlineS2E3Available?:boolean;
   rewindPending?:boolean;
   onReloadContinuation?():Promise<void>;
   episodeRewindPriceStars: number;
@@ -145,9 +146,10 @@ function StoryFrame(props: StoryFrameProps) {
     season1PriceStars={props.season1PriceStars}
     seasonSaleAvailable={props.seasonSaleAvailable}
     whiteNoiseE3Available={props.whiteNoiseE3Available}
+    lastOnlineS2E3Available={props.lastOnlineS2E3Available}
   />;
   if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} third={rosesThirdEpisode} fourth={rosesFourthEpisode} fifth={rosesFifthEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
-  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
+  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} episode3Available={props.lastOnlineS2E3Available} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
     storyId={props.storyId}
     hasProgress={hasProgress}
@@ -264,6 +266,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     seasonSaleAvailable={progress.seasonSaleAvailable}
     continuationAvailable={progress.continuationAvailable}
     whiteNoiseE3Available={progress.whiteNoiseE3Available}
+    lastOnlineS2E3Available={progress.lastOnlineS2E3Available}
     rewindPending={progress.rewindPending}
     onReloadContinuation={progress.reload}
     episodeRewindPriceStars={progress.episodeRewindPriceStars}

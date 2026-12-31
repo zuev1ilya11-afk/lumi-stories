@@ -1185,6 +1185,454 @@
     },
     "s2e2_29": {
       "ambient": "city"
+    },
+    "s2e3_01": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": "phone",
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_01_restore": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_02": {
+      "ambient": null,
+      "beats": {
+        "0": "knock-once",
+        "1": null,
+        "2": "door",
+        "3": null,
+        "4": null,
+        "5": null
+      }
+    },
+    "s2e3_03": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      }
+    },
+    "s2e3_04": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_05": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_06": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_07": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": "phone",
+        "3": "phone"
+      }
+    },
+    "s2e3_08": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_08_restore": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_08_junho": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "s2e3_08_taeyun": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "s2e3_08_self": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "s2e3_09": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_09_verified": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_09_readable": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_09_chain": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_10": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e3_11": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_11_brief": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_11_private": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_11_director": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_11_context": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_12": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_13": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_14": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "s2e3_15": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "s2e3_16": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e3_16_context": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_17": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_18": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "s2e3_19": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_19_document": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_19_testimony": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_19_boundary": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_20": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_21": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e3_22": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_23": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_24": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e3_25": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e3_26": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_26_restore": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_27": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_27_shared": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_27_space": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_27_honest": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_27_context": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_28": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_28_shared": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_28_space": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_28_honest": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_28_context": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e3_29": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e3_29_shared": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": "click"
+      }
+    },
+    "s2e3_29_space": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": "click"
+      }
+    },
+    "s2e3_29_honest": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": "click"
+      }
+    },
+    "s2e3_29_context": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": "click"
+      }
+    },
+    "s2e3_30": {
+      "ambient": null,
+      "beats": {
+        "0": "phone",
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
     }
   }
 }

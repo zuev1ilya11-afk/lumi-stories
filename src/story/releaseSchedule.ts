@@ -28,6 +28,6 @@ export function plannedEpisodeLabel(storyId:string,season:number,episode:number,
 }
 // Only known working titles. Unknown future chapter titles intentionally remain generic.
 export const SEASON_TWO_PLANNED_TITLES:Readonly<Record<string,Readonly<Record<number,string>>>>={
- 'last-online':{2:'За кадром'},
+ 'last-online':{2:'За кадром',3:'Чужая правда'},
  'house-of-black-roses':{2:'Ночь без масок',3:'Цена близости'},
 };
