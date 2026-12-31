@@ -67,10 +67,10 @@ it('sacrifice is a separate informed choice and both nonpayment fallbacks remain
  expect(getScene(ep,'e5_sacrifice_offer').beats?.some(b=>b.text.includes('если нет — мы всё равно уйдём вместе'))).toBe(true);
  expect(confirm.beats?.some(b=>b.text.includes('Дверь по-прежнему открыта'))).toBe(true);
 });
-it('actual signed admin price GET reports staged four, preserves sale and exact existing price, no update',async()=>{
+it('actual signed admin price GET reports registered five, preserves sale and exact existing price, no update',async()=>{
  const token='synthetic-pulse5-admin',now=1800000000;const params=new URLSearchParams({auth_date:String(now),user:JSON.stringify({id:555777,first_name:'Synthetic'})});const check=[...params.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>k+'='+v).join('\n');params.set('hash',createHmac('sha256',createHmac('sha256','WebAppData').update(token).digest()).update(check).digest('hex'));
  const rows=SEASON_PRICE_CATALOG.map(x=>({storyId:x.storyId,seasonId:x.seasonId,priceStars:149,version:3}));
- const response=await handleAdminPrices(new Request('https://synthetic.invalid/admin/prices',{headers:{'X-Telegram-Init-Data':params.toString()}}),{botToken:token,nowSeconds:now,authorize:async()=>true,store:{list:async()=>rows,readPrice:async()=>149,update:async()=>{throw Error('NOT_ALLOWED')}}});expect(response.status).toBe(200);const result=await response.json();expect(result.seasons.find((r:any)=>r.storyId==='midnight-pulse'&&r.seasonId==='season-1')).toEqual({storyId:'midnight-pulse',seasonId:'season-1',priceStars:149,version:3,publishedEpisodes:4,totalEpisodes:5,saleReady:true});expect(result.seasons.length).toBe(rows.length);
+ const response=await handleAdminPrices(new Request('https://synthetic.invalid/admin/prices',{headers:{'X-Telegram-Init-Data':params.toString()}}),{botToken:token,nowSeconds:now,authorize:async()=>true,store:{list:async()=>rows,readPrice:async()=>149,update:async()=>{throw Error('NOT_ALLOWED')}}});expect(response.status).toBe(200);const result=await response.json();expect(result.seasons.find((r:any)=>r.storyId==='midnight-pulse'&&r.seasonId==='season-1')).toEqual({storyId:'midnight-pulse',seasonId:'season-1',priceStars:149,version:3,publishedEpisodes:5,totalEpisodes:5,saleReady:true});expect(result.seasons.length).toBe(rows.length);
 });
 
 it('all 15 actual major/intent/personal endings permit exact canonical E5 history and lock alternative local choices',async()=>{
