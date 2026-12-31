@@ -15,7 +15,7 @@ describe('editorial preview completeness',()=>{
  const approved=import.meta.glob<EpisodeTranslation>('./approved/*.json',{eager:true,import:'default'});
  const previews=import.meta.glob<EpisodeTranslation>('./preview/*.json',{eager:true,import:'default'});
  const packs=Object.keys(approved).length?approved:previews;
- if(Object.keys(approved).length)it('release contains all 90 language packs',()=>expect(Object.keys(approved)).toHaveLength(90));
+ if(Object.keys(approved).length)it('release contains all 93 language packs',()=>expect(Object.keys(approved)).toHaveLength(93));
  it('source graph count is stable',()=>expect(getStoryRuntime('last-online').firstEpisode.scenes.length).toBe(44));
  for(const [path,pack] of Object.entries(packs)){
   it(path+' preserves all canonical graph and text field IDs',()=>{

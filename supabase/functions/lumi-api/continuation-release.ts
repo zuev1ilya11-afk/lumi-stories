@@ -49,3 +49,11 @@ export function pulseE4Effective(configured:boolean,schemaReady:boolean,pulseE3E
 export async function pulseE4SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
  try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_pulse_e4_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-pulse-e4-canonical-v1';}catch{return false;}
 }
+
+// Memory E4: a new independent, default-OFF canonical continuation.
+export const MEMORY_E4_DEFAULT_ENABLED=false;
+export function memoryE4Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_MEMORY_E4_ENABLED')??String(MEMORY_E4_DEFAULT_ENABLED))==='true';}
+export function memoryE4Effective(configured:boolean,schemaReady:boolean,memoryE3Enabled:boolean):boolean{return configured&&schemaReady&&memoryE3Enabled;}
+export async function memoryE4SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_memory_e4_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-memory-e4-canonical-v1';}catch{return false;}
+}

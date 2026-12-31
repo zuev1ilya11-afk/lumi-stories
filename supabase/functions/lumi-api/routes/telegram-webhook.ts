@@ -62,6 +62,7 @@ export type TelegramWebhookDependencies = {
   approveLastOnlineS2Season?(order:StarPaymentOrder,queryId:string):Promise<boolean>;
   approveWhiteNoiseE1Rewind?(order:StarPaymentOrder,queryId:string):Promise<boolean>;
   approvePulseRewind?(order:StarPaymentOrder,queryId:string):Promise<boolean>;
+  approveMemoryRewind?(order:StarPaymentOrder,queryId:string):Promise<boolean>;
   rewindPriceStars: number;
   seasonFree?: boolean;
   repository: TelegramWebhookRepository;
@@ -159,6 +160,7 @@ async function handlePreCheckout(
         // WN E1 legacy rewind approval must serialize with E2 entry.
         if(order.productId==='episode-rewind:white-noise-s1-e1')ok=Boolean(await dependencies.approveWhiteNoiseE1Rewind?.(order,queryId));
         else if(/^episode-rewind:midnight-pulse-s1-e[123]$/.test(order.productId))ok=Boolean(await dependencies.approvePulseRewind?.(order,queryId));
+        else if(/^episode-rewind:memory-for-two-s1-e[123]$/.test(order.productId))ok=Boolean(await dependencies.approveMemoryRewind?.(order,queryId));
         else ok=Boolean(await dependencies.store.approveOrder(order,queryId));
       }
       }
@@ -342,6 +344,15 @@ export function createPulseE4RewindPreapproval(url:string,key:string,fetcher:typ
   if(!/^episode-rewind:midnight-pulse-s1-e[123]$/.test(order.productId)||order.amount!==49)return false;
   const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_pulse_e4_rewind_preapprove',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:JSON.stringify({p_payment_id:order.id,p_player_id:order.playerId,p_query_id:queryId})});
   if(!response.ok)throw Error('PULSE_E4_REWIND_PREAPPROVAL_UNAVAILABLE');
+  return (await response.json())===true;
+ };
+}
+
+export function createMemoryE4RewindPreapproval(url:string,key:string,fetcher:typeof fetch=fetch){
+ return async(order:StarPaymentOrder,queryId:string):Promise<boolean>=>{
+  if(!/^episode-rewind:memory-for-two-s1-e[123]$/.test(order.productId)||order.amount!==49)return false;
+  const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_memory_e4_rewind_preapprove',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:JSON.stringify({p_payment_id:order.id,p_player_id:order.playerId,p_query_id:queryId})});
+  if(!response.ok)throw Error('MEMORY_E4_REWIND_PREAPPROVAL_UNAVAILABLE');
   return (await response.json())===true;
  };
 }

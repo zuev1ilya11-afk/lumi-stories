@@ -314,7 +314,7 @@ Deno.test('priced pilot continuations require entitlement and preserved prior en
     assert((await put(story+'-s1-e2',start)).status===200,'idempotent retry');
     const closed=await put(story+'-s1-e4','any');
     if(story==='midnight-pulse'){assert(closed.status===409,'canonical Pulse E4 staged gate is closed');assert((await closed.json()).error==='PULSE_E4_NOT_RELEASED','explicit gate refusal');}
-    else assert(closed.status===400,'unpublished Memory chapter stays closed');
+    else {assert(closed.status===409,'canonical Memory E4 staged gate is closed');assert((await closed.json()).error==='MEMORY_E4_NOT_RELEASED','explicit gate refusal');}
     assert(repo.saves===3,'only valid writes recorded');
   }
 });
@@ -348,7 +348,7 @@ Deno.test('Memory E3 exact predecessor, entitlement, legacy-only E2 and checkpoi
   const before=await repo.getProgress('player-555111',storyId,'season-1');
   for(const forged of [{...e3,sceneId:'mem_ep3_29'},{...e3,truthScore:99},{...e3,flags:{mem2_registry:'official',mem_disclosure:'private'}}])assert((await put(forged)).status===409,'no forged continuation');
   assert((await put({...e3,sceneId:'invented'})).status===400,'scene closed');
-  assert((await put({...e3,episodeId:storyId+'-s1-e4',sceneId:'mem_ep4_01'})).status===400,'unpublished E4 closed');
+  const closedE4=await put({...e3,episodeId:storyId+'-s1-e4',sceneId:'mem_ep4_01'});assert(closedE4.status===409,'staged Memory E4 closed');assert((await closedE4.json()).error==='MEMORY_E4_NOT_RELEASED','explicit Memory E4 gate refusal');
   assert(JSON.stringify(await repo.getProgress('player-555111',storyId,'season-1'))===JSON.stringify(before),'failed requests preserve all state');
   assert((await put(e3)).status===(owned?200:403),access+' entitlement strictly enforced');
   assert(checkpoints.length===(owned?1:0),'only valid transition checkpoints');
