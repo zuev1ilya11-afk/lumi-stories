@@ -1,0 +1,2385 @@
+{
+  "id": "house-of-black-roses-s2-e5",
+  "title": "Последнее обещание",
+  "startSceneId": "br2e5_start",
+  "scenes": [
+    {
+      "id": "br2e5_start",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_verify",
+      "text": "Эвелин поворачивает телефон к Изабель. Та видит своё имя под пустой рамой и роняет карандаш.\n\nИзабель: Не хочу, чтобы ты проверяла всё одна только потому, что на снимке моё имя.\n\nЭвелин: Хорошо. Но мы будем проверять только то, на что ты сама согласишься. Если захочешь уйти, уйдём.",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин поворачивает телефон к Изабель. Та видит своё имя под пустой рамой и роняет карандаш.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/start-pencil-drop-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Не хочу, чтобы ты проверяла всё одна только потому, что на снимке моё имя.",
+          "speaker": "Изабель",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f01-isabelle-start-response-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Хорошо. Но мы будем проверять только то, на что ты сама согласишься. Если захочешь уйти, уйдём.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f02-evelyn-consent-response-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_verify",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_evidence_gate",
+      "text": "Изабель сохраняет снимок на другом носителе, затем ставит время получения. Дата на фотографии — завтра. Она перечитывает её, будто цифры могут поменяться.\n\nИзабель: Эта фотография ещё не существует. По крайней мере, мы её не делали. Он хочет, чтобы я пошла туда сама?",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель сохраняет снимок на другом носителе, затем ставит время получения. Дата на фотографии — завтра. Она перечитывает её, будто цифры могут поменяться.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/verify-external-timestamp-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эта фотография ещё не существует. По крайней мере, мы её не делали. Он хочет, чтобы я пошла туда сама?",
+          "speaker": "Изабель",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f03-verify-isabelle-response-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_evidence_gate",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_evidence_leave",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_evidence_copy",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e3_evidence",
+              "value": "copy"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_evidence_remove",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e3_evidence",
+              "value": "remove"
+            }
+          ]
+        }
+      ],
+      "text": "Изабель вытаскивает конверты. «Сначала прошлый раз. Что мы действительно принесли? Не позволим ему снова переписать наше вчера».",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель вытаскивает конверты. «Сначала прошлый раз. Что мы действительно принесли? Не позволим ему снова переписать наше вчера».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f04-evidence-gate-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_evidence_copy",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_proof_gate",
+      "text": "Вот снимки: слово «снята» и пустой столбец оплаты. Изабель сверяет время. «Тогда здесь не было моего имени. Смотри».",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Вот снимки: слово «снята» и пустой столбец оплаты. Изабель сверяет время. «Тогда здесь не было моего имени. Смотри».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/evidence-copy-morning-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_evidence_remove",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_proof_gate",
+      "text": "В конверте лежит пустой бланк. Строка с датой осталась в доме. Эвелин медленно сдвигает конверт к Изабель: «Значит, этого листа нам не хватит».",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "В конверте лежит пустой бланк. Строка с датой осталась в доме. Эвелин медленно сдвигает конверт к Изабель: «Значит, этого листа нам не хватит».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/evidence-blank-form-morning-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_evidence_leave",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_proof_gate",
+      "text": "Ни одного снимка с той витрины. Изабель не скрывает разочарования, но достаёт их отдельные записи. «Хоть эти сохранились».",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Ни одного снимка с той витрины. Изабель не скрывает разочарования, но достаёт их отдельные записи. «Хоть эти сохранились».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/evidence-separate-notes-morning-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_proof_gate",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_proof_order",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_proof_clock",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_investigation",
+              "value": "clock"
+            }
+          ]
+        }
+      ],
+      "text": "Эвелин возвращается к вчерашней находке. Теперь второй циферблат уже не похож на случайную деталь.",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин возвращается к вчерашней находке. Теперь второй циферблат уже не похож на случайную деталь.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f05a-proof-gate-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_proof_clock",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_support_gate",
+      "text": "Номер ремонтной записи совпал с вклейкой в тетради Адриана. На её обороте Эвелин замечает деталь: рядом со схемой есть пометка об остановке не самих часов, а «выдачи имени».\n\nИзабель: Две записи, один номер. Кто-то придумал для часов отдельное правило. Только для кого?",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Номер ремонтной записи совпал с вклейкой в тетради Адриана. На её обороте Эвелин замечает деталь: рядом со схемой есть пометка об остановке не самих часов, а «выдачи имени».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/proof-clock-reverse-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Две записи, один номер. Кто-то придумал для часов отдельное правило. Только для кого?",
+          "speaker": "Изабель",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f05b-proof-clock-two-records-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_proof_order",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_support_gate",
+      "text": "В семейной бумаге Люциана тот же номер ведомости. В её копии строка «замена свидетеля» относится к передаче записи, не к смерти человека.\n\nЭвелин: Настоящая запись старая. А фото датировано завтра. Значит, эти часы умеют выдавать запись за событие, которого ещё не было.",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "В семейной бумаге Люциана тот же номер ведомости. В её копии строка «замена свидетеля» относится к передаче записи, не к смерти человека.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f06-proof-order-copy-v5-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Настоящая запись старая. А фото датировано завтра. Значит, эти часы умеют выдавать запись за событие, которого ещё не было.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f07-proof-order-realization-v7-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_support_gate",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_support_independent",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_support_adrian_romantic",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "adrian"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_boundary",
+              "value": "romantic"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_support_lucian_romantic",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "lucian"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_boundary",
+              "value": "romantic"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_support_adrian_friend",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "adrian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_support_lucian_friend",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "lucian"
+            }
+          ]
+        }
+      ],
+      "text": "Эвелин открывает список контактов. Вчерашний вечер был её выбором. Сейчас ей нужно решить, кому первой рассказать о страхе.",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин открывает список контактов. Вчерашний вечер был её выбором. Сейчас ей нужно решить, кому первой рассказать о страхе.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f08-support-gate-contacts-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_support_adrian_romantic",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_plan",
+      "text": "Адриан приезжает с тетрадью. Эвелин долго молчит, потом признаётся: боится, что завтра подруга посмотрит на неё как на чужую.\n\nАдриан: Я знаю этот взгляд. Не буду обещать, что Изабель ничего не забудет. Но сегодня я рядом с вами.\n\nЭвелин кладёт ладонь на его руку. Он отвечает тихим пожатием. Ни один из них не произносит слова «навсегда».",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Адриан приезжает с тетрадью. Эвелин долго молчит, потом признаётся: боится, что завтра подруга посмотрит на неё как на чужую.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f09-adrian-support-romantic-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я знаю этот взгляд. Не буду обещать, что Изабель ничего не забудет. Но сегодня я рядом с вами.",
+          "speaker": "Адриан",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f09-adrian-support-romantic-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин кладёт ладонь на его руку. Он отвечает тихим пожатием. Ни один из них не произносит слова «навсегда».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f10-adrian-gentle-hand-v3-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_support_adrian_friend",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_plan",
+      "text": "Адриан приезжает с копией тетради, как договорились вчера. Не пытается возобновить личный разговор.\n\nАдриан: Я проверю инструкцию с Изабель. Не оставайся с этим страхом одна, Эвелин.",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Адриан приезжает с копией тетради, как договорились вчера. Не пытается возобновить личный разговор.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f11-adrian-support-friend-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я проверю инструкцию с Изабель. Не оставайся с этим страхом одна, Эвелин.",
+          "speaker": "Адриан",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f11-adrian-support-friend-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_support_lucian_romantic",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_plan",
+      "text": "Люциан приносит папку с семейными бумагами. Эвелин говорит, что боится увидеть Изабель на месте пустого портрета.\n\nЛюциан: Я бы раньше предложил перехитрить дом. А сейчас мне страшно, что всё повторится. Давай сделаем так, чтобы нам не пришлось полагаться на одну память.\n\nОна замечает, что у него дрожат пальцы, и помогает открыть папку. Люциан не прячет руку. «Вот. Теперь ты знаешь, что я тоже боюсь».",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Люциан приносит папку с семейными бумагами. Эвелин говорит, что боится увидеть Изабель на месте пустого портрета.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f12-lucian-support-romantic-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я бы раньше предложил перехитрить дом. А сейчас мне страшно, что всё повторится. Давай сделаем так, чтобы нам не пришлось полагаться на одну память.",
+          "speaker": "Люциан",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f12-lucian-support-romantic-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она замечает, что у него дрожат пальцы, и помогает открыть папку. Люциан не прячет руку. «Вот. Теперь ты знаешь, что я тоже боюсь».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f13-lucian-support-folder-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_support_lucian_friend",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_plan",
+      "text": "Люциан передаёт независимую копию семейного письма. Он не возвращается к вчерашнему личному разговору и соглашается проверить документы как свидетель.\n\nЛюциан: Если в этих бумагах не окажется ничего хорошего, мы всё равно их покажем. Я больше не хочу прикрывать фамилию.",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Люциан передаёт независимую копию семейного письма. Он не возвращается к вчерашнему личному разговору и соглашается проверить документы как свидетель.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f14-lucian-support-friend-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Если в этих бумагах не окажется ничего хорошего, мы всё равно их покажем. Я больше не хочу прикрывать фамилию.",
+          "speaker": "Люциан",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f14-lucian-support-friend-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_support_independent",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_plan",
+      "text": "Эвелин берёт Изабель за руки. «Мы вместе это начали. Но если решишь не возвращаться, я тебя пойму». Подруга стискивает её пальцы.\n\nЭвелин: Я хочу, чтобы завтра ты сама помнила, почему приняла это решение.",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин берёт Изабель за руки. «Мы вместе это начали. Но если решишь не возвращаться, я тебя пойму». Подруга стискивает её пальцы.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f15-independent-support-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я хочу, чтобы завтра ты сама помнила, почему приняла это решение.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f15-independent-support-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_plan",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_witness_choice",
+      "text": "Изабель раскладывает две копии по разным сумкам и отправляет пакет доверенному архивисту по заранее согласованной отметке времени. У них уже есть точка выхода и способ связи.\n\nЭвелин: Проверять будем днём. Не станем ждать настоящей полуночи, если часы способны звонить в другое время.",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель раскладывает две копии по разным сумкам и отправляет пакет доверенному архивисту по заранее согласованной отметке времени. У них уже есть точка выхода и способ связи.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/plan-two-satchels-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Проверять будем днём. Не станем ждать настоящей полуночи, если часы способны звонить в другое время.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f16-plan-daylight-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_witness_choice",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "br2e5_witness_inside",
+          "text": "Сверять записи вдвоём у открытого выхода",
+          "nextSceneId": "br2e5_inside",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_witness_plan",
+              "value": "inside"
+            }
+          ]
+        },
+        {
+          "id": "br2e5_witness_outside",
+          "text": "Оставить Изабель у ворот с копиями",
+          "nextSceneId": "br2e5_outside",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_witness_plan",
+              "value": "outside"
+            }
+          ]
+        }
+      ],
+      "text": "Изабель затягивает ремешок сумки. «Я не пойду глубже открытой двери. Но могу остаться рядом или на улице. Что надёжнее?»",
+      "presentation": {
+        "location": "Музей · служебный архив, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель затягивает ремешок сумки. «Я не пойду глубже открытой двери. Но могу остаться рядом или на улице. Что надёжнее?»",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/a08-witness-choice-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_inside",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_enter",
+      "text": "Изабель ставит ногу у открытого порога, держит журнал и показывает Эвелин, где останется. «Если что-то начнётся — выходим».",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель ставит ногу у открытого порога, держит журнал и показывает Эвелин, где останется. «Если что-то начнётся — выходим».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/inside-threshold-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_outside",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_enter",
+      "text": "Изабель фотографирует ворота, отмечает место встречи и остаётся во дворе с копиями. Их телефоны на связи. «Не стой там лишней секунды».",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель фотографирует ворота, отмечает место встречи и остаётся во дворе с копиями. Их телефоны на связи. «Не стой там лишней секунды».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/outside-gate-photo-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_enter",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_echo",
+      "text": "Пустая рама висит на прежнем месте. Эвелин наклоняется к табличке — и отступает. На обороте прикреплена фотография Изабель.\n\nЭвелин не называет её вслух. Она снимает положение таблички, не трогая раму.\n\nИз соседней комнаты доносится первый удар. Часы Эвелин показывают день. В галерее на мгновение гаснет свет.",
+      "presentation": {
+        "location": "Рейвенхолл · архив обещаний, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Пустая рама висит на прежнем месте. Эвелин наклоняется к табличке — и отступает. На обороте прикреплена фотография Изабель.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/enter-gallery-reveal-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин не называет её вслух. Она снимает положение таблички, не трогая раму.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/b01-photograph-plaque-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Из соседней комнаты доносится первый удар. Часы Эвелин показывают день. В галерее на мгновение гаснет свет.",
+          "presentation": {
+            "sound": "chime",
+            "cg": "assets/house-of-black-roses/season-2/ep5/b02-first-chime-dark-gallery-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_echo",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_clock",
+      "text": "Первая Эвелин появляется в зеркале так близко, словно стояла по другую сторону стекла. Она начинает вчерашнюю фразу, но вдруг называет Изабель чужим голосом.\n\nЭвелин: Я слышу слова, которые уже были записаны. Ты помнишь что-нибудь, чего нет в этих листах?\n\nОтражение приоткрывает рот, но голос не выходит. Эвелин слышит только собственный вдох. Она уже не знает, кто смотрит на неё из зеркала.",
+      "presentation": {
+        "location": "Рейвенхолл · архив обещаний, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Первая Эвелин появляется в зеркале так близко, словно стояла по другую сторону стекла. Она начинает вчерашнюю фразу, но вдруг называет Изабель чужим голосом.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/mirror-echo-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я слышу слова, которые уже были записаны. Ты помнишь что-нибудь, чего нет в этих листах?",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f17-echo-evelyn-question-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Отражение приоткрывает рот, но голос не выходит. Эвелин слышит только собственный вдох. Она уже не знает, кто смотрит на неё из зеркала.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f18-echo-silent-reflection-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_clock",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_second",
+      "text": "За стеклом две стрелки. Короткая упирается в знак свидетеля, хотя длинная показывает то же неверное время. На столе лежит знакомая схема замка. Эвелин невольно задерживает дыхание.\n\nВ инструкции три подписи: «освободить запись», «удержать имя», «остановить выдачу». Ни одна не говорит о смерти.\n\nЭвелин: Вот что он делал. Скрывал имя в чужой памяти, а потом выдавал это за судьбу.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "За стеклом две стрелки. Короткая упирается в знак свидетеля, хотя длинная показывает то же неверное время. На столе лежит знакомая схема замка. Эвелин невольно задерживает дыхание.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/clockroom-two-pointers-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В инструкции три подписи: «освободить запись», «удержать имя», «остановить выдачу». Ни одна не говорит о смерти.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f19-clock-instructions-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Вот что он делал. Скрывал имя в чужой памяти, а потом выдавал это за судьбу.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f20-clock-realization-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_second",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_witness_moment_gate",
+      "text": "Второй удар часов резче первого. Эвелин вздрагивает; короткая стрелка срывается с отметки.\n\nИзабель перестаёт произносить имя. Вместо привычного ответа слышится: «Я знаю тебя. Я… не могу вспомнить, как тебя зовут».\n\nЭвелин сжимает блокнот, записывает точное время и едва удерживается, чтобы не выкрикнуть своё имя в ответ.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Второй удар часов резче первого. Эвелин вздрагивает; короткая стрелка срывается с отметки.",
+          "presentation": {
+            "sound": "chime",
+            "cg": "assets/house-of-black-roses/season-2/ep5/b06-second-chime-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Изабель перестаёт произносить имя. Вместо привычного ответа слышится: «Я знаю тебя. Я… не могу вспомнить, как тебя зовут».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f21-second-chime-voice-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин сжимает блокнот, записывает точное время и едва удерживается, чтобы не выкрикнуть своё имя в ответ.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/b07-second-chime-notes-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_witness_moment_gate",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_witness_remote",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_witness_close",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e5_witness_plan",
+              "value": "inside"
+            }
+          ]
+        }
+      ],
+      "text": "Она вспоминает условие, которое они согласовали ещё в музее: говорить только о том, что действительно видели и слышали.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Она вспоминает условие, которое они согласовали ещё в музее: говорить только о том, что действительно видели и слышали.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f22-witness-observation-rule-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_witness_close",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_power_offer",
+      "text": "Изабель дрожащей рукой показывает страницу с именем. Буквы на месте. Она долго смотрит на них, а потом на Эвелин. Не узнаёт слово, хотя узнаёт лицо.\n\nИзабель: Не подсказывай. Пожалуйста. Мне страшно, что я запомню твою подсказку вместо тебя.",
+      "presentation": {
+        "location": "Рейвенхолл · открытая дверь архива, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель дрожащей рукой показывает страницу с именем. Буквы на месте. Она долго смотрит на них, а потом на Эвелин. Не узнаёт слово, хотя узнаёт лицо.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/witness-close-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Не подсказывай. Пожалуйста. Мне страшно, что я запомню твою подсказку вместо тебя.",
+          "speaker": "Изабель",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f23-please-do-not-prompt-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_witness_remote",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_power_offer",
+      "text": "По телефону Изабель выдыхает: «Голос знакомый. Имя не приходит». Она сверяет независимую копию, но просит Эвелин не повторять ей имя вслух.\n\nЭвелин записывает время разговора. Изабель за воротами. Значит, его влияние не заканчивается у двери.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "По телефону Изабель выдыхает: «Голос знакомый. Имя не приходит». Она сверяет независимую копию, но просит Эвелин не повторять ей имя вслух.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/witness-remote-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин записывает время разговора. Изабель за воротами. Значит, его влияние не заканчивается у двери.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f24-remote-time-note-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_offer",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_options",
+      "text": "В узком зеркале рядом с часами появляется тень. Теперь она стоит у закрытой двери. Голос за стеклом шепчет: «Завтра в этот час тот, кому ты позволишь стать близким, будет здесь и предаст тебя».\n\nТот же силуэт исчезает. На пустой раме проступает дата смерти — ещё до назначенного часа. Голос утверждает, что тот же человек не доживёт до встречи. Короткая стрелка упирается в тот же знак. Эвелин смотрит на часы, а не на раму. «Ты показываешь мне две разные версии и называешь каждую неизбежной. Это записи, не будущее».\n\nГолос первой Эвелин становится тихим. «Ты можешь стать хозяйкой и остановить подмены. Но оставишь здесь одно своё настоящее воспоминание — голос матери. Слова вспомнишь. Как она их произносила — уже никогда. Дом сможет лишь повторить звук». Эвелин смотрит на своё отражение. «И ни одного чужого имени. Я не куплю право решать за другого».",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "В узком зеркале рядом с часами появляется тень. Теперь она стоит у закрытой двери. Голос за стеклом шепчет: «Завтра в этот час тот, кому ты позволишь стать близким, будет здесь и предаст тебя».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p01a-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Тот же силуэт исчезает. На пустой раме проступает дата смерти — ещё до назначенного часа. Голос утверждает, что тот же человек не доживёт до встречи. Короткая стрелка упирается в тот же знак. Эвелин смотрит на часы, а не на раму. «Ты показываешь мне две разные версии и называешь каждую неизбежной. Это записи, не будущее».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p01b-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Голос первой Эвелин становится тихим. «Ты можешь стать хозяйкой и остановить подмены. Но оставишь здесь одно своё настоящее воспоминание — голос матери. Слова вспомнишь. Как она их произносила — уже никогда. Дом сможет лишь повторить звук». Эвелин смотрит на своё отражение. «И ни одного чужого имени. Я не куплю право решать за другого».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p01c-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_options",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "br2e5_release_all",
+          "text": "Освободить все удерживаемые записи",
+          "nextSceneId": "br2e5_release_all",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_resolution",
+              "value": "release"
+            }
+          ]
+        },
+        {
+          "id": "br2e5_seal",
+          "text": "Закрыть выдачу, оставить архив для проверки",
+          "nextSceneId": "br2e5_seal",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_resolution",
+              "value": "seal"
+            }
+          ]
+        },
+        {
+          "id": "br2e5_free_current",
+          "text": "Освободить только сегодняшнего свидетеля",
+          "nextSceneId": "br2e5_free_current",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_resolution",
+              "value": "current"
+            }
+          ]
+        },
+        {
+          "id": "br2e5_take_power",
+          "text": "Стать хозяйкой. Отдать память о голосе матери",
+          "nextSceneId": "br2e5_power_claim",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_resolution",
+              "value": "power"
+            }
+          ]
+        }
+      ],
+      "text": "Короткая стрелка дрожит. У Эвелин есть три способа остановить выдачу без сделки. Отпустить все удерживаемые имена — и, возможно, потерять старый голос и часть архива. Запереть выдачу — остановить новые подмены, но не вернуть старые имена сразу. Или освободить только сегодняшнего свидетеля, оставив остальные записи закрытыми.\n\nИз-за стекла снова доносится её собственный голос. «Назови цену». Эвелин сжимает кулаки. Ни одно новое имя не станет платой.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Короткая стрелка дрожит. У Эвелин есть три способа остановить выдачу без сделки. Отпустить все удерживаемые имена — и, возможно, потерять старый голос и часть архива. Запереть выдачу — остановить новые подмены, но не вернуть старые имена сразу. Или освободить только сегодняшнего свидетеля, оставив остальные записи закрытыми.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/options-unresolved-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Из-за стекла снова доносится её собственный голос. «Назови цену». Эвелин сжимает кулаки. Ни одно новое имя не станет платой.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/options-unresolved-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_release_all",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_release_after",
+      "text": "Эвелин освобождает все записи. Стрелка вздрагивает, таблички перестают отвечать. В зеркале голос начинает знакомую фразу и обрывается на полуслове.\n\nРама пустеет. Эвелин поднимает руку, будто хочет задержать исчезающий образ, но опускает её. Ей не суждено узнать, был ли это человек.\n\nНа страницах журнала проступают скрытые имена. Не все истории возвращаются вместе с ними.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин освобождает все записи. Стрелка вздрагивает, таблички перестают отвечать. В зеркале голос начинает знакомую фразу и обрывается на полуслове.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/release-all-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Рама пустеет. Эвелин поднимает руку, будто хочет задержать исчезающий образ, но опускает её. Ей не суждено узнать, был ли это человек.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/release-mirror-empty-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На страницах журнала проступают скрытые имена. Не все истории возвращаются вместе с ними.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f25-release-returned-names-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_release_after",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_public_gate",
+      "text": "«Эвелин!» — зовёт Изабель у ворот. Эвелин резко оборачивается и обнимает подругу после её кивка. В журнале остаётся короткий пробел.\n\nИзабель пытается открыть старую запись. Лист не отвечает. Они вернули имена, но больше не смогут проверить голос первой Эвелин по тем книгам.\n\nЭвелин: Не всё, что можно вернуть, нужно держать под замком.",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "«Эвелин!» — зовёт Изабель у ворот. Эвелин резко оборачивается и обнимает подругу после её кивка. В журнале остаётся короткий пробел.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/release-yard-hug-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Изабель пытается открыть старую запись. Лист не отвечает. Они вернули имена, но больше не смогут проверить голос первой Эвелин по тем книгам.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f26-release-yard-gothic-alternate-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Не всё, что можно вернуть, нужно держать под замком.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f26-release-yard-gothic-alternate-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_seal",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_seal_after",
+      "text": "Эвелин закрывает выдачу имени. Короткая стрелка замирает. Она ждёт ещё секунду. Нового удара нет.\n\nИзабель всё ещё не может вспомнить имя. Эвелин не давит на неё. «Нам пора уходить».",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин закрывает выдачу имени. Короткая стрелка замирает. Она ждёт ещё секунду. Нового удара нет.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/seal-mechanism-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Изабель всё ещё не может вспомнить имя. Эвелин не давит на неё. «Нам пора уходить».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/seal-mechanism-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_seal_after",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_public_gate",
+      "text": "На улице Изабель вдруг останавливается. «Эве… Эвелин». Она сама произносит имя и с облегчением смеётся. Но часть их последнего разговора так и не возвращается.\n\nЭвелин смотрит на запертый архив. Старые имена остаются там. Они остановили новую подмену, но не вернули прошлое.\n\nЭвелин: Мы остановили новую запись. Дальше не я и не дом решим, кому рассказывать о прежних.",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "На улице Изабель вдруг останавливается. «Эве… Эвелин». Она сама произносит имя и с облегчением смеётся. Но часть их последнего разговора так и не возвращается.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/seal-yard-relief-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин смотрит на запертый архив. Старые имена остаются там. Они остановили новую подмену, но не вернули прошлое.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f27-seal-yard-closure-v4-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мы остановили новую запись. Дальше не я и не дом решим, кому рассказывать о прежних.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f27-seal-yard-closure-v4-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_free_current",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_current_after",
+      "text": "Эвелин освобождает только нынешнюю запись. Табличка с именем Изабель перестаёт отзываться на короткую стрелку. Остальные таблички замолкают, но не исчезают.\n\nВ зеркале — обычная комната. Новая выдача остановлена до следующей независимой проверки. Эвелин не трогает остальные записи.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин освобождает только нынешнюю запись. Табличка с именем Изабель перестаёт отзываться на короткую стрелку. Остальные таблички замолкают, но не исчезают.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/free-current-mechanism-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В зеркале — обычная комната. Новая выдача остановлена до следующей независимой проверки. Эвелин не трогает остальные записи.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/free-current-mechanism-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_current_after",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_public_gate",
+      "text": "Изабель произносит имя Эвелин. Затем вспоминает их последний разговор и повторяет собственные слова. Эвелин впервые за долгое время выдыхает.\n\nПозади них остаётся Рейвенхолл. Старые записи сохранены. Но кто-то ещё может ждать, когда вернётся его имя.\n\nЭвелин: Сегодня я вернула не весь мир. Но одну подругу не потеряла.",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель произносит имя Эвелин. Затем вспоминает их последний разговор и повторяет собственные слова. Эвелин впервые за долгое время выдыхает.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/current-yard-recognition-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Позади них остаётся Рейвенхолл. Старые записи сохранены. Но кто-то ещё может ждать, когда вернётся его имя.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f28-current-yard-gothic-alternate-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Сегодня я вернула не весь мир. Но одну подругу не потеряла.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f28-current-yard-gothic-alternate-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_public_gate",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_public_limited",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_public_copies",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e3_evidence",
+              "value": "copy"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_public_form",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e3_evidence",
+              "value": "remove"
+            }
+          ]
+        }
+      ],
+      "text": "В музее Изабель разжимает пальцы, всё ещё держащие журнал. Они передают архивисту то, что смогли сохранить, и отмечают пробелы.",
+      "presentation": {
+        "location": "Музей · служебный архив, вечер",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "В музее Изабель разжимает пальцы, всё ещё держащие журнал. Они передают архивисту то, что смогли сохранить, и отмечают пробелы.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/common-public-handoff-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_public_copies",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_relationship_gate",
+      "text": "Архивист получает обе фотографии, музейные копии и время получения. Изабель убирает из отчёта неподтверждённое имя — копии расскажут ровно столько, сколько могут.",
+      "presentation": {
+        "location": "Музей · служебный архив, вечер",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Архивист получает обе фотографии, музейные копии и время получения. Изабель убирает из отчёта неподтверждённое имя — копии расскажут ровно столько, сколько могут.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/c01-public-copies-v3-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_public_form",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_relationship_gate",
+      "text": "Изабель кладёт пустой бланк рядом с музейными копиями. «Этот лист мы принесли. Тот, с датой, остался там». Архивист отмечает обе строки отдельно.",
+      "presentation": {
+        "location": "Музей · служебный архив, вечер",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель кладёт пустой бланк рядом с музейными копиями. «Этот лист мы принесли. Тот, с датой, остался там». Архивист отмечает обе строки отдельно.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/c02-public-form-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_public_limited",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_relationship_gate",
+      "text": "Музейные копии уцелели, и их записи тоже. Изабель оставляет пустую графу для отсутствующих исходных листов. «Не допишем их потом по памяти».",
+      "presentation": {
+        "location": "Музей · служебный архив, вечер",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Музейные копии уцелели, и их записи тоже. Изабель оставляет пустую графу для отсутствующих исходных листов. «Не допишем их потом по памяти».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/c03-public-limited-v3-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_relationship_gate",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_epilogue_independent",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_epilogue_adrian_romance",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "adrian"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_boundary",
+              "value": "romantic"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_epilogue_lucian_romance",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "lucian"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_boundary",
+              "value": "romantic"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_epilogue_adrian_friend",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "adrian"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_epilogue_lucian_friend",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "lucian"
+            }
+          ]
+        }
+      ],
+      "text": "Следующим утром Эвелин открывает глаза. Телефон молчит. Вчерашняя фотография сохранена среди улик; нового сообщения нет. Она встаёт и выходит в обычный город.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Следующим утром Эвелин открывает глаза. Телефон молчит. Вчерашняя фотография сохранена среди улик; нового сообщения нет. Она встаёт и выходит в обычный город.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f29-new-morning-silent-phone-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_epilogue_adrian_romance",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "br2e5_adrian_continue",
+          "text": "Продолжить отношения с Адрианом",
+          "nextSceneId": "br2e5_end_adrian",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_relationship_end",
+              "value": "adrian"
+            }
+          ]
+        },
+        {
+          "id": "br2e5_adrian_pause",
+          "text": "Сохранить тепло, но пока не обещать отношения",
+          "nextSceneId": "br2e5_end_pause",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_relationship_end",
+              "value": "pause"
+            }
+          ]
+        }
+      ],
+      "text": "Адриан ждёт у книжной лавки, которую они выбрали вне Рейвенхолла. Он не приносит тетрадь или ключ. В руках у него новый сборник рассказов, который он хотел бы подарить без символического смысла.\n\nАдриан: Сегодня я просто хотел увидеть тебя. Не буду спрашивать, навсегда ли.\n\nЭвелин берёт книгу и листает первую страницу. Никто не ждёт от неё клятвы. Теперь она может ответить так, как чувствует.",
+      "presentation": {
+        "location": "Город · книжная лавка, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Адриан ждёт у книжной лавки, которую они выбрали вне Рейвенхолла. Он не приносит тетрадь или ключ. В руках у него новый сборник рассказов, который он хотел бы подарить без символического смысла.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/d01-adrian-bookstore-gift-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Сегодня я просто хотел увидеть тебя. Не буду спрашивать, навсегда ли.",
+          "speaker": "Адриан",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/d01-adrian-bookstore-gift-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин берёт книгу и листает первую страницу. Никто не ждёт от неё клятвы. Теперь она может ответить так, как чувствует.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/d02-adrian-bookstore-choice-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_epilogue_lucian_romance",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "br2e5_lucian_continue",
+          "text": "Продолжить отношения с Люцианом",
+          "nextSceneId": "br2e5_end_lucian",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_relationship_end",
+              "value": "lucian"
+            }
+          ]
+        },
+        {
+          "id": "br2e5_lucian_pause",
+          "text": "Не торопиться, пока не готова к отношениям",
+          "nextSceneId": "br2e5_end_pause",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "br2e5_relationship_end",
+              "value": "pause"
+            }
+          ]
+        }
+      ],
+      "text": "Люциан ждёт у маленького книжного рынка. Он держит пакет с завтраком и смешную открытку с плохо нарисованной розой. На ней нет семейной печати или обещаний.\n\nЛюциан: У меня нет плана, как произвести впечатление. Но если тебе захочется ещё один обычный день со мной, завтра тоже свободен.\n\nЭвелин смеётся над открыткой. Он впервые не пытается узнать, достаточно ли хорошо произвёл впечатление.",
+      "presentation": {
+        "location": "Город · книжный рынок, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Люциан ждёт у маленького книжного рынка. Он держит пакет с завтраком и смешную открытку с плохо нарисованной розой. На ней нет семейной печати или обещаний.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/d03-lucian-market-gift-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "У меня нет плана, как произвести впечатление. Но если тебе захочется ещё один обычный день со мной, завтра тоже свободен.",
+          "speaker": "Люциан",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/d03-lucian-market-gift-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин смеётся над открыткой. Он впервые не пытается узнать, достаточно ли хорошо произвёл впечатление.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/d04-lucian-market-choice-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_epilogue_adrian_friend",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_epilogue_independent",
+      "text": "Адриан присылает Эвелин номер записи независимого архива. Она отвечает благодарностью за сотрудничество. Эта дружба не становится долгом или обещанием.\n\nЭвелин идёт на встречу с Изабель, как сама выбрала.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Адриан присылает Эвелин номер записи независимого архива. Она отвечает благодарностью за сотрудничество. Эта дружба не становится долгом или обещанием.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f30-31-friend-archive-message-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин идёт на встречу с Изабель, как сама выбрала.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f32-friend-city-meeting-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_epilogue_lucian_friend",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_epilogue_independent",
+      "text": "Люциан сообщает Эвелин, что согласен предоставить семейные документы независимому архиву. Она благодарит за честность. Его помощь не превращается в право требовать отношений.\n\nЭвелин выбирает провести утро с Изабель.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Люциан сообщает Эвелин, что согласен предоставить семейные документы независимому архиву. Она благодарит за честность. Его помощь не превращается в право требовать отношений.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f30-31-friend-archive-message-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин выбирает провести утро с Изабель.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f32-friend-city-meeting-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_end_adrian",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_final_gate",
+      "text": "Эвелин выбирает Адриана не как спасителя, а как человека, с которым хочет быть. Он спрашивает, можно ли взять её за руку. Она соглашается.\n\nЭвелин: Сегодня мы начнём не с обещания, а с прогулки. Я хочу узнать, что ты любишь читать, не только о чём ты жалеешь.",
+      "presentation": {
+        "location": "Город · книжная лавка, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин выбирает Адриана не как спасителя, а как человека, с которым хочет быть. Он спрашивает, можно ли взять её за руку. Она соглашается.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f33-adrian-hand-consent-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Сегодня мы начнём не с обещания, а с прогулки. Я хочу узнать, что ты любишь читать, не только о чём ты жалеешь.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f34-adrian-walk-book-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_end_lucian",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_final_gate",
+      "text": "Эвелин соглашается увидеться с Люцианом снова. Он смеётся от облегчения и предлагает выбрать место вместе.\n\nЭвелин: Пусть сегодня будет день без масок. А теперь покажи мне, куда ты хотел бы пойти, когда тебе не нужно никого впечатлять.",
+      "presentation": {
+        "location": "Город · книжный рынок, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин соглашается увидеться с Люцианом снова. Он смеётся от облегчения и предлагает выбрать место вместе.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f35-lucian-ordinary-day-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Пусть сегодня будет день без масок. А теперь покажи мне, куда ты хотел бы пойти, когда тебе не нужно никого впечатлять.",
+          "speaker": "Эвелин",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f35-lucian-ordinary-day-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_end_pause",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_final_gate",
+      "text": "Эвелин благодарит его за встречу. «Мне ещё нужно время». Он не удерживает её и кивает: «Хорошо. Если захочешь увидеться — напиши».\n\nОна идёт вдоль витрин одна, впервые не считая паузу в отношениях неудачей.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин благодарит его за встречу. «Мне ещё нужно время». Он не удерживает её и кивает: «Хорошо. Если захочешь увидеться — напиши».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f36-pause-neutral-answer-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она идёт вдоль витрин одна, впервые не считая паузу в отношениях неудачей.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f37-pause-alone-storefront-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_epilogue_independent",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_final_gate",
+      "text": "Эвелин и Изабель идут вдоль городской улицы. Изабель помнит её имя, но не пытается доказать всю историю на память.\n\nИзабель: Я не буду обещать, что никогда не забуду тебя. Просто хочу ещё много раз узнать тебя по-настоящему.",
+      "presentation": {
+        "location": "Город · улица, утро",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин и Изабель идут вдоль городской улицы. Изабель помнит её имя, но не пытается доказать всю историю на память.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f38-independent-city-friends-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не буду обещать, что никогда не забуду тебя. Просто хочу ещё много раз узнать тебя по-настоящему.",
+          "speaker": "Изабель",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f38-independent-city-friends-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_final_gate",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_end_current",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_end_release",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e5_resolution",
+              "value": "release"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_end_seal",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e5_resolution",
+              "value": "seal"
+            }
+          ]
+        }
+      ],
+      "text": "Дома Эвелин открывает журнал на странице, где когда-то стояла предсказанная дата смерти. Теперь рядом записано, что они сделали.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Дома Эвелин открывает журнал на странице, где когда-то стояла предсказанная дата смерти. Теперь рядом записано, что они сделали.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f39-home-journal-action-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_end_release",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_end",
+      "text": "Голос за зеркалом больше не отвечает. Некоторые книги закрылись навсегда. Эвелин не пытается заставить раму снова заговорить.\n\nНа последней странице журнала она записывает: «Имя не обещание. Память не цена». Она сохраняет список восстановленных имён, но не заполняет чужие биографии догадками.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Голос за зеркалом больше не отвечает. Некоторые книги закрылись навсегда. Эвелин не пытается заставить раму снова заговорить.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f40-release-home-mirror-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На последней странице журнала она записывает: «Имя не обещание. Память не цена». Она сохраняет список восстановленных имён, но не заполняет чужие биографии догадками.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f41-release-home-note-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_end_seal",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_end",
+      "text": "Выдача новых имён остановлена. Изабель вспомнила имя, но не весь разговор. В журнале остаётся пустая строка. Эвелин не заполняет её.\n\nОна смотрит на Рейвенхолл издалека. Они остановили опасность, но не решили все загадки прошлого. Ключи и документы переданы на хранение до отдельной независимой проверки.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Выдача новых имён остановлена. Изабель вспомнила имя, но не весь разговор. В журнале остаётся пустая строка. Эвелин не заполняет её.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f42-seal-empty-line-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она смотрит на Рейвенхолл издалека. Они остановили опасность, но не решили все загадки прошлого. Ключи и документы переданы на хранение до отдельной независимой проверки.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f43-seal-distant-ravenhall-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_end_current",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_end",
+      "text": "Изабель снова помнит имя Эвелин и их разговор. Остальные записи закрыты. Возвращение подруги не вернуло истории других людей.\n\nОна сохраняет документы для тех, кто захочет позднее вернуть собственную историю, а не принимать новую по приказу дома. Над каждой сохранённой записью ещё предстоит работать отдельно.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель снова помнит имя Эвелин и их разговор. Остальные записи закрыты. Возвращение подруги не вернуло истории других людей.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f44-current-city-recognition-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она сохраняет документы для тех, кто захочет позднее вернуть собственную историю, а не принимать новую по приказу дома. Над каждой сохранённой записью ещё предстоит работать отдельно.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/f45-current-preserved-documents-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_end",
+      "kind": "terminal",
+      "text": "Городские часы бьют обычный час.\n\nЭвелин не ждёт второго голоса. Впервые за долгое время она убирает телефон в карман и смотрит вперёд.",
+      "presentation": {
+        "location": "Город · утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Городские часы бьют обычный час.",
+          "presentation": {
+            "sound": "chime",
+            "cg": "assets/house-of-black-roses/season-2/ep5/e07-final-city-clock-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин не ждёт второго голоса. Впервые за долгое время она убирает телефон в карман и смотрит вперёд.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/e07-final-city-clock-v2-approved-r1.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_claim",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_power_first",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_power_return",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e1_s1_final",
+              "value": "house"
+            }
+          ]
+        }
+      ],
+      "text": "Эвелин записывает в блокноте слова матери: «Наша фамилия — ещё не вся наша история». Она не добавляет чужого имени. «Я принимаю власть, а платой будет только моё воспоминание. С этого дня ты не будешь выдавать человеку чужую судьбу».",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин записывает в блокноте слова матери: «Наша фамилия — ещё не вся наша история». Она не добавляет чужого имени. «Я принимаю власть, а платой будет только моё воспоминание. С этого дня ты не будешь выдавать человеку чужую судьбу».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p02-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_return",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_power_cost",
+      "text": "Рейвенхолл отвечает знакомой тишиной. Когда-то эта тишина стоила ей имени подруги. Сейчас Эвелин не позволяет дому снова назвать ту потерю подарком. Она повторяет свои условия и поднимает руку к механизму.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Рейвенхолл отвечает знакомой тишиной. Когда-то эта тишина стоила ей имени подруги. Сейчас Эвелин не позволяет дому снова назвать ту потерю подарком. Она повторяет свои условия и поднимает руку к механизму.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p03a-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_first",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_power_cost",
+      "text": "Эвелин прежде видела, как дом присваивает чужую память. Теперь он предлагает ей право управлять его механизмом, а не чужой судьбой. Она поднимает руку к механизму, понимая, что отныне за каждое его подчинение будет отвечать сама.",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Эвелин прежде видела, как дом присваивает чужую память. Теперь он предлагает ей право управлять его механизмом, а не чужой судьбой. Она поднимает руку к механизму, понимая, что отныне за каждое его подчинение будет отвечать сама.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p03bv2-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_cost",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_power_witness",
+      "text": "Короткая стрелка освобождает сегодняшнюю удержанную запись и останавливается по команде Эвелин. Остальные имена остаются в архиве. Нового имени взамен не появляется; она не даёт разрешения их выдавать. Голос из зеркала умолкает.\n\nЭвелин знает слова матери. Она пытается услышать в памяти, как та произносила их, — и не может. Даже интонация исчезла. Эвелин садится у стола и закрывает блокнот. «Вот она. Цена».",
+      "presentation": {
+        "location": "Рейвенхолл · часовая комната, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Короткая стрелка освобождает сегодняшнюю удержанную запись и останавливается по команде Эвелин. Остальные имена остаются в архиве. Нового имени взамен не появляется; она не даёт разрешения их выдавать. Голос из зеркала умолкает.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p04av6-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин знает слова матери. Она пытается услышать в памяти, как та произносила их, — и не может. Даже интонация исчезла. Эвелин садится у стола и закрывает блокнот. «Вот она. Цена».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p04b-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_witness",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_power_independent",
+      "transitions": [
+        {
+          "nextSceneId": "br2e5_power_adrian",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "adrian"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_boundary",
+              "value": "romantic"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "br2e5_power_lucian",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_relationship",
+              "value": "lucian"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "br2e4_boundary",
+              "value": "romantic"
+            }
+          ]
+        }
+      ],
+      "text": "У ворот Изабель сама встречает Эвелин. «Я помню твоё имя. И то, что ты выбрала. Не нужно, чтобы я соглашалась с тобой». Эвелин отдаёт ей копии записей для независимого архива. «Проверяй меня так же, как проверяла дом».",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "У ворот Изабель сама встречает Эвелин. «Я помню твоё имя. И то, что ты выбрала. Не нужно, чтобы я соглашалась с тобой». Эвелин отдаёт ей копии записей для независимого архива. «Проверяй меня так же, как проверяла дом».",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p05v2-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_adrian",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_end_power",
+      "text": "Адриан стоит на пороге, не пересекая его без приглашения. «Я не хочу снова ждать у чужой двери, пока кто-то решает, кем мне быть». Эвелин кивает. «Я не стану просить тебя остаться из-за дома. Если мы увидимся снова, это будет наш выбор, не его». Он принимает её слова и уходит.",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Адриан стоит на пороге, не пересекая его без приглашения. «Я не хочу снова ждать у чужой двери, пока кто-то решает, кем мне быть». Эвелин кивает. «Я не стану просить тебя остаться из-за дома. Если мы увидимся снова, это будет наш выбор, не его». Он принимает её слова и уходит.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p06a-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_lucian",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_end_power",
+      "text": "Люциан держит семейную папку, но не прячет её. «Я не стану оправдывать твоё решение только потому, что хочу быть с тобой». Эвелин: «И не должен. Пусть архив проверит даже меня». Он кивает и уносит копию документов. О том, увидятся ли они снова, оба решат сами.",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Люциан держит семейную папку, но не прячет её. «Я не стану оправдывать твоё решение только потому, что хочу быть с тобой». Эвелин: «И не должен. Пусть архив проверит даже меня». Он кивает и уносит копию документов. О том, увидятся ли они снова, оба решат сами.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p06b-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_power_independent",
+      "kind": "narrative",
+      "nextSceneId": "br2e5_end_power",
+      "text": "Изабель убирает бумаги в сумку. «Я вернусь, если захочу. Не обещай, что перестанешь слышать дом». Эвелин отвечает: «Я могу обещать только, что не буду решать за тебя». Подруга уходит по собственной воле.",
+      "presentation": {
+        "location": "Рейвенхолл · перед входом, день",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "Изабель убирает бумаги в сумку. «Я вернусь, если захочу. Не обещай, что перестанешь слышать дом». Эвелин отвечает: «Я могу обещать только, что не буду решать за тебя». Подруга уходит по собственной воле.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p06cv2-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "br2e5_end_power",
+      "kind": "terminal",
+      "text": "На следующее утро Эвелин поднимается по лестнице Рейвенхолла. Свечи загораются по её взгляду. Эвелин больше не просит дом показать, кто будет рядом завтра. В зеркале отражение пытается повторить знакомые слова, но она отворачивается. Это не голос матери.\n\nЭвелин закрывает журнал на странице с собственным именем. Теперь дом отвечает на её приказ, но потерянный голос не возвращается. Она оставляет дверь открытой. Последнее обещание она дала себе: никого больше не заставлять помнить или любить.",
+      "presentation": {
+        "location": "Рейвенхолл · главная лестница, утро следующего дня",
+        "cg": "none",
+        "mode": "cinematic",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "cut"
+      },
+      "beats": [
+        {
+          "text": "На следующее утро Эвелин поднимается по лестнице Рейвенхолла. Свечи загораются по её взгляду. Эвелин больше не просит дом показать, кто будет рядом завтра. В зеркале отражение пытается повторить знакомые слова, но она отворачивается. Это не голос матери.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p07av2-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Эвелин закрывает журнал на странице с собственным именем. Теперь дом отвечает на её приказ, но потерянный голос не возвращается. Она оставляет дверь открытой. Последнее обещание она дала себе: никого больше не заставлять помнить или любить.",
+          "presentation": {
+            "cg": "assets/house-of-black-roses/season-2/ep5/power-p07b-approved-r1.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    }
+  ]
+}

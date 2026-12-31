@@ -130,6 +130,7 @@ export type PaymentDependencies = {
   rosesS2E2Enabled?:boolean;
   rosesS2E3Enabled?:boolean;
   rosesS2E4Enabled?:boolean;
+  rosesS2E5Enabled?:boolean;
   hasCompletedRosesS2Preview?(playerId:string):Promise<boolean>;
   lastOnlineS2E2Enabled?:boolean;
   hasCompletedLastOnlineS2Preview?(playerId:string):Promise<boolean>;
@@ -413,7 +414,7 @@ export async function handlePaymentStatus(
     season1Owned: access.season1Owned,
     priceStars: access.season1PriceStars,
     seasonSaleAvailable:access.seasonSaleAvailable&&(!rosesS2||rosesEligible)&&(!lastOnlineS2||lastOnlineEligible),
-    ...(rosesS2?{continuationAvailable:dependencies.rosesS2E2Enabled===true,episode3ContinuationAvailable:dependencies.rosesS2E2Enabled===true&&dependencies.rosesS2E3Enabled===true,episode4ContinuationAvailable:dependencies.rosesS2E2Enabled===true&&dependencies.rosesS2E3Enabled===true&&dependencies.rosesS2E4Enabled===true}:{}),
+    ...(rosesS2?{continuationAvailable:dependencies.rosesS2E2Enabled===true,episode3ContinuationAvailable:dependencies.rosesS2E2Enabled===true&&dependencies.rosesS2E3Enabled===true,episode4ContinuationAvailable:dependencies.rosesS2E2Enabled===true&&dependencies.rosesS2E3Enabled===true&&dependencies.rosesS2E4Enabled===true,episode5ContinuationAvailable:dependencies.rosesS2E2Enabled===true&&dependencies.rosesS2E3Enabled===true&&dependencies.rosesS2E4Enabled===true&&dependencies.rosesS2E5Enabled===true}:{}),
     ...(target.storyId==='white-noise'&&target.seasonId==='season-1'?{continuationAvailable:dependencies.whiteNoiseE2Enabled===true,whiteNoiseE3Available:dependencies.whiteNoiseE3Enabled===true&&dependencies.whiteNoiseE2Enabled===true}:{}),
     ...(lastOnlineS2?{continuationAvailable:dependencies.lastOnlineS2E2Enabled===true}:{}),
     episodeRewindPriceStars: player.freeAccess === true ? 0 : dependencies.rewindPriceStars,

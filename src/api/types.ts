@@ -38,6 +38,7 @@ export type PaymentStatusResponse = {
   continuationAvailable?:boolean;
   whiteNoiseE3Available?:boolean;
   episode4ContinuationAvailable?:boolean;
+  episode5ContinuationAvailable?:boolean;
   storyId?:string;
   seasonId?:string;
   seasonSaleAvailable?:boolean;

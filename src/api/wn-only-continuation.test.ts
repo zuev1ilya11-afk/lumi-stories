@@ -23,7 +23,7 @@ it('preserves the live WN default while still requiring exact migration readines
 });
 it('preserves WN paid continuation and 7 planned chapters; Roses E2 product registered but separate gate, no generic rewind',()=>{
  expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='white-noise')).toEqual({storyId:'white-noise',seasonId:'season-1',publishedEpisodes:3,totalEpisodes:7});
- expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='house-of-black-roses'&&x.seasonId==='season-2')).toEqual({storyId:'house-of-black-roses',seasonId:'season-2',publishedEpisodes:4,totalEpisodes:5});
+ expect(SEASON_PRICE_CATALOG.find(x=>x.storyId==='house-of-black-roses'&&x.seasonId==='season-2')).toEqual({storyId:'house-of-black-roses',seasonId:'season-2',publishedEpisodes:5,totalEpisodes:5});
  expect(saleReady('white-noise','season-1')).toBe(true);
  expect(saleReady('house-of-black-roses','season-2')).toBe(true);
  expect(saleReady('last-online','season-2')).toBe(true);

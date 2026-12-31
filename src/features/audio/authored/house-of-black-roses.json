@@ -1631,6 +1631,424 @@
         "2": null,
         "3": null
       }
+    },
+    "br2e5_start": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_verify": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_evidence_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_evidence_copy": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_evidence_remove": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_evidence_leave": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_proof_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_proof_clock": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_proof_order": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_support_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_support_adrian_romantic": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_support_adrian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_support_lucian_romantic": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_support_lucian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_support_independent": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_plan": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_witness_choice": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_inside": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_outside": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_enter": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": "chime"
+      }
+    },
+    "br2e5_echo": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_clock": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_second": {
+      "ambient": null,
+      "beats": {
+        "0": "chime",
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_witness_moment_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_witness_close": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_witness_remote": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_options": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_release_all": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_release_after": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_seal": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_seal_after": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_free_current": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_current_after": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_public_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_public_copies": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_public_form": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_public_limited": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_relationship_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_epilogue_adrian_romance": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_epilogue_lucian_romance": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_epilogue_adrian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_epilogue_lucian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_adrian": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_lucian": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_pause": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_epilogue_independent": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_final_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_end_release": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_seal": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_current": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end": {
+      "ambient": null,
+      "beats": {
+        "0": "chime",
+        "1": null
+      }
+    },
+    "br2e5_power_offer": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_power_claim": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_return": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_first": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_cost": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_power_witness": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_adrian": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_lucian": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_independent": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_end_power": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
     }
   }
 }
