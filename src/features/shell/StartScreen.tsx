@@ -31,6 +31,7 @@ type StartScreenProps = {
   whiteNoiseE4Available?:boolean;
   pulseE4Available?:boolean;
   lastOnlineS2E3Available?:boolean;
+  lastOnlineS2E4Available?:boolean;
   onOpenAdmin?():void;
 };
 
@@ -99,12 +100,12 @@ function countLabel(count: number, forms: [string, string, string]): string {
   return tr(`{0} ${form}`, count);
 }
 
-function season2Published(story:(typeof STORY_CATALOG)[number],lastOnlineS2E3Available:boolean):number {
+function season2Published(story:(typeof STORY_CATALOG)[number],lastOnlineS2E3Available:boolean,lastOnlineS2E4Available:boolean):number {
  const count=story.additionalPublishedEpisodes??0;
- return story.id==='last-online'&&!lastOnlineS2E3Available?Math.min(count,2):count;
+ return story.id==='last-online'?Math.min(count,!lastOnlineS2E3Available?2:!lastOnlineS2E4Available?3:4):count;
 }
-function publishedCount(story: (typeof STORY_CATALOG)[number],whiteNoiseE3Available:boolean,whiteNoiseE4Available:boolean,lastOnlineS2E3Available:boolean,pulseE4Available:boolean): number {
-  return story.episodes.filter(episode => Boolean(episode.id)&&!(episode.id==='white-noise-s1-e3'&&!whiteNoiseE3Available)&&!(episode.id==='white-noise-s1-e4'&&(!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='midnight-pulse-s1-e4'&&!pulseE4Available)).length + season2Published(story,lastOnlineS2E3Available);
+function publishedCount(story: (typeof STORY_CATALOG)[number],whiteNoiseE3Available:boolean,whiteNoiseE4Available:boolean,lastOnlineS2E3Available:boolean,lastOnlineS2E4Available:boolean,pulseE4Available:boolean): number {
+  return story.episodes.filter(episode => Boolean(episode.id)&&!(episode.id==='white-noise-s1-e3'&&!whiteNoiseE3Available)&&!(episode.id==='white-noise-s1-e4'&&(!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='midnight-pulse-s1-e4'&&!pulseE4Available)).length + season2Published(story,lastOnlineS2E3Available,lastOnlineS2E4Available);
 }
 
 function episodeCount(count: number): string {
@@ -224,7 +225,7 @@ export function StartScreen({
   whiteNoiseE3Available=false,
   whiteNoiseE4Available=false,
   pulseE4Available=false,
-  lastOnlineS2E3Available=false,
+  lastOnlineS2E3Available=false,lastOnlineS2E4Available=false,
   onOpenAdmin,
 }: StartScreenProps) {
   const language = useLanguage();
@@ -332,7 +333,7 @@ export function StartScreen({
         <section className="lumi-start__panel lumi-stories-library" aria-label={tr("Истории")}>
           <div className="lumi-library__heading">
             <h1>{tr("Библиотека")}</h1>
-            <p>{countLabel(STORY_CATALOG.filter(story => story.available).length, ['история', 'истории', 'историй'])} · {episodeCount(STORY_CATALOG.filter(story => story.available).reduce((sum, story) => sum + publishedCount(story,whiteNoiseE3Available,whiteNoiseE4Available,lastOnlineS2E3Available,pulseE4Available), 0))}</p>
+            <p>{countLabel(STORY_CATALOG.filter(story => story.available).length, ['история', 'истории', 'историй'])} · {episodeCount(STORY_CATALOG.filter(story => story.available).reduce((sum, story) => sum + publishedCount(story,whiteNoiseE3Available,whiteNoiseE4Available,lastOnlineS2E3Available,lastOnlineS2E4Available,pulseE4Available), 0))}</p>
           </div>
           <div className="lumi-story-catalog">
             {STORY_CATALOG.map(source => {
@@ -342,13 +343,13 @@ export function StartScreen({
               const readEpisodeId = checkpoint?.episodeId ?? currentEpisodeId;
               const finished = checkpoint ? isCompleted(checkpoint) : currentEpisodeCompleted;
               const count = story.episodes.filter(episode => Boolean(episode.id)&&!(episode.id==='white-noise-s1-e3'&&!whiteNoiseE3Available)&&!(episode.id==='white-noise-s1-e4'&&(!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='midnight-pulse-s1-e4'&&!pulseE4Available)).length;
-              const s2Count = season2Published(story,lastOnlineS2E3Available);
+              const s2Count = season2Published(story,lastOnlineS2E3Available,lastOnlineS2E4Available);
               const s2Available = story.available && s2Count > 0;
               return (
                 <article className="lumi-bookshelf" key={story.id} data-shelf-id={story.id}>
                   <header className="lumi-bookshelf__heading">
                     <div><h2 aria-label={story.contentRating ? story.title : undefined} aria-describedby={story.contentRating ? `lumi-shelf-rating-${story.id}` : undefined}>{story.title} {story.contentRating && <span id={`lumi-shelf-rating-${story.id}`} className="lumi-content-rating" aria-label={`${tr("Возрастная категория")} ${story.contentRating}`}>{story.contentRating}</span>}</h2><p>{story.genre ?? story.seasonLabel}</p></div>
-                    <span>{episodeCount(publishedCount(story,whiteNoiseE3Available,whiteNoiseE4Available,lastOnlineS2E3Available,pulseE4Available))}</span>
+                    <span>{episodeCount(publishedCount(story,whiteNoiseE3Available,whiteNoiseE4Available,lastOnlineS2E3Available,lastOnlineS2E4Available,pulseE4Available))}</span>
                   </header>
                   <div className="lumi-bookshelf__books">
                     <button className="lumi-story-card lumi-book"

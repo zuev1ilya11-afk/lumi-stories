@@ -4345,3 +4345,554 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @media(min-height:651px){.lumi-story[data-story-id="midnight-pulse"][data-scene-id="e4_workers_choice"][data-beat-index="1"][data-translation]:has(.lumi-story__backdrop[src$="/PULSE-E4-workers-choice-0-approved.webp"]:not(.lumi-art-previous)) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:35%;height:auto;}}
 @media(max-height:650px){.lumi-story[data-story-id="midnight-pulse"][data-scene-id="e4_double_choice"][data-beat-index="1"][data-translation]:has(.lumi-story__backdrop[src$="/PULSE-E4-double-choice-0-approved.webp"]:not(.lumi-art-previous)) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:42%;height:auto;}}
 @media(min-height:651px){.lumi-story[data-story-id="midnight-pulse"][data-scene-id="e4_double_choice"][data-beat-index="1"][data-translation]:has(.lumi-story__backdrop[src$="/PULSE-E4-double-choice-0-approved.webp"]:not(.lumi-art-previous)) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:31%;height:auto;}}
+/* Exact E4 LOCK01 s2e4_01:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-forms-attach-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_01"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-forms-attach-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b01-forms-attach-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-forms-attach-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK01 s2e4_01:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-redacted-form-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_01"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-redacted-form-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b01-redacted-form-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-redacted-form-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK01 s2e4_01:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-phone-coat-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_01"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-phone-coat-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b01-phone-coat-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_01"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b01-phone-coat-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK01 s2e4_02:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_02"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-campus-check-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_02"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-campus-check-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_02"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b02-campus-check-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_02"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-campus-check-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK01 s2e4_02_legal:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-mina-caution-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-mina-caution-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b02-mina-caution-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-mina-caution-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK01 s2e4_03:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-ara-boundary-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_03"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-ara-boundary-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b03-ara-boundary-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-ara-boundary-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_02_legal:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_02_director:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_02_director"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_02_director"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_02_director"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_02_director"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_02_consent:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_02_consent"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_02_consent"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_02_consent"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_02_consent"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_02_consent:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_02_consent"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_02_consent"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_02_consent"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_02_consent"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-reading-confirmation-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_02_legal:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-lera-agrees-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-lera-agrees-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b02-lera-agrees-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_02_legal"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-lera-agrees-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_02_director:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_02_director"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-mina-waits-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_02_director"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-mina-waits-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_02_director"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b02-mina-waits-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_02_director"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b02-mina-waits-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_03:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-ara-two-pages-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_03"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-ara-two-pages-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b03-ara-two-pages-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-ara-two-pages-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_03:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-lera-consent-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_03"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-lera-consent-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b03-lera-consent-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-lera-consent-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_03:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-lawyer-notes-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_03"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-lawyer-notes-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b03-lawyer-notes-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_03"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b03-lawyer-notes-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_04:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-three-rows-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_04"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-three-rows-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b04-three-rows-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-three-rows-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_04:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-ara-title-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_04"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-ara-title-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b04-ara-title-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-ara-title-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_04:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-ara-returned-line-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_04"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-ara-returned-line-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b04-ara-returned-line-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-ara-returned-line-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_04:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-lera-distinguishes-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_04"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-lera-distinguishes-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b04-lera-distinguishes-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_04"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b04-lera-distinguishes-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_05:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_05"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-choice-neutral-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:75%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_05"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-choice-neutral-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:55%;}}
+.lumi-story[data-scene-id="s2e4_05"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b05-choice-neutral-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_05"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-choice-neutral-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK02 s2e4_05_chain:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-handover-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-handover-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-handover-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-handover-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK03 s2e4_05_compare:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_05_compare"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-compare-keeper-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_05_compare"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-compare-keeper-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_05_compare"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b05-compare-keeper-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_05_compare"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-compare-keeper-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK03 s2e4_05_request:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_05_request"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-request-write-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_05_request"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-request-write-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_05_request"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b05-request-write-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_05_request"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-request-write-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK03 s2e4_05_chain:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-reassure-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-reassure-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-reassure-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-reassure-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK03 s2e4_05_chain:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-registered-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-registered-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-registered-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_05_chain"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-chain-registered-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK03 s2e4_06:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-full-form-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_06"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-full-form-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b06-full-form-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-full-form-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK03 s2e4_06:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-ara-observed-change-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_06"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-ara-observed-change-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b06-ara-observed-change-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-ara-observed-change-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK03 s2e4_06:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-lera-complaint-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_06"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-lera-complaint-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b06-lera-complaint-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-lera-complaint-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_05_compare:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_05_compare"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-compare-save-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_05_compare"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-compare-save-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_05_compare"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b05-compare-save-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_05_compare"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-compare-save-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_05_request:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_05_request"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-request-keep-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_05_request"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-request-keep-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_05_request"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b05-request-keep-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_05_request"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b05-request-keep-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_06:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-lawyer-email-time-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_06"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-lawyer-email-time-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b06-lawyer-email-time-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-lawyer-email-time-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_06:4 approved frame. */
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="4"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-save-both-versions-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_06"][data-beat-index="4"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-save-both-versions-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="4"] .lumi-story__backdrop[src$="/ep4/cg/e4-b06-save-both-versions-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_06"][data-beat-index="4"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b06-save-both-versions-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_07:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_07"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-cafe-arrival-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_07"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-cafe-arrival-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_07"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b07-cafe-arrival-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_07"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-cafe-arrival-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_07_brief:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_07_brief"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-brief-save-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_07_brief"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-brief-save-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_07_brief"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b07-brief-save-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_07_brief"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-brief-save-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_07_article:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_07_article"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-article-no-name-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_07_article"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-article-no-name-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_07_article"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b07-article-no-name-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_07_article"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-article-no-name-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_08:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-studio-entry-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_08"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-studio-entry-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b08-studio-entry-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-studio-entry-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_07_brief:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_07_brief"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-brief-questions-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_07_brief"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-brief-questions-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_07_brief"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b07-brief-questions-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_07_brief"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-brief-questions-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_07_article:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_07_article"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-article-questions-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_07_article"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-article-questions-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_07_article"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b07-article-questions-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_07_article"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-article-questions-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_07_sealed:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_07_sealed"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-sealed-teaser-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_07_sealed"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-sealed-teaser-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_07_sealed"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b07-sealed-teaser-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_07_sealed"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-sealed-teaser-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_07_sealed:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_07_sealed"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-sealed-boundary-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_07_sealed"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-sealed-boundary-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_07_sealed"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b07-sealed-boundary-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_07_sealed"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b07-sealed-boundary-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK04 s2e4_08:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-show-assignment-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_08"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-show-assignment-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b08-show-assignment-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-show-assignment-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK05 s2e4_08:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-lera-questions-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_08"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-lera-questions-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b08-lera-questions-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-lera-questions-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK05 s2e4_08:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-haesol-denial-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_08"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-haesol-denial-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b08-haesol-denial-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-haesol-denial-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK05 s2e4_09:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_09"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-choice-neutral-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:75%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-choice-neutral-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:55%;}}
+.lumi-story[data-scene-id="s2e4_09"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-choice-neutral-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-choice-neutral-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK05 s2e4_09_rights:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-register-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-register-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-register-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-register-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK05 s2e4_10:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-form-contrast-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_10"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-form-contrast-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b10-form-contrast-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-form-contrast-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK05 s2e4_12:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-university-message-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-university-message-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-university-message-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-university-message-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK05 s2e4_12_restore:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_restore"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-university-message-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:75%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_restore"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-university-message-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:55%;}}
+.lumi-story[data-scene-id="s2e4_12_restore"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-university-message-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_restore"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-university-message-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_09_versions:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-request-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-request-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-request-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-request-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_08:4 approved frame. */
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="4"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-lera-demands-basis-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_08"][data-beat-index="4"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-lera-demands-basis-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="4"] .lumi-story__backdrop[src$="/ep4/cg/e4-b08-lera-demands-basis-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_08"][data-beat-index="4"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b08-lera-demands-basis-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_09_versions:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-haesol-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-haesol-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-haesol-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-haesol-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_09_rights:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-complaint-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-complaint-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-complaint-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-complaint-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_09_rights:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-compare-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-compare-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-compare-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09_rights"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-rights-compare-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_09_versions:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-lawyer-note-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-lawyer-note-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-lawyer-note-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09_versions"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-versions-lawyer-note-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_09_record:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_09_record"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-record-read-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09_record"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-record-read-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_09_record"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-record-read-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09_record"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-record-read-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_10:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-haesol-indicator-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_10"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-haesol-indicator-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b10-haesol-indicator-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-haesol-indicator-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_10:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-lera-final-version-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_10"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-lera-final-version-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b10-lera-final-version-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-lera-final-version-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_11:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-lawyer-preservation-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_11"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-lawyer-preservation-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b11-lawyer-preservation-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-lawyer-preservation-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_10:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-haesol-admits-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_10"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-haesol-admits-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b10-haesol-admits-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-haesol-admits-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK06 s2e4_10:4 approved frame. */
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="4"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-erin-turns-approval-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_10"][data-beat-index="4"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-erin-turns-approval-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="4"] .lumi-story__backdrop[src$="/ep4/cg/e4-b10-erin-turns-approval-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_10"][data-beat-index="4"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b10-erin-turns-approval-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_11:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-erin-haesol-response-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_11"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-erin-haesol-response-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b11-erin-haesol-response-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-erin-haesol-response-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_11:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-lera-demands-preservation-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_11"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-lera-demands-preservation-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b11-lera-demands-preservation-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-lera-demands-preservation-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_12_taeyun:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-tea-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-tea-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-tea-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-tea-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_12_junho:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-fold-scores-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-fold-scores-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-fold-scores-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-fold-scores-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_12_self:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-editorial-mugs-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-editorial-mugs-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-editorial-mugs-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-editorial-mugs-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_09_record:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_09_record"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-record-handoff-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_09_record"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-record-handoff-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_09_record"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b09-record-handoff-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_09_record"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b09-record-handoff-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_11:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-evening-registration-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_11"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-evening-registration-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b11-evening-registration-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_11"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b11-evening-registration-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_12_junho:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-lera-hurt-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-lera-hurt-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-lera-hurt-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-lera-hurt-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_12_junho:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-understands-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-understands-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-understands-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-understands-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK07 s2e4_12_junho:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-sit-ask-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-sit-ask-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-sit-ask-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_junho"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-sit-ask-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_taeyun:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-lera-smile-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-lera-smile-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-lera-smile-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-lera-smile-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_taeyun_space:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_taeyun_space"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-space-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_taeyun_space"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-space-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_taeyun_space"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-space-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_taeyun_space"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-space-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_self:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-mina-five-min-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-mina-five-min-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-mina-five-min-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-mina-five-min-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_self:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-lera-laughs-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-lera-laughs-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-lera-laughs-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_self"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-lera-laughs-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_13:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_13"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b13-lawyer-message-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_13"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b13-lawyer-message-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_13"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b13-lawyer-message-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_13"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b13-lawyer-message-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_junho_shared:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_junho_shared"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-shared-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_junho_shared"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-shared-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_junho_shared"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-shared-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_junho_shared"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-shared-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_junho_honest:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_junho_honest"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-honest-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_junho_honest"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-honest-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_junho_honest"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-honest-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_junho_honest"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-honest-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_taeyun:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-lera-asks-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-lera-asks-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-lera-asks-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-lera-asks-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_taeyun:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-missed-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-missed-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-missed-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_taeyun"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-missed-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_taeyun_honest:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_taeyun_honest"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-honest-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_taeyun_honest"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-honest-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_taeyun_honest"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-honest-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_taeyun_honest"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-honest-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_taeyun_shared:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_taeyun_shared"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-shared-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_taeyun_shared"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-shared-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_taeyun_shared"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-shared-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_taeyun_shared"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-taeyun-shared-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_self_shared:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_self_shared"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-shared-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_self_shared"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-shared-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_self_shared"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-shared-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_self_shared"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-shared-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_self_space:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_self_space"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-space-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_self_space"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-space-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_self_space"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-space-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_self_space"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-space-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_12_self_honest:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_self_honest"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-honest-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_self_honest"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-honest-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_self_honest"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-honest-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_self_honest"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-self-honest-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_13:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_13"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b13-home-arrival-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_13"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b13-home-arrival-v2.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_13"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b13-home-arrival-v2.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_13"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b13-home-arrival-v2.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_14:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-two-techniques-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_14"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-two-techniques-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b14-two-techniques-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-two-techniques-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_14:1 approved frame. */
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lawyer-caution-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_14"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lawyer-caution-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="1"] .lumi-story__backdrop[src$="/ep4/cg/e4-b14-lawyer-caution-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="1"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lawyer-caution-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_14:3 approved frame. */
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-hearing-tomorrow-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_14"][data-beat-index="3"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-hearing-tomorrow-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="3"] .lumi-story__backdrop[src$="/ep4/cg/e4-b14-hearing-tomorrow-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="3"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-hearing-tomorrow-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_14:4 approved frame. */
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="4"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-objecting-final-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_14"][data-beat-index="4"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-objecting-final-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="4"] .lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-objecting-final-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="4"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-objecting-final-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK08 s2e4_14:5 approved frame. */
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="5"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-objecting-final-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_14"][data-beat-index="5"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-objecting-final-v1.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="5"] .lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-objecting-final-v1.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="5"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-objecting-final-v1.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK09 s2e4_12_junho_space:0 approved frame. */
+.lumi-story[data-scene-id="s2e4_12_junho_space"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-space-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_12_junho_space"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-space-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_12_junho_space"][data-beat-index="0"] .lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-space-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_12_junho_space"][data-beat-index="0"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b12-junho-space-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}
+
+/* Exact E4 LOCK09 s2e4_14:2 approved frame. */
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-voice-resolve-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:44%;transform:none!important;}
+@media (min-height:651px){.lumi-story[data-scene-id="s2e4_14"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"]:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-voice-resolve-v3.webp"]:not(.lumi-art-previous)) .lumi-framing{bottom:30%;}}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="2"] .lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-voice-resolve-v3.webp"]{object-fit:contain;object-position:center top;}
+.lumi-story[data-scene-id="s2e4_14"][data-beat-index="2"] .lumi-camera:has(.lumi-story__backdrop[src$="/ep4/cg/e4-b14-lera-voice-resolve-v3.webp"]:not(.lumi-art-previous)){animation:none!important;transform:none!important;}

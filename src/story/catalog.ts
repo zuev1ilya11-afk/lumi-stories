@@ -24,7 +24,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
   {
     id: 'last-online',
     order: 1,
-    additionalPublishedEpisodes: 3,
+    additionalPublishedEpisodes: 4,
     title: 'Последний онлайн',
     genre: 'Романтика и тайна',
     description: 'Новый город. Загадочный сосед. И сообщения с аккаунта девушки, исчезнувшей три года назад.',

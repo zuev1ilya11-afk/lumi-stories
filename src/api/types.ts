@@ -14,6 +14,7 @@ export type ProgressDto = {
 export type BootstrapResponse = {
   continuationAvailable?:boolean;
   lastOnlineS2E3Available?:boolean;
+  lastOnlineS2E4Available?:boolean;
   whiteNoiseE3Available?:boolean;
   whiteNoiseE4Available?:boolean;
   pulseE4Available?:boolean;
