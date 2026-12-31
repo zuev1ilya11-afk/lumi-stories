@@ -1,3 +1,4 @@
+import {expectReaderFrame, iphoneReader} from './fixtures/readerFrame';
 import {test,expect,type Page} from '@playwright/test';
 import {createMockApiStore,installMockLumiApi,installTelegram,signTelegramInitData} from './fixtures/telegram';
 import {initializeRosesS2} from '../src/story/black-roses-season2-draft';
@@ -108,3 +109,37 @@ for (const width of [320, 390]) for (const lang of ['ru', 'en', 'de', 'ko']) {
     expect(h.oldWrites).toEqual([]);
   });
 }
+
+test('iPhone reader edge: fourth option to Evelyn at the door', async ({page},info) => {
+  test.setTimeout(120000);
+  const h=await setup(page,393,{e5AtOptions:true,relationship:'adrian'});
+  await iphoneReader(page);
+  await expect(h.row).toHaveAttribute('data-state','current');
+  await h.row.click();
+  const stage=page.getByTestId('story-stage');
+  await expect(stage).toHaveAttribute('data-scene-id','br2e5_options');
+  const before=await expectReaderFrame(page);
+  await stage.locator('.lumi-dialogue__advance').click();
+  const options=stage.locator('.lumi-choice');
+  await expect(options).toHaveCount(4);
+  const decision=await expectReaderFrame(page,[.18,.15,.78,.36]);
+  expect([decision.left,decision.top,decision.right,decision.bottom])
+    .toEqual([before.left,before.top,before.right,before.bottom]);
+  await page.screenshot({path:info.outputPath('iphone-choices.png')});
+  await options.last().scrollIntoViewIfNeeded();
+  await options.last().click();
+  await expect(stage).toHaveAttribute('data-scene-id','br2e5_power_claim');
+  for(let n=0;n<35;n++){
+    const prev=await marker(page);
+    if(prev.startsWith('br2e5_end_power:1:'))break;
+    await stage.locator('.lumi-dialogue__advance').click();
+    await expect.poll(()=>marker(page)).not.toBe(prev);
+  }
+  await expect(stage).toHaveAttribute('data-scene-id','br2e5_end_power');
+  await expect(stage).toHaveAttribute('data-beat-index','1');
+  await expect(stage.locator('.lumi-story__backdrop.is-loaded').last()).toHaveAttribute('src',/power-p07b-approved-r1\.webp$/);
+  await expectReaderFrame(page,[.20,.19,.92,.50]); // face, hand on journal, open doorway
+  await page.screenshot({path:info.outputPath('iphone-evelyn.png')});
+  expect(h.invoices).toEqual([]);
+  expect(h.oldWrites).toEqual([]);
+});

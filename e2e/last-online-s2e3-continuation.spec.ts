@@ -1,3 +1,4 @@
+import {expectReaderFrame, iphoneReader} from './fixtures/readerFrame';
 import {test,expect,type Page} from '@playwright/test';
 import {createMockApiStore,installMockLumiApi,installTelegram,signTelegramInitData,TEST_BOT_TOKEN} from './fixtures/telegram';
 import {marker} from './fixtures/story';
@@ -67,4 +68,46 @@ test('E3 gate off keeps old E2 completed and no third start',async({page})=>{
 });
 test('mismatched E3 origin denied despite completed paid E2',async({page})=>{
  const h=await setup(page,390,{final:true,badOrigin:true});await expect(page.getByRole('alert')).toBeVisible();await expect(page.locator(`[data-episode-id="${E3}"]`)).toHaveAttribute('data-state','locked');expect(h.thirdActions).toEqual([]);expect(h.invoices).toEqual([]);
+});
+
+test('iPhone reader edge: signed replay via the poster to Lera writing notes',async({page},info)=>{
+  test.setTimeout(180000);
+  const h=await setup(page,393,{final:true});
+  await iphoneReader(page);
+  await expect(page.locator('[data-episode-id="last-online-s2-e3"]')).toHaveAttribute('data-state','completed');
+  await page.getByRole('button',{name:/Перечитать — Эпизод 3/}).click();
+  const stage=page.getByTestId('story-stage');
+  await expect(stage).toHaveAttribute('data-replay','true');
+  await expect(stage).toHaveAttribute('data-scene-id','s2e3_01');
+  let poster=false;
+  for(let n=0;n<115;n++){
+    const prev=await marker(page);
+    if(prev.startsWith('s2e3_13:0:'))break;
+    if(prev.startsWith('s2e3_10:4:')){
+      const g=await expectReaderFrame(page);
+      const point=await stage.locator('.lumi-lo-campus-poster-name').evaluate((svg:SVGSVGElement)=>{
+        const {x,y}=new DOMPoint(905,324).matrixTransform(svg.getScreenCTM()!);
+        return {x,y};
+      });
+      expect(Math.abs(point.x-(g.sourceX+905*g.width/1086))).toBeLessThan(1);
+      expect(Math.abs(point.y-(g.sourceY+324*g.height/1448))).toBeLessThan(1);
+      await page.screenshot({path:info.outputPath('iphone-poster.png')});
+      poster=true;
+    }
+    if(await stage.locator('.lumi-choice').count())await stage.locator('[data-replay-choice="original"]').click();
+    else await stage.locator('.lumi-dialogue__advance').click();
+    await expect.poll(()=>marker(page)).not.toBe(prev);
+  }
+  expect(poster).toBe(true);
+  await expect(stage).toHaveAttribute('data-scene-id','s2e3_13');
+  await expect(stage).toHaveAttribute('data-beat-index','0');
+  await expect(stage.locator('.lumi-story__backdrop.is-loaded').last()).toHaveAttribute('src',/b05c-reading-article-write-ots-v2\.webp$/);
+  await expectReaderFrame(page,[.22,.20,.82,.69]); // both profiles, laptop, typing and notes
+  await page.screenshot({path:info.outputPath('iphone-lera.png')});
+  expect(h.thirdActions).toEqual([]);
+  expect(h.firstWrites).toEqual([]);
+  expect(h.secondWrites).toEqual([]);
+  expect(h.invoices).toEqual([]);
+  expect(h.base.saves).toEqual([]);
+  expect(h.errors).toEqual([]);
 });

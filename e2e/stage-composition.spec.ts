@@ -1,3 +1,4 @@
+import {expectReaderFrame} from './fixtures/readerFrame';
 import {test,expect} from '@playwright/test';
 import {enterStory,seed,episodeOne,episodeTwo,inheritedState,step} from './fixtures/story';
 import {parseEpisode} from '../src/story/schema';
@@ -49,8 +50,7 @@ for(const {id,ep} of cases)test('composition '+id,async({page})=>{
    await expect(page.locator('.lumi-story__backdrop.is-loaded').last()).toHaveAttribute('src',new RegExp(cg.asset.replace('.','\\.')+'$'));
    await expect(page.locator('.lumi-actor')).toHaveCount(0);
    await expect(page.locator('.lumi-foreground')).toHaveCount(0);
-   const geometry=await page.evaluate(()=>({header:document.querySelector('.lumi-story__topbar')!.getBoundingClientRect().bottom,top:document.querySelector('.lumi-framing')!.getBoundingClientRect().top,overflow:document.documentElement.scrollWidth>innerWidth}));
-   expect(geometry.top).toBeGreaterThanOrEqual(geometry.header-3);expect(geometry.overflow).toBe(false);
+   await expectReaderFrame(page);
    if(id==='ep5_device_handover'){
      await step(page,[],ep);await expect(stage).toHaveAttribute('data-scene-id',id);await expect(stage).toHaveAttribute('data-beat-index','1');
      await expect(page.locator('.lumi-story__backdrop.is-loaded').last()).toHaveAttribute('src',/e5-legal-wide\.webp$/);
@@ -69,6 +69,8 @@ for(const {id,ep} of cases)test('composition '+id,async({page})=>{
    if(['ep2_event','ep2_call'].includes(id)){
      await expect(page.locator('.lumi-foreground')).toHaveCount(1);
      const mask=await page.locator('.lumi-foreground').evaluate(n=>({clip:getComputedStyle(n).clipPath,z:getComputedStyle(n).zIndex,src:(n as HTMLImageElement).src,ready:(n as HTMLImageElement).complete}));
+     // The foreground prop must not stop abruptly over a faded backdrop.
+     await expect(page.locator('.lumi-stage-layers')).toHaveCSS('mask-image',/linear-gradient/);
      expect(mask.clip).toContain('polygon');expect(mask.z).toBe('3');expect(mask.ready).toBe(true);
      expect(mask.src).toEqual(await page.locator('.lumi-story__backdrop.is-loaded').last().evaluate(n=>(n as HTMLImageElement).src));
    }

@@ -27,7 +27,7 @@ export function CinematicStage({ scene, beat, presentation: p, previous, beatInd
   const [decodedBackground,setDecodedBackground]=useState<string|undefined>();
   const clip = videoCutaway(episodeId, scene.id, beatIndex, p.cg);
   const cutaway = !calm && !holdMotion ? clip : undefined;
-  // Keep the approved video crop and the individually aligned Roses E3/E4, Last Online E3 and White Noise E4 compositions.
+  // Retain the existing dialogue spacing per episode. The art itself now uses one edge-to-edge surface.
   const fullFrame = Boolean(p.cg && !clip && episodeId !== 'last-online-s2-e3' && episodeId !== 'last-online-s2-e4' && episodeId !== 'white-noise-s1-e4' && episodeId !== 'white-noise-s1-e5' && episodeId !== 'midnight-pulse-s1-e4' && !/^br2e[34]_/.test(scene.id));
   const loadedShot=useRef<{src:string;motion:ScenePresentation['motion']}|null>(null);
   function restartOnNewArt(src:string){
@@ -53,10 +53,9 @@ export function CinematicStage({ scene, beat, presentation: p, previous, beatInd
     <div className="lumi-actor-motion"><CrossfadeImage src={sceneAsset(c.src)!} className="lumi-story__character" /></div>
   </div>);
   return <div className="lumi-stage-layers" data-cg={Boolean(p.cg)} data-full-frame={fullFrame} data-depth-stage={Boolean(depth)} data-actor-count={depth?.count} data-scene-light={depth?.light} data-campus-ground={depth?.campus} data-foreground-object={Boolean(depth?.foreground)} data-three-person-frame={scene.id.startsWith('ep5_') && characters.length === 3} aria-hidden="true">
-    {p.cg && background && <div className="lumi-art-fill" style={{ backgroundImage: 'url(' + JSON.stringify(decodedBackground ?? background) + ')' }} />}
     <div className="lumi-framing" data-camera={p.camera}><div ref={camera} className="lumi-camera" data-motion={p.motion} data-authored-hold={beat.presentation?.motion==='none'} data-choice-hold={holdMotion} data-position={p.position ?? 'center'}>
       {background ? <CrossfadeImage src={background} previous={previous} className="lumi-story__backdrop" onReady={restartOnNewArt} /> : null}
-      {episodeId==='last-online-s2-e3'&&scene.id==='s2e3_10'&&beatIndex===4&&p.cg==='assets/last-online/season-2/ep3/cg/b05-campus-poster.webp'&&background&&decodedBackground===background ? <svg className="lumi-lo-campus-poster-name" viewBox="0 0 1086 1448" preserveAspectRatio="xMidYMin meet" aria-hidden="true"><text data-testid="lo-campus-poster-name" x="905" y="324" transform="rotate(-10 905 324)" textAnchor="middle" dominantBaseline="middle" fontSize="48" fontWeight="600" fontFamily="Arial, sans-serif" fill="#424247">{{ru:'Лера',en:'Lera',de:'Lera',ko:'레라'}[getLanguage()]}</text></svg> : null}
+      {episodeId==='last-online-s2-e3'&&scene.id==='s2e3_10'&&beatIndex===4&&p.cg==='assets/last-online/season-2/ep3/cg/b05-campus-poster.webp'&&background&&decodedBackground===background ? <svg className="lumi-lo-campus-poster-name" viewBox="0 0 1086 1448" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><text data-testid="lo-campus-poster-name" x="905" y="324" transform="rotate(-10 905 324)" textAnchor="middle" dominantBaseline="middle" fontSize="48" fontWeight="600" fontFamily="Arial, sans-serif" fill="#424247">{{ru:'Лера',en:'Lera',de:'Lera',ko:'레라'}[getLanguage()]}</text></svg> : null}
       {cutaway&&background&&decodedBackground===background ? <CutawayVideo key={`${episodeId}:${scene.id}:${beatIndex}:${cutaway.video}`} src={cutawayUrl(cutaway)} poster={background} /> : null}
       <div className="lumi-ambient" data-ambient={p.ambient ?? 'none'} />
       {atmosphere!=='none' ? <div className="lumi-scene-particles" data-atmosphere={atmosphere} aria-hidden="true">
