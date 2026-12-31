@@ -21,6 +21,7 @@ export type BootstrapResponse = {
   pulseE4Available?:boolean;
   memoryE4Available?:boolean;
   whiteNoiseE5Available?:boolean;
+  pulseE5Available?:boolean;
   playerId: string;
   telegramUserId: number;
   adminAnalytics?: boolean;
@@ -49,6 +50,7 @@ export type PaymentStatusResponse = {
   pulseE4Available?:boolean;
   memoryE4Available?:boolean;
   whiteNoiseE5Available?:boolean;
+  pulseE5Available?:boolean;
   episode4ContinuationAvailable?:boolean;
   episode5ContinuationAvailable?:boolean;
   storyId?:string;

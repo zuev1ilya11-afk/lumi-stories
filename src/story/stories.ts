@@ -1,4 +1,5 @@
 import memoryEpisodeFourRaw from '../content/memory-for-two/season-1/episode-4.json';
+import pulseEpisodeFiveRaw from '../content/midnight-pulse/season-1/episode-5.json';
 import pulseEpisodeFourRaw from '../content/midnight-pulse/season-1/episode-4.json';
 import pulseEpisodeThreeRaw from '../content/midnight-pulse/season-1/episode-3.json';
 import whiteNoiseEpisodeFiveRaw from '../content/white-noise/season-1/episode-5.json';
@@ -32,7 +33,7 @@ const blackRosesEpisodes: readonly Episode[] = [parseEpisode(episodeOneRaw), par
 
 const memoryEpisodes = [parseEpisode(memoryEpisodeOneRaw),parseEpisode(memoryEpisodeTwoRaw),parseEpisode(memoryEpisodeThreeRaw),parseEpisode(memoryEpisodeFourRaw)] as const;
 
-const pulseEpisodes = [parseEpisode(pulseEpisodeOneRaw),parseEpisode(pulseEpisodeTwoRaw),parseEpisode(pulseEpisodeThreeRaw),parseEpisode(pulseEpisodeFourRaw)] as const;
+const pulseEpisodes = [parseEpisode(pulseEpisodeOneRaw),parseEpisode(pulseEpisodeTwoRaw),parseEpisode(pulseEpisodeThreeRaw),parseEpisode(pulseEpisodeFourRaw),parseEpisode(pulseEpisodeFiveRaw)] as const;
 const whiteNoiseEpisodes = [parseEpisode(whiteNoiseEpisodeOneRaw),parseEpisode(whiteNoiseEpisodeTwoRaw),parseEpisode(whiteNoiseEpisodeThreeRaw),parseEpisode(whiteNoiseEpisodeFourRaw),parseEpisode(whiteNoiseEpisodeFiveRaw)] as const;
 const RUNTIMES: Record<string, StoryRuntime> = {
   'white-noise': { id: 'white-noise', seasonId: 'season-1', episodes: whiteNoiseEpisodes, firstEpisode: whiteNoiseEpisodes[0], free: false },

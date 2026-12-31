@@ -92,7 +92,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
       { number: '02', id: 'midnight-pulse-s1-e2', title: 'Танец до рассвета' },
       { number: '03', id: 'midnight-pulse-s1-e3', title: 'Те, кто не отражаются в зеркалах' },
       { number: '04', id: 'midnight-pulse-s1-e4', title: 'Цена желания' },
-      { number: '05', title: 'Последний рассвет' },
+      { number: '05', id: 'midnight-pulse-s1-e5', title: 'Последний рассвет' },
     ],
   },
   {

@@ -65,3 +65,11 @@ export function whiteNoiseE5Effective(configured:boolean,schemaReady:boolean,whi
 export async function whiteNoiseE5SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
  try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e5_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e5-canonical-v1';}catch{return false;}
 }
+
+// Pulse E5: a new independent, default-OFF canonical continuation.
+export const PULSE_E5_DEFAULT_ENABLED=false;
+export function pulseE5Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_PULSE_E5_ENABLED')??String(PULSE_E5_DEFAULT_ENABLED))==='true';}
+export function pulseE5Effective(configured:boolean,schemaReady:boolean,pulseE4Enabled:boolean):boolean{return configured&&schemaReady&&pulseE4Enabled;}
+export async function pulseE5SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_pulse_e5_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-pulse-e5-canonical-v1';}catch{return false;}
+}

@@ -42,7 +42,7 @@ it('keeps only the approved episode-specific camera slots outside the V3 full-fr
  const {container,rerender}=render(<CinematicStage episodeId="midnight-pulse-s1-e4" scene={scene} beat={beat} presentation={p}/>);
  const framing=()=>container.querySelector('.lumi-stage-layers')!;
  expect(framing()).toHaveAttribute('data-full-frame','false');
- for(const episodeId of ['white-noise-s1-e4','last-online-s2-e3']){
+ for(const episodeId of ['white-noise-s1-e4','last-online-s2-e3','midnight-pulse-s1-e5']){
   rerender(<CinematicStage episodeId={episodeId} scene={scene} beat={beat} presentation={p}/>);
   expect(framing()).toHaveAttribute('data-full-frame','false');
  }
