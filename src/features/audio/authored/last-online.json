@@ -1920,6 +1920,301 @@
       "beats": {
         "0": null
       }
+    },
+    "s2e5_01": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "s2e5_02": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e5_02_chain": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_02_compare": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_02_request": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_03": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e5_04": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e5_05": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e5_05_rights": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_05_versions": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_05_record": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_06": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e5_07": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e5_08": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e5_08_statement": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_08_comparison": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_08_minimal": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_09": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "s2e5_10": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e5_10_article": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_10_brief": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_10_sealed": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_11": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e5_12": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e5_12_author": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_12_mentor": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_12_pause": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "s2e5_13": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": "phone"
+      }
+    },
+    "s2e5_14": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e5_14_restore": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e5_14_junho": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      }
+    },
+    "s2e5_14_taeyun": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      }
+    },
+    "s2e5_14_self": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e5_15_junho": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e5_15_taeyun": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": "phone",
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e5_15_self": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "s2e5_13_han_document": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "s2e5_13_han_testimony": {
+      "ambient": null,
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "s2e5_13_han_boundary": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
     }
   }
 }

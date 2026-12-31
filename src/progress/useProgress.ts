@@ -26,6 +26,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   whiteNoiseE5Available:boolean;
   lastOnlineS2E3Available:boolean;
   lastOnlineS2E4Available:boolean;
+  lastOnlineS2E5Available:boolean;
   rewindPending:boolean;
   episodeRewindPriceStars: number;
   adminAnalytics:boolean;
@@ -49,6 +50,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const [whiteNoiseE3Available,setWhiteNoiseE3Available]=useState(false);
   const [lastOnlineS2E3Available,setLastOnlineS2E3Available]=useState(false);
   const [lastOnlineS2E4Available,setLastOnlineS2E4Available]=useState(false);
+  const [lastOnlineS2E5Available,setLastOnlineS2E5Available]=useState(false);
   const wnE3ReadyRef=useRef(false);
   const wnE4ReadyRef=useRef(false);
   const pulseE4ReadyRef=useRef(false);
@@ -118,7 +120,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     setStoryProgress(undefined);
     setState(null);
     setStatus('loading');
-    continuationReadyRef.current=false;setContinuationAvailable(false);wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);wnE4ReadyRef.current=false;setWhiteNoiseE4Available(false);wnE5ReadyRef.current=false;setWhiteNoiseE5Available(false);pulseE4ReadyRef.current=false;setPulseE4Available(false);memoryE4ReadyRef.current=false;setMemoryE4Available(false);setLastOnlineS2E3Available(false);setLastOnlineS2E4Available(false);
+    continuationReadyRef.current=false;setContinuationAvailable(false);wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);wnE4ReadyRef.current=false;setWhiteNoiseE4Available(false);wnE5ReadyRef.current=false;setWhiteNoiseE5Available(false);pulseE4ReadyRef.current=false;setPulseE4Available(false);memoryE4ReadyRef.current=false;setMemoryE4Available(false);setLastOnlineS2E3Available(false);setLastOnlineS2E4Available(false);setLastOnlineS2E5Available(false);
     rewindPendingRef.current=false;setRewindPending(false);
 
     void (async () => {
@@ -149,7 +151,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
         });
         configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available,whiteNoiseE4Available:story.id==='white-noise'?access.whiteNoiseE4Available:payload.whiteNoiseE4Available,whiteNoiseE5Available:story.id==='white-noise'?access.whiteNoiseE5Available:payload.whiteNoiseE5Available,pulseE4Available:story.id==='midnight-pulse'?access.pulseE4Available:payload.pulseE4Available,memoryE4Available:story.id==='memory-for-two'?access.memoryE4Available:payload.memoryE4Available},story.id);
         setAdminAnalytics(payload.adminAnalytics===true);
-        setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);setLastOnlineS2E4Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true);
+        setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);setLastOnlineS2E4Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true);setLastOnlineS2E5Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true&&payload.lastOnlineS2E5Available===true);
         setState(initial);
         setStoryProgress(updateSummary(summary, story.id, rawProgress));
         setLoadedStoryId(story.id);
@@ -274,7 +276,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
       rewindPendingRef.current=false;setRewindPending(false);
       configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available,whiteNoiseE4Available:story.id==='white-noise'?access.whiteNoiseE4Available:payload.whiteNoiseE4Available,whiteNoiseE5Available:story.id==='white-noise'?access.whiteNoiseE5Available:payload.whiteNoiseE5Available,pulseE4Available:story.id==='midnight-pulse'?access.pulseE4Available:payload.pulseE4Available,memoryE4Available:story.id==='memory-for-two'?access.memoryE4Available:payload.memoryE4Available},story.id);
       setAdminAnalytics(payload.adminAnalytics===true);
-      setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);setLastOnlineS2E4Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true);
+      setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);setLastOnlineS2E4Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true);setLastOnlineS2E5Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true&&payload.lastOnlineS2E5Available===true);
       setState(initial);
       setStoryProgress(updateSummary(summary, story.id, rawProgress));
       setLoadedStoryId(story.id);
@@ -297,7 +299,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     season1PriceStars,
     seasonSaleAvailable,
     continuationAvailable,
-    whiteNoiseE3Available,whiteNoiseE4Available,whiteNoiseE5Available,pulseE4Available,memoryE4Available,lastOnlineS2E3Available,lastOnlineS2E4Available,
+    whiteNoiseE3Available,whiteNoiseE4Available,whiteNoiseE5Available,pulseE4Available,memoryE4Available,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available,
     rewindPending,
     episodeRewindPriceStars,
     reload,

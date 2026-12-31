@@ -40,6 +40,8 @@ import {configuredLastOnlineE3,lastOnlineE3SchemaReady,effectiveLastOnlineE3} fr
 import {handleLastOnlineE3,createLastOnlineE3Store} from './routes/last-online-season2-episode3-continuation.ts';
 import {configuredLastOnlineE4,lastOnlineE4SchemaReady,effectiveLastOnlineE4} from './last-online-episode4-release.ts';
 import {handleLastOnlineE4,createLastOnlineE4Store} from './routes/last-online-season2-episode4-continuation.ts';
+import {configuredLastOnlineE5,lastOnlineE5SchemaReady,effectiveLastOnlineE5} from './last-online-episode5-release.ts';
+import {handleLastOnlineE5,createLastOnlineE5Store} from './routes/last-online-season2-episode5-continuation.ts';
 import {handleLastOnlineContinuation,createLastOnlineContinuationStore,verifiedLastOnlinePremiere,createLastOnlineS2Preapproval} from './routes/last-online-season2-continuation.ts';
 import { handleTelegramWebhook,createWhiteNoiseE1RewindPreapproval,createPulseE4RewindPreapproval,createMemoryE4RewindPreapproval } from './routes/telegram-webhook.ts';
 
@@ -99,6 +101,7 @@ let rosesE5MigrationReady=false;
 let lastOnlineMigrationReady=false;
 let lastOnlineE3MigrationReady=false;
 let lastOnlineE4MigrationReady=false;
+let lastOnlineE5MigrationReady=false;
 Deno.serve(async (request: Request) => {
   if (request.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: corsHeaders });
@@ -123,9 +126,10 @@ Deno.serve(async (request: Request) => {
   const configuredLastOnline=configuredLastOnlineContinuation(name=>Deno.env.get(name));
   const configuredLastOnline3=configuredLastOnlineE3(name=>Deno.env.get(name));
   const configuredLastOnline4=configuredLastOnlineE4(name=>Deno.env.get(name));
+  const configuredLastOnline5=configuredLastOnlineE5(name=>Deno.env.get(name));
   if (url.pathname.endsWith('/health')) {
     let configuredPrice:number|null=null;
-    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,wnE4SchemaReady,wnE5SchemaReady,rosesMigrationReady,lastOnlineMigrationReady,rosesE3MigrationReady,rosesE4MigrationReady,rosesE5MigrationReady,lastOnlineE3MigrationReady,pulseE4MigrationReady,lastOnlineE4MigrationReady,memoryE4MigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE4SchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE5SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineContinuationSchemaReady(c.supabaseUrl,c.secretKey),rosesE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE4SchemaReady(c.supabaseUrl,c.secretKey),rosesE5SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineE3SchemaReady(c.supabaseUrl,c.secretKey),pulseE4SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineE4SchemaReady(c.supabaseUrl,c.secretKey),memoryE4SchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
+    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,wnE4SchemaReady,wnE5SchemaReady,rosesMigrationReady,lastOnlineMigrationReady,rosesE3MigrationReady,rosesE4MigrationReady,rosesE5MigrationReady,lastOnlineE3MigrationReady,pulseE4MigrationReady,lastOnlineE4MigrationReady,memoryE4MigrationReady,lastOnlineE5MigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE4SchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE5SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineContinuationSchemaReady(c.supabaseUrl,c.secretKey),rosesE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE4SchemaReady(c.supabaseUrl,c.secretKey),rosesE5SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineE3SchemaReady(c.supabaseUrl,c.secretKey),pulseE4SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineE4SchemaReady(c.supabaseUrl,c.secretKey),memoryE4SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineE5SchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
     return jsonResponse({
       ok: true,
       memoryE3Enabled,pulseE3Enabled,
@@ -142,6 +146,7 @@ Deno.serve(async (request: Request) => {
       lastOnlineContinuation:{migrationReady:lastOnlineMigrationReady,configured:configuredLastOnline,enabled:effectiveLastOnlineContinuation(configuredLastOnline,lastOnlineMigrationReady)},
       lastOnlineS2E3:{configured:configuredLastOnline3,migrationReady:lastOnlineE3MigrationReady,enabled:effectiveLastOnlineE3(configuredLastOnline3,lastOnlineE3MigrationReady,effectiveLastOnlineContinuation(configuredLastOnline,lastOnlineMigrationReady))},
       lastOnlineS2E4:{configured:configuredLastOnline4,migrationReady:lastOnlineE4MigrationReady,enabled:effectiveLastOnlineE4(configuredLastOnline4,lastOnlineE4MigrationReady,effectiveLastOnlineE3(configuredLastOnline3,lastOnlineE3MigrationReady,effectiveLastOnlineContinuation(configuredLastOnline,lastOnlineMigrationReady)))},
+      lastOnlineS2E5:{configured:configuredLastOnline5,migrationReady:lastOnlineE5MigrationReady,enabled:effectiveLastOnlineE5(configuredLastOnline5,lastOnlineE5MigrationReady,effectiveLastOnlineE4(configuredLastOnline4,lastOnlineE4MigrationReady,effectiveLastOnlineE3(configuredLastOnline3,lastOnlineE3MigrationReady,effectiveLastOnlineContinuation(configuredLastOnline,lastOnlineMigrationReady))))},
       telegramConfigured: Boolean(botToken),
       databaseConfigured: Boolean(
         supabaseUrl &&
@@ -174,7 +179,7 @@ Deno.serve(async (request: Request) => {
           }
           // E4 remains unavailable until canonical assets, registry and both prior gates are verified. No draft notification.
           if(release.chapterId==='house-of-black-roses-s2-e4'||release.chapterId==='house-of-black-roses-s2-e5')return false;
-          if(release.chapterId==='last-online-s2-e4')return false; // No notification registry until separately approved.
+          if(release.chapterId==='last-online-s2-e4'||release.chapterId==='last-online-s2-e5')return false; // No notification registry until separately approved.
           if(release.chapterId==='last-online-s2-e3'){
             if(!configuredLastOnline3||!configuredLastOnline)return false;
             const [e2Ready,e3Ready]=await Promise.all([lastOnlineContinuationSchemaReady(credentials.supabaseUrl,credentials.secretKey),lastOnlineE3SchemaReady(credentials.supabaseUrl,credentials.secretKey)]);
@@ -231,6 +236,8 @@ Deno.serve(async (request: Request) => {
   const lastOnlineS2E3Enabled=effectiveLastOnlineE3(configuredLastOnline3,lastOnlineE3MigrationReady,lastOnlineS2E2Enabled);
   if(!lastOnlineE4MigrationReady&&configuredLastOnline4&&lastOnlineS2E3Enabled)lastOnlineE4MigrationReady=await lastOnlineE4SchemaReady(credentials.supabaseUrl,credentials.secretKey);
   const lastOnlineS2E4Enabled=effectiveLastOnlineE4(configuredLastOnline4,lastOnlineE4MigrationReady,lastOnlineS2E3Enabled);
+  if(!lastOnlineE5MigrationReady&&configuredLastOnline5&&lastOnlineS2E4Enabled)lastOnlineE5MigrationReady=await lastOnlineE5SchemaReady(credentials.supabaseUrl,credentials.secretKey);
+  const lastOnlineS2E5Enabled=effectiveLastOnlineE5(configuredLastOnline5,lastOnlineE5MigrationReady,lastOnlineS2E4Enabled);
   const lastOnlinePreview=createSeason2Store(credentials.supabaseUrl,credentials.secretKey);
   const hasCompletedLastOnlineS2Preview=async(playerId:string)=>lastOnlineS2E2Enabled&&verifiedLastOnlinePremiere(await lastOnlinePreview.get(playerId));
 
@@ -294,6 +301,11 @@ Deno.serve(async (request: Request) => {
       canAccess:async(player)=>(await seasonEntitlement(player,'house-of-black-roses','season-2',{store:paymentStore})).owned,
       store:createRosesContinuationStore(credentials.supabaseUrl,credentials.secretKey)});
   }
+  if(url.pathname.endsWith('/last-online-season2-episode5-continuation')){
+    return handleLastOnlineE5(request,{enabled:lastOnlineS2E5Enabled,botToken,nowSeconds,repository,readPrevious:createLastOnlineE4Store(credentials.supabaseUrl,credentials.secretKey).read,
+      canAccess:async player=>(await seasonEntitlement(player,'last-online','season-2',{store:paymentStore,seasonFree:false})).owned,
+      store:createLastOnlineE5Store(credentials.supabaseUrl,credentials.secretKey)});
+  }
   if(url.pathname.endsWith('/last-online-season2-episode4-continuation')){
     return handleLastOnlineE4(request,{enabled:lastOnlineS2E4Enabled,botToken,nowSeconds,repository,readPrevious:createLastOnlineE3Store(credentials.supabaseUrl,credentials.secretKey).read,
       canAccess:async player=>(await seasonEntitlement(player,'last-online','season-2',{store:paymentStore,seasonFree:false})).owned,
@@ -350,7 +362,7 @@ Deno.serve(async (request: Request) => {
             adminAnalytics:await authorizeAnalytics(user.id),
             ...access,
             whiteNoiseE3Available:whiteNoiseE3Enabled,whiteNoiseE4Available:whiteNoiseE4Enabled,whiteNoiseE5Available:whiteNoiseE5Enabled,pulseE4Available:pulseE4Enabled,memoryE4Available:memoryE4Enabled,
-            lastOnlineS2E3Available:lastOnlineS2E3Enabled,lastOnlineS2E4Available:lastOnlineS2E4Enabled,
+            lastOnlineS2E3Available:lastOnlineS2E3Enabled,lastOnlineS2E4Available:lastOnlineS2E4Enabled,lastOnlineS2E5Available:lastOnlineS2E5Enabled,
             episodeRewindPriceStars: playerAccess(player, ACCESS_POLICY).episodeRewindPriceStars,
             progress,
             ...(checkpoints ? { storyProgress: checkpoints.map(({playerId: _playerId, ...row}) => row) } : {}),
@@ -367,7 +379,7 @@ Deno.serve(async (request: Request) => {
     whiteNoiseE2Enabled,whiteNoiseE3Enabled,whiteNoiseE4Enabled,whiteNoiseE5Enabled,pulseE4Enabled,memoryE4Enabled,
     rosesS2E2Enabled,rosesS2E3Enabled,rosesS2E4Enabled,rosesS2E5Enabled,
     hasCompletedRosesS2Preview,
-    lastOnlineS2E2Enabled,lastOnlineS2E3Enabled,lastOnlineS2E4Enabled,hasCompletedLastOnlineS2Preview,
+    lastOnlineS2E2Enabled,lastOnlineS2E3Enabled,lastOnlineS2E4Enabled,lastOnlineS2E5Enabled,hasCompletedLastOnlineS2Preview,
     readSeasonPrice,
     repository,
     store: paymentStore,

@@ -48,6 +48,7 @@ type StoryFrameProps = {
   whiteNoiseE5Available?:boolean;
   lastOnlineS2E3Available?:boolean;
   lastOnlineS2E4Available?:boolean;
+  lastOnlineS2E5Available?:boolean;
   rewindPending?:boolean;
   onReloadContinuation?():Promise<void>;
   episodeRewindPriceStars: number;
@@ -180,9 +181,10 @@ function StoryFrame(props: StoryFrameProps) {
     whiteNoiseE5Available={props.whiteNoiseE5Available}
     lastOnlineS2E3Available={props.lastOnlineS2E3Available}
     lastOnlineS2E4Available={props.lastOnlineS2E4Available}
+    lastOnlineS2E5Available={props.lastOnlineS2E5Available}
   />;
   if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} third={rosesThirdEpisode} fourth={rosesFourthEpisode} fifth={rosesFifthEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
-  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} episode3Available={props.lastOnlineS2E3Available} episode4Available={props.lastOnlineS2E4Available} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
+  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} episode3Available={props.lastOnlineS2E3Available} episode4Available={props.lastOnlineS2E4Available} episode5Available={props.lastOnlineS2E5Available} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
     storyId={props.storyId}
     hasProgress={hasProgress}
@@ -311,6 +313,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     whiteNoiseE5Available={progress.whiteNoiseE5Available}
     lastOnlineS2E3Available={progress.lastOnlineS2E3Available}
     lastOnlineS2E4Available={progress.lastOnlineS2E4Available}
+    lastOnlineS2E5Available={progress.lastOnlineS2E5Available}
     rewindPending={progress.rewindPending}
     onReloadContinuation={progress.reload}
     episodeRewindPriceStars={progress.episodeRewindPriceStars}

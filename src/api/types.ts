@@ -15,6 +15,7 @@ export type BootstrapResponse = {
   continuationAvailable?:boolean;
   lastOnlineS2E3Available?:boolean;
   lastOnlineS2E4Available?:boolean;
+  lastOnlineS2E5Available?:boolean;
   whiteNoiseE3Available?:boolean;
   whiteNoiseE4Available?:boolean;
   pulseE4Available?:boolean;

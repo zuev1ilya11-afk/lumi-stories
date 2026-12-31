@@ -139,6 +139,7 @@ export type PaymentDependencies = {
   lastOnlineS2E2Enabled?:boolean;
   lastOnlineS2E3Enabled?:boolean;
   lastOnlineS2E4Enabled?:boolean;
+  lastOnlineS2E5Enabled?:boolean;
   hasCompletedLastOnlineS2Preview?(playerId:string):Promise<boolean>;
   repository: PaymentRepository;
   store: StarPaymentStore;
@@ -424,7 +425,7 @@ export async function handlePaymentStatus(
     ...(target.storyId==='midnight-pulse'&&target.seasonId==='season-1'?{pulseE4Available:dependencies.pulseE4Enabled===true}:{}),
     ...(target.storyId==='memory-for-two'&&target.seasonId==='season-1'?{memoryE4Available:dependencies.memoryE4Enabled===true}:{}),
     ...(target.storyId==='white-noise'&&target.seasonId==='season-1'?{continuationAvailable:dependencies.whiteNoiseE2Enabled===true,whiteNoiseE3Available:dependencies.whiteNoiseE3Enabled===true&&dependencies.whiteNoiseE2Enabled===true,whiteNoiseE4Available:dependencies.whiteNoiseE4Enabled===true&&dependencies.whiteNoiseE3Enabled===true&&dependencies.whiteNoiseE2Enabled===true,whiteNoiseE5Available:dependencies.whiteNoiseE5Enabled===true&&dependencies.whiteNoiseE4Enabled===true&&dependencies.whiteNoiseE3Enabled===true&&dependencies.whiteNoiseE2Enabled===true}:{}),
-    ...(lastOnlineS2?{continuationAvailable:dependencies.lastOnlineS2E2Enabled===true,episode3ContinuationAvailable:dependencies.lastOnlineS2E2Enabled===true&&dependencies.lastOnlineS2E3Enabled===true,episode4ContinuationAvailable:dependencies.lastOnlineS2E2Enabled===true&&dependencies.lastOnlineS2E3Enabled===true&&dependencies.lastOnlineS2E4Enabled===true}:{}),
+    ...(lastOnlineS2?{continuationAvailable:dependencies.lastOnlineS2E2Enabled===true,episode3ContinuationAvailable:dependencies.lastOnlineS2E2Enabled===true&&dependencies.lastOnlineS2E3Enabled===true,episode4ContinuationAvailable:dependencies.lastOnlineS2E2Enabled===true&&dependencies.lastOnlineS2E3Enabled===true&&dependencies.lastOnlineS2E4Enabled===true,episode5ContinuationAvailable:dependencies.lastOnlineS2E2Enabled===true&&dependencies.lastOnlineS2E3Enabled===true&&dependencies.lastOnlineS2E4Enabled===true&&dependencies.lastOnlineS2E5Enabled===true}:{}),
     episodeRewindPriceStars: player.freeAccess === true ? 0 : dependencies.rewindPriceStars,
     storyId: target.storyId,
     seasonId: target.seasonId,
