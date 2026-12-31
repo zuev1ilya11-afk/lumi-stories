@@ -287,6 +287,171 @@
     },
     "e2_dance_pixie_part2": {
       "ambient": null
+    },
+    "e4_drawer": {
+      "ambient": null
+    },
+    "e4_offer": {
+      "ambient": null,
+      "beats": {
+        "5": "glass-thud"
+      }
+    },
+    "e4_bargain_choice": {
+      "ambient": null
+    },
+    "e4_dispute": {
+      "ambient": null
+    },
+    "e4_inventory": {
+      "ambient": null
+    },
+    "e4_guests": {
+      "ambient": null
+    },
+    "e4_unlock": {
+      "ambient": null
+    },
+    "e4_unlock_part1_branch0": {
+      "ambient": null
+    },
+    "e4_unlock_part1_branch1": {
+      "ambient": null
+    },
+    "e4_unlock_part1_branch2": {
+      "ambient": null
+    },
+    "e4_unlock_part2": {
+      "ambient": null
+    },
+    "e4_unlock_part3_branch0": {
+      "ambient": null
+    },
+    "e4_unlock_part3_branch1": {
+      "ambient": null
+    },
+    "e4_unlock_part3_branch2": {
+      "ambient": null
+    },
+    "e4_unlock_part3_branch3": {
+      "ambient": null
+    },
+    "e4_unlock_part4": {
+      "ambient": null
+    },
+    "e4_unlock_part5_branch0": {
+      "ambient": null
+    },
+    "e4_unlock_part5_branch1": {
+      "ambient": null
+    },
+    "e4_unlock_part5_branch2": {
+      "ambient": null
+    },
+    "e4_unlock_part5_branch3": {
+      "ambient": null
+    },
+    "e4_unlock_part6": {
+      "ambient": null
+    },
+    "e4_nika": {
+      "ambient": null
+    },
+    "e4_nika_part1_branch0": {
+      "ambient": null
+    },
+    "e4_nika_part1_branch1": {
+      "ambient": null
+    },
+    "e4_nika_terms": {
+      "ambient": null
+    },
+    "e4_double_choice": {
+      "ambient": null
+    },
+    "e4_separate": {
+      "ambient": null
+    },
+    "e4_memory": {
+      "ambient": null
+    },
+    "e4_double_proof": {
+      "ambient": null
+    },
+    "e4_dawn_map": {
+      "ambient": null
+    },
+    "e4_backstage": {
+      "ambient": null
+    },
+    "e4_workers_choice": {
+      "ambient": null
+    },
+    "e4_release_mara": {
+      "ambient": null
+    },
+    "e4_release_noel": {
+      "ambient": null
+    },
+    "e4_release_both": {
+      "ambient": null
+    },
+    "e4_workers_converge": {
+      "ambient": null
+    },
+    "e4_workers_converge_part1_branch0": {
+      "ambient": null
+    },
+    "e4_workers_converge_part1_branch1": {
+      "ambient": null
+    },
+    "e4_workers_converge_part1_branch2": {
+      "ambient": null
+    },
+    "e4_workers_converge_part2": {
+      "ambient": null
+    },
+    "e4_cashier_history": {
+      "ambient": null
+    },
+    "e4_offer_again": {
+      "ambient": null
+    },
+    "e4_route_choice": {
+      "ambient": null
+    },
+    "e4_route_stage": {
+      "ambient": null,
+      "beats": {
+        "2": "footstep"
+      }
+    },
+    "e4_route_stairs": {
+      "ambient": null,
+      "beats": {
+        "2": "door"
+      }
+    },
+    "e4_route_cash": {
+      "ambient": null,
+      "beats": {
+        "2": "door"
+      }
+    },
+    "e4_exit_inspection": {
+      "ambient": null
+    },
+    "e4_roof": {
+      "ambient": null
+    },
+    "e4_conflict": {
+      "ambient": null
+    },
+    "e4_final": {
+      "ambient": null,
+      "beats": {
+        "5": "tick"
+      }
     }
   }
 }

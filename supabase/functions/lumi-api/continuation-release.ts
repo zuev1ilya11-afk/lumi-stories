@@ -41,3 +41,11 @@ export function whiteNoiseE4Effective(configured:boolean,schemaReady:boolean,whi
 export async function whiteNoiseE4SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
  try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e4_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e4-canonical-v1';}catch{return false;}
 }
+
+// Pulse E4: a new independent, default-OFF canonical continuation.
+export const PULSE_E4_DEFAULT_ENABLED=false;
+export function pulseE4Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_PULSE_E4_ENABLED')??String(PULSE_E4_DEFAULT_ENABLED))==='true';}
+export function pulseE4Effective(configured:boolean,schemaReady:boolean,pulseE3Enabled:boolean):boolean{return configured&&schemaReady&&pulseE3Enabled;}
+export async function pulseE4SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_pulse_e4_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-pulse-e4-canonical-v1';}catch{return false;}
+}

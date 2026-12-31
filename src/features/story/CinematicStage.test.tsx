@@ -37,3 +37,17 @@ it('respects intentional still shots and a choice hold',()=>{
  expect(animation.currentTime).toBe(2200);
  expect(animation.play).not.toHaveBeenCalled();
 });
+
+it('keeps only the approved episode-specific camera slots outside the V3 full-frame sizing',()=>{
+ const {container,rerender}=render(<CinematicStage episodeId="midnight-pulse-s1-e4" scene={scene} beat={beat} presentation={p}/>);
+ const framing=()=>container.querySelector('.lumi-stage-layers')!;
+ expect(framing()).toHaveAttribute('data-full-frame','false');
+ for(const episodeId of ['white-noise-s1-e4','last-online-s2-e3']){
+  rerender(<CinematicStage episodeId={episodeId} scene={scene} beat={beat} presentation={p}/>);
+  expect(framing()).toHaveAttribute('data-full-frame','false');
+ }
+ for(const episodeId of ['midnight-pulse-s1-e3','memory-for-two-s1-e3','house-of-black-roses-s2-e5']){
+  rerender(<CinematicStage episodeId={episodeId} scene={scene} beat={beat} presentation={p}/>);
+  expect(framing()).toHaveAttribute('data-full-frame','true');
+ }
+});

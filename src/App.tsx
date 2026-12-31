@@ -43,6 +43,7 @@ type StoryFrameProps = {
   continuationAvailable?:boolean;
   whiteNoiseE3Available?:boolean;
   whiteNoiseE4Available?:boolean;
+  pulseE4Available?:boolean;
   lastOnlineS2E3Available?:boolean;
   rewindPending?:boolean;
   onReloadContinuation?():Promise<void>;
@@ -76,7 +77,10 @@ function StoryFrame(props: StoryFrameProps) {
   const e3Closed=props.storyId==='white-noise'&&props.whiteNoiseE3Available!==true;
   const e4Closed=props.storyId==='white-noise'&&(props.whiteNoiseE4Available!==true||e3Closed);
   const e3EntitlementMissing=props.storyId==='white-noise'&&['white-noise-s1-e3','white-noise-s1-e4'].includes(episode.id)&&!props.season1Owned;
-  const savedContinuationClosed=(continuationClosed&&episode.id!=='white-noise-s1-e1')||(e3Closed&&episode.id==='white-noise-s1-e3')||(e4Closed&&episode.id==='white-noise-s1-e4')||e3EntitlementMissing;
+  const pulse4Closed=props.storyId==='midnight-pulse'&&props.pulseE4Available!==true;
+  const pulse4EntitlementMissing=props.storyId==='midnight-pulse'&&episode.id==='midnight-pulse-s1-e4'&&!props.season1Owned;
+  const pulseRewriteUnavailable=props.storyId==='midnight-pulse'&&episode.id==='midnight-pulse-s1-e4';
+  const savedContinuationClosed=(continuationClosed&&episode.id!=='white-noise-s1-e1')||(e3Closed&&episode.id==='white-noise-s1-e3')||(e4Closed&&episode.id==='white-noise-s1-e4')||e3EntitlementMissing||(pulse4Closed&&episode.id==='midnight-pulse-s1-e4')||pulse4EntitlementMissing;
   const directResume = !savedContinuationClosed && props.storyProgress !== undefined && hasProgress && !episodeCompleted;
   const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread' | 'admin' | 'season2'>(
     props.initialScreen === 'story' && !directResume ? 'season' : props.initialScreen ?? 'start'
@@ -164,6 +168,7 @@ function StoryFrame(props: StoryFrameProps) {
     seasonSaleAvailable={props.seasonSaleAvailable}
     whiteNoiseE3Available={props.whiteNoiseE3Available}
     whiteNoiseE4Available={props.whiteNoiseE4Available}
+    pulseE4Available={props.pulseE4Available}
     lastOnlineS2E3Available={props.lastOnlineS2E3Available}
   />;
   if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} third={rosesThirdEpisode} fourth={rosesFourthEpisode} fifth={rosesFifthEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
@@ -179,6 +184,7 @@ function StoryFrame(props: StoryFrameProps) {
     continuationAvailable={props.continuationAvailable}
     whiteNoiseE3Available={props.whiteNoiseE3Available}
     whiteNoiseE4Available={props.whiteNoiseE4Available}
+    pulseE4Available={props.pulseE4Available}
     onPlay={openSavedEpisode}
     onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
@@ -192,15 +198,15 @@ function StoryFrame(props: StoryFrameProps) {
     episodeId={recapEpisodeId}
     rewindPriceStars={props.episodeRewindPriceStars}
     onReread={rereadFromStart}
-    rewindUnavailable={props.storyId==='white-noise'&&episode.id!=='white-noise-s1-e1'}
-    onRewindComplete={props.onRewindComplete && !(props.storyId==='white-noise'&&episode.id!=='white-noise-s1-e1') ? async (episodeId) => {
+    rewindUnavailable={pulseRewriteUnavailable||(props.storyId==='white-noise'&&episode.id!=='white-noise-s1-e1')}
+    onRewindComplete={props.onRewindComplete && !pulseRewriteUnavailable && !(props.storyId==='white-noise'&&episode.id!=='white-noise-s1-e1') ? async (episodeId) => {
       await props.onRewindComplete?.(episodeId);
       setRecapEpisodeId(undefined);
       setScreen('story');
     } : undefined}
     onBack={() => setScreen('season')}
   />;
-  if(savedContinuationClosed)return <main className="lumi-shell lumi-shell--error"><p role="status">{tr(e3EntitlementMissing?'Доступ к сезону не подтверждён. Ваш прогресс сохранён.':'Продолжение временно недоступно. Ваш прогресс сохранён.')}</p><button className="lumi-primary" type="button" onClick={()=>void props.onReloadContinuation?.().catch(()=>undefined)}>{tr('Проверить доступ')}</button><button type="button" className="lumi-primary" onClick={()=>setScreen('season')}>{tr('К сезону')}</button></main>;
+  if(savedContinuationClosed)return <main className="lumi-shell lumi-shell--error"><p role="status">{tr(e3EntitlementMissing||pulse4EntitlementMissing?'Доступ к сезону не подтверждён. Ваш прогресс сохранён.':'Продолжение временно недоступно. Ваш прогресс сохранён.')}</p><button className="lumi-primary" type="button" onClick={()=>void props.onReloadContinuation?.().catch(()=>undefined)}>{tr('Проверить доступ')}</button><button type="button" className="lumi-primary" onClick={()=>setScreen('season')}>{tr('К сезону')}</button></main>;
   return (
     <>
       <StoryScreen
@@ -211,7 +217,7 @@ function StoryFrame(props: StoryFrameProps) {
         state={storyState}
         onChoose={props.onChoose}
         onAdvance={props.onAdvance}
-        nextEpisode={continuationClosed||(e3Closed&&episode.id==='white-noise-s1-e2')||(e4Closed&&episode.id==='white-noise-s1-e3')?undefined:getNextStoryEpisode(props.storyId, episode.id)}
+        nextEpisode={continuationClosed||(e3Closed&&episode.id==='white-noise-s1-e2')||(e4Closed&&episode.id==='white-noise-s1-e3')||(pulse4Closed&&episode.id==='midnight-pulse-s1-e3')?undefined:getNextStoryEpisode(props.storyId, episode.id)}
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
         season2InitData={props.readerInitData}
@@ -225,7 +231,7 @@ function StoryFrame(props: StoryFrameProps) {
         onRefreshOwnership={props.onRefreshOwnership}
       />
       {props.status === 'error' && props.onRetry ? (
-        <aside className="lumi-save-error" role="alert">{props.rewindPending ? <>{tr("Дождитесь подтверждения изменения первой главы, затем обновите историю.")}<button type="button" onClick={()=>void props.onReloadContinuation?.().catch(()=>undefined)}>{tr("Проверить")}</button></> : <>{tr("Не удалось сохранить.")}<button type="button" onClick={() => void props.onRetry?.().catch(() => undefined)}>{tr("Повторить")}</button></>}</aside>
+        <aside className="lumi-save-error" role="alert">{props.rewindPending ? <>{tr(props.storyId==='midnight-pulse'?"Дождитесь подтверждения изменения прошлой главы, затем обновите историю.":"Дождитесь подтверждения изменения первой главы, затем обновите историю.")}<button type="button" onClick={()=>void props.onReloadContinuation?.().catch(()=>undefined)}>{tr("Проверить")}</button></> : <>{tr("Не удалось сохранить.")}<button type="button" onClick={() => void props.onRetry?.().catch(() => undefined)}>{tr("Повторить")}</button></>}</aside>
       ) : null}
     </>
   );
@@ -288,6 +294,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     continuationAvailable={progress.continuationAvailable}
     whiteNoiseE3Available={progress.whiteNoiseE3Available}
     whiteNoiseE4Available={progress.whiteNoiseE4Available}
+    pulseE4Available={progress.pulseE4Available}
     lastOnlineS2E3Available={progress.lastOnlineS2E3Available}
     rewindPending={progress.rewindPending}
     onReloadContinuation={progress.reload}
@@ -326,6 +333,7 @@ function LocalStoryPrototype({ storyId, initialScreen, onOpenStory }: { storyId:
     progress={progress}
     whiteNoiseE3Available={true}
     whiteNoiseE4Available={true}
+    pulseE4Available={true}
     season1Owned
     season1PriceStars={story.free ? 0 : story.id === 'house-of-black-roses' ? 249 : 149}
     episodeRewindPriceStars={49}

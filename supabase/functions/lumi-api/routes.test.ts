@@ -312,7 +312,9 @@ Deno.test('priced pilot continuations require entitlement and preserved prior en
     paid=true;
     assert((await put(story+'-s1-e2',start)).status===200,'paid E2 starts');
     assert((await put(story+'-s1-e2',start)).status===200,'idempotent retry');
-    assert((await put(story+'-s1-e4','any')).status===400,'unpublished chapter stays closed');
+    const closed=await put(story+'-s1-e4','any');
+    if(story==='midnight-pulse'){assert(closed.status===409,'canonical Pulse E4 staged gate is closed');assert((await closed.json()).error==='PULSE_E4_NOT_RELEASED','explicit gate refusal');}
+    else assert(closed.status===400,'unpublished Memory chapter stays closed');
     assert(repo.saves===3,'only valid writes recorded');
   }
 });

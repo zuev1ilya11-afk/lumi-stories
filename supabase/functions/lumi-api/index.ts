@@ -33,13 +33,13 @@ import {handleRosesE4,createRosesE4Store} from './routes/roses-season2-episode4-
 import {configuredRosesE5,rosesE5SchemaReady,effectiveRosesE5} from './roses-episode5-release.ts';
 import {handleRosesE5,createRosesE5Store} from './routes/roses-season2-episode5-continuation.ts';
 import {handleRosesE3,createRosesE3Store} from './routes/roses-season2-episode3-continuation.ts';
-import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled,pulseE3ReleaseEnabled,whiteNoiseE3Configured,whiteNoiseE3Effective,whiteNoiseE3SchemaReady,whiteNoiseE4Configured,whiteNoiseE4Effective,whiteNoiseE4SchemaReady} from './continuation-release.ts';
-import { handleProgress,createWhiteNoiseE2Commit,createWhiteNoiseE3Commit,createWhiteNoiseE4Commit } from './routes/progress.ts';
+import {configuredContinuations,continuationSchemaReady,effectiveContinuations,memoryE3ReleaseEnabled,pulseE3ReleaseEnabled,whiteNoiseE3Configured,whiteNoiseE3Effective,whiteNoiseE3SchemaReady,whiteNoiseE4Configured,whiteNoiseE4Effective,whiteNoiseE4SchemaReady,pulseE4Configured,pulseE4Effective,pulseE4SchemaReady} from './continuation-release.ts';
+import { handleProgress,createWhiteNoiseE2Commit,createWhiteNoiseE3Commit,createWhiteNoiseE4Commit,createPulseE4Commit } from './routes/progress.ts';
 import {configuredLastOnlineContinuation,lastOnlineContinuationSchemaReady,effectiveLastOnlineContinuation} from './last-online-continuation-release.ts';
 import {configuredLastOnlineE3,lastOnlineE3SchemaReady,effectiveLastOnlineE3} from './last-online-episode3-release.ts';
 import {handleLastOnlineE3,createLastOnlineE3Store} from './routes/last-online-season2-episode3-continuation.ts';
 import {handleLastOnlineContinuation,createLastOnlineContinuationStore,verifiedLastOnlinePremiere,createLastOnlineS2Preapproval} from './routes/last-online-season2-continuation.ts';
-import { handleTelegramWebhook,createWhiteNoiseE1RewindPreapproval } from './routes/telegram-webhook.ts';
+import { handleTelegramWebhook,createWhiteNoiseE1RewindPreapproval,createPulseE4RewindPreapproval } from './routes/telegram-webhook.ts';
 
 const STORY_ID = 'last-online';
 const SEASON_ID = 'season-1';
@@ -87,6 +87,7 @@ function runtimePaymentStore(): StarPaymentStore {
 let continuationMigrationReady=false;
 let wnE3SchemaReady=false;
 let wnE4SchemaReady=false;
+let pulseE4MigrationReady=false;
 let rosesMigrationReady=false;
 let rosesE3MigrationReady=false;
 let rosesE4MigrationReady=false;
@@ -105,6 +106,7 @@ Deno.serve(async (request: Request) => {
   const configuredEarly=configuredContinuations(name=>Deno.env.get(name));
   const memoryE3Enabled=memoryE3ReleaseEnabled(name=>Deno.env.get(name));
   const pulseE3Enabled=pulseE3ReleaseEnabled(name=>Deno.env.get(name));
+  const configuredPulse4=pulseE4Configured(name=>Deno.env.get(name));
   const wnE3Configured=whiteNoiseE3Configured(name=>Deno.env.get(name));
   const wnE4Configured=whiteNoiseE4Configured(name=>Deno.env.get(name));
   const configuredRoses=configuredRosesE2(name=>Deno.env.get(name));
@@ -115,10 +117,11 @@ Deno.serve(async (request: Request) => {
   const configuredLastOnline3=configuredLastOnlineE3(name=>Deno.env.get(name));
   if (url.pathname.endsWith('/health')) {
     let configuredPrice:number|null=null;
-    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,wnE4SchemaReady,rosesMigrationReady,lastOnlineMigrationReady,rosesE3MigrationReady,rosesE4MigrationReady,rosesE5MigrationReady,lastOnlineE3MigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE4SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineContinuationSchemaReady(c.supabaseUrl,c.secretKey),rosesE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE4SchemaReady(c.supabaseUrl,c.secretKey),rosesE5SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineE3SchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
+    try{const c=runtimeCredentials();[configuredPrice,continuationMigrationReady,wnE3SchemaReady,wnE4SchemaReady,rosesMigrationReady,lastOnlineMigrationReady,rosesE3MigrationReady,rosesE4MigrationReady,rosesE5MigrationReady,lastOnlineE3MigrationReady,pulseE4MigrationReady]=await Promise.all([createSeasonPriceStore(c.supabaseUrl,c.secretKey).readPrice(STORY_ID,SEASON_ID).catch(()=>null),continuationSchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE3SchemaReady(c.supabaseUrl,c.secretKey),whiteNoiseE4SchemaReady(c.supabaseUrl,c.secretKey),rosesE2SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineContinuationSchemaReady(c.supabaseUrl,c.secretKey),rosesE3SchemaReady(c.supabaseUrl,c.secretKey),rosesE4SchemaReady(c.supabaseUrl,c.secretKey),rosesE5SchemaReady(c.supabaseUrl,c.secretKey),lastOnlineE3SchemaReady(c.supabaseUrl,c.secretKey),pulseE4SchemaReady(c.supabaseUrl,c.secretKey)]);}catch{/* health remains responsive when pricing is unavailable */}
     return jsonResponse({
       ok: true,
       memoryE3Enabled,pulseE3Enabled,
+      pulseE4:{configured:configuredPulse4,migrationReady:pulseE4MigrationReady,enabled:pulseE4Effective(configuredPulse4,pulseE4MigrationReady,pulseE3Enabled)},
       whiteNoiseE3:{configured:wnE3Configured,migrationReady:wnE3SchemaReady,enabled:whiteNoiseE3Effective(wnE3Configured,wnE3SchemaReady,effectiveContinuations(configuredEarly,continuationMigrationReady).whiteNoiseS1E2)},
       whiteNoiseE4:{configured:wnE4Configured,migrationReady:wnE4SchemaReady,enabled:whiteNoiseE4Effective(wnE4Configured,wnE4SchemaReady,whiteNoiseE3Effective(wnE3Configured,wnE3SchemaReady,effectiveContinuations(configuredEarly,continuationMigrationReady).whiteNoiseS1E2))},
       rosesContinuation:{migrationReady:rosesMigrationReady,configured:configuredRoses,enabled:configuredRoses&&rosesMigrationReady},
@@ -151,6 +154,7 @@ Deno.serve(async (request: Request) => {
       return handleChapterDispatch(request,{
         enabled,operatorSecret,store:createChapterDispatchStore(credentials.supabaseUrl,credentials.secretKey),
         verify:async release=>{
+          if(release.chapterId==='midnight-pulse-s1-e4'&&!pulseE4Effective(configuredPulse4,await pulseE4SchemaReady(credentials.supabaseUrl,credentials.secretKey),pulseE3Enabled))return false;
           if(release.chapterId==='house-of-black-roses-s2-e3'){
             if(!configuredRoses3||!configuredRoses)return false;
             const [e2Ready,e3Ready]=await Promise.all([rosesE2SchemaReady(credentials.supabaseUrl,credentials.secretKey),rosesE3SchemaReady(credentials.supabaseUrl,credentials.secretKey)]);
@@ -191,6 +195,8 @@ Deno.serve(async (request: Request) => {
   const whiteNoiseE3Enabled=whiteNoiseE3Effective(wnE3Configured,wnE3SchemaReady,whiteNoiseE2Enabled);
   if(!wnE4SchemaReady&&wnE4Configured&&whiteNoiseE3Enabled)wnE4SchemaReady=await whiteNoiseE4SchemaReady(credentials.supabaseUrl,credentials.secretKey);
   const whiteNoiseE4Enabled=whiteNoiseE4Effective(wnE4Configured,wnE4SchemaReady,whiteNoiseE3Enabled);
+  if(!pulseE4MigrationReady&&configuredPulse4&&pulseE3Enabled)pulseE4MigrationReady=await pulseE4SchemaReady(credentials.supabaseUrl,credentials.secretKey);
+  const pulseE4Enabled=pulseE4Effective(configuredPulse4,pulseE4MigrationReady,pulseE3Enabled);
   if(!rosesMigrationReady&&configuredRoses)rosesMigrationReady=await rosesE2SchemaReady(credentials.supabaseUrl,credentials.secretKey);
   const rosesS2E2Enabled=configuredRoses&&rosesMigrationReady;
   if(!rosesE3MigrationReady&&configuredRoses3&&rosesS2E2Enabled)rosesE3MigrationReady=await rosesE3SchemaReady(credentials.supabaseUrl,credentials.secretKey);
@@ -236,6 +242,7 @@ Deno.serve(async (request: Request) => {
         return price!==null&&createLastOnlineS2Preapproval(credentials.supabaseUrl,credentials.secretKey)(order,queryId,preview,price);
       },
       approveWhiteNoiseE1Rewind:createWhiteNoiseE1RewindPreapproval(credentials.supabaseUrl,credentials.secretKey),
+      approvePulseRewind:createPulseE4RewindPreapproval(credentials.supabaseUrl,credentials.secretKey),
       readSeasonPrice,
       hasReferralReward:referrals.hasReward,
       repository,
@@ -317,7 +324,7 @@ Deno.serve(async (request: Request) => {
             telegramUserId: player.telegramUserId,
             adminAnalytics:await authorizeAnalytics(user.id),
             ...access,
-            whiteNoiseE3Available:whiteNoiseE3Enabled,whiteNoiseE4Available:whiteNoiseE4Enabled,
+            whiteNoiseE3Available:whiteNoiseE3Enabled,whiteNoiseE4Available:whiteNoiseE4Enabled,pulseE4Available:pulseE4Enabled,
             lastOnlineS2E3Available:lastOnlineS2E3Enabled,
             episodeRewindPriceStars: playerAccess(player, ACCESS_POLICY).episodeRewindPriceStars,
             progress,
@@ -332,7 +339,7 @@ Deno.serve(async (request: Request) => {
     botToken,
     nowSeconds,
     ...ACCESS_POLICY,
-    whiteNoiseE2Enabled,whiteNoiseE3Enabled,whiteNoiseE4Enabled,
+    whiteNoiseE2Enabled,whiteNoiseE3Enabled,whiteNoiseE4Enabled,pulseE4Enabled,
     rosesS2E2Enabled,rosesS2E3Enabled,rosesS2E4Enabled,rosesS2E5Enabled,
     hasCompletedRosesS2Preview,
     lastOnlineS2E2Enabled,lastOnlineS2E3Enabled,hasCompletedLastOnlineS2Preview,
@@ -372,7 +379,7 @@ Deno.serve(async (request: Request) => {
       botToken,
       nowSeconds,
       repository,
-      memoryE3Enabled,pulseE3Enabled,whiteNoiseE2Enabled,whiteNoiseE3Enabled,whiteNoiseE4Enabled,commitWhiteNoiseE3:createWhiteNoiseE3Commit(credentials.supabaseUrl,credentials.secretKey),commitWhiteNoiseE4:createWhiteNoiseE4Commit(credentials.supabaseUrl,credentials.secretKey),commitWhiteNoiseE2:createWhiteNoiseE2Commit(credentials.supabaseUrl,credentials.secretKey),
+      memoryE3Enabled,pulseE3Enabled,pulseE4Enabled,commitPulseE4:createPulseE4Commit(credentials.supabaseUrl,credentials.secretKey),whiteNoiseE2Enabled,whiteNoiseE3Enabled,whiteNoiseE4Enabled,commitWhiteNoiseE3:createWhiteNoiseE3Commit(credentials.supabaseUrl,credentials.secretKey),commitWhiteNoiseE4:createWhiteNoiseE4Commit(credentials.supabaseUrl,credentials.secretKey),commitWhiteNoiseE2:createWhiteNoiseE2Commit(credentials.supabaseUrl,credentials.secretKey),
       hasLegacyPilotEpisodeAccess:async(playerId,storyId)=>Boolean(await prices.hasLegacyPilotEpisodeAccess?.(playerId,storyId)),
       canAccessSeason: async (player, storyId, seasonId) => (
         await seasonEntitlement(player, storyId, seasonId, {

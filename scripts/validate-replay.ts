@@ -61,6 +61,11 @@ for (const file of episodeFiles) {
     console.log(episode.id + ' canonical reread/recap; paid rewind unavailable');
     continue;
   }
+  if(storyId==='midnight-pulse'&&seasonId==='season-1'&&episode.id==='midnight-pulse-s1-e4'){
+    const terminals=episode.scenes.filter(s=>s.kind==='terminal');
+    if(episode.id in EPISODE_REWIND_TARGETS||episode.startSceneId!=='e4_drawer'||terminals.length!==1||terminals[0].id!=='e4_final'||EPISODE_RECAPS[episode.id].number!==4)throw new Error('Pulse E4 canonical replay contract mismatch');
+    seen.add(episode.id);console.log(episode.id+' canonical reread/recap; generic paid rewind unavailable');continue;
+  }
   const target = EPISODE_REWIND_TARGETS[episode.id as keyof typeof EPISODE_REWIND_TARGETS];
   if (!target) throw new Error(episode.id + ': missing replay target');
   if (!(episode.id in EPISODE_RECAPS)) throw new Error(episode.id + ': missing episode recap');
