@@ -81,3 +81,11 @@ export function whiteNoiseE6Effective(configured:boolean,schemaReady:boolean,whi
 export async function whiteNoiseE6SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
  try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e6_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e6-canonical-v1';}catch{return false;}
 }
+
+// New WN E7 gate remains OFF in stage; only explicit activation can enable it.
+export const WHITE_NOISE_E7_DEFAULT_ENABLED=false;
+export function whiteNoiseE7Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_WHITE_NOISE_E7_ENABLED')??String(WHITE_NOISE_E7_DEFAULT_ENABLED))==='true';}
+export function whiteNoiseE7Effective(configured:boolean,schemaReady:boolean,whiteNoiseE6Enabled:boolean):boolean{return configured&&schemaReady&&whiteNoiseE6Enabled;}
+export async function whiteNoiseE7SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e7_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e7-canonical-v1';}catch{return false;}
+}

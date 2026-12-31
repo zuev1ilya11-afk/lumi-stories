@@ -28,6 +28,7 @@ type SeasonScreenProps = {
   whiteNoiseE5Available?:boolean;
   pulseE5Available?:boolean;
   whiteNoiseE6Available?:boolean;
+  whiteNoiseE7Available?:boolean;
   onPlay(): void;
   onOpenSeason2?():void;
   season2InitData?:string;
@@ -38,7 +39,7 @@ type SeasonScreenProps = {
   onBack(): void;
 };
 
-export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, continuationAvailable=true, whiteNoiseE3Available=false, whiteNoiseE4Available=false, whiteNoiseE5Available=false, whiteNoiseE6Available=false, pulseE4Available=false, memoryE4Available=false, pulseE5Available=false, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, verifiedIds, onReplayEpisode, onBack }: SeasonScreenProps) {
+export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, continuationAvailable=true, whiteNoiseE3Available=false, whiteNoiseE4Available=false, whiteNoiseE5Available=false, whiteNoiseE6Available=false, whiteNoiseE7Available=false, pulseE4Available=false, memoryE4Available=false, pulseE5Available=false, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, verifiedIds, onReplayEpisode, onBack }: SeasonScreenProps) {
   const language = useLanguage();
   const story = localizedStory(getStoryCatalogEntry(storyId), language);
   const runtime = getStoryRuntime(storyId);
@@ -62,8 +63,10 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
   const hiddenPulse5=pulse5Closed&&currentEpisode<5;
   const e6Closed=storyId==='white-noise'&&(!whiteNoiseE6Available||e5Closed);
   const hiddenE6=e6Closed&&currentEpisode<6;
+  const e7Closed=storyId==='white-noise'&&(!whiteNoiseE7Available||e6Closed);
+  const hiddenE7=e7Closed&&currentEpisode<7;
   const hiddenContinuation=continuationClosed&&currentEpisode<2;
-  const published = story.episodes.filter(({id}) => id && !(hiddenContinuation&&id==='white-noise-s1-e2') && !(hiddenE3&&id==='white-noise-s1-e3') && !(hiddenE4&&id==='white-noise-s1-e4') && !(hiddenE5&&id==='white-noise-s1-e5') && !(hiddenE6&&id==='white-noise-s1-e6') && !(hiddenPulse4&&id==='midnight-pulse-s1-e4') && !(hiddenPulse5&&id==='midnight-pulse-s1-e5') && !(hiddenMemory4&&id==='memory-for-two-s1-e4') && runtime.episodes.some(episode=>episode.id===id)).length;
+  const published = story.episodes.filter(({id}) => id && !(hiddenContinuation&&id==='white-noise-s1-e2') && !(hiddenE3&&id==='white-noise-s1-e3') && !(hiddenE4&&id==='white-noise-s1-e4') && !(hiddenE5&&id==='white-noise-s1-e5') && !(hiddenE6&&id==='white-noise-s1-e6') && !(hiddenE7&&id==='white-noise-s1-e7') && !(hiddenPulse4&&id==='midnight-pulse-s1-e4') && !(hiddenPulse5&&id==='midnight-pulse-s1-e5') && !(hiddenMemory4&&id==='memory-for-two-s1-e4') && runtime.episodes.some(episode=>episode.id===id)).length;
   const access = season1Owned || (season1PriceStars === 0 && seasonSaleAvailable);
 
   function episodeStatus(number: number, episodeId?: string): { state: EpisodeState; label: string } {
@@ -71,6 +74,8 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
     if(storyId==='memory-for-two'&&episodeId==='memory-for-two-s1-e4'&&currentEpisode===4&&!season1Owned)return {state:'locked',label:tr('Доступ к сезону не подтверждён')};
     if(pulse4Closed&&episodeId==='midnight-pulse-s1-e4')return hiddenPulse4?{state:'planned',label:tr('В разработке')}:{state:'locked',label:tr('Продолжение временно недоступно')};
     if(memory4Closed&&episodeId==='memory-for-two-s1-e4')return hiddenMemory4?{state:'planned',label:tr('В разработке')}:{state:'locked',label:tr('Продолжение временно недоступно')};
+    if(storyId==='white-noise'&&episodeId==='white-noise-s1-e7'&&currentEpisode===7&&!season1Owned)return {state:'locked',label:tr('Доступ к сезону не подтверждён')};
+    if(e7Closed&&episodeId==='white-noise-s1-e7')return hiddenE7?{state:'planned',label:plannedEpisodeLabel(storyId,1,number,language)}:{state:'locked',label:tr('Продолжение временно недоступно')};
     if(storyId==='white-noise'&&episodeId==='white-noise-s1-e6'&&currentEpisode===6&&!season1Owned)return {state:'locked',label:tr('Доступ к сезону не подтверждён')};
     if(e6Closed&&episodeId==='white-noise-s1-e6')return hiddenE6?{state:'planned',label:plannedEpisodeLabel(storyId,1,number,language)}:{state:'locked',label:tr('Продолжение временно недоступно')};
     if(storyId==='white-noise'&&episodeId==='white-noise-s1-e5'&&currentEpisode===5&&!season1Owned)return {state:'locked',label:tr('Доступ к сезону не подтверждён')};
@@ -110,7 +115,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
           {!access && <span>{seasonSaleAvailable?tr("Полный сезон · {0} ⭐",season1PriceStars):tr("Покупка скоро")}</span>}
         </div>
         <button className="lumi-primary lumi-season__play" type="button" onClick={onPlay}>
-          <span>{(continuationClosed&&currentEpisode>=2||(e3Closed||!season1Owned&&storyId==='white-noise')&&currentEpisode>=3||e4Closed&&currentEpisode>=4||e5Closed&&currentEpisode>=5||e6Closed&&currentEpisode>=6||(pulse4Closed||!season1Owned&&storyId==='midnight-pulse')&&currentEpisode>=4||pulse5Closed&&currentEpisode>=5||e6Closed&&currentEpisode>=6||(memory4Closed||!season1Owned&&storyId==='memory-for-two')&&currentEpisode>=4)?tr("Проверить доступ"):hasProgress ? tr("Продолжить") : tr("Начать")}</span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="m9 5 10 7-10 7z"/></svg>
+          <span>{(continuationClosed&&currentEpisode>=2||(e3Closed||!season1Owned&&storyId==='white-noise')&&currentEpisode>=3||e4Closed&&currentEpisode>=4||e5Closed&&currentEpisode>=5||e6Closed&&currentEpisode>=6||e7Closed&&currentEpisode>=7||(pulse4Closed||!season1Owned&&storyId==='midnight-pulse')&&currentEpisode>=4||pulse5Closed&&currentEpisode>=5||e6Closed&&currentEpisode>=6||e7Closed&&currentEpisode>=7||(memory4Closed||!season1Owned&&storyId==='memory-for-two')&&currentEpisode>=4)?tr("Проверить доступ"):hasProgress ? tr("Продолжить") : tr("Начать")}</span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="m9 5 10 7-10 7z"/></svg>
         </button>
         <StoryShareControl storyId={storyId} promoOnly />
         {onReread && <section className="lumi-reread-entry" aria-label={tr("Повторное чтение")}>
@@ -136,7 +141,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
             else if (playable) onPlay();
           };
           return <EpisodeRow key={number} number={episodeNumber} title={title} state={state} locked={locked}
-            episodeId={(hiddenContinuation&&episodeId==='white-noise-s1-e2'||hiddenE3&&episodeId==='white-noise-s1-e3'||hiddenE4&&episodeId==='white-noise-s1-e4'||hiddenE5&&episodeId==='white-noise-s1-e5'||hiddenE6&&episodeId==='white-noise-s1-e6'||hiddenPulse4&&episodeId==='midnight-pulse-s1-e4'||hiddenPulse5&&episodeId==='midnight-pulse-s1-e5'||hiddenMemory4&&episodeId==='memory-for-two-s1-e4')?undefined:episodeId}
+            episodeId={(hiddenContinuation&&episodeId==='white-noise-s1-e2'||hiddenE3&&episodeId==='white-noise-s1-e3'||hiddenE4&&episodeId==='white-noise-s1-e4'||hiddenE5&&episodeId==='white-noise-s1-e5'||hiddenE6&&episodeId==='white-noise-s1-e6'||hiddenE7&&episodeId==='white-noise-s1-e7'||hiddenPulse4&&episodeId==='midnight-pulse-s1-e4'||hiddenPulse5&&episodeId==='midnight-pulse-s1-e5'||hiddenMemory4&&episodeId==='memory-for-two-s1-e4')?undefined:episodeId}
             releaseAt={state==='planned'?upcomingRelease(storyId,1,episodeNumber)?.at:undefined}
             label={recap ? tr("{0} · Краткая сводка",label) : label}
             actionLabel={recap ? tr("Краткая сводка") : hasProgress ? tr("Продолжить") : tr("Начать")}

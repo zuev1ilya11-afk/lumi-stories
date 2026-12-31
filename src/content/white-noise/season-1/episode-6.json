@@ -281,7 +281,7 @@
         {
           "text": "Я показала адрес. Сказала, что ничего торжественного, всего неделя и несколько фотографий.",
           "presentation": {
-            "cg": "assets/white-noise/ep6/approved/WN-E6-dad-2-approved.webp",
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dad-2-address-v3-approved.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1059,7 +1059,7 @@
         {
           "text": "Мама спросила из-за двери, можно ли войти. Я сказала, что пока хочу побыть одна. Она передала кружку чая позже, не устроив допрос.",
           "presentation": {
-            "cg": "assets/white-noise/ep6/approved/WN-E6-after1-approved.webp",
+            "cg": "assets/white-noise/ep6/approved/WN-E6-after1-bed-v2-approved.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1068,7 +1068,7 @@
         {
           "text": "Я не стала делать из одиночества доказательство, что ошиблась.",
           "presentation": {
-            "cg": "assets/white-noise/ep6/approved/WN-E6-after2-V2-approved.webp",
+            "cg": "assets/white-noise/ep6/approved/WN-E6-after2-blanket-v3-approved.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1490,7 +1490,7 @@
         {
           "text": "Я посмотрела на стенд, на пустые места между рамками, на свою фамилию в подписи. Его присутствие не было условием, чтобы это случилось.",
           "presentation": {
-            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun-end1-v2-approved.webp",
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun-end1-caption-v3-approved.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1499,7 +1499,7 @@
         {
           "text": "КОНЕЦ ГЛАВЫ.",
           "presentation": {
-            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun-end1-v2-approved.webp",
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun-end1-caption-v3-approved.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"

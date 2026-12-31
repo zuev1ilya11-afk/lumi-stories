@@ -1,0 +1,1932 @@
+{
+  "id": "white-noise-s1-e7",
+  "title": "Кем я стала",
+  "startSceneId": "wn7_start",
+  "requiredSceneIds": [
+    "wn7_start",
+    "wn7_markstatus",
+    "wn7_choice21",
+    "wn7_venue",
+    "wn7_format",
+    "wn7_visitors",
+    "wn7_parent",
+    "wn7_friend",
+    "wn7_irina",
+    "wn7_markvisit",
+    "wn7_debt",
+    "wn7_relation",
+    "wn7_week",
+    "wn7_choice22",
+    "wn7_outcome_gate"
+  ],
+  "scenes": [
+    {
+      "id": "wn7_start",
+      "kind": "narrative",
+      "text": "Утром я проснулась до будильника. На стуле лежало пальто, в папке — запасные подписи. В телефоне последнее сообщение Марка о выставке.\n\nНа этот раз в помещении будут обычные незнакомые люди. Моя работа впервые будет висеть на стене, и мне не нужно, чтобы кто-то спасал этот день.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Утром я проснулась до будильника. На стуле лежало пальто, в папке — запасные подписи. В телефоне последнее сообщение Марка о выставке.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-start0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На этот раз в помещении будут обычные незнакомые люди. Моя работа впервые будет висеть на стене, и мне не нужно, чтобы кто-то спасал этот день.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-start1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_markstatus"
+    },
+    {
+      "id": "wn7_markstatus",
+      "kind": "narrative",
+      "text": "Я вспомнила, что решила в кафе. Нельзя одним приглашением отменять ту границу, которую я поставила.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я вспомнила, что решила в кафе. Нельзя одним приглашением отменять ту границу, которую я поставила.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-markstatus-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_status_terms",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c19",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn7_status_end"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c19",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn7_status_pause"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c19",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn7_status_terms"
+        }
+      ]
+    },
+    {
+      "id": "wn7_status_end",
+      "kind": "narrative",
+      "text": "Мы закончили отношения. Я не хотела, чтобы день открытия был поводом обсуждать возвращение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мы закончили отношения. Я не хотела, чтобы день открытия был поводом обсуждать возвращение.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-status-end-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_choice21"
+    },
+    {
+      "id": "wn7_status_pause",
+      "kind": "narrative",
+      "text": "Я просила паузу без встреч. Выставка публичная, но это не означает, что пауза закончилась.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я просила паузу без встреч. Выставка публичная, но это не означает, что пауза закончилась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-status-pause-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_choice21"
+    },
+    {
+      "id": "wn7_status_terms",
+      "kind": "narrative",
+      "text": "Мы не расстались. Я согласилась остаться, но не обещала скрывать его поступки или решать его долг. Пока прошло всего несколько дней.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мы не расстались. Я согласилась остаться, но не обещала скрывать его поступки или решать его долг. Пока прошло всего несколько дней.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-status-terms-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_choice21"
+    },
+    {
+      "id": "wn7_choice21",
+      "kind": "narrative",
+      "text": "Как ответить Марку на просьбу прийти?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Как ответить Марку на просьбу прийти?",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-choice21-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "c21_a",
+          "text": "Не приглашать лично, попросить не искать встречи со мной на открытии",
+          "nextSceneId": "wn7_no_invite",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c21",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c21_b",
+          "text": "Сказать, что стенд публичный, но не согласна обсуждать отношения там",
+          "nextSceneId": "wn7_public_only",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c21",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c21_c",
+          "text": "Не отвечать до окончания открытия, чтобы не отвлекаться",
+          "nextSceneId": "wn7_later",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c21",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn7_no_invite",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Я не хочу нашей встречи на открытии. Пожалуйста, не приходи туда ради разговора со мной.\n\nЯ не могла запретить ему вход в публичную библиотеку, но свою границу сказала прямо.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника (сообщение)",
+          "text": "Я не хочу нашей встречи на открытии. Пожалуйста, не приходи туда ради разговора со мной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-boundary-outgoing-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не могла запретить ему вход в публичную библиотеку, но свою границу сказала прямо.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-boundary-reflect-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_venue"
+    },
+    {
+      "id": "wn7_public_only",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Библиотека открытая, но я не буду обсуждать с тобой отношения там. Если придёшь смотреть, уважай это.\n\nЯ отделяла выставку от наших отношений.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника (сообщение)",
+          "text": "Библиотека открытая, но я не буду обсуждать с тобой отношения там. Если придёшь смотреть, уважай это.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-boundary-outgoing-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я отделяла выставку от наших отношений.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-boundary-reflect-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_venue"
+    },
+    {
+      "id": "wn7_later",
+      "kind": "narrative",
+      "text": "Я не ответила. Убрала телефон в сумку, оставила звук только для важных звонков.\n\nСначала утро, которое принадлежит мне.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я не ответила. Убрала телефон в сумку, оставила звук только для важных звонков.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-later0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Сначала утро, которое принадлежит мне.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-later1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_venue"
+    },
+    {
+      "id": "wn7_venue",
+      "kind": "narrative",
+      "text": "В библиотеке ещё никого не было. Заведующая открыла шкаф, в котором мы оставили рамки. Лера передала мне бумажку с адресом стенда и сроком показа.\n\nЯ уложила запасные подписи на стол и проверила крепления. За стеклом одной фотографии виднелось пятнышко. Я сняла рамку и протёрла изнутри.\n\nПервые посетители придут по своим делам. Не обещана очередь и не будет красной дорожки. Я всё равно волновалась.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · понедельник, утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В библиотеке ещё никого не было. Заведующая открыла шкаф, в котором мы оставили рамки. Лера передала мне бумажку с адресом стенда и сроком показа.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-venue0-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я уложила запасные подписи на стол и проверила крепления. За стеклом одной фотографии виднелось пятнышко. Я сняла рамку и протёрла изнутри.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-venue1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Первые посетители придут по своим делам. Не обещана очередь и не будет красной дорожки. Я всё равно волновалась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-venue2-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_format"
+    },
+    {
+      "id": "wn7_format",
+      "kind": "narrative",
+      "text": "Я отошла на два шага и посмотрела, что получилось из моего прежнего финансового решения.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · понедельник, утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я отошла на два шага и посмотрела, что получилось из моего прежнего финансового решения.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-format0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_format_three",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c16",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn7_format_six_small"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c16",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn7_format_six_big"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c16",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn7_format_three"
+        }
+      ]
+    },
+    {
+      "id": "wn7_format_six_small",
+      "kind": "narrative",
+      "text": "Шесть небольших снимков в одолженных простых рамках. Они выглядели скромно и цельно. За печать ушло 960 рублей — ровно столько, сколько и согласовали.\n\nЯ оставила воздух между рамками.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · понедельник, утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Шесть небольших снимков в одолженных простых рамках. Они выглядели скромно и цельно. За печать ушло 960 рублей — ровно столько, сколько и согласовали.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-format-small0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я оставила воздух между рамками.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-format-small1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_visitors"
+    },
+    {
+      "id": "wn7_format_six_big",
+      "kind": "narrative",
+      "text": "Шесть отпечатков за 2 400 рублей, заработанные деньги позволили сделать формат, о котором я первоначально думала.\n\nЯ проверила, что никакая рамка не перекрывает соседнюю подпись.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · понедельник, утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Шесть отпечатков за 2 400 рублей, заработанные деньги позволили сделать формат, о котором я первоначально думала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-format-big0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я проверила, что никакая рамка не перекрывает соседнюю подпись.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-format-big1-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_visitors"
+    },
+    {
+      "id": "wn7_format_three",
+      "kind": "narrative",
+      "text": "Три маленьких снимка за 480 рублей и три пустых крючка. Я не стала искать случайные фотографии, чтобы скрыть свободное место.\n\nНа табличке написала «Три наблюдения». Это уже целая небольшая серия.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · понедельник, утро",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Три маленьких снимка за 480 рублей и три пустых крючка. Я не стала искать случайные фотографии, чтобы скрыть свободное место.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-format-three0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На табличке написала «Три наблюдения». Это уже целая небольшая серия.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-format-three1-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_visitors"
+    },
+    {
+      "id": "wn7_visitors",
+      "kind": "narrative",
+      "text": "Первая женщина остановилась у кадра остановки. Попросила объяснить, почему я снимала пустую скамейку.\n\nНика: Мне казалось, что это место, где люди чего-то ждут. А потом уходят.\n\nЖенщина улыбнулась. Через несколько минут пришёл школьник с книжкой, потом мужчина в рабочей куртке. Никто не ворвался с аплодисментами. Но люди действительно останавливались у моих работ.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Первая женщина остановилась у кадра остановки. Попросила объяснить, почему я снимала пустую скамейку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visitors0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника: Мне казалось, что это место, где люди чего-то ждут. А потом уходят.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visitors1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Женщина улыбнулась. Через несколько минут пришёл школьник с книжкой, потом мужчина в рабочей куртке. Никто не ворвался с аплодисментами. Но люди действительно останавливались у моих работ.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visitors2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_parent"
+    },
+    {
+      "id": "wn7_parent",
+      "kind": "narrative",
+      "text": "Папа пришёл в обеденный перерыв. Мама позвонила заранее: сможет приехать только после работы.\n\nОн остановился перед снимком. Папа долго искал слова.\n\nПапа: Я не знал, что тебе это так важно.\n\nНика: Я много раз пыталась сказать.\n\nОн не стал спорить. Спросил, можно ли сфотографировать стенд и показать дома. Я разрешила. Позже мама пришла, и я показала ей тот же снимок. Это один день, не возвращение всех тех, где их не было.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Папа пришёл в обеденный перерыв. Мама позвонила заранее: сможет приехать только после работы.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-parent0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он остановился перед снимком. Папа долго искал слова.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-parent1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Папа: Я не знал, что тебе это так важно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-parent2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника: Я много раз пыталась сказать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-parent3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он не стал спорить. Спросил, можно ли сфотографировать стенд и показать дома. Я разрешила. Позже мама пришла, и я показала ей тот же снимок. Это один день, не возвращение всех тех, где их не было.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-parent4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_friend"
+    },
+    {
+      "id": "wn7_friend",
+      "kind": "narrative",
+      "text": "Я посмотрела на дверь. Вспомнила, что решила сказать Ангелине, когда мы виделись в субботу.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я посмотрела на дверь. Вспомнила, что решила сказать Ангелине, когда мы виделись в субботу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_friend_help",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c20",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn7_friend_invite"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c20",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn7_friend_show"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c20",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn7_friend_help"
+        }
+      ]
+    },
+    {
+      "id": "wn7_friend_invite",
+      "kind": "narrative",
+      "text": "Ангелина пришла ближе к вечеру. Рука всё ещё была зафиксирована. Она сама выбрала, где присесть.\n\nМы посмотрели фотографии. Она не сказала, что простила меня. Но спросила, можно ли сделать снимок стенда на память.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ангелина пришла ближе к вечеру. Рука всё ещё была зафиксирована. Она сама выбрала, где присесть.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-invite0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мы посмотрели фотографии. Она не сказала, что простила меня. Но спросила, можно ли сделать снимок стенда на память.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-invite1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_irina"
+    },
+    {
+      "id": "wn7_friend_show",
+      "kind": "narrative",
+      "text": "Геля не пришла, но написала: «Помню тот кадр с окном. Надеюсь, у тебя всё получилось».\n\nЯ ответила, что получилось, и предложила показать стенд позже, если захочет. Не спрашивала, почему не пришла.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Геля не пришла, но написала: «Помню тот кадр с окном. Надеюсь, у тебя всё получилось».",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-show0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я ответила, что получилось, и предложила показать стенд позже, если захочет. Не спрашивала, почему не пришла.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-show1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_irina"
+    },
+    {
+      "id": "wn7_friend_help",
+      "kind": "narrative",
+      "text": "От Ангелины пришло короткое сообщение о следующем осмотре. Я ответила, что могу помочь, если ей потребуется.\n\nОна спросила, как прошло открытие. Я не превращала этот вопрос в проверку, насколько она всё ещё моя подруга.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "От Ангелины пришло короткое сообщение о следующем осмотре. Я ответила, что могу помочь, если ей потребуется.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-help0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она спросила, как прошло открытие. Я не превращала этот вопрос в проверку, насколько она всё ещё моя подруга.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-help1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_irina"
+    },
+    {
+      "id": "wn7_irina",
+      "kind": "narrative",
+      "text": "Лера показала письмо: Ирина закончила внутренний разбор вечера. В нём отдельно зафиксированы травма, возврат оборудования и показания — без утверждения того, чего свидетели не видели.\n\n«Гул» пока не объявляет дату открытия. Андрей по-прежнему не обещает стену. Вадим ведёт переговоры с участниками по ремонту; разбирательство не означает установленной вины в падении.\n\nЯ не могла сделать вид, что теперь знаю всю правду о той ночи. Но мои уточнённые слова остались точными.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лера показала письмо: Ирина закончила внутренний разбор вечера. В нём отдельно зафиксированы травма, возврат оборудования и показания — без утверждения того, чего свидетели не видели.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-irina0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "«Гул» пока не объявляет дату открытия. Андрей по-прежнему не обещает стену. Вадим ведёт переговоры с участниками по ремонту; разбирательство не означает установленной вины в падении.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-irina1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не могла сделать вид, что теперь знаю всю правду о той ночи. Но мои уточнённые слова остались точными.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-irina2-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_markvisit"
+    },
+    {
+      "id": "wn7_markvisit",
+      "kind": "narrative",
+      "text": "К вечеру я вспомнила сообщение Марка и то, что решила утром.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "К вечеру я вспомнила сообщение Марка и то, что решила утром.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-markvisit0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_visit_later",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c21",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn7_visit_no"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c21",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn7_visit_public"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c21",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn7_visit_later"
+        }
+      ]
+    },
+    {
+      "id": "wn7_visit_no",
+      "kind": "narrative",
+      "text": "Он написал: «Ладно. Посмотрю фото потом». Не пришёл искать разговора у стенда.\n\nЯ испытала облегчение и одновременно грусть. Эти чувства могли существовать вместе.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Он написал: «Ладно. Посмотрю фото потом». Не пришёл искать разговора у стенда.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visit-no0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я испытала облегчение и одновременно грусть. Эти чувства могли существовать вместе.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visit-no1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_debt"
+    },
+    {
+      "id": "wn7_visit_public",
+      "kind": "narrative",
+      "text": "Марк появился незадолго до закрытия. Остановился у стенда, спросил, можно ли поговорить.\n\nНика: Не здесь.\n\nОн посмотрел ещё две фотографии, сказал, что они хорошие, и ушёл. Я не пошла следом.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Марк появился незадолго до закрытия. Остановился у стенда, спросил, можно ли поговорить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visit-public0-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника: Не здесь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visit-public1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он посмотрел ещё две фотографии, сказал, что они хорошие, и ушёл. Я не пошла следом.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visit-public2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_debt"
+    },
+    {
+      "id": "wn7_visit_later",
+      "kind": "narrative",
+      "text": "У входа Марка не было. После закрытия я прочла его сообщение: «Ну ладно. Потом как-нибудь».\n\nЯ не стала искать скрытый смысл в этом коротком ответе. Закончила свой день.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "У входа Марка не было. После закрытия я прочла его сообщение: «Ну ладно. Потом как-нибудь».",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visit-later0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не стала искать скрытый смысл в этом коротком ответе. Закончила свой день.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-visit-later1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_debt"
+    },
+    {
+      "id": "wn7_debt",
+      "kind": "narrative",
+      "text": "Вечером я открыла список расходов. Снова проверила, не спутала ли собственный бюджет с тем, что Марк обещал вернуть.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Вечером я открыла список расходов. Снова проверила, не спутала ли собственный бюджет с тем, что Марк обещал вернуть.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-debt0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_debt_zero",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn7_debt_outstanding"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn7_debt_zero"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn7_debt_zero"
+        }
+      ]
+    },
+    {
+      "id": "wn7_debt_outstanding",
+      "kind": "narrative",
+      "text": "Долг 1 800 рублей по-прежнему не погашен. Я сохранила переписку и сумму отдельно; не отправляла новые деньги, не вычеркнула старые из памяти только ради примирения.\n\nЭто неприятный урок, не цена моего права на любовь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Долг 1 800 рублей по-прежнему не погашен. Я сохранила переписку и сумму отдельно; не отправляла новые деньги, не вычеркнула старые из памяти только ради примирения.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-debt-outstanding0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Это неприятный урок, не цена моего права на любовь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-debt-outstanding1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_relation"
+    },
+    {
+      "id": "wn7_debt_zero",
+      "kind": "narrative",
+      "text": "Я не одалживала Марку деньги. Мои остатки после печати зависели только от выбранного формата и заработанной смены.\n\nНикаких обещаний о его выплатах не включала в свою тетрадь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я не одалживала Марку деньги. Мои остатки после печати зависели только от выбранного формата и заработанной смены.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-debt-zero0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Никаких обещаний о его выплатах не включала в свою тетрадь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-debt-zero1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_relation"
+    },
+    {
+      "id": "wn7_relation",
+      "kind": "narrative",
+      "text": "Через несколько дней Марк снова предложил встретиться. Я смотрела на это сообщение, уже не путая его с тем, что нужно сделать сегодня.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Через несколько дней Марк снова предложил встретиться. Я смотрела на это сообщение, уже не путая его с тем, что нужно сделать сегодня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-relation0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_relation_terms",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c19",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn7_relation_end"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c19",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn7_relation_pause"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c19",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn7_relation_terms"
+        }
+      ]
+    },
+    {
+      "id": "wn7_relation_end",
+      "kind": "narrative",
+      "text": "В сообщении он снова предложил увидеться. Мне всё ещё было больно, и это не означало, что надо изменить решение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В сообщении он снова предложил увидеться. Мне всё ещё было больно, и это не означало, что надо изменить решение.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-relation-end0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "c23_end_leave",
+          "text": "Оставить решение о расставании в силе",
+          "nextSceneId": "wn7_rel_leave",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_relationship_final",
+              "value": "leave"
+            }
+          ]
+        },
+        {
+          "id": "c23_end_return",
+          "text": "Согласиться увидеться и дать отношениям ещё одну попытку",
+          "nextSceneId": "wn7_rel_return",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_relationship_final",
+              "value": "return"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn7_relation_pause",
+      "kind": "narrative",
+      "text": "Пауза была настоящей. За несколько дней мне его не перестало не хватать. Но я не обязана принимать решение из страха, что он уйдёт.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Пауза была настоящей. За несколько дней мне его не перестало не хватать. Но я не обязана принимать решение из страха, что он уйдёт.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-relation-pause0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "c23_pause_leave",
+          "text": "Закончить отношения, не ждать очередного обещания",
+          "nextSceneId": "wn7_rel_leave",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_relationship_final",
+              "value": "leave"
+            }
+          ]
+        },
+        {
+          "id": "c23_pause_return",
+          "text": "Закончить паузу и попробовать снова вместе",
+          "nextSceneId": "wn7_rel_return",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_relationship_final",
+              "value": "return"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn7_relation_terms",
+      "kind": "narrative",
+      "text": "Мы всё ещё были вместе. Он снова предложил встретиться, но я понимала: моя граница не сделала его автоматически другим.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мы всё ещё были вместе. Он снова предложил встретиться, но я понимала: моя граница не сделала его автоматически другим.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-relation-terms0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "c23_terms_stay",
+          "text": "Остаться с Марком, не отказываясь от своих дел и границ",
+          "nextSceneId": "wn7_rel_stay",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_relationship_final",
+              "value": "stay"
+            }
+          ]
+        },
+        {
+          "id": "c23_terms_leave",
+          "text": "Закончить отношения, даже если всё ещё хочется быть с ним",
+          "nextSceneId": "wn7_rel_leave",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_relationship_final",
+              "value": "leave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn7_week",
+      "kind": "narrative",
+      "text": "Через неделю мы сняли рамки. Лера принесла коробку, заведующая попросила оставить контакты для будущих небольших выставок. Ни заказа, ни нового показа она не обещала.\n\nЯ вернулась в комнату и положила фотографии рядом с двумя рамками на полке: школьная грамота и снимок моей первой съёмки. Не спрятала ни одну.\n\nВ старой тетради остались суммы, один пропущенный разговор, несколько несказанных слов. Я не могла переписать всё прошлое. Могла решить, что делать дальше.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · через неделю",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Через неделю мы сняли рамки. Лера принесла коробку, заведующая попросила оставить контакты для будущих небольших выставок. Ни заказа, ни нового показа она не обещала.",
+          "presentation": {
+            "location": "Библиотека · через неделю",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-week0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я вернулась в комнату и положила фотографии рядом с двумя рамками на полке: школьная грамота и снимок моей первой съёмки. Не спрятала ни одну.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-week1-V4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В старой тетради остались суммы, один пропущенный разговор, несколько несказанных слов. Я не могла переписать всё прошлое. Могла решить, что делать дальше.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-week2-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_choice22"
+    },
+    {
+      "id": "wn7_choice22",
+      "kind": "narrative",
+      "text": "Что Ника выбирает для себя дальше?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · через неделю",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Что Ника выбирает для себя дальше?",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-choice22-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "c22_a",
+          "text": "Подать собственную подборку на следующий открытый просмотр фотографий",
+          "nextSceneId": "wn7_future_art",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c22",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c22_b",
+          "text": "Попросить Леру о регулярных оплачиваемых сменах и продолжить снимать для себя",
+          "nextSceneId": "wn7_future_work",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c22",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c22_c",
+          "text": "Сделать себе паузу от выставок, оставить время на друзей и себя",
+          "nextSceneId": "wn7_future_self",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c22",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn7_future_art",
+      "kind": "narrative",
+      "text": "Я отправила заявку на открытый просмотр со своей небольшой серией. Никакого обещания принять её не было.\n\nПотом открыла окно. В доме напротив горел свет. Я сфотографировала его, даже не думая, кому покажу.\n\nВ десять вечера мне было одиноко. Я сохранила снимок, не отправляя его никому.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · через неделю",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я отправила заявку на открытый просмотр со своей небольшой серией. Никакого обещания принять её не было.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-art0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Потом открыла окно. В доме напротив горел свет. Я сфотографировала его, даже не думая, кому покажу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-art1-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В десять вечера мне было одиноко. Я сохранила снимок, не отправляя его никому.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-art2-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_outcome_gate"
+    },
+    {
+      "id": "wn7_future_work",
+      "kind": "narrative",
+      "text": "Я договорилась с Лерой: если появятся оплачиваемые смены, она предложит их заранее, а я решу, подходит ли время. Никаких обещаний постоянной работы пока нет.\n\nНа столе лежали мои фотографии. Я записала идеи на следующий выходной.\n\nНовый день не обещал стать простым. Но у меня был план, который не нужно подтверждать сообщением Марка.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · через неделю",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я договорилась с Лерой: если появятся оплачиваемые смены, она предложит их заранее, а я решу, подходит ли время. Никаких обещаний постоянной работы пока нет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-work0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На столе лежали мои фотографии. Я записала идеи на следующий выходной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-work1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Новый день не обещал стать простым. Но у меня был план, который не нужно подтверждать сообщением Марка.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-work2-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_outcome_gate"
+    },
+    {
+      "id": "wn7_future_self",
+      "kind": "narrative",
+      "text": "Я убрала папку на полку, не удаляя фотографии. На субботу оставила пустую строку. Может, встречусь с Гелей, если она захочет. Может, пройдусь одна.\n\nВ комнате стало тихо. Я услышала стиральную машину за стеной и собственное дыхание.\n\nЯ не могла обещать, что станет проще. Но теперь знала, как дорого обходится согласие из страха остаться одной.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · через неделю",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я убрала папку на полку, не удаляя фотографии. На субботу оставила пустую строку. Может, встречусь с Гелей, если она захочет. Может, пройдусь одна.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-self0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В комнате стало тихо. Я услышала стиральную машину за стеной и собственное дыхание.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-self1-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не могла обещать, что станет проще. Но теперь знала, как дорого обходится согласие из страха остаться одной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-future-self2-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn7_outcome_gate"
+    },
+    {
+      "id": "wn7_rel_leave",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "kind": "narrative",
+      "beats": [
+        {
+          "text": "Я не хочу продолжать отношения. Если есть вопрос по вещам или нашим договорённостям, напиши конкретно.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-rel-outgoing-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Отправила сообщение и убрала телефон. Я знала, что впереди будут дни, когда захочется передумать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-rel-leave1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "text": "Ника (сообщение): Я не хочу продолжать отношения. Если есть вопрос по вещам или нашим договорённостям, напиши конкретно.\n\nОтправила сообщение и убрала телефон. Я знала, что впереди будут дни, когда захочется передумать.",
+      "nextSceneId": "wn7_week"
+    },
+    {
+      "id": "wn7_rel_return",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "kind": "narrative",
+      "beats": [
+        {
+          "text": "Я ответила, что готова увидеться днём. Предложила встретиться у остановки, не у Дани.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-rel-outgoing-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На следующий день от остановки мы пошли в кафе. Марк вспомнил, какой чай я люблю. Сказал, что соскучился. Я тоже.",
+          "presentation": {
+            "location": "Кафе у остановки · следующий день",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-rel-return1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мы решили попробовать снова. Я не обещала денег и не соглашалась оправдывать его перед Вадимом.",
+          "presentation": {
+            "location": "Кафе у остановки · следующий день",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-rel-return2-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "text": "Я ответила, что готова увидеться днём. Предложила встретиться у остановки, не у Дани.\n\nНа следующий день от остановки мы пошли в кафе. Марк вспомнил, какой чай я люблю. Сказал, что соскучился. Я тоже.\n\nМы решили попробовать снова. Я не обещала денег и не соглашалась оправдывать его перед Вадимом.",
+      "nextSceneId": "wn7_week"
+    },
+    {
+      "id": "wn7_rel_stay",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Остановка · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "kind": "narrative",
+      "beats": [
+        {
+          "text": "Увидимся после моих дел. Я не буду отменять планы ради компании.",
+          "speaker": "Ника (сообщение)",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-rel-outgoing-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Марк ответил, что всё понял. Мы остались вместе. Я всё чаще замечала, что заранее выбираю слова, чтобы не вызвать очередное раздражение.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-rel-stay1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "text": "Ника (сообщение): Увидимся после моих дел. Я не буду отменять планы ради компании.\n\nМарк ответил, что всё понял. Мы остались вместе. Я всё чаще замечала, что заранее выбираю слова, чтобы не вызвать очередное раздражение.",
+      "nextSceneId": "wn7_week"
+    },
+    {
+      "id": "wn7_outcome_gate",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · через неделю",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "kind": "narrative",
+      "beats": [
+        {
+          "text": "Мои решения о фотографии, работе и себе не отменяли другого решения — о Марке.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-outcome-gate-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "text": "Мои решения о фотографии, работе и себе не отменяли другого решения — о Марке.",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_relationship_final",
+              "value": "leave"
+            }
+          ],
+          "nextSceneId": "wn7_outcome_leave"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_relationship_final",
+              "value": "return"
+            }
+          ],
+          "nextSceneId": "wn7_outcome_return"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_relationship_final",
+              "value": "stay"
+            }
+          ],
+          "nextSceneId": "wn7_outcome_stay"
+        }
+      ]
+    },
+    {
+      "id": "wn7_outcome_leave",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · через неделю",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "kind": "terminal",
+      "beats": [
+        {
+          "text": "Через несколько дней я увидела сообщение старой компании. Меня больше не звали. Я чуть не написала Марку, потому что знала, каково это — ждать, когда тебя заметят.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wl0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я написала Лере, спросила, есть ли время немного пройтись. Потом вышла из дома с камерой. Мне не стало легче сразу.",
+          "presentation": {
+            "location": "Улица · через несколько дней",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wl1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не вернулась. Пустое место осталось. Я не стала заполнять его первым попавшимся человеком. Наши общие ошибки не исчезли от того, что мы расстались.",
+          "presentation": {
+            "location": "Улица · через несколько дней",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wl2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "КОНЕЦ СЕЗОНА 1 · «БЕЛЫЙ ШУМ»",
+          "presentation": {
+            "location": "Улица · через несколько дней",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wl2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "text": "Через несколько дней я увидела сообщение старой компании. Меня больше не звали. Я чуть не написала Марку, потому что знала, каково это — ждать, когда тебя заметят.\n\nЯ написала Лере, спросила, есть ли время немного пройтись. Потом вышла из дома с камерой. Мне не стало легче сразу.\n\nЯ не вернулась. Пустое место осталось. Я не стала заполнять его первым попавшимся человеком. Наши общие ошибки не исчезли от того, что мы расстались.\n\nКОНЕЦ СЕЗОНА 1 · «БЕЛЫЙ ШУМ»"
+    },
+    {
+      "id": "wn7_outcome_stay",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Улица · через несколько дней",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "kind": "terminal",
+      "beats": [
+        {
+          "text": "В субботу Марк позвонил уже после начала нашей прогулки с Лерой. Сказал, что ему плохо и я опять выбрала не его. Я ответила, что встречусь позже, но всё равно ушла раньше. Мне было легче уступить, чем снова слушать обвинения.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-ws0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он встретил меня добрым словом. В квартире пахло дымом, на столе стояли банки. Спустя час он снова спросил, не могу ли помочь с деньгами. Я сказала, что не буду. Он отвернулся.",
+          "presentation": {
+            "location": "Квартира Марка · суббота",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-ws1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лере я написала, что хочу увидеться снова. Ответа ждала дольше, чем раньше. Я осталась с Марком. Это не означало, что стало лучше. Я всё ещё знала, к кому могу обратиться, если решу уйти.",
+          "presentation": {
+            "location": "Квартира Марка · суббота",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-ws2v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "КОНЕЦ СЕЗОНА 1 · «БЕЛЫЙ ШУМ»",
+          "presentation": {
+            "location": "Квартира Марка · суббота",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-ws2v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "text": "В субботу Марк позвонил уже после начала нашей прогулки с Лерой. Сказал, что ему плохо и я опять выбрала не его. Я ответила, что встречусь позже, но всё равно ушла раньше. Мне было легче уступить, чем снова слушать обвинения.\n\nОн встретил меня добрым словом. В квартире пахло дымом, на столе стояли банки. Спустя час он снова спросил, не могу ли помочь с деньгами. Я сказала, что не буду. Он отвернулся.\n\nЛере я написала, что хочу увидеться снова. Ответа ждала дольше, чем раньше. Я осталась с Марком. Это не означало, что стало лучше. Я всё ещё знала, к кому могу обратиться, если решу уйти.\n\nКОНЕЦ СЕЗОНА 1 · «БЕЛЫЙ ШУМ»"
+    },
+    {
+      "id": "wn7_outcome_return",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · следующий день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "kind": "terminal",
+      "beats": [
+        {
+          "text": "Мы снова встретились. На первой неделе Марк приходил вовремя. Поначалу он не просил меня разбираться с долгом.",
+          "presentation": {
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wr0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Через несколько дней он написал ночью: «Даня зовёт. Ты опять всё усложняешь». Я не отдала ему денег, но согласилась встретиться, хотя утром хотела выспаться. Утром снова выключила будильник, не вставая.",
+          "presentation": {
+            "location": "Квартира Ники · утро",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wr1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я вернулась к Марку. Его нежность никуда не исчезла, как и его прежние привычки. Мне теперь труднее признаться Лере, что всё повторяется. Я не удаляла её номер: если понадобится помощь, я могла позвонить.",
+          "presentation": {
+            "location": "Квартира Ники · утро",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wr2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "КОНЕЦ СЕЗОНА 1 · «БЕЛЫЙ ШУМ»",
+          "presentation": {
+            "location": "Квартира Ники · утро",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wr2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "text": "Мы снова встретились. На первой неделе Марк приходил вовремя. Поначалу он не просил меня разбираться с долгом.\n\nЧерез несколько дней он написал ночью: «Даня зовёт. Ты опять всё усложняешь». Я не отдала ему денег, но согласилась встретиться, хотя утром хотела выспаться. Утром снова выключила будильник, не вставая.\n\nЯ вернулась к Марку. Его нежность никуда не исчезла, как и его прежние привычки. Мне теперь труднее признаться Лере, что всё повторяется. Я не удаляла её номер: если понадобится помощь, я могла позвонить.\n\nКОНЕЦ СЕЗОНА 1 · «БЕЛЫЙ ШУМ»"
+    }
+  ]
+}

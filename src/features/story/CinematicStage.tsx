@@ -28,7 +28,7 @@ export function CinematicStage({ scene, beat, presentation: p, previous, beatInd
   const clip = videoCutaway(episodeId, scene.id, beatIndex, p.cg);
   const cutaway = !calm && !holdMotion ? clip : undefined;
   // Retain the existing dialogue spacing per episode. The art itself now uses one edge-to-edge surface.
-  const fullFrame = Boolean(p.cg && !clip && episodeId !== 'last-online-s2-e3' && episodeId !== 'last-online-s2-e4' && episodeId !== 'last-online-s2-e5' && episodeId !== 'white-noise-s1-e4' && episodeId !== 'white-noise-s1-e5' && episodeId !== 'white-noise-s1-e6' && episodeId !== 'midnight-pulse-s1-e4' && episodeId !== 'midnight-pulse-s1-e5' && !/^br2e[34]_/.test(scene.id));
+  const fullFrame = Boolean(p.cg && !clip && episodeId !== 'last-online-s2-e3' && episodeId !== 'last-online-s2-e4' && episodeId !== 'last-online-s2-e5' && episodeId !== 'white-noise-s1-e4' && episodeId !== 'white-noise-s1-e5' && episodeId !== 'white-noise-s1-e6' && episodeId !== 'white-noise-s1-e7' && episodeId !== 'midnight-pulse-s1-e4' && episodeId !== 'midnight-pulse-s1-e5' && !/^br2e[34]_/.test(scene.id));
   const loadedShot=useRef<{src:string;motion:ScenePresentation['motion']}|null>(null);
   function restartOnNewArt(src:string){
     setDecodedBackground(src);
