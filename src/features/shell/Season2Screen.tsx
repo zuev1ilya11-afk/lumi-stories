@@ -1,3 +1,4 @@
+import { EpisodeRow, SeasonHeader } from './SeasonLayout';
 import {useEffect,useRef,useState} from 'react';
 import {season2Request,type S2Action,type S2Snapshot} from '../../api/season2';
 import {lastOnlineSeason2ContinuationRequest,continuationMatchesPremiere,type LastOnlineS2ContinuationAction,type LastOnlineS2ContinuationSnapshot} from '../../api/lastOnlineSeason2Continuation';
@@ -151,8 +152,7 @@ export function Season2Screen({initData,onBack,onOpenLibrary,onInitialReady,epis
  const thirdLabel=thirdCompleted?tr('Завершён'):thirdState==='current'?tr('Текущий эпизод'):thirdAccessible?tr('Доступно'):!secondCompleted?tr('После Эпизода {0}',2):thirdError?tr('Не удалось загрузить историю.'):tr('Проверить доступ');
  const secondLabel=secondCompleted?tr('Завершён'):secondState==='current'?tr('Текущий эпизод'):secondAccessible?tr('Доступно'):purchasable?tr('Купить за {0} ⭐',quote!.priceStars):!firstCompleted?tr('После Эпизода {0}',1):tr('Покупка скоро');
  const firstAvailable=first?.status==='ready'||first?.status==='eligible',secondAvailable=secondAccessible||purchasable;
- function rowAction(enabled:boolean,uncertain:boolean,callback:()=>void){return {role:enabled?'button':undefined,tabIndex:enabled?0:undefined,'aria-disabled':enabled?busy||uncertain:undefined,onClick:()=>{if(enabled&&!busy&&!uncertain)callback();},onKeyDown:(e:React.KeyboardEvent)=>{if(enabled&&!busy&&!uncertain&&(e.key==='Enter'||e.key===' ')){e.preventDefault();callback();}}};}
- return <main className="lumi-season lumi-season2" data-story-id={STORY} data-season-id={SEASON}><header className="lumi-topbar lumi-season__topbar"><button className="lumi-icon-button" type="button" onClick={onBack} aria-label={tr('Назад')}>‹</button><strong>LUMI</strong><span>{tr('Сезон 2')}</span></header>
+ return <main className="lumi-season lumi-season2" data-story-id={STORY} data-season-id={SEASON}><SeasonHeader onBack={onBack}><span>{tr('Сезон 2')}</span></SeasonHeader>
  <section className="lumi-season__hero"><nav className="lumi-season-tabs" aria-label={tr('Выбор сезона')}><button type="button" aria-pressed="false" onClick={onBack}>{tr('Сезон 1')}</button><button type="button" aria-pressed="true" disabled>{tr('Сезон 2')}</button></nav>
  <div className="lumi-season__feature"><img className="lumi-season__cover" alt="" src={publicAsset('assets/last-online/season-2/ep1/screening.webp')}/><div className="lumi-season__identity"><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h1>{tr('Последний онлайн')}</h1><p className="lumi-season__genre">{thirdAccessible?thirdText.title:firstCompleted?continuationText.title:title}</p><p className="lumi-season__meta">{tr('Эпизод 1 — бесплатно')}</p></div></div><p className="lumi-season__description">{tr('История продолжается с проверенного финала первого сезона. Его прогресс и покупки не меняются.')}</p>
  {!first&&!firstError&&<p role="status">{tr('Загружаем историю…')}</p>}{first?.status==='blocked'&&<p role="status">{tr('Сначала нужен подтверждённый завершённый финал первого сезона.')}</p>}
@@ -166,12 +166,19 @@ export function Season2Screen({initData,onBack,onOpenLibrary,onInitialReady,epis
  {firstCompleted&&(secondError||second?.status==='blocked'&&!purchasable)&&<div role={secondError?'alert':undefined}>{secondError&&<p>{tr('Не удалось загрузить историю.')}</p>}<button className="lumi-reread-action" type="button" disabled={busy} onClick={()=>void performSecond()}>{tr('Проверить доступ')}</button></div>}</section>
  <section className="lumi-episodes" aria-label={tr('Эпизоды сезона')}><header className="lumi-episodes__heading"><div><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h2>{tr('Эпизоды')}</h2></div><p>{tr('{0} из {1} прочитано',Number(firstCompleted)+Number(!!secondCompleted)+Number(!!thirdCompleted),thirdPublished?3:2)}</p></header>
  <div className="lumi-episodes__progress" aria-hidden="true"><span data-completed={firstCompleted}/><span data-completed={!!secondCompleted}/>{thirdPublished&&<span data-completed={!!thirdCompleted}/>}</div>
- <article className={`lumi-episode${firstAvailable?'':' lumi-episode--locked'}`} data-episode-id={premiere.id} data-state={firstState} {...rowAction(firstAvailable,firstUncertain,launchFirst)} aria-label={firstAvailable?tr('Эпизод {0}: {1}. {2}',1,title,firstCompleted?tr('Открыть финал'):first?.status==='eligible'?tr('Начать'):tr('Продолжить')):undefined}><span className="lumi-episode__number">01</span><div><strong>{title}</strong><small>{firstCompleted?tr('Завершён'):first?.status==='ready'?tr('Текущий эпизод'):firstAvailable?tr('Бесплатно'):tr('После завершения первого сезона')}</small></div><span aria-hidden="true">{firstAvailable?(firstCompleted?'✓':'›'):'⌑'}</span></article>
- {firstCompleted&&<button className="lumi-reread-action" type="button" disabled={busy||firstUncertain} onClick={()=>setMode('replay-premiere')}>{tr('Перечитать — Эпизод {0}',1)} ↻</button>}
- <article className={`lumi-episode${secondAvailable?'':' lumi-episode--locked'}`} data-episode-id={continuation.id} data-state={secondState} {...rowAction(secondAvailable,secondUncertain,()=>void launchSecond().catch(()=>undefined))} aria-label={secondAvailable?tr('Эпизод {0}: {1}. {2}',2,continuationText.title,secondLabel):undefined}><span className="lumi-episode__number">02</span><div><strong>{continuationText.title}</strong><small>{secondLabel}</small></div><span aria-hidden="true">{secondAvailable?(secondCompleted?'✓':'›'):'⌑'}</span></article>
- {secondCompleted&&secondAccessible&&<button className="lumi-reread-action" type="button" disabled={busy||secondUncertain} onClick={()=>setMode('replay-continuation')}>{tr('Перечитать — Эпизод {0}',2)} ↻</button>}
+ <EpisodeRow number={1} episodeId={premiere.id} title={title} state={firstState} locked={!firstAvailable}
+   label={firstCompleted?tr('Завершён'):first?.status==='ready'?tr('Текущий эпизод'):firstAvailable?tr('Бесплатно'):tr('После завершения первого сезона')}
+   actionLabel={firstCompleted?tr('Открыть финал'):first?.status==='eligible'?tr('Начать'):tr('Продолжить')}
+   disabled={busy||firstUncertain} onOpen={firstAvailable?launchFirst:undefined}
+   onReplay={firstCompleted?()=>setMode('replay-premiere'):undefined}/>
+ <EpisodeRow number={2} episodeId={continuation.id} title={continuationText.title} state={secondState} locked={!secondAvailable}
+   label={secondLabel} disabled={busy||secondUncertain}
+   onOpen={secondAvailable?()=>void launchSecond().catch(()=>undefined):undefined}
+   onReplay={secondCompleted&&secondAccessible?()=>setMode('replay-continuation'):undefined}/>
  {thirdError&&frozenSecond&&<div role="alert"><p>{tr('Не удалось загрузить историю.')}</p><button className="lumi-reread-action" type="button" disabled={busy} onClick={()=>void performThird()}>{tr('Проверить доступ')}</button></div>}
- {thirdPublished&&<article className={`lumi-episode${thirdAccessible?'':' lumi-episode--locked'}`} data-episode-id={thirdEpisode.id} data-state={thirdState} {...rowAction(thirdAccessible,thirdUncertain,()=>void launchThird().catch(()=>undefined))} aria-label={thirdAccessible?tr('Эпизод {0}: {1}. {2}',3,thirdText.title,thirdLabel):undefined}><span className="lumi-episode__number">03</span><div><strong>{thirdText.title}</strong><small>{thirdLabel}</small></div><span aria-hidden="true">{thirdAccessible?(thirdCompleted?'✓':'›'):'⌑'}</span></article>}
- {thirdCompleted&&thirdAccessible&&<button className="lumi-reread-action" type="button" disabled={busy||thirdUncertain} onClick={()=>setMode('replay-third')}>{tr('Перечитать — Эпизод {0}',3)} ↻</button>}
+ {thirdPublished&&<EpisodeRow number={3} episodeId={thirdEpisode.id} title={thirdText.title} state={thirdState} locked={!thirdAccessible}
+   label={thirdLabel} disabled={busy||thirdUncertain}
+   onOpen={thirdAccessible?()=>void launchThird().catch(()=>undefined):undefined}
+   onReplay={thirdCompleted&&thirdAccessible?()=>setMode('replay-third'):undefined}/>}
  <UpcomingSeasonEpisodes storyId={STORY} published={thirdPublished?3:2}/></section></main>;
 }

@@ -1,3 +1,4 @@
+import { EpisodeRow, SeasonHeader, type EpisodeState } from './SeasonLayout';
 import { tr, useLanguage } from '../../i18n/language';
 import {episodeTextVariant} from '../../i18n/episodeVariants';
 import { localizedStory } from '../../i18n/catalog';
@@ -27,22 +28,12 @@ type SeasonScreenProps = {
   season2InitData?:string;
   onOpenRecap?(episodeId: string): void;
   onReread?(): void;
+  verifiedIds?: ReadonlySet<string>;
+  onReplayEpisode?(episodeId: string): void;
   onBack(): void;
 };
 
-type EpisodeState = 'completed' | 'current' | 'available' | 'locked' | 'paid' | 'planned';
-
-function EpisodeIcon({ state, selectable }: { state: EpisodeState; selectable: boolean }) {
-  return <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-    {selectable ? <path d="m9 6 6 6-6 6"/> :
-      state === 'completed' ? <path d="m5 12 4 4L19 6"/> :
-      state === 'current' || state === 'available' ? <><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1zm0 0v15"/></> :
-      state === 'planned' ? <><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></> :
-      <><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></>}
-  </svg>;
-}
-
-export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, continuationAvailable=true, whiteNoiseE3Available=false, whiteNoiseE4Available=false, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, onBack }: SeasonScreenProps) {
+export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpisodeId, episodeCompleted = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, continuationAvailable=true, whiteNoiseE3Available=false, whiteNoiseE4Available=false, onPlay, onOpenSeason2, season2InitData, onOpenRecap, onReread, verifiedIds, onReplayEpisode, onBack }: SeasonScreenProps) {
   const language = useLanguage();
   const story = localizedStory(getStoryCatalogEntry(storyId), language);
   const runtime = getStoryRuntime(storyId);
@@ -76,11 +67,7 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
 
   return (
     <main className="lumi-season" data-story-id={storyId} data-can-reread={Boolean(onReread)}>
-      <header className="lumi-topbar lumi-season__topbar">
-        <button className="lumi-icon-button" type="button" onClick={onBack} aria-label={tr("Назад")}>‹</button>
-        <strong>LUMI</strong>
-        <StoryShareControl storyId={storyId} />
-      </header>
+      <SeasonHeader onBack={onBack}><StoryShareControl storyId={storyId} /></SeasonHeader>
       <section className="lumi-season__hero">
         {hasPlannedSeason2(storyId)?<PlannedSeason2/>:onOpenSeason2&&season2InitData&&<Season2Gate key={`${storyId}:${activeEpisodeId}:${episodeCompleted}:${season2InitData}`} storyId={storyId} initData={season2InitData} onOpen={onOpenSeason2}/>}
         <div className="lumi-season__feature">
@@ -123,28 +110,15 @@ export function SeasonScreen({ storyId = 'last-online', hasProgress, currentEpis
             if (recap && episodeId) onOpenRecap?.(episodeId);
             else if (playable) onPlay();
           };
-          return (
-          <article
-            className={`lumi-episode${locked ? ' lumi-episode--locked' : ''}`}
-            key={number}
-            data-state={state}
-            data-episode-id={(hiddenContinuation&&episodeId==='white-noise-s1-e2'||hiddenE3&&episodeId==='white-noise-s1-e3'||hiddenE4&&episodeId==='white-noise-s1-e4')?undefined:episodeId}
-            data-release-at={state==='planned'?upcomingRelease(storyId,1,episodeNumber)?.at:undefined}
-            role={selectable ? 'button' : undefined}
-            tabIndex={selectable ? 0 : undefined}
-            aria-label={selectable ? tr("Эпизод {0}: {1}. {2}",episodeNumber,title,recap ? tr("Краткая сводка") : hasProgress ? tr("Продолжить") : tr("Начать")) : undefined}
-            onClick={activate}
-            onKeyDown={event => {
-              if (!selectable || (event.key !== 'Enter' && event.key !== ' ')) return;
-              event.preventDefault();
-              activate();
-            }}
-          >
-            <span className="lumi-episode__number">{number}</span>
-            <div><strong>{title}</strong><small>{state==='completed' && onOpenRecap ? tr("{0} · Краткая сводка",label) : label}</small></div>
-            <span className="lumi-episode__icon"><EpisodeIcon state={state} selectable={selectable}/></span>
-          </article>
-          );
+          return <EpisodeRow key={number} number={episodeNumber} title={title} state={state} locked={locked}
+            episodeId={(hiddenContinuation&&episodeId==='white-noise-s1-e2'||hiddenE3&&episodeId==='white-noise-s1-e3'||hiddenE4&&episodeId==='white-noise-s1-e4')?undefined:episodeId}
+            releaseAt={state==='planned'?upcomingRelease(storyId,1,episodeNumber)?.at:undefined}
+            label={recap ? tr("{0} · Краткая сводка",label) : label}
+            actionLabel={recap ? tr("Краткая сводка") : hasProgress ? tr("Продолжить") : tr("Начать")}
+            onOpen={selectable ? activate : undefined}
+            onReplay={state==='completed' && episodeId && verifiedIds?.has(episodeId) && onReplayEpisode
+              ? () => onReplayEpisode(episodeId) : undefined}
+          />;
         })}
       </section>
       <div className="lumi-season__notice"><ChapterSubscription storyId={storyId}/></div>

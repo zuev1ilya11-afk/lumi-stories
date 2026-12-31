@@ -51,3 +51,60 @@ for(const width of [320,390])test('E5 power signed fourth choice, exact completi
  await expect(stage).toHaveAttribute('data-scene-id','br2e5_options');await expect(stage.locator('[data-replay-choice="locked"]')).toHaveCount(3);await page.screenshot({path:info.outputPath('E5-power-replay-'+width+'.png')});
  await page.getByRole('button',{name:'Выйти из перечитывания'}).click();expect(h.canonical()).toBe(stored);expect(h.actions).toHaveLength(writes);expect(h.oldWrites).toEqual([]);expect(h.invoices).toEqual([]);expect(h.store.saves).toEqual([]);expect(h.frozen()).toBe(true);
 });
+
+// The reply may scroll with the answers, but the artwork and header stay put.
+for (const width of [320, 390]) for (const lang of ['ru', 'en', 'de', 'ko']) {
+  test(`E5 decision sheet ${width} ${lang}`, async ({ page }) => {
+    await page.addInitScript(({ width, lang }) => {
+      localStorage.setItem('lumi:language', lang);
+      document.addEventListener('DOMContentLoaded', () => {
+        const css = document.documentElement.style;
+        css.setProperty('--tg-safe-area-inset-top', width === 320 ? '20px' : '47px');
+        css.setProperty('--tg-content-safe-area-inset-top', '44px');
+        css.setProperty('--tg-safe-area-inset-bottom', width === 320 ? '0px' : '34px');
+      });
+    }, { width, lang });
+    const h = await setup(page, width, { e5AtOptions: true, relationship: 'adrian' });
+    await expect(h.row).toHaveAttribute('data-state', 'current');
+    await h.row.click();
+    const stage = page.locator('[data-testid="story-stage"]');
+    await expect(stage).toHaveAttribute('data-scene-id', 'br2e5_options');
+    await expect(page.locator('html')).toHaveAttribute('lang', lang);
+    const camera = stage.locator('.lumi-camera');
+    const before = (await camera.boundingBox())!;
+    expect(before.height).toBeGreaterThan(width);
+    await stage.locator('.lumi-dialogue__advance').click();
+    const block = stage.locator('.lumi-story__content');
+    const options = block.locator('.lumi-choice');
+    await expect(options).toHaveCount(4);
+    await expect(block.locator('.lumi-dialogue + .lumi-choices')).toHaveCount(1);
+    const head = (await stage.locator('.lumi-story__topbar').boundingBox())!;
+    const sheet = (await block.boundingBox())!;
+    const question = (await block.locator('.lumi-dialogue').boundingBox())!;
+    expect(sheet.y).toBeGreaterThanOrEqual(head.y + head.height);
+    expect(sheet.y + sheet.height).toBeLessThanOrEqual(width === 320 ? 568 : 810);
+    expect(sheet.width).toBeGreaterThan(width * .85);
+    expect(question.y).toBeGreaterThanOrEqual(sheet.y);
+    expect((await options.first().boundingBox())!.y).toBeGreaterThanOrEqual(question.y + question.height);
+    expect(await block.evaluate(el => el.scrollWidth <= el.clientWidth + 1 && el.scrollTop === 0)).toBe(true);
+    if (width === 320) await expect(block).toHaveAttribute('data-more', '');
+    for (const button of await options.all()) {
+      await button.scrollIntoViewIfNeeded();
+      const box = (await button.boundingBox())!;
+      expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(44);
+      expect(box.y).toBeGreaterThanOrEqual(sheet.y - 1);
+      expect(box.y + box.height).toBeLessThanOrEqual(sheet.y + sheet.height + 1);
+      await button.click({ trial: true });
+      expect(await camera.boundingBox()).toEqual(before);
+    }
+    await block.evaluate(el => { el.scrollTop = el.scrollHeight; });
+    await expect(block).not.toHaveAttribute('data-more', '');
+    expect(await block.evaluate(el => el.scrollHeight - el.clientHeight - el.scrollTop)).toBeLessThanOrEqual(1);
+    await options.last().click();
+    await expect(stage).toHaveAttribute('data-scene-id', 'br2e5_power_claim');
+    expect(h.actions.at(-1)?.choiceId).toBe('br2e5_take_power');
+    expect(await block.evaluate(el => el.scrollTop)).toBe(0);
+    expect(h.invoices).toEqual([]);
+    expect(h.oldWrites).toEqual([]);
+  });
+}

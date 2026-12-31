@@ -5,9 +5,9 @@ import type {StoryRuntime} from '../../story/stories';
 import {tr,useLanguage} from '../../i18n/language';
 import {StoryScreen} from './StoryScreen';
 
-export function RereadScreen({story,canonical,origin,onExit}:{story:StoryRuntime;canonical:ProgressState;origin?:ProgressState;onExit():void}){
+export function RereadScreen({story,canonical,origin,startEpisodeId,onExit}:{story:StoryRuntime;canonical:ProgressState;origin?:ProgressState;startEpisodeId?:string;onExit():void}){
   useLanguage();
-  const [session]=useState(()=>{try{return createRereadSession(story,canonical,origin);}catch{return null;}});
+  const [session]=useState(()=>{try{return createRereadSession(story,canonical,origin,startEpisodeId);}catch{return null;}});
   const [progress,setProgress]=useState(session?.machine.current());
   const [acknowledged,acknowledge]=useState(false);
   if(!session||!progress||session.limited&&!acknowledged)return <main className="lumi-season" data-reread-blocked={!session} data-reread-limited={Boolean(session?.limited)}>

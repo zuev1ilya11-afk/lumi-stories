@@ -1,5 +1,5 @@
 import { tr, useLanguage } from './i18n/language';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { trackEvent } from './analytics/events';
 import { EpisodeRecap } from './features/shell/EpisodeRecap';
 import { Season2Screen } from './features/shell/Season2Screen';
@@ -20,7 +20,7 @@ import { BookOpening, bookOpenDuration, StartScreen, type OpeningBook } from './
 import { AdminAnalyticsScreen } from './features/shell/AdminAnalyticsScreen';
 import { StoryScreen } from './features/story/StoryScreen';
 import { RereadScreen } from './features/story/RereadScreen';
-import { completedEpisodes } from './progress/reread';
+import { completedEpisodes, createRereadSession } from './progress/reread';
 import { useProgress } from './progress/useProgress';
 import { isCompleted, recentStory, type ReaderProgress } from './progress/readerProgress';
 import { createProgressMachine, progressFromDto, type ProgressState } from './progress/model';
@@ -83,7 +83,22 @@ function StoryFrame(props: StoryFrameProps) {
   );
 
   const canReread = !savedContinuationClosed && (props.status === undefined || props.status === 'ready') && completedEpisodes(story, props.progress).length > 0;
-  function openReread() { if (canReread) setScreen('reread'); }
+  const [rereadEpisodeId, setRereadEpisodeId] = useState<string>();
+  const verifiedIds = useMemo(() => {
+    if (!canReread || screen !== 'season') return undefined;
+    try {
+      return new Set(createRereadSession(story, props.progress).episodes.map(e => e.id));
+    } catch {
+      // Keep the existing whole-season recovery notice available for legacy saves.
+      return undefined;
+    }
+  }, [canReread, screen, story, props.progress]);
+  function openReread(episodeId?: string) {
+    if (!canReread || (episodeId !== undefined && !verifiedIds?.has(episodeId))) return;
+    setRereadEpisodeId(episodeId);
+    setScreen('reread');
+  }
+  const rereadFromStart = canReread ? () => openReread() : undefined;
 
   function openSavedEpisode() {
     setScreen('story');
@@ -129,7 +144,7 @@ function StoryFrame(props: StoryFrameProps) {
     setScreen('recap');
   }
 
-  if (screen === 'reread' && canReread) return <RereadScreen story={story} canonical={props.progress} onExit={() => setScreen('season')} />;
+  if (screen === 'reread' && canReread) return <RereadScreen story={story} canonical={props.progress} startEpisodeId={rereadEpisodeId} onExit={() => setScreen('season')} />;
   if (screen === 'admin' && props.adminInitData) return <AdminAnalyticsScreen initData={props.adminInitData} onBack={()=>{setStartTab('settings');setScreen('start');}} />;
   if (screen === 'start') return <StartScreen
     initialTab={startTab}
@@ -168,13 +183,15 @@ function StoryFrame(props: StoryFrameProps) {
     onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
     onOpenRecap={openRecap}
-    onReread={canReread ? openReread : undefined}
+    onReread={rereadFromStart}
+    verifiedIds={verifiedIds}
+    onReplayEpisode={verifiedIds ? openReread : undefined}
     onBack={() => { setStartTab('stories'); setScreen('start'); }}
   />;
   if (screen === 'recap' && recapEpisodeId) return <EpisodeRecap
     episodeId={recapEpisodeId}
     rewindPriceStars={props.episodeRewindPriceStars}
-    onReread={canReread ? openReread : undefined}
+    onReread={rereadFromStart}
     rewindUnavailable={props.storyId==='white-noise'&&episode.id!=='white-noise-s1-e1'}
     onRewindComplete={props.onRewindComplete && !(props.storyId==='white-noise'&&episode.id!=='white-noise-s1-e1') ? async (episodeId) => {
       await props.onRewindComplete?.(episodeId);

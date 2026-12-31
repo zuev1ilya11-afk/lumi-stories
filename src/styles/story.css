@@ -42,7 +42,7 @@
 .lumi-story__topbar small { letter-spacing: .15em; font-size: .61rem; color: #ead2ef; }
 .lumi-stage-tap { position: absolute; inset: 80px 0 32%; z-index: 4; border: 0; background: none; cursor: pointer; }
 .lumi-story__content { z-index: 5; margin-top: auto; padding-bottom: 0; width: 100%; }
-.lumi-dialogue { position: relative; padding: 16px 17px 10px; border-radius: 20px; border: 1px solid #f0d5f028; border-top-color: #e6b2ff70; background: linear-gradient(135deg, #1c1628f0, #100e19f5); box-shadow: 0 16px 42px #0005; backdrop-filter: blur(16px); animation: lumi-dialogue-rise .23s ease-out; min-height: 155px; max-height: 34dvh; display: flex; flex-direction: column; transition: min-height .2s ease; }
+:is(.lumi-dialogue, .lumi-choice-panel) { position: relative; padding: 16px 17px 10px; border-radius: 20px; border: 1px solid #f0d5f028; border-top-color: #e6b2ff70; background: linear-gradient(135deg, #1c1628f0, #100e19f5); box-shadow: 0 16px 42px #0005; backdrop-filter: blur(16px); animation: lumi-dialogue-rise .23s ease-out; min-height: 155px; max-height: 34dvh; display: flex; flex-direction: column; transition: min-height .2s ease; }
 .lumi-dialogue__speaker { position: absolute; top: -14px; left: 17px; padding: 5px 13px; border-radius: 7px; background: #e5c4e7; color: #2d193a; box-shadow: 0 4px 18px #0004; font: 650 .73rem/1.2 system-ui; letter-spacing: .03em; }
 .lumi-dialogue__copy { max-height: none; overflow-y: auto; scrollbar-width: thin; flex: 1; cursor: pointer; }
 .lumi-dialogue p, .lumi-dialogue--narrative p { margin: 5px 0 6px; font: 400 clamp(.94rem, 3.9vw, 1.07rem)/1.55 Georgia, serif; color: #f8eff8; overflow-wrap: anywhere; }
@@ -107,7 +107,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 .lumi-story[data-story-id="house-of-black-roses"] .lumi-story__shade {
   background: linear-gradient(180deg, #08070b50 0%, transparent 18%, transparent 62%, #100d0e 96%);
 }
-.lumi-story[data-story-id="house-of-black-roses"] .lumi-dialogue {
+.lumi-story[data-story-id="house-of-black-roses"] :is(.lumi-dialogue, .lumi-choice-panel) {
   max-height: 40dvh;
   border-color: #9f7aa038;
   border-top-color: #c6a4bd70;
@@ -166,7 +166,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 .lumi-auto-reading::before { content: ""; display: block; width: 0; height: 0; border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 6px solid currentColor; }
 .lumi-auto-reading[aria-pressed="true"]::before { width: 6px; height: 8px; border: 0; border-inline: 2px solid currentColor; }
 .lumi-auto-reading[aria-pressed="true"] { background: #6b4c85; border-color: #e8c5ef; }
-.lumi-story[data-calm="true"] .lumi-camera, .lumi-story[data-calm="true"] .lumi-framing, .lumi-story[data-calm="true"] .lumi-ambient, .lumi-story[data-calm="true"] .lumi-actor, .lumi-story[data-calm="true"] .lumi-actor img, .lumi-story[data-calm="true"] .lumi-story__backdrop, .lumi-story[data-calm="true"] .lumi-dialogue, .lumi-story[data-calm="true"] .lumi-beat-progress i, .lumi-chat-stage[data-calm="true"] * { animation: none !important; transition: none !important; }
+.lumi-story[data-calm="true"] .lumi-camera, .lumi-story[data-calm="true"] .lumi-framing, .lumi-story[data-calm="true"] .lumi-ambient, .lumi-story[data-calm="true"] .lumi-actor, .lumi-story[data-calm="true"] .lumi-actor img, .lumi-story[data-calm="true"] .lumi-story__backdrop, .lumi-story[data-calm="true"] :is(.lumi-dialogue, .lumi-choice-panel), .lumi-story[data-calm="true"] .lumi-beat-progress i, .lumi-chat-stage[data-calm="true"] * { animation: none !important; transition: none !important; }
 .lumi-story[data-calm="true"] .lumi-cinematic-effect { display: none; }
 .lumi-story[data-calm="true"] .lumi-story__backdrop.is-loaded, .lumi-story[data-calm="true"] .lumi-actor img.is-loaded { opacity: 1; }
 
@@ -277,7 +277,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 
 /* Midnight Pulse: restrained pink/violet stage movement; no distortion of faces. */
 .lumi-story[data-story-id="midnight-pulse"] { background: #100a16; }
-.lumi-story[data-story-id="midnight-pulse"] .lumi-dialogue { border-color: #b886b459; background: #170f22eb; }
+.lumi-story[data-story-id="midnight-pulse"] :is(.lumi-dialogue, .lumi-choice-panel) { border-color: #b886b459; background: #170f22eb; }
 /* Longer revised narrative beats can grow on short phones without clipping text. */
 @media (max-height:650px) { .lumi-story[data-story-id="midnight-pulse"] .lumi-dialogue { max-height: 44dvh; } }
 .lumi-story[data-story-id="midnight-pulse"] .lumi-dialogue__speaker { color: #33152b; background: #efb4d2; }
@@ -548,7 +548,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 .lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]{object-fit:contain;object-position:center top;background-color:#110e19;}
 .lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:44%;transform:none;}
 .lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-camera{transform:none;animation:none;}
-@media(max-height:650px){.lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:58%;}.lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-dialogue{min-height:90px;max-height:22dvh;padding-block:8px 2px;}.lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-dialogue__footer{min-height:28px;}}
+@media(max-height:650px){.lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:58%;}.lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) :is(.lumi-dialogue, .lumi-choice-panel){min-height:90px;max-height:22dvh;padding-block:8px 2px;}.lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-scene-id="br2e5_options"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/options-unresolved-v2-approved-r1.webp"]) .lumi-dialogue__footer{min-height:28px;}}
 .lumi-story[data-scene-id="br2e5_release_all"][data-beat-index="1"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/release-mirror-empty-v2-approved-r1.webp"]{object-fit:contain;object-position:center top;background-color:#110e19;}
 .lumi-story[data-scene-id="br2e5_release_all"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/release-mirror-empty-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:24%;transform:none;}
 .lumi-story[data-scene-id="br2e5_release_all"][data-beat-index="1"]:has(.lumi-story__backdrop[src$="/release-mirror-empty-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-camera{transform:none;animation:none;}
@@ -694,7 +694,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @media(max-height:650px){.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:42%;}}
 .lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:46%;}
 .lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:50%;}
-@media(max-height:650px){.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:59%;}.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:62%;}.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-dialogue{min-height:90px;max-height:22dvh;padding-block:8px 2px;}.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-dialogue__footer{min-height:28px;}}
+@media(max-height:650px){.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:59%;}.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:62%;}.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) :is(.lumi-dialogue, .lumi-choice-panel){min-height:90px;max-height:22dvh;padding-block:8px 2px;}.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-scene-id="br2e5_epilogue_adrian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d02-adrian-bookstore-choice-approved-r1.webp"]) .lumi-dialogue__footer{min-height:28px;}}
 .lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]{object-fit:contain;object-position:center top;background-color:#110e19;}
 .lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:31%;transform:none;}
 .lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-camera{transform:none;animation:none;}
@@ -703,7 +703,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @media(max-height:650px){.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:42%;}}
 .lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:46%;}
 .lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:50%;}
-@media(max-height:650px){.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:59%;}.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:62%;}.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-dialogue{min-height:90px;max-height:22dvh;padding-block:8px 2px;}.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-dialogue__footer{min-height:28px;}}
+@media(max-height:650px){.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:59%;}.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:62%;}.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) :is(.lumi-dialogue, .lumi-choice-panel){min-height:90px;max-height:22dvh;padding-block:8px 2px;}.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-scene-id="br2e5_epilogue_lucian_romance"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/d04-lucian-market-choice-v2-approved-r1.webp"]) .lumi-dialogue__footer{min-height:28px;}}
 .lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]{object-fit:contain;object-position:center top;background-color:#110e19;}
 .lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:31%;transform:none;}
 .lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-camera{transform:none;animation:none;}
@@ -712,7 +712,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @media(max-height:650px){.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:42%;}}
 .lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:46%;}
 .lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:50%;}
-@media(max-height:650px){.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:59%;}.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:62%;}.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-dialogue{min-height:90px;max-height:22dvh;padding-block:8px 2px;}.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-dialogue__footer{min-height:28px;}}
+@media(max-height:650px){.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:59%;}.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"][data-translation="reviewed"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:62%;}.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) :is(.lumi-dialogue, .lumi-choice-panel){min-height:90px;max-height:22dvh;padding-block:8px 2px;}.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-scene-id="br2e5_witness_choice"][data-beat-index="0"]:has(.lumi-story__backdrop[src$="/a08-witness-choice-approved-r1.webp"]) .lumi-dialogue__footer{min-height:28px;}}
 .lumi-story[data-scene-id="br2e5_enter"][data-beat-index="2"] .lumi-stage-layers[data-cg="true"] .lumi-story__backdrop[src$="/b02-first-chime-dark-gallery-approved-r1.webp"]{object-fit:contain;object-position:center top;background-color:#110e19;}
 .lumi-story[data-scene-id="br2e5_enter"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/b02-first-chime-dark-gallery-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:31%;transform:none;}
 .lumi-story[data-scene-id="br2e5_enter"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/b02-first-chime-dark-gallery-approved-r1.webp"]) .lumi-stage-layers[data-cg="true"] .lumi-camera{transform:none;animation:none;}
@@ -2965,3 +2965,215 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @media(max-height:650px){.lumi-story[data-story-id="white-noise"][data-scene-id="wn4_friend_c"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/WN-E4-friend-c-2-approved.webp"]:not(.lumi-art-previous)) .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:35%;}.lumi-story[data-story-id="white-noise"][data-scene-id="wn4_friend_c"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/WN-E4-friend-c-2-approved.webp"]:not(.lumi-art-previous)) .lumi-dialogue{min-height:124px;max-height:30dvh;padding-block:8px 2px;}.lumi-story[data-story-id="white-noise"][data-scene-id="wn4_friend_c"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/WN-E4-friend-c-2-approved.webp"]:not(.lumi-art-previous)) .lumi-dialogue p{line-height:1.35;margin-block:0;}.lumi-story[data-story-id="white-noise"][data-scene-id="wn4_friend_c"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/WN-E4-friend-c-2-approved.webp"]:not(.lumi-art-previous)) .lumi-dialogue__footer{min-height:28px;}}
 @media(max-height:650px){.lumi-story[data-story-id="white-noise"][data-scene-id="wn4_friend_c"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/WN-E4-friend-c-2-approved.webp"]:not(.lumi-art-previous))[data-translation="reviewed"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:40%;}}
 @media(min-height:651px){.lumi-story[data-story-id="white-noise"][data-scene-id="wn4_friend_c"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/WN-E4-friend-c-2-approved.webp"]:not(.lumi-art-previous))[data-translation="original"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:29%;}.lumi-story[data-story-id="white-noise"][data-scene-id="wn4_friend_c"][data-beat-index="2"]:has(.lumi-story__backdrop[src$="/WN-E4-friend-c-2-approved.webp"]:not(.lumi-art-previous))[data-translation="reviewed"] .lumi-stage-layers[data-cg="true"] .lumi-framing{bottom:32%;}}
+
+/* Keep the movie plane fixed. The soft surround is outside the authored camera
+   so the original still, cutaway, cast and foreground keep their own geometry. */
+.lumi-story {
+  --viewport: var(--tg-viewport-stable-height, 100dvh);
+  --shot-top: max(76px + var(--lumi-safe-top), var(--reader-head, 0px));
+  --copy-space: var(--episode-panel, clamp(158px, 24dvh, 248px));
+  --reader-bottom: calc(16px + var(--lumi-safe-bottom));
+  --shot-bottom: calc(var(--reader-bottom) + var(--copy-space) + 10px);
+  --glass: 20 15 31;
+}
+.lumi-story[data-story-id="house-of-black-roses"] { --glass: 24 16 24; }
+.lumi-story[data-story-id="midnight-pulse"] { --glass: 25 14 37; }
+/* The finale has long passages even between two consecutive stills. */
+.lumi-story[data-scene-id^="br2e5_"] { --episode-panel: clamp(203px, 27.5dvh, 260px); }
+.lumi-art-fill {
+  position: absolute;
+  inset: var(--lumi-safe-top) 0 0;
+  background: center 32% / cover no-repeat;
+  filter: blur(13px) brightness(.74);
+  transform: scale(1.09);
+  pointer-events: none;
+}
+.lumi-stage-layers[data-cg="true"] .lumi-story__backdrop { background-color: transparent !important; }
+.lumi-stage-layers[data-cg="true"] .lumi-story__shade {
+  background: linear-gradient(to bottom, #0b0911ee var(--lumi-safe-top), #0b091180 calc(var(--shot-top) - 24px), transparent calc(var(--shot-top) + 20px));
+}
+
+.lumi-stage-layers[data-cg="true"] .lumi-art-previous:has(+ .is-loaded) { opacity: 0; }
+.lumi-story[data-calm="false"] .lumi-stage-layers[data-cg="true"] .lumi-art-previous { transition: opacity .4s ease; }
+
+/* Full-frame sequences share a single image slot across languages and beats.
+   Leave the position, motion and clip of the individual shots intact. */
+.lumi-stage-layers[data-full-frame="true"] .lumi-framing {
+  height: max(1px, 100% - var(--shot-top) - var(--shot-bottom));
+}
+.lumi-stage-layers[data-full-frame="true"] .lumi-story__backdrop { object-fit: contain; }
+.lumi-story:is([data-scene-id^="br2e5_"],[data-scene-id^="s2e2_"]) .lumi-stage-layers[data-full-frame="true"] .lumi-story__backdrop {
+  width: auto; max-width: 100%; margin-inline: auto;
+}
+.lumi-story[data-story-id] :is(.lumi-dialogue, .lumi-choice-panel) {
+  background: linear-gradient(155deg, rgb(var(--glass) / .64), rgb(10 8 17 / .72));
+  backdrop-filter: blur(1.5px);
+  -webkit-backdrop-filter: blur(1.5px);
+}
+.lumi-story .lumi-dialogue p {
+  color: #fff7fb;
+  margin-block: 1px;
+  line-height: 1.47;
+  text-shadow: 0 1px 2px #000b;
+}
+.lumi-dialogue__copy { min-height: 0; scrollbar-width: thin; }
+.lumi-dialogue__copy::-webkit-scrollbar { display: block; width: 3px; }
+.lumi-dialogue__copy::-webkit-scrollbar-thumb { background: #ede0fc75; border-radius: 3px; }
+.lumi-dialogue__footer { flex-shrink: 0; }
+.lumi-dialogue__copy[data-more] + .lumi-dialogue__footer .lumi-beat-progress::after,
+.lumi-story__content[data-more] .lumi-beat-progress::after {
+  content: ""; display: block; width: 6px; height: 6px;
+  margin: -7px 0 0 48px; border: solid #ede0fc; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.lumi-dialogue__advance, .lumi-dialogue__footer small { color: #f5edf9; }
+.lumi-story[data-calm="false"] .lumi-text-cursor {
+  opacity: .95; background: #fff4ff;
+  box-shadow: 0 0 5px #f4caffad;
+}
+.lumi-story[data-calm="true"] .lumi-choice { animation: none; opacity: 1; transform: none; }
+.lumi-story .lumi-choice[data-replay-choice="locked"] { opacity: 1; color: #d1c7db; background: #191521eb; }
+/* The question and its answers form a single scrollable sheet. The still
+   stays in the same plane while choices appear and the user scrolls. */
+.lumi-story__content:has(.lumi-choices) {
+  max-height: min(49dvh, 100% - var(--shot-top) - 50px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #e8d6eb85 transparent;
+  scroll-padding-block: 10px;
+  padding-top: 15px;
+  --fade: linear-gradient(transparent, black 14px, black calc(100% - var(--tail, 0px)), transparent 100%);
+  mask-image: var(--fade);
+  -webkit-mask-image: var(--fade);
+}
+.lumi-story__content[data-more] { --tail: 22px; }
+.lumi-story .lumi-story__content .lumi-choice-panel {
+  min-height: 0; max-height: none !important;
+  padding: 12px 10px 10px;
+}
+.lumi-story[data-story-id] .lumi-choice-panel > .lumi-dialogue {
+  position: static; min-height: 0 !important; max-height: none !important;
+  padding: 0 !important; border: 0; box-shadow: none; background: none;
+  backdrop-filter: none; -webkit-backdrop-filter: none; animation: none;
+}
+.lumi-story .lumi-choice-panel .lumi-dialogue__copy {
+  overflow: visible; flex: none; cursor: auto; padding-inline: 3px;
+}
+.lumi-story .lumi-story__content:has(.lumi-choices) .lumi-dialogue__footer { min-height: 20px; padding-inline: 3px; }
+.lumi-story .lumi-story__content:has(.lumi-choices) .lumi-dialogue p { margin-block: 0; }
+.lumi-story .lumi-choices { margin-top: 7px; gap: 6px; grid-template-columns: minmax(0, 1fr); }
+.lumi-story .lumi-choice { padding-block: 6px; min-height: 44px; }
+.lumi-story:has(.lumi-stage-layers[data-full-frame="true"])
+ .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {
+  height: var(--long-panel, var(--copy-space)); min-height: 0;
+  max-height: var(--long-panel, var(--copy-space)) !important;
+  padding-block: 12px 4px;
+}
+@media (max-height:650px) {
+  .lumi-story { --reader-bottom: calc(10px + var(--lumi-safe-bottom)); --copy-space: var(--episode-panel, 29dvh); }
+  .lumi-story[data-scene-id^="br2e5_"] { --episode-panel: 34dvh; }
+  .lumi-story__topbar { padding-top: calc(6px + var(--lumi-safe-top)); }
+  .lumi-story__topbar small { letter-spacing: .045em; }
+  .lumi-story .lumi-dialogue p { line-height: 1.35; margin-block: 0; }
+  .lumi-story .lumi-choice { padding: 4px 10px; }
+  .lumi-story:has(.lumi-stage-layers[data-full-frame="true"]) {
+    --shot-top: max(80px + var(--lumi-safe-top), var(--reader-head, 0px));
+    & .lumi-framing { top: var(--shot-top); }
+    & .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue { padding: 9px 10px 1px; }
+  }
+}
+/* In portrait the still continues behind the glass. Keep cutaways,
+   layered actors and hand-aligned archive scenes on their own framing rules. */
+@media (orientation:portrait) {
+  /* The final question and its lead-in run to ten lines in translation.
+     Reserve the extra lines before typing, without resizing the still. */
+  .lumi-story:is([data-scene-id="br2e5_power_offer"], [data-scene-id="br2e5_options"],
+                 [data-scene-id="br2e5_power_adrian"]) {
+    --long-panel: calc(var(--copy-space) + clamp(0px, 8dvh - 5px, 58px));
+  }
+  .lumi-story .lumi-stage-layers[data-full-frame="true"] .lumi-framing {
+    height: calc(100% - var(--shot-top));
+  }
+  /* These establishing shots need the capsule, three plates and Pixie in view. */
+  .lumi-story:is([data-scene-id="mem_ep1_delivery"],[data-scene-id="wn_birthday"],[data-scene-id="roof"]) {
+    --still-top: max(var(--lumi-safe-top), var(--shot-top) - 80px);
+    --prop: .76;
+    &[data-scene-id="mem_ep1_delivery"] { --still-top: max(var(--lumi-safe-top), var(--shot-top) - 54px); --prop: .73; }
+    &[data-scene-id="roof"] { --prop: .67; }
+    & .lumi-stage-layers[data-full-frame="true"] .lumi-framing {
+      top: var(--still-top);
+      height: min(100% - var(--still-top), (100% - var(--still-top) - var(--reader-bottom) - var(--copy-space) - 5px) / var(--prop));
+    }
+  }
+  .lumi-story[data-scene-id^="br2e5_"] {
+    --film-top: max(var(--lumi-safe-top), var(--shot-top) - 80px);
+    --film-height: min(177.778vw, 924px, var(--viewport) - var(--film-top) - var(--lumi-safe-bottom) - 24px);
+    --headroom: 0px;
+    --clear-height: calc(var(--viewport) - var(--film-top) - var(--headroom) - var(--copy-space) - var(--reader-bottom) - 4px);
+    & .lumi-stage-layers[data-full-frame="true"] .lumi-framing {
+      top: var(--film-top); height: var(--film-height);
+      max-width: calc(var(--film-height) * 9 / 16); margin-inline: auto;
+    }
+    & .lumi-stage-layers[data-full-frame="true"] .lumi-story__backdrop {
+      --still: max(1px, min(var(--film-height) - var(--headroom), var(--clear-height) / var(--detail-edge, .1)));
+      width: min(100%, var(--still) * 9 / 16);
+      height: var(--still); top: var(--headroom);
+    }
+    /* Only the wider stair still has empty masonry to spare at both edges. */
+    &[data-scene-id="br2e5_end_power"][data-beat-index="0"] .lumi-stage-layers[data-full-frame="true"] .lumi-story__backdrop {
+      object-fit: cover; object-position: center;
+    }
+    /* Keep the camera fixed. For these full stills, protect the lower edge of
+       the paper or hand at the indicated fraction of the original height. */
+    &:is([data-scene-id$="_start"],[data-scene-id$="_verify"],[data-scene-id*="_evidence_"],
+         [data-scene-id*="_proof_"],[data-scene-id*="_support_"],[data-scene-id$="_plan"],
+         [data-scene-id$="_witness_close"],[data-scene-id$="_witness_remote"],
+         [data-scene-id$="_power_offer"],[data-scene-id$="_options"],[data-scene-id$="_second"],
+         [data-scene-id$="_power_claim"],[data-scene-id$="_power_return"],[data-scene-id$="_power_first"],
+         [data-scene-id$="_final_gate"],[data-scene-id$="_end_seal"],[data-scene-id$="_end_current"],
+         [data-scene-id$="_end_release"]) { --detail-edge: .79; }
+    &:is([data-scene-id="br2e5_clock"],[data-scene-id="br2e5_seal"],[data-scene-id$="_release_all"],
+         [data-scene-id$="_free_current"],[data-scene-id*="_public_"],[data-scene-id$="_power_cost"],
+         [data-scene-id$="_end_pause"]) { --detail-edge: .91; }
+    &:is([data-scene-id$="_start"],[data-scene-id$="_verify"],[data-scene-id*="_evidence_"],
+         [data-scene-id*="_proof_"],[data-scene-id*="_public_"],[data-scene-id*="_support_"]) {
+      --headroom: max(0px, var(--shot-top) - var(--film-top) - 52px);
+    }
+    &:is([data-scene-id*="_epilogue_"],[data-scene-id$="_after"],[data-scene-id$="_power_witness"],
+         [data-scene-id$="_end_adrian"],[data-scene-id$="_end_lucian"],[data-scene-id$="_end_pause"],
+         [data-scene-id$="_end"],[data-scene-id$="_witness_close"],[data-scene-id$="_enter"],
+         [data-scene-id$="_inside"],[data-scene-id$="_outside"],[data-scene-id$="_echo"]) {
+      --headroom: max(0px, var(--shot-top) - var(--film-top) - 32px);
+    }
+  }
+}
+@media (orientation:landscape) and (max-height:520px) {
+  .lumi-story {
+    min-height: 0; max-width: none;
+    --side: max(12px, env(safe-area-inset-left), env(safe-area-inset-right), var(--tg-safe-area-inset-left, 0px), var(--tg-safe-area-inset-right, 0px));
+    --copy-space: min(41dvh, var(--viewport) - var(--shot-top) - var(--reader-bottom) - 32px);
+    --shot-bottom: var(--reader-bottom);
+    padding-inline: var(--side);
+  }
+  .lumi-story .lumi-stage-layers[data-full-frame="true"] .lumi-framing {
+    top: var(--lumi-safe-top); height: calc(100% - var(--lumi-safe-top));
+  }
+  .lumi-story .lumi-story__content { width: min(100%, 620px); }
+  .lumi-story .lumi-story__content:has(.lumi-choices) { max-height: min(54dvh, 100% - var(--shot-top) - 22px); }
+  .lumi-story .lumi-dialogue { min-height: 0; }
+  .lumi-story .lumi-stage-layers[data-cg="true"] :is(.lumi-story__backdrop, .lumi-cutaway) { object-fit: contain !important; }
+}
+
+/* Match the eight source shots on the three standalone WN decisions. */
+.lumi-story[data-decision-still] {
+  & .lumi-stage-layers .lumi-framing { bottom: 29%; transform: none; }
+  & .lumi-stage-layers .lumi-camera { transform: none !important; animation: none !important; }
+  & .lumi-stage-layers .lumi-story__backdrop {
+    object-fit: contain; object-position: center top; background: #100e1a; animation: none;
+  }
+  &[data-translation="reviewed"] .lumi-stage-layers .lumi-framing { bottom: 32%; }
+  @media (max-height: 650px) {
+    & .lumi-stage-layers .lumi-framing { bottom: 35%; }
+    &[data-translation="reviewed"] .lumi-stage-layers .lumi-framing { bottom: 40%; }
+  }
+}

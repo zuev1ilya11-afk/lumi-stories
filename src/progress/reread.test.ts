@@ -93,3 +93,47 @@ describe('canonical read-only rereading',()=>{
   expect((await verifyReplay(story,saved,chosen,initial)).at).toEqual(saved);
  });
 });
+
+describe('verified S1 chapter entry', () => {
+  it.each(['last-online','house-of-black-roses','midnight-pulse','memory-for-two','white-noise'])(
+    'starts E2 with exactly the E1 state and preserves the saved choices of %s', async id => {
+      const story=getStoryRuntime(id), [,second,third]=story.episodes;
+      const first=await record(story,1);
+      const {saved,chosen}=await record(story,2);
+      const before=structuredClone(saved);
+      const replay=createRereadSession(story,saved,undefined,second.id);
+      expect(replay.machine.current()).toEqual({episodeId:second.id,sceneId:second.startSceneId,storyState:first.saved.storyState});
+      for(let step=0;step<500;step++){
+        const p=replay.machine.current(),scene=getScene(second,p.sceneId);
+        if(scene.kind==='terminal')break;
+        if(!scene.choices?.length){await replay.machine.advance();continue;}
+        const actual=chosen[second.id+':'+scene.id];
+        expect(replay.chosenChoiceId(p)).toBe(actual);
+        for(const alternative of getAvailableChoices(scene,p.storyState).filter(c=>c.id!==actual))
+          await expect(replay.machine.choose(alternative.id)).rejects.toThrow('CANONICAL_CHOICE_LOCKED');
+        await replay.machine.choose(actual);
+      }
+      expect(await replay.machine.nextEpisode()).toEqual(before);
+      expect(saved).toEqual(before);
+      expect(()=>createRereadSession(story,saved,undefined,third.id)).toThrow('CANONICAL_ROUTE_UNRECOVERABLE');
+    }
+  );
+  it('cannot start ambiguous Rose chapters or jump from the verified prefix into them',async()=>{
+    const story=getStoryRuntime('house-of-black-roses');
+    const overrides={gothic_ep4_evidence_choice:'gothic4_release_proof',gothic_ep5_proof_choice:'gothic5_proof_crow'};
+    const {saved}=await record(story,5,overrides);
+    const [,second,third,fourth,fifth]=story.episodes;
+    const reread=createRereadSession(story,saved,undefined,second.id);
+    expect(reread.limited).toBe(true);
+    expect(reread.episodes.at(-1)?.id).toBe(third.id);
+    for(const ep of [fourth,fifth])expect(()=>createRereadSession(story,saved,undefined,ep.id)).toThrow('CANONICAL_ROUTE_UNRECOVERABLE');
+  });
+  it('keeps the existing signed-origin S2 path separate',async()=>{
+    const ep=parseEpisode(premiereRaw);
+    const story:StoryRuntime={id:'last-online',seasonId:'season-2',firstEpisode:ep,episodes:[ep],free:true};
+    const origin={episodeId:ep.id,sceneId:ep.startSceneId,storyState:structuredClone(firstEndings.self.state)};
+    const {saved}=await record(story,1,{},false,origin);
+    expect(()=>createRereadSession(story,saved,origin,ep.id)).toThrow('CANONICAL_ROUTE_UNRECOVERABLE');
+    expect(createRereadSession(story,saved,origin).machine.current()).toEqual(origin);
+  });
+});

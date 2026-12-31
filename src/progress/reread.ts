@@ -103,7 +103,7 @@ function recover(story:StoryRuntime,canonical:ProgressState,initial:ProgressStat
 
 /** Local, canonical replay. Alternative choices can neither mutate the server
  * nor traverse the local graph; even direct machine.choose/advance calls guard. */
-export function createRereadSession(story:StoryRuntime,canonical:ProgressState,origin?:ProgressState){
+export function createRereadSession(story:StoryRuntime,canonical:ProgressState,origin?:ProgressState,startEpisodeId?:string){
   const completed=completedEpisodes(story,canonical);
   if(completed.length===0)throw new Error('NO_COMPLETED_EPISODES');
   // Season two is authoritative and separately initialized by the server, not
@@ -113,13 +113,28 @@ export function createRereadSession(story:StoryRuntime,canonical:ProgressState,o
   const verified=recover(story,canonical,initial,completed.length);
   if(!verified?.length)throw new Error('CANONICAL_ROUTE_UNRECOVERABLE');
   const episodes=completed.slice(0,verified.length);
+  // Only a verified S1 prefix can supply the state at an earlier chapter.
+  // Advance transitions carry state unchanged; only choices have effects.
+  const start=startEpisodeId===undefined?0:episodes.findIndex(e=>e.id===startEpisodeId);
+  if(start<0||(startEpisodeId!==undefined&&story.seasonId!=='season-1'))throw new Error('CANONICAL_ROUTE_UNRECOVERABLE');
+  let entryState=initial.storyState;
+  for(let i=0;i<start;i++){
+    for(const decision of verified[i]){
+      const scene=getScene(episodes[i],decision.sceneId);
+      const choice=getAvailableChoices(scene,entryState).find(c=>c.id===decision.choiceId);
+      if(!choice)throw new Error('CANONICAL_ROUTE_UNRECOVERABLE');
+      entryState=applyChoice(entryState,choice);
+    }
+  }
+  const entry=episodes[start];
   function chosenChoiceId(progress:ProgressState):string|undefined{
     const index=episodes.findIndex(e=>e.id===progress.episodeId);
     return verified![index]?.find(d=>d.sceneId===progress.sceneId)?.choiceId;
   }
   const local=createProgressMachine({
-    episode:story.firstEpisode,episodes,storyId:story.id,seasonId:story.seasonId,
-    initial,save:async dto=>dto,
+    episode:entry,episodes,storyId:story.id,seasonId:story.seasonId,
+    initial:start===0?initial:{episodeId:entry.id,sceneId:entry.startSceneId,storyState:entryState},
+    save:async dto=>dto,
   });
   const machine={...local,
     choose(choiceId:string){

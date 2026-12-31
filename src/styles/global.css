@@ -942,7 +942,19 @@ button { color: inherit; }
 .lumi-season { --season-accent:#f0d39f; --season-halo:rgba(95,75,124,.28); background:radial-gradient(ellipse at 75% 4%,var(--season-halo),transparent 40%),#0e111a; color:#f8f2e8; }
 .lumi-season[data-story-id="house-of-black-roses"] { --season-halo:rgba(103,46,74,.32); }
 .lumi-season[data-story-id="memory-for-two"] { --season-halo:rgba(42,91,112,.36); }
-.lumi-season .lumi-season__topbar { padding:calc(8px + var(--lumi-safe-top)) 16px 5px; gap:9px; }
+/* Keep Telegram chrome outside the scrollport, including when switching seasons. */
+.lumi-season[data-story-id] {
+  height: min(100dvh, var(--tg-viewport-stable-height, 100dvh));
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  border-block: solid transparent;
+  border-block-width: var(--lumi-safe-top) var(--lumi-safe-bottom);
+  padding-left: calc(max(env(safe-area-inset-left, 0px), var(--tg-safe-area-inset-left, 0px)) + var(--tg-content-safe-area-inset-left, 0px));
+  padding-right: calc(max(env(safe-area-inset-right, 0px), var(--tg-safe-area-inset-right, 0px)) + var(--tg-content-safe-area-inset-right, 0px));
+  padding-bottom: 20px;
+}
+.lumi-season .lumi-season__topbar { padding:8px 16px 5px; gap:9px; }
 .lumi-season__topbar > strong { margin-right:auto; font-size:.8rem; font-weight:600; letter-spacing:.25em; color:#c8b69b; }
 .lumi-season__topbar .lumi-icon-button { background:rgba(18,19,29,.72); border-radius:14px; }
 .lumi-season__topbar .lumi-share__trigger--full { width:auto; min-width:0; min-height:44px; padding:0 12px; font-size:.76rem; border-radius:12px; background:rgba(18,19,29,.72); white-space:normal; line-height:1.2; }
@@ -986,8 +998,14 @@ button { color: inherit; }
 .lumi-season .lumi-episode[data-state="current"] small, .lumi-season .lumi-episode[data-state="available"] small, .lumi-season .lumi-episode[data-state="paid"] small { color:#f0d39f; }
 .lumi-season .lumi-episode[data-state="planned"] { background:#151922; border-style:dashed; }
 .lumi-season .lumi-episode[data-state="planned"] strong { color:#b9c1d0; }
+.lumi-episode-pair { display:grid; grid-template-columns:minmax(0,1fr) 86px; }
+.lumi-season .lumi-episode-pair .lumi-episode { border-radius:12px 0 0 12px; border-right:none; padding-right:4px; gap:6px; }
+.lumi-episode-pair .lumi-reread-action {
+  justify-content:center; padding:6px; border-radius:0 12px 12px 0;
+  font-size:.73rem; line-height:1.32; text-align:center; overflow-wrap:anywhere;
+}
 .lumi-season .lumi-episode[role="button"] { cursor:pointer; }
-.lumi-season .lumi-episode[role="button"]:focus-visible { outline:2px solid var(--season-accent); outline-offset:2px; }
+.lumi-episode-pair .lumi-reread-action:focus-visible, .lumi-season .lumi-episode[role="button"]:focus-visible { outline:2px solid var(--season-accent); outline-offset:2px; }
 @media(max-width:350px) {
   .lumi-season__feature { gap:10px; padding:10px; }
   .lumi-season .lumi-season__hero h1 {font-size:1.36rem;}

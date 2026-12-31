@@ -12,7 +12,7 @@ type ChoiceListProps = {
 export function ChoiceList({ choices, disabled, selected, canonicalChoiceId, onChoose }: ChoiceListProps) {
   if (choices.length === 0) return null;
   return (
-    <div className="lumi-choices" aria-label={tr("Выбор")}>
+    <div className="lumi-choices" role="group" aria-label={tr("Выбор")}>
       {choices.map((choice) => {
         const restricted=canonicalChoiceId!==undefined,locked=restricted&&choice.id!==canonicalChoiceId;
         return (
