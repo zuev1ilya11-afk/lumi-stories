@@ -111,7 +111,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
       { number: '02', id: 'white-noise-s1-e2', title: 'Только мы' },
       { number: '03', id: 'white-noise-s1-e3', title: 'Не говори никому' },
       { number: '04', id: 'white-noise-s1-e4', title: 'Цена молчания' },
-      { number: '05', title: 'Точка невозврата' },
+      { number: '05', id: 'white-noise-s1-e5', title: 'Точка невозврата' },
       { number: '06', title: 'Пока не поздно' },
       { number: '07', title: 'Кем я стала' },
     ],

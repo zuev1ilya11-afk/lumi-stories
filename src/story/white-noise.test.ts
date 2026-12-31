@@ -15,7 +15,7 @@ const story=getStoryRuntime('white-noise'),e=story.firstEpisode;
 const zero={junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{}};
 describe('White Noise premiere',()=>{
  it('exposes two published chapters and a season checkout contract',()=>{
-  expect(story.episodes.map(episode=>episode.id)).toEqual(['white-noise-s1-e1','white-noise-s1-e2','white-noise-s1-e3','white-noise-s1-e4']);expect(getStoryCatalogEntry(story.id).episodes.filter(x=>x.id)).toHaveLength(4);
+  expect(story.episodes.map(episode=>episode.id)).toEqual(['white-noise-s1-e1','white-noise-s1-e2','white-noise-s1-e3','white-noise-s1-e4','white-noise-s1-e5']);expect(getStoryCatalogEntry(story.id).episodes.filter(x=>x.id)).toHaveLength(5);
   expect(getStoryCatalogEntry(story.id).episodes).toHaveLength(7);expect(saleReady(story.id,'season-1')).toBe(true);
  });
  it('all 162 distinct routes reach terminal and carry five exact decisions',()=>{

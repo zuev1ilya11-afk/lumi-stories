@@ -28,7 +28,7 @@ export function CinematicStage({ scene, beat, presentation: p, previous, beatInd
   const clip = videoCutaway(episodeId, scene.id, beatIndex, p.cg);
   const cutaway = !calm && !holdMotion ? clip : undefined;
   // Keep the approved video crop and the individually aligned Roses E3/E4, Last Online E3 and White Noise E4 compositions.
-  const fullFrame = Boolean(p.cg && !clip && episodeId !== 'last-online-s2-e3' && episodeId !== 'last-online-s2-e4' && episodeId !== 'white-noise-s1-e4' && episodeId !== 'midnight-pulse-s1-e4' && !/^br2e[34]_/.test(scene.id));
+  const fullFrame = Boolean(p.cg && !clip && episodeId !== 'last-online-s2-e3' && episodeId !== 'last-online-s2-e4' && episodeId !== 'white-noise-s1-e4' && episodeId !== 'white-noise-s1-e5' && episodeId !== 'midnight-pulse-s1-e4' && !/^br2e[34]_/.test(scene.id));
   const loadedShot=useRef<{src:string;motion:ScenePresentation['motion']}|null>(null);
   function restartOnNewArt(src:string){
     setDecodedBackground(src);

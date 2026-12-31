@@ -57,3 +57,11 @@ export function memoryE4Effective(configured:boolean,schemaReady:boolean,memoryE
 export async function memoryE4SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
  try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_memory_e4_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-memory-e4-canonical-v1';}catch{return false;}
 }
+
+// New WN E5 gate remains OFF in stage; only explicit activation can enable it.
+export const WHITE_NOISE_E5_DEFAULT_ENABLED=false;
+export function whiteNoiseE5Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_WHITE_NOISE_E5_ENABLED')??String(WHITE_NOISE_E5_DEFAULT_ENABLED))==='true';}
+export function whiteNoiseE5Effective(configured:boolean,schemaReady:boolean,whiteNoiseE4Enabled:boolean):boolean{return configured&&schemaReady&&whiteNoiseE4Enabled;}
+export async function whiteNoiseE5SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e5_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e5-canonical-v1';}catch{return false;}
+}
