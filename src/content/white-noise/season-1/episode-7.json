@@ -731,7 +731,7 @@
         {
           "text": "Ангелина пришла ближе к вечеру. Рука всё ещё была зафиксирована. Она сама выбрала, где присесть.",
           "presentation": {
-            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-invite0-V2-approved.webp",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-invite0-sling-r1-approved.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -740,7 +740,7 @@
         {
           "text": "Мы посмотрели фотографии. Она не сказала, что простила меня. Но спросила, можно ли сделать снимок стенда на память.",
           "presentation": {
-            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-invite1-V2-approved.webp",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-friend-invite1-sling-r1-approved.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1791,7 +1791,7 @@
           "text": "Я написала Лере, спросила, есть ли время немного пройтись. Потом вышла из дома с камерой. Мне не стало легче сразу.",
           "presentation": {
             "location": "Улица · через несколько дней",
-            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wl1-approved.webp",
+            "cg": "assets/white-noise/ep7/approved/WN-E7-root-wl1-camera-v2-approved.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
