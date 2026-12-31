@@ -27,6 +27,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   pulseE5Available:boolean;
   whiteNoiseE6Available:boolean;
   whiteNoiseE7Available:boolean;
+  memoryE5Available:boolean;
   lastOnlineS2E3Available:boolean;
   lastOnlineS2E4Available:boolean;
   lastOnlineS2E5Available:boolean;
@@ -59,6 +60,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const wnE4ReadyRef=useRef(false);
   const pulseE4ReadyRef=useRef(false);
   const memoryE4ReadyRef=useRef(false);
+  const memoryE5ReadyRef=useRef(false);
   const [pulseE4Available,setPulseE4Available]=useState(false);
   const [memoryE4Available,setMemoryE4Available]=useState(false);
   const wnE5ReadyRef=useRef(false);
@@ -69,6 +71,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const [whiteNoiseE5Available,setWhiteNoiseE5Available]=useState(false);
   const pulseE5ReadyRef=useRef(false);
   const [pulseE5Available,setPulseE5Available]=useState(false);
+  const [memoryE5Available,setMemoryE5Available]=useState(false);
   const [whiteNoiseE4Available,setWhiteNoiseE4Available]=useState(false);
   const [rewindPending,setRewindPending]=useState(false);
   const [pulseE5AncestryRequired,setPulseE5AncestryRequired]=useState(false);
@@ -83,7 +86,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const inFlight = useRef<Promise<void> | null>(null);
   const pendingAnalyticsRef = useRef<{ operation: Operation; episodeId: string; sceneId: string; choiceId?: string } | null>(null);
 
-  function configureAccess(payload: { season1Owned: boolean; season1PriceStars?: number; priceStars?: number; seasonSaleAvailable?:boolean; continuationAvailable?:boolean; whiteNoiseE3Available?:boolean; whiteNoiseE4Available?:boolean; whiteNoiseE5Available?:boolean; whiteNoiseE6Available?:boolean; whiteNoiseE7Available?:boolean; pulseE4Available?:boolean; memoryE4Available?:boolean; pulseE5Available?:boolean; episodeRewindPriceStars?: number }, id:string) {
+  function configureAccess(payload: { season1Owned: boolean; season1PriceStars?: number; priceStars?: number; seasonSaleAvailable?:boolean; continuationAvailable?:boolean; whiteNoiseE3Available?:boolean; whiteNoiseE4Available?:boolean; whiteNoiseE5Available?:boolean; whiteNoiseE6Available?:boolean; whiteNoiseE7Available?:boolean; pulseE4Available?:boolean; memoryE4Available?:boolean; memoryE5Available?:boolean; pulseE5Available?:boolean; episodeRewindPriceStars?: number }, id:string) {
     setSeason1Owned(payload.season1Owned);
     setSeason1PriceStars(payload.season1PriceStars ?? payload.priceStars ?? 149);
     setSeasonSaleAvailable(payload.seasonSaleAvailable!==false);
@@ -92,7 +95,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     const e3Ready=payload.whiteNoiseE3Available===true&&(id!=='white-noise'||ready);wnE3ReadyRef.current=e3Ready;setWhiteNoiseE3Available(e3Ready);
     const e4Ready=payload.whiteNoiseE4Available===true&&e3Ready;wnE4ReadyRef.current=e4Ready;setWhiteNoiseE4Available(e4Ready);
     const pulse4Ready=payload.pulseE4Available===true;pulseE4ReadyRef.current=pulse4Ready;setPulseE4Available(pulse4Ready);
-    const memory4Ready=payload.memoryE4Available===true;memoryE4ReadyRef.current=memory4Ready;setMemoryE4Available(memory4Ready);
+    const memory4Ready=payload.memoryE4Available===true;memoryE4ReadyRef.current=memory4Ready;setMemoryE4Available(memory4Ready);const memory5Ready=memory4Ready&&payload.memoryE5Available===true;memoryE5ReadyRef.current=memory5Ready;setMemoryE5Available(memory5Ready);
     const e5Ready=payload.whiteNoiseE5Available===true&&e4Ready;wnE5ReadyRef.current=e5Ready;setWhiteNoiseE5Available(e5Ready);
     const pulse5Ready=pulse4Ready&&payload.pulseE5Available===true;pulseE5ReadyRef.current=pulse5Ready;setPulseE5Available(pulse5Ready);
     const e6Ready=payload.whiteNoiseE6Available===true&&e5Ready;wnE6ReadyRef.current=e6Ready;setWhiteNoiseE6Available(e6Ready);
@@ -134,7 +137,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     setStoryProgress(undefined);
     setState(null);
     setStatus('loading');
-    continuationReadyRef.current=false;setContinuationAvailable(false);wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);wnE4ReadyRef.current=false;setWhiteNoiseE4Available(false);wnE5ReadyRef.current=false;setWhiteNoiseE5Available(false);wnE6ReadyRef.current=false;setWhiteNoiseE6Available(false);wnE7ReadyRef.current=false;setWhiteNoiseE7Available(false);pulseE4ReadyRef.current=false;setPulseE4Available(false);pulseE5ReadyRef.current=false;setPulseE5Available(false);memoryE4ReadyRef.current=false;setMemoryE4Available(false);setLastOnlineS2E3Available(false);setLastOnlineS2E4Available(false);setLastOnlineS2E5Available(false);
+    continuationReadyRef.current=false;setContinuationAvailable(false);wnE3ReadyRef.current=false;setWhiteNoiseE3Available(false);wnE4ReadyRef.current=false;setWhiteNoiseE4Available(false);wnE5ReadyRef.current=false;setWhiteNoiseE5Available(false);wnE6ReadyRef.current=false;setWhiteNoiseE6Available(false);wnE7ReadyRef.current=false;setWhiteNoiseE7Available(false);pulseE4ReadyRef.current=false;setPulseE4Available(false);pulseE5ReadyRef.current=false;setPulseE5Available(false);memoryE4ReadyRef.current=false;setMemoryE4Available(false);memoryE5ReadyRef.current=false;setMemoryE5Available(false);setLastOnlineS2E3Available(false);setLastOnlineS2E4Available(false);setLastOnlineS2E5Available(false);
     rewindPendingRef.current=false;setRewindPending(false);setPulseE5AncestryRequired(false);
 
     void (async () => {
@@ -163,7 +166,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
           initial,
           save: saveCheckpoint,
         });
-        configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available,whiteNoiseE4Available:story.id==='white-noise'?access.whiteNoiseE4Available:payload.whiteNoiseE4Available,whiteNoiseE5Available:story.id==='white-noise'?access.whiteNoiseE5Available:payload.whiteNoiseE5Available,whiteNoiseE6Available:story.id==='white-noise'?access.whiteNoiseE6Available:payload.whiteNoiseE6Available,whiteNoiseE7Available:story.id==='white-noise'?access.whiteNoiseE7Available:payload.whiteNoiseE7Available,pulseE4Available:story.id==='midnight-pulse'?access.pulseE4Available:payload.pulseE4Available,pulseE5Available:story.id==='midnight-pulse'?access.pulseE5Available:payload.pulseE5Available,memoryE4Available:story.id==='memory-for-two'?access.memoryE4Available:payload.memoryE4Available},story.id);
+        configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available,whiteNoiseE4Available:story.id==='white-noise'?access.whiteNoiseE4Available:payload.whiteNoiseE4Available,whiteNoiseE5Available:story.id==='white-noise'?access.whiteNoiseE5Available:payload.whiteNoiseE5Available,whiteNoiseE6Available:story.id==='white-noise'?access.whiteNoiseE6Available:payload.whiteNoiseE6Available,whiteNoiseE7Available:story.id==='white-noise'?access.whiteNoiseE7Available:payload.whiteNoiseE7Available,pulseE4Available:story.id==='midnight-pulse'?access.pulseE4Available:payload.pulseE4Available,pulseE5Available:story.id==='midnight-pulse'?access.pulseE5Available:payload.pulseE5Available,memoryE4Available:story.id==='memory-for-two'?access.memoryE4Available:payload.memoryE4Available,memoryE5Available:story.id==='memory-for-two'?access.memoryE5Available:payload.memoryE5Available},story.id);
         setAdminAnalytics(payload.adminAnalytics===true);
         setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);setLastOnlineS2E4Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true);setLastOnlineS2E5Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true&&payload.lastOnlineS2E5Available===true);
         setState(initial);
@@ -192,7 +195,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     continuationReadyRef.current=ready;setContinuationAvailable(ready);
     if(story.id==='white-noise'){const e3=payment.whiteNoiseE3Available===true&&ready;wnE3ReadyRef.current=e3;setWhiteNoiseE3Available(e3);const e4=payment.whiteNoiseE4Available===true&&e3;wnE4ReadyRef.current=e4;setWhiteNoiseE4Available(e4);const e5=payment.whiteNoiseE5Available===true&&e4;wnE5ReadyRef.current=e5;setWhiteNoiseE5Available(e5);const e6=payment.whiteNoiseE6Available===true&&e5;wnE6ReadyRef.current=e6;setWhiteNoiseE6Available(e6);const e7=payment.whiteNoiseE7Available===true&&e6;wnE7ReadyRef.current=e7;setWhiteNoiseE7Available(e7);}
     if(story.id==='midnight-pulse'){const pulse4=payment.pulseE4Available===true;pulseE4ReadyRef.current=pulse4;setPulseE4Available(pulse4);const pulse5=pulse4&&payment.pulseE5Available===true;pulseE5ReadyRef.current=pulse5;setPulseE5Available(pulse5);}
-    if(story.id==='memory-for-two'){const memory4=payment.memoryE4Available===true;memoryE4ReadyRef.current=memory4;setMemoryE4Available(memory4);}
+    if(story.id==='memory-for-two'){const memory4=payment.memoryE4Available===true;memoryE4ReadyRef.current=memory4;setMemoryE4Available(memory4);const memory5=memory4&&payment.memoryE5Available===true;memoryE5ReadyRef.current=memory5;setMemoryE5Available(memory5);}
     setEpisodeRewindPriceStars(payment.episodeRewindPriceStars ?? 49);
     return payment.season1Owned&&ready;
   }, [initData, story.id]);
@@ -212,6 +215,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     if(story.id==='white-noise'&&!wnE3ReadyRef.current&&(machine.current().episodeId==='white-noise-s1-e3'||machine.pending()?.episodeId==='white-noise-s1-e3'||(operation==='nextEpisode'&&machine.current().episodeId==='white-noise-s1-e2')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
     if(story.id==='white-noise'&&!wnE4ReadyRef.current&&(machine.current().episodeId==='white-noise-s1-e4'||machine.pending()?.episodeId==='white-noise-s1-e4'||(operation==='nextEpisode'&&machine.current().episodeId==='white-noise-s1-e3')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
     if(story.id==='midnight-pulse'&&!pulseE4ReadyRef.current&&(machine.current().episodeId==='midnight-pulse-s1-e4'||machine.pending()?.episodeId==='midnight-pulse-s1-e4'||(operation==='nextEpisode'&&machine.current().episodeId==='midnight-pulse-s1-e3')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
+    if(story.id==='memory-for-two'&&!memoryE5ReadyRef.current&&(machine.current().episodeId==='memory-for-two-s1-e5'||machine.pending()?.episodeId==='memory-for-two-s1-e5'||(operation==='nextEpisode'&&machine.current().episodeId==='memory-for-two-s1-e4')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
     if(story.id==='memory-for-two'&&!memoryE4ReadyRef.current&&(machine.current().episodeId==='memory-for-two-s1-e4'||machine.pending()?.episodeId==='memory-for-two-s1-e4'||(operation==='nextEpisode'&&machine.current().episodeId==='memory-for-two-s1-e3')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
     if(story.id==='white-noise'&&!wnE5ReadyRef.current&&(machine.current().episodeId==='white-noise-s1-e5'||machine.pending()?.episodeId==='white-noise-s1-e5'||(operation==='nextEpisode'&&machine.current().episodeId==='white-noise-s1-e4')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
     if(story.id==='midnight-pulse'&&(!pulseE5ReadyRef.current||!pulseE4ReadyRef.current)&&(machine.current().episodeId==='midnight-pulse-s1-e5'||machine.pending()?.episodeId==='midnight-pulse-s1-e5'||(operation==='nextEpisode'&&machine.current().episodeId==='midnight-pulse-s1-e4')))return Promise.reject(new Error('CONTINUATION_UNAVAILABLE'));
@@ -255,7 +259,8 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
           if(story.id==='white-noise'&&error instanceof LumiApiError&&error.status===409&&error.message==='WHITE_NOISE_E6_NOT_RELEASED'){wnE6ReadyRef.current=false;setWhiteNoiseE6Available(false);wnE7ReadyRef.current=false;setWhiteNoiseE7Available(false);}
           if(story.id==='white-noise'&&error instanceof LumiApiError&&error.status===409&&error.message==='WHITE_NOISE_E7_NOT_RELEASED'){wnE7ReadyRef.current=false;setWhiteNoiseE7Available(false);}
           if(story.id==='midnight-pulse'&&error instanceof LumiApiError&&error.status===409&&error.message==='PULSE_E4_NOT_RELEASED'){pulseE4ReadyRef.current=false;setPulseE4Available(false);}
-          if(story.id==='memory-for-two'&&error instanceof LumiApiError&&error.status===409&&error.message==='MEMORY_E4_NOT_RELEASED'){memoryE4ReadyRef.current=false;setMemoryE4Available(false);}
+          if(story.id==='memory-for-two'&&error instanceof LumiApiError&&error.status===409&&error.message==='MEMORY_E4_NOT_RELEASED'){memoryE4ReadyRef.current=false;setMemoryE4Available(false);memoryE5ReadyRef.current=false;setMemoryE5Available(false);}
+          if(story.id==='memory-for-two'&&error instanceof LumiApiError&&error.status===409&&error.message==='MEMORY_E5_NOT_RELEASED'){memoryE5ReadyRef.current=false;setMemoryE5Available(false);}
           if(story.id==='midnight-pulse'&&error instanceof LumiApiError&&error.status===409&&error.message==='PULSE_E5_NOT_RELEASED'){pulseE5ReadyRef.current=false;setPulseE5Available(false);}
           if(story.id==='midnight-pulse'&&error instanceof LumiApiError&&error.status===409&&error.message==='PULSE_E5_ANCESTRY_REQUIRED')setPulseE5AncestryRequired(true);
           if (!machine.pending()) pendingAnalyticsRef.current = null;
@@ -295,7 +300,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
       });
       pendingAnalyticsRef.current = null;
       rewindPendingRef.current=false;setRewindPending(false);setPulseE5AncestryRequired(false);
-      configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available,whiteNoiseE4Available:story.id==='white-noise'?access.whiteNoiseE4Available:payload.whiteNoiseE4Available,whiteNoiseE5Available:story.id==='white-noise'?access.whiteNoiseE5Available:payload.whiteNoiseE5Available,whiteNoiseE6Available:story.id==='white-noise'?access.whiteNoiseE6Available:payload.whiteNoiseE6Available,whiteNoiseE7Available:story.id==='white-noise'?access.whiteNoiseE7Available:payload.whiteNoiseE7Available,pulseE4Available:story.id==='midnight-pulse'?access.pulseE4Available:payload.pulseE4Available,pulseE5Available:story.id==='midnight-pulse'?access.pulseE5Available:payload.pulseE5Available,memoryE4Available:story.id==='memory-for-two'?access.memoryE4Available:payload.memoryE4Available},story.id);
+      configureAccess({...access,whiteNoiseE3Available:story.id==='white-noise'?access.whiteNoiseE3Available:payload.whiteNoiseE3Available,whiteNoiseE4Available:story.id==='white-noise'?access.whiteNoiseE4Available:payload.whiteNoiseE4Available,whiteNoiseE5Available:story.id==='white-noise'?access.whiteNoiseE5Available:payload.whiteNoiseE5Available,whiteNoiseE6Available:story.id==='white-noise'?access.whiteNoiseE6Available:payload.whiteNoiseE6Available,whiteNoiseE7Available:story.id==='white-noise'?access.whiteNoiseE7Available:payload.whiteNoiseE7Available,pulseE4Available:story.id==='midnight-pulse'?access.pulseE4Available:payload.pulseE4Available,pulseE5Available:story.id==='midnight-pulse'?access.pulseE5Available:payload.pulseE5Available,memoryE4Available:story.id==='memory-for-two'?access.memoryE4Available:payload.memoryE4Available,memoryE5Available:story.id==='memory-for-two'?access.memoryE5Available:payload.memoryE5Available},story.id);
       setAdminAnalytics(payload.adminAnalytics===true);
       setLastOnlineS2E3Available(payload.lastOnlineS2E3Available===true);setLastOnlineS2E4Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true);setLastOnlineS2E5Available(payload.lastOnlineS2E3Available===true&&payload.lastOnlineS2E4Available===true&&payload.lastOnlineS2E5Available===true);
       setState(initial);
@@ -320,7 +325,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     season1PriceStars,
     seasonSaleAvailable,
     continuationAvailable,
-    whiteNoiseE3Available,whiteNoiseE4Available,whiteNoiseE5Available,whiteNoiseE6Available,whiteNoiseE7Available,pulseE4Available,memoryE4Available,pulseE5Available,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available,
+    whiteNoiseE3Available,whiteNoiseE4Available,whiteNoiseE5Available,whiteNoiseE6Available,whiteNoiseE7Available,pulseE4Available,memoryE4Available,memoryE5Available,pulseE5Available,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available,
     rewindPending,pulseE5AncestryRequired,
     episodeRewindPriceStars,
     reload,

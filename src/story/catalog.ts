@@ -74,7 +74,7 @@ export const STORY_CATALOG: StoryCatalogEntry[] = [
       { number: '02', id: 'memory-for-two-s1-e2', title: 'Ошибка прошлого' },
       { number: '03', id: 'memory-for-two-s1-e3', title: 'Архив 2086' },
       { number: '04', id: 'memory-for-two-s1-e4', title: 'Цена правды' },
-      { number: '05', title: 'Помнить тебя' },
+      { number: '05', id: 'memory-for-two-s1-e5', title: 'Помнить тебя' },
     ],
   },
   {

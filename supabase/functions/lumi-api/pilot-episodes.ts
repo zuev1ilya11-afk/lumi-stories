@@ -1,3 +1,4 @@
+import {validMemoryE5} from '../_shared/memoryE5/contract.ts';
 import {validMemoryE4} from '../_shared/memoryE4/contract.ts';
 // Only actually published pilot continuations are allowed; access after E1 is paid.
 import type {Progress,SaveProgressInput} from '../_shared/repository.ts';
@@ -411,5 +412,5 @@ export function pilotChainPurchaseEligible(chain:readonly PilotContinuation[],pr
 }
 export function pilotPurchaseEligible(storyId:string,progress:Progress|null):boolean{
   if(!isPilotStory(storyId)||!progress||progress.storyId!==storyId||progress.seasonId!=='season-1')return false;
-  return (storyId==='memory-for-two'&&validMemoryE4(progress))||pilotChainPurchaseEligible(pilotChain(storyId),progress);
+  return (storyId==='memory-for-two'&&(validMemoryE4(progress)||validMemoryE5(progress)))||pilotChainPurchaseEligible(pilotChain(storyId),progress);
 }

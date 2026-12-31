@@ -2,7 +2,7 @@
   "episodeId": "memory-for-two-s1-e3",
   "language": "ko",
   "status": "reviewed",
-  "sourceSha256": "b0484c57218005bc98ed030d1e3f95cc1ab94b8a4543f0124d8bb96959dd28e7",
+  "sourceSha256": "19b1dd1d9c9c11cb5bae3240c749a0a9b3b99e25e51c1394d9d84c4e73498f6c",
   "strings": {
     "title": "2086년 기록 보관소",
     "scene/mem_ep3_01_case1/text": "어제 요청을 제출한 뒤 앱이 조사관과의 면담 시간을 제안한다. 리아는 요청 등록 확인서를 저장하고 자동으로 제안된 시간만 취소한다.",

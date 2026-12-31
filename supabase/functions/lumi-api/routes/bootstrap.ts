@@ -18,6 +18,7 @@ export type BootstrapPayload = {
   pulseE5Available?:boolean;
   whiteNoiseE6Available?:boolean;
   whiteNoiseE7Available?:boolean;
+  memoryE5Available?:boolean;
   season1Owned: boolean;
   season1PriceStars: number;
   seasonSaleAvailable?:boolean;

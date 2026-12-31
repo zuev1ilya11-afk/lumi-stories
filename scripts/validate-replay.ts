@@ -97,6 +97,11 @@ for (const file of episodeFiles) {
     if(episode.id in EPISODE_REWIND_TARGETS||episode.startSceneId!=='e5_01'||terminals.join(',')!=='e5_24_friends,e5_24_mara,e5_24_noel'||EPISODE_RECAPS[episode.id].number!==5)throw new Error('Pulse E5 canonical replay contract mismatch');
     seen.add(episode.id);console.log(episode.id+' canonical reread/recap; generic paid rewind unavailable');continue;
   }
+  if(storyId==='memory-for-two'&&seasonId==='season-1'&&episode.id==='memory-for-two-s1-e5'){
+    const terminals=episode.scenes.filter(s=>s.kind==='terminal').map(s=>s.id).sort();
+    if(episode.id in EPISODE_REWIND_TARGETS||episode.startSceneId!=='mem_ep5_01'||!episode.scenes.some(s=>s.id===episode.startSceneId)||JSON.stringify(terminals)!==JSON.stringify(['mem_ep5_24_kael','mem_ep5_24_rey','mem_ep5_24_self','mem_ep5_24_withheld'])||EPISODE_RECAPS[episode.id]?.number!==5)throw new Error('Memory E5 canonical replay contract mismatch');
+    seen.add(episode.id);console.log(episode.id+' canonical reread/recap; generic paid rewind unavailable');continue;
+  }
   const target = EPISODE_REWIND_TARGETS[episode.id as keyof typeof EPISODE_REWIND_TARGETS];
   if (!target) throw new Error(episode.id + ': missing replay target');
   if (!(episode.id in EPISODE_RECAPS)) throw new Error(episode.id + ': missing episode recap');

@@ -9,10 +9,10 @@ import { getScenePresentation } from '../features/story/presentation';
 import { EPISODE_REWIND_TARGETS } from '../../supabase/functions/lumi-api/rewind-targets';
 const zero={junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{}};
 it('registers four release-qualified chapters with one planned chapter unavailable and matching rewind/recap',()=>{
- const r=getStoryRuntime('memory-for-two');expect(r.episodes).toHaveLength(4);
+ const r=getStoryRuntime('memory-for-two');expect(r.episodes).toHaveLength(5);
  const e=r.firstEpisode;expect(e.id).toBe('memory-for-two-s1-e1');
  const c=getStoryCatalogEntry(r.id);
- expect(c.episodes.map(x=>x.id)).toEqual([e.id,"memory-for-two-s1-e2","memory-for-two-s1-e3","memory-for-two-s1-e4",undefined]);
+ expect(c.episodes.map(x=>x.id)).toEqual([e.id,"memory-for-two-s1-e2","memory-for-two-s1-e3","memory-for-two-s1-e4","memory-for-two-s1-e5"]);
  expect(EPISODE_RECAPS[e.id as keyof typeof EPISODE_RECAPS].points.length).toBeGreaterThanOrEqual(5);
  expect(EPISODE_REWIND_TARGETS[e.id as keyof typeof EPISODE_REWIND_TARGETS]).toMatchObject({storyId:r.id,seasonId:'season-1',index:0,startSceneId:e.startSceneId,terminalSceneIds:['mem_ep1_end']});
 });

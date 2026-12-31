@@ -1,0 +1,1095 @@
+{
+  "id": "memory-for-two-s1-e5",
+  "startSceneId": "mem_ep5_01",
+  "scenes": [
+    {
+      "id": "mem_ep5_01",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_02"
+    },
+    {
+      "id": "mem_ep5_02",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_memory",
+              "value": "bounded"
+            }
+          ],
+          "nextSceneId": "mem_ep5_02_bounded"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_memory",
+              "value": "text"
+            }
+          ],
+          "nextSceneId": "mem_ep5_02_text"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_memory",
+              "value": "closed"
+            }
+          ],
+          "nextSceneId": "mem_ep5_02_closed"
+        }
+      ],
+      "nextSceneId": "mem_ep5_02_closed"
+    },
+    {
+      "id": "mem_ep5_02_bounded",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_03"
+    },
+    {
+      "id": "mem_ep5_02_text",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_03"
+    },
+    {
+      "id": "mem_ep5_02_closed",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_03"
+    },
+    {
+      "id": "mem_ep5_03",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_04"
+    },
+    {
+      "id": "mem_ep5_04",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_05"
+    },
+    {
+      "id": "mem_ep5_05",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_06"
+    },
+    {
+      "id": "mem_ep5_06",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "mem_ep5_06_witness",
+          "nextSceneId": "mem_ep5_06_witness",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_sender",
+              "value": "witness"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_06_account",
+          "nextSceneId": "mem_ep5_06_account",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_sender",
+              "value": "account"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_06_boundary",
+          "nextSceneId": "mem_ep5_06_boundary",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_sender",
+              "value": "boundary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep5_06_witness",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_07"
+    },
+    {
+      "id": "mem_ep5_06_account",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_07"
+    },
+    {
+      "id": "mem_ep5_06_boundary",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_07"
+    },
+    {
+      "id": "mem_ep5_07",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_custody",
+              "value": "kael"
+            }
+          ],
+          "nextSceneId": "mem_ep5_07_kael"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_custody",
+              "value": "rey"
+            }
+          ],
+          "nextSceneId": "mem_ep5_07_rey"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_custody",
+              "value": "independent"
+            }
+          ],
+          "nextSceneId": "mem_ep5_07_independent"
+        }
+      ],
+      "nextSceneId": "mem_ep5_07_independent"
+    },
+    {
+      "id": "mem_ep5_07_kael",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_08"
+    },
+    {
+      "id": "mem_ep5_07_rey",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_08"
+    },
+    {
+      "id": "mem_ep5_07_independent",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_08"
+    },
+    {
+      "id": "mem_ep5_08",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_protect",
+              "value": "nora"
+            }
+          ],
+          "nextSceneId": "mem_ep5_08_nora"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_protect",
+              "value": "rey"
+            }
+          ],
+          "nextSceneId": "mem_ep5_08_rey"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_protect",
+              "value": "kael"
+            }
+          ],
+          "nextSceneId": "mem_ep5_08_kael"
+        }
+      ],
+      "nextSceneId": "mem_ep5_08_nora"
+    },
+    {
+      "id": "mem_ep5_08_nora",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_09"
+    },
+    {
+      "id": "mem_ep5_08_rey",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_09"
+    },
+    {
+      "id": "mem_ep5_08_kael",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_09"
+    },
+    {
+      "id": "mem_ep5_09",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_10"
+    },
+    {
+      "id": "mem_ep5_10",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_source",
+              "value": "contract"
+            }
+          ],
+          "nextSceneId": "mem_ep5_10_contract"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_source",
+              "value": "nora"
+            }
+          ],
+          "nextSceneId": "mem_ep5_10_nora"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_source",
+              "value": "hardware"
+            }
+          ],
+          "nextSceneId": "mem_ep5_10_hardware"
+        }
+      ],
+      "nextSceneId": "mem_ep5_10_contract"
+    },
+    {
+      "id": "mem_ep5_10_contract",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_11"
+    },
+    {
+      "id": "mem_ep5_10_nora",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_11"
+    },
+    {
+      "id": "mem_ep5_10_hardware",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_11"
+    },
+    {
+      "id": "mem_ep5_11",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_12"
+    },
+    {
+      "id": "mem_ep5_12",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_disclose",
+              "value": "public"
+            }
+          ],
+          "nextSceneId": "mem_ep5_12_public"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_disclose",
+              "value": "review"
+            }
+          ],
+          "nextSceneId": "mem_ep5_12_review"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_disclose",
+              "value": "sealed"
+            }
+          ],
+          "nextSceneId": "mem_ep5_12_sealed"
+        }
+      ],
+      "nextSceneId": "mem_ep5_12_sealed"
+    },
+    {
+      "id": "mem_ep5_12_public",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_14"
+    },
+    {
+      "id": "mem_ep5_12_review",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_13_review"
+    },
+    {
+      "id": "mem_ep5_12_sealed",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_13_sealed"
+    },
+    {
+      "id": "mem_ep5_13_public",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "mem_ep5_13_publish",
+          "nextSceneId": "mem_ep5_13_publish",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_disclosure",
+              "value": "published"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_13_hold",
+          "nextSceneId": "mem_ep5_13_hold",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_disclosure",
+              "value": "held"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep5_13_publish",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_16"
+    },
+    {
+      "id": "mem_ep5_13_hold",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_16"
+    },
+    {
+      "id": "mem_ep5_13_review",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_14"
+    },
+    {
+      "id": "mem_ep5_13_sealed",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_14"
+    },
+    {
+      "id": "mem_ep5_14",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_15"
+    },
+    {
+      "id": "mem_ep5_15",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_disclose",
+              "value": "public"
+            }
+          ],
+          "nextSceneId": "mem_ep5_13_public"
+        }
+      ],
+      "nextSceneId": "mem_ep5_16"
+    },
+    {
+      "id": "mem_ep5_16",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_rey",
+              "value": "accountable"
+            }
+          ],
+          "nextSceneId": "mem_ep5_16_accountable"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_rey",
+              "value": "evidence"
+            }
+          ],
+          "nextSceneId": "mem_ep5_16_evidence"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_rey",
+              "value": "distance"
+            }
+          ],
+          "nextSceneId": "mem_ep5_16_distance"
+        }
+      ],
+      "nextSceneId": "mem_ep5_16_distance"
+    },
+    {
+      "id": "mem_ep5_16_accountable",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_rey",
+              "value": "accountable"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "mem2_rey",
+              "value": "alone"
+            }
+          ],
+          "nextSceneId": "mem_ep5_16_trust_rey"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_rey",
+              "value": "accountable"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "mem2_rey",
+              "value": "joint"
+            }
+          ],
+          "nextSceneId": "mem_ep5_16_trust_rey"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_rey",
+              "value": "accountable"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_custody",
+              "value": "rey"
+            }
+          ],
+          "nextSceneId": "mem_ep5_16_trust_rey"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_rey",
+              "value": "accountable"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "mem_rey",
+              "value": "shared"
+            }
+          ],
+          "nextSceneId": "mem_ep5_16_trust_rey"
+        }
+      ],
+      "nextSceneId": "mem_ep5_17"
+    },
+    {
+      "id": "mem_ep5_16_evidence",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_17"
+    },
+    {
+      "id": "mem_ep5_16_distance",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_17"
+    },
+    {
+      "id": "mem_ep5_17",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_18"
+    },
+    {
+      "id": "mem_ep5_18",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "mem_ep5_18_sealed",
+          "nextSceneId": "mem_ep5_18_sealed",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_memory",
+              "value": "sealed"
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_18_limited",
+          "nextSceneId": "mem_ep5_18_limited",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_memory",
+              "value": "limited"
+            },
+            {
+              "kind": "inc",
+              "score": "truthScore",
+              "by": 1
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_18_future",
+          "nextSceneId": "mem_ep5_18_future",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_memory",
+              "value": "future"
+            },
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep5_18_sealed",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_19"
+    },
+    {
+      "id": "mem_ep5_18_limited",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_19"
+    },
+    {
+      "id": "mem_ep5_18_future",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_19"
+    },
+    {
+      "id": "mem_ep5_19",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_custody",
+              "value": "kael"
+            }
+          ],
+          "nextSceneId": "mem_ep5_19_trust_kael"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem_kael",
+              "value": "listen"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "mem2_meeting",
+              "value": "story"
+            }
+          ],
+          "nextSceneId": "mem_ep5_19_trust_kael"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem2_meeting",
+              "value": "limits"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "mem3_access",
+              "value": "kael"
+            }
+          ],
+          "nextSceneId": "mem_ep5_19_trust_kael"
+        }
+      ],
+      "nextSceneId": "mem_ep5_20"
+    },
+    {
+      "id": "mem_ep5_20",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_21"
+    },
+    {
+      "id": "mem_ep5_21",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "mem_ep5_21_kael",
+          "nextSceneId": "mem_ep5_21_kael",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_kael_trust",
+              "value": "confirmed"
+            }
+          ],
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_ending",
+              "value": "kael"
+            },
+            {
+              "kind": "inc",
+              "score": "junhoScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_21_rey",
+          "nextSceneId": "mem_ep5_21_rey",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_rey_trust",
+              "value": "confirmed"
+            }
+          ],
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_ending",
+              "value": "rey"
+            },
+            {
+              "kind": "inc",
+              "score": "taeyunScore",
+              "by": 2
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_21_self",
+          "nextSceneId": "mem_ep5_21_self",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_ending",
+              "value": "self"
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_choose_friendship",
+          "nextSceneId": "mem_ep5_21_friendship_choice"
+        },
+        {
+          "id": "mem_ep5_choose_withheld",
+          "nextSceneId": "mem_ep5_21_withheld",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_ending",
+              "value": "withheld"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep5_21_kael",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_22"
+    },
+    {
+      "id": "mem_ep5_21_rey",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_22"
+    },
+    {
+      "id": "mem_ep5_21_self",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_22"
+    },
+    {
+      "id": "mem_ep5_22",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_disclosure",
+              "value": "published"
+            }
+          ],
+          "nextSceneId": "mem_ep5_22_public"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_disclosure",
+              "value": "held"
+            }
+          ],
+          "nextSceneId": "mem_ep5_22_hold"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem4_disclose",
+              "value": "review"
+            }
+          ],
+          "nextSceneId": "mem_ep5_22_review"
+        }
+      ],
+      "nextSceneId": "mem_ep5_22_sealed"
+    },
+    {
+      "id": "mem_ep5_22_public",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_23"
+    },
+    {
+      "id": "mem_ep5_22_hold",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_23"
+    },
+    {
+      "id": "mem_ep5_22_review",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_23"
+    },
+    {
+      "id": "mem_ep5_22_sealed",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_23"
+    },
+    {
+      "id": "mem_ep5_23",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_memory",
+              "value": "sealed"
+            }
+          ],
+          "nextSceneId": "mem_ep5_23_sealed"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_memory",
+              "value": "limited"
+            }
+          ],
+          "nextSceneId": "mem_ep5_23_limited"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_memory",
+              "value": "future"
+            }
+          ],
+          "nextSceneId": "mem_ep5_23_future"
+        }
+      ],
+      "nextSceneId": "mem_ep5_23_sealed"
+    },
+    {
+      "id": "mem_ep5_23_sealed",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_24"
+    },
+    {
+      "id": "mem_ep5_23_limited",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_24"
+    },
+    {
+      "id": "mem_ep5_23_future",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_24"
+    },
+    {
+      "id": "mem_ep5_24",
+      "kind": "narrative",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_ending",
+              "value": "withheld"
+            }
+          ],
+          "nextSceneId": "mem_ep5_24_withheld"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_ending",
+              "value": "kael"
+            }
+          ],
+          "nextSceneId": "mem_ep5_24_kael"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_ending",
+              "value": "rey"
+            }
+          ],
+          "nextSceneId": "mem_ep5_24_rey"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "mem5_ending",
+              "value": "self"
+            }
+          ],
+          "nextSceneId": "mem_ep5_24_self"
+        }
+      ],
+      "nextSceneId": "mem_ep5_24_self"
+    },
+    {
+      "id": "mem_ep5_24_kael",
+      "kind": "terminal"
+    },
+    {
+      "id": "mem_ep5_24_rey",
+      "kind": "terminal"
+    },
+    {
+      "id": "mem_ep5_24_self",
+      "kind": "terminal"
+    },
+    {
+      "id": "mem_ep5_16_trust_rey",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_16_trust_rey_choice"
+    },
+    {
+      "id": "mem_ep5_16_trust_rey_choice",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "mem_ep5_rey_trust_confirm",
+          "nextSceneId": "mem_ep5_16_trust_rey_confirmed",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_rey_trust",
+              "value": "confirmed"
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_rey_trust_defer",
+          "nextSceneId": "mem_ep5_16_trust_rey_deferred",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_rey_trust",
+              "value": "deferred"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep5_16_trust_rey_confirmed",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_17"
+    },
+    {
+      "id": "mem_ep5_16_trust_rey_deferred",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_17"
+    },
+    {
+      "id": "mem_ep5_19_trust_kael",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_19_trust_kael_choice"
+    },
+    {
+      "id": "mem_ep5_19_trust_kael_choice",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "mem_ep5_kael_trust_confirm",
+          "nextSceneId": "mem_ep5_19_trust_kael_confirmed",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_kael_trust",
+              "value": "confirmed"
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_kael_trust_defer",
+          "nextSceneId": "mem_ep5_19_trust_kael_deferred",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_kael_trust",
+              "value": "deferred"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep5_19_trust_kael_confirmed",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_20"
+    },
+    {
+      "id": "mem_ep5_19_trust_kael_deferred",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_20"
+    },
+    {
+      "id": "mem_ep5_21_friendship_choice",
+      "kind": "narrative",
+      "choices": [
+        {
+          "id": "mem_ep5_friendship_kael",
+          "nextSceneId": "mem_ep5_21_friendship_kael",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_ending",
+              "value": "self"
+            },
+            {
+              "kind": "setFlag",
+              "flag": "mem5_contact",
+              "value": "kael"
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_friendship_rey",
+          "nextSceneId": "mem_ep5_21_friendship_rey",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_ending",
+              "value": "self"
+            },
+            {
+              "kind": "setFlag",
+              "flag": "mem5_contact",
+              "value": "rey"
+            }
+          ]
+        },
+        {
+          "id": "mem_ep5_friendship_none",
+          "nextSceneId": "mem_ep5_21_friendship_none",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "mem5_ending",
+              "value": "self"
+            },
+            {
+              "kind": "setFlag",
+              "flag": "mem5_contact",
+              "value": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mem_ep5_21_friendship_kael",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_22"
+    },
+    {
+      "id": "mem_ep5_21_friendship_rey",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_22"
+    },
+    {
+      "id": "mem_ep5_21_friendship_none",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_22"
+    },
+    {
+      "id": "mem_ep5_21_withheld",
+      "kind": "narrative",
+      "nextSceneId": "mem_ep5_22"
+    },
+    {
+      "id": "mem_ep5_24_withheld",
+      "kind": "terminal"
+    }
+  ]
+}

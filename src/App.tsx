@@ -49,6 +49,7 @@ type StoryFrameProps = {
   pulseE5Available?:boolean;
   whiteNoiseE6Available?:boolean;
   whiteNoiseE7Available?:boolean;
+  memoryE5Available?:boolean;
   lastOnlineS2E3Available?:boolean;
   lastOnlineS2E4Available?:boolean;
   lastOnlineS2E5Available?:boolean;
@@ -91,11 +92,12 @@ function StoryFrame(props: StoryFrameProps) {
   const pulse4Closed=props.storyId==='midnight-pulse'&&props.pulseE4Available!==true;
   const pulse5Closed=props.storyId==='midnight-pulse'&&(pulse4Closed||props.pulseE5Available!==true);
   const memory4Closed=props.storyId==='memory-for-two'&&props.memoryE4Available!==true;
+  const memory5Closed=props.storyId==='memory-for-two'&&(props.memoryE5Available!==true||memory4Closed);
   const pulse4EntitlementMissing=props.storyId==='midnight-pulse'&&['midnight-pulse-s1-e4','midnight-pulse-s1-e5'].includes(episode.id)&&!props.season1Owned;
-  const memory4EntitlementMissing=props.storyId==='memory-for-two'&&episode.id==='memory-for-two-s1-e4'&&!props.season1Owned;
+  const memory4EntitlementMissing=props.storyId==='memory-for-two'&&['memory-for-two-s1-e4','memory-for-two-s1-e5'].includes(episode.id)&&!props.season1Owned;
   const pulseRewriteUnavailable=props.storyId==='midnight-pulse'&&['midnight-pulse-s1-e4','midnight-pulse-s1-e5'].includes(episode.id);
-  const memoryRewriteUnavailable=props.storyId==='memory-for-two'&&episode.id==='memory-for-two-s1-e4';
-  const savedContinuationClosed=(continuationClosed&&episode.id!=='white-noise-s1-e1')||(e3Closed&&episode.id==='white-noise-s1-e3')||(e4Closed&&episode.id==='white-noise-s1-e4')||(e5Closed&&episode.id==='white-noise-s1-e5')||(e6Closed&&episode.id==='white-noise-s1-e6')||(e7Closed&&episode.id==='white-noise-s1-e7')||e3EntitlementMissing||(pulse4Closed&&episode.id==='midnight-pulse-s1-e4')||(pulse5Closed&&episode.id==='midnight-pulse-s1-e5')||pulse4EntitlementMissing||(memory4Closed&&episode.id==='memory-for-two-s1-e4')||memory4EntitlementMissing;
+  const memoryRewriteUnavailable=props.storyId==='memory-for-two'&&['memory-for-two-s1-e4','memory-for-two-s1-e5'].includes(episode.id);
+  const savedContinuationClosed=(continuationClosed&&episode.id!=='white-noise-s1-e1')||(e3Closed&&episode.id==='white-noise-s1-e3')||(e4Closed&&episode.id==='white-noise-s1-e4')||(e5Closed&&episode.id==='white-noise-s1-e5')||(e6Closed&&episode.id==='white-noise-s1-e6')||(e7Closed&&episode.id==='white-noise-s1-e7')||e3EntitlementMissing||(pulse4Closed&&episode.id==='midnight-pulse-s1-e4')||(pulse5Closed&&episode.id==='midnight-pulse-s1-e5')||pulse4EntitlementMissing||(memory4Closed&&episode.id==='memory-for-two-s1-e4')||(memory5Closed&&episode.id==='memory-for-two-s1-e5')||memory4EntitlementMissing;
   const directResume = !savedContinuationClosed && props.storyProgress !== undefined && hasProgress && !episodeCompleted;
   const [screen, setScreen] = useState<'start' | 'season' | 'story' | 'recap' | 'reread' | 'admin' | 'season2'>(
     props.initialScreen === 'story' && !directResume ? 'season' : props.initialScreen ?? 'start'
@@ -189,6 +191,7 @@ function StoryFrame(props: StoryFrameProps) {
     pulseE5Available={props.pulseE5Available}
     whiteNoiseE6Available={props.whiteNoiseE6Available}
     whiteNoiseE7Available={props.whiteNoiseE7Available}
+    memoryE5Available={props.memoryE5Available}
     lastOnlineS2E3Available={props.lastOnlineS2E3Available}
     lastOnlineS2E4Available={props.lastOnlineS2E4Available}
     lastOnlineS2E5Available={props.lastOnlineS2E5Available}
@@ -212,6 +215,7 @@ function StoryFrame(props: StoryFrameProps) {
     pulseE5Available={props.pulseE5Available}
     whiteNoiseE6Available={props.whiteNoiseE6Available}
     whiteNoiseE7Available={props.whiteNoiseE7Available}
+    memoryE5Available={props.memoryE5Available}
     onPlay={openSavedEpisode}
     onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
@@ -244,7 +248,7 @@ function StoryFrame(props: StoryFrameProps) {
         state={storyState}
         onChoose={props.onChoose}
         onAdvance={props.onAdvance}
-        nextEpisode={continuationClosed||(e3Closed&&episode.id==='white-noise-s1-e2')||(e4Closed&&episode.id==='white-noise-s1-e3')||(e5Closed&&episode.id==='white-noise-s1-e4')||(e6Closed&&episode.id==='white-noise-s1-e5')||(e7Closed&&episode.id==='white-noise-s1-e6')||(pulse4Closed&&episode.id==='midnight-pulse-s1-e3')||(pulse5Closed&&episode.id==='midnight-pulse-s1-e4')||(memory4Closed&&episode.id==='memory-for-two-s1-e3')?undefined:getNextStoryEpisode(props.storyId, episode.id)}
+        nextEpisode={continuationClosed||(e3Closed&&episode.id==='white-noise-s1-e2')||(e4Closed&&episode.id==='white-noise-s1-e3')||(e5Closed&&episode.id==='white-noise-s1-e4')||(e6Closed&&episode.id==='white-noise-s1-e5')||(e7Closed&&episode.id==='white-noise-s1-e6')||(pulse4Closed&&episode.id==='midnight-pulse-s1-e3')||(pulse5Closed&&episode.id==='midnight-pulse-s1-e4')||(memory4Closed&&episode.id==='memory-for-two-s1-e3')||(memory5Closed&&episode.id==='memory-for-two-s1-e4')?undefined:getNextStoryEpisode(props.storyId, episode.id)}
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
         season2InitData={props.readerInitData}
@@ -327,6 +331,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     pulseE5Available={progress.pulseE5Available}
     whiteNoiseE6Available={progress.whiteNoiseE6Available}
     whiteNoiseE7Available={progress.whiteNoiseE7Available}
+    memoryE5Available={progress.memoryE5Available}
     lastOnlineS2E3Available={progress.lastOnlineS2E3Available}
     lastOnlineS2E4Available={progress.lastOnlineS2E4Available}
     lastOnlineS2E5Available={progress.lastOnlineS2E5Available}
@@ -374,6 +379,7 @@ function LocalStoryPrototype({ storyId, initialScreen, onOpenStory }: { storyId:
     pulseE5Available={true}
     whiteNoiseE6Available={true}
     whiteNoiseE7Available={true}
+    memoryE5Available={true}
     season1Owned
     season1PriceStars={story.free ? 0 : story.id === 'house-of-black-roses' ? 249 : 149}
     episodeRewindPriceStars={49}

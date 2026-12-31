@@ -8,6 +8,7 @@ import type {
 import { verifyTelegramInitData } from '../../_shared/telegram.ts';
 import {WN_E2,WN_E3,WN_E4,WN_E5,WN_E6,WN_E7,validWnE2,validWnE3,validWnE4,validWnE5,validWnE6,validWnE7,whiteNoiseE2Guard,whiteNoiseE3Guard,whiteNoiseE4Guard,whiteNoiseE5Guard,whiteNoiseE6Guard,whiteNoiseE7Guard} from '../../_shared/whiteNoise/contract.ts';
 import {PULSE_E4,pulseE4Guard,validPulseE4,exactPulseE4State} from '../../_shared/pulseE4/contract.ts';
+import {MEMORY_E5,memoryE5Guard,validMemoryE5,exactMemoryE5State} from '../../_shared/memoryE5/contract.ts';
 import {MEMORY_E4,memoryE4Guard,validMemoryE4,exactMemoryE4State} from '../../_shared/memoryE4/contract.ts';
 import {PULSE_E5,pulseE5Guard,validPulseE5,exactPulseE5State,validPulseE5Ancestry} from '../../_shared/pulseE5/contract.ts';
 import {isPilotStory,pilotEpisodeGuard} from '../pilot-episodes.ts';
@@ -37,6 +38,8 @@ export type ProgressDependencies = {
   pulseE3Enabled?:boolean;
   pulseE4Enabled?:boolean;
   commitPulseE4?(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>;
+  memoryE5Enabled?:boolean;
+  commitMemoryE5?(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>;
   memoryE4Enabled?:boolean;
   commitMemoryE4?(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>;
   pulseE5Enabled?:boolean;
@@ -166,6 +169,7 @@ export async function handleProgress(
   if(input.episodeId==='memory-for-two-s1-e3'&&(input.storyId!=='memory-for-two'||dependencies.memoryE3Enabled!==true))return jsonResponse({error:'MEMORY_E3_NOT_RELEASED'},409);
   if(input.episodeId==='midnight-pulse-s1-e3'&&(input.storyId!=='midnight-pulse'||dependencies.pulseE3Enabled!==true))return jsonResponse({error:'PULSE_E3_NOT_RELEASED'},409);
   if(input.episodeId===PULSE_E4&&input.storyId!=='midnight-pulse')return jsonResponse({error:'INVALID_PULSE_E4_PROGRESS'},400);
+  if(input.episodeId===MEMORY_E5&&input.storyId!=='memory-for-two')return jsonResponse({error:'INVALID_MEMORY_E5_PROGRESS'},400);
   if(input.episodeId===MEMORY_E4&&input.storyId!=='memory-for-two')return jsonResponse({error:'INVALID_MEMORY_E4_PROGRESS'},400);
   if(input.episodeId===PULSE_E5&&input.storyId!=='midnight-pulse')return jsonResponse({error:'INVALID_PULSE_E5_PROGRESS'},400);
   const previous = await dependencies.repository.getProgress(player.id, input.storyId, input.seasonId);
@@ -196,7 +200,20 @@ export async function handleProgress(
       return saved?jsonResponse({progress:saved}):jsonResponse({error:'STALE_PROGRESS_OR_ACCESS_CHANGED'},409);
     }catch(e){if(e instanceof Error&&e.message==='PULSE_E4_REWIND_PENDING')return jsonResponse({error:'PULSE_E4_REWIND_PENDING'},409);return jsonResponse({error:'ACCESS_UNAVAILABLE'},503);}
   }
-  if(input.storyId==='memory-for-two'&&previous?.episodeId===MEMORY_E4&&input.episodeId!==MEMORY_E4)return jsonResponse({error:'STALE_PROGRESS'},409);
+  if(input.storyId==='memory-for-two'&&previous?.episodeId===MEMORY_E5&&input.episodeId!==MEMORY_E5)return jsonResponse({error:'STALE_PROGRESS'},409);
+  if(input.storyId==='memory-for-two'&&previous?.episodeId===MEMORY_E4&&input.episodeId!==MEMORY_E4&&input.episodeId!==MEMORY_E5)return jsonResponse({error:'STALE_PROGRESS'},409);
+  if(input.episodeId===MEMORY_E5){
+    if(dependencies.memoryE5Enabled!==true||dependencies.memoryE4Enabled!==true||dependencies.memoryE3Enabled!==true)return jsonResponse({error:'MEMORY_E5_NOT_RELEASED'},409);
+    if(!dependencies.commitMemoryE5||!dependencies.canAccessSeason||!validMemoryE5(input))return jsonResponse({error:'INVALID_MEMORY_E5_PROGRESS'},400);
+    try{
+      if(!await dependencies.canAccessSeason(player,input.storyId,input.seasonId))return jsonResponse({error:'SEASON_REQUIRED'},403);
+      const verdict=memoryE5Guard(previous,input);
+      if(!verdict||!previous)return jsonResponse({error:'STALE_PROGRESS'},409);
+      if(verdict==='same')return jsonResponse({progress:previous});
+      const saved=await dependencies.commitMemoryE5(player.id,previous,input);
+      return saved?jsonResponse({progress:saved}):jsonResponse({error:'STALE_PROGRESS_OR_ACCESS_CHANGED'},409);
+    }catch(e){if(e instanceof Error&&e.message==='MEMORY_E5_REWIND_PENDING')return jsonResponse({error:'MEMORY_E5_REWIND_PENDING'},409);return jsonResponse({error:'ACCESS_UNAVAILABLE'},503);}
+  }
   if(input.episodeId===MEMORY_E4){
     if(dependencies.memoryE4Enabled!==true||dependencies.memoryE3Enabled!==true)return jsonResponse({error:'MEMORY_E4_NOT_RELEASED'},409);
     if(!dependencies.commitMemoryE4||!dependencies.canAccessSeason||!validMemoryE4(input))return jsonResponse({error:'INVALID_MEMORY_E4_PROGRESS'},400);
@@ -398,6 +415,16 @@ export function createWhiteNoiseE7Commit(url:string,key:string,fetcher:typeof fe
  if(!response.ok)throw Error('WHITE_NOISE_E7_CAS_UNAVAILABLE');
  const row=await response.json();if(row===null)return null;
  if(row.playerId!==playerId||!validWnE7(row)||row.episodeId!==next.episodeId||row.sceneId!==next.sceneId||Object.keys(row.flags).length!==Object.keys(next.flags).length||Object.keys(row.flags).some(k=>row.flags[k]!==next.flags[k])||typeof row.updatedAt!=='string')throw Error('INVALID_WHITE_NOISE_E7_CAS_RESPONSE');
+ return row as Progress;
+ };
+}
+
+export function createMemoryE5Commit(url:string,key:string,fetcher:typeof fetch=fetch){
+ return async(playerId:string,previous:Progress,next:SaveProgressInput):Promise<Progress|null>=>{
+ const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_memory_e5_commit',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:JSON.stringify({p_player_id:playerId,p_previous:previous,p_next:next})});
+ if(!response.ok){const payload=await response.json().catch(()=>null);if(payload?.message==='MEMORY_E5_REWIND_PENDING')throw Error('MEMORY_E5_REWIND_PENDING');throw Error('MEMORY_E5_CAS_UNAVAILABLE');}
+ const row=await response.json();if(row===null)return null;
+ if(row.playerId!==playerId||!validMemoryE5(row)||!exactMemoryE5State(row,next)||typeof row.updatedAt!=='string')throw Error('INVALID_MEMORY_E5_CAS_RESPONSE');
  return row as Progress;
  };
 }

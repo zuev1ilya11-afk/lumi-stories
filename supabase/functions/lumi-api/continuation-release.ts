@@ -89,3 +89,11 @@ export function whiteNoiseE7Effective(configured:boolean,schemaReady:boolean,whi
 export async function whiteNoiseE7SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
  try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_wn_e7_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-wn-e7-canonical-v1';}catch{return false;}
 }
+
+// Memory E5: a new independent, default-OFF canonical continuation.
+export const MEMORY_E5_DEFAULT_ENABLED=false;
+export function memoryE5Configured(readEnv:(name:string)=>string|undefined):boolean{return (readEnv('LUMI_MEMORY_E5_ENABLED')??String(MEMORY_E5_DEFAULT_ENABLED))==='true';}
+export function memoryE5Effective(configured:boolean,schemaReady:boolean,memoryE4Enabled:boolean):boolean{return configured&&schemaReady&&memoryE4Enabled;}
+export async function memoryE5SchemaReady(url:string,key:string,fetcher:typeof fetch=fetch):Promise<boolean>{
+ try{const response=await fetcher(url.replace(/\/$/,'')+'/rest/v1/rpc/lumi_memory_e5_readiness',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},cache:'no-store',body:'{}'});return response.ok&&(await response.json())==='lumi-memory-e5-canonical-v1';}catch{return false;}
+}

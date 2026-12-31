@@ -33,13 +33,13 @@
         "motion": "none",
         "ambient": "rain",
         "transition": "crossfade",
-        "cg": "assets/memory-for-two/ep2/northline-lia-phone.webp"
+        "cg": "assets/memory-for-two/ep3/approved/lia-opposite-bank-approved.webp"
       },
       "beats": [
         {
           "text": "После вчерашней подачи приложение предлагает время встречи с инспектором. Лия сохраняет подтверждение регистрации запроса и отменяет только автоматически предложенное время.",
           "presentation": {
-            "cg": "assets/memory-for-two/ep2/northline-lia-phone.webp",
+            "cg": "assets/memory-for-two/ep3/approved/lia-opposite-bank-approved.webp",
             "camera": "wide",
             "motion": "reveal",
             "transition": "crossfade"
@@ -85,13 +85,13 @@
         "motion": "none",
         "ambient": "rain",
         "transition": "crossfade",
-        "cg": "assets/memory-for-two/ep2/northline-lia-phone.webp"
+        "cg": "assets/memory-for-two/ep3/approved/lia-opposite-bank-approved.webp"
       },
       "beats": [
         {
           "text": "Рей присылает копию вызова на проверку. Лия просит его не считать, что теперь он обязан сопровождать её.",
           "presentation": {
-            "cg": "assets/memory-for-two/ep2/northline-lia-phone.webp",
+            "cg": "assets/memory-for-two/ep3/approved/lia-opposite-bank-approved.webp",
             "camera": "wide",
             "motion": "reveal",
             "transition": "crossfade"
