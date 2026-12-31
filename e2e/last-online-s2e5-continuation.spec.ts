@@ -83,7 +83,11 @@ async function e5EdgeFrame(page:Page,focuses:readonly [number,number,number,numb
 async function untilE5Beat(page:Page,sceneId:string,index:number,replay:boolean){for(let guard=0;guard<125;guard++){const stage=page.getByTestId('story-stage');if(await stage.getAttribute('data-scene-id')===sceneId&&await stage.getAttribute('data-beat-index')===String(index))return;const before=await marker(page),choices=page.locator('.lumi-choice');if(await choices.count()){const c=replay?page.locator('[data-replay-choice="original"]'):choices.first();await c.scrollIntoViewIfNeeded();await c.click();}else{await page.locator('.lumi-dialogue__advance').click();}await expect.poll(()=>marker(page)).not.toBe(before);}throw Error('target not reached '+sceneId+':'+index);}
 for(const width of [320,390])for(const replay of [false,true])test(`E5 German edge clue, long choice scroll and hand-contact ${replay?'saved reread':'signed reader'} ${width}px`,async({page},info)=>{
  test.setTimeout(180000);expect(p.current.flags.ep5_ending).toBe('junho');const h=await setup(page,width,{final:replay,language:'de'});const frozen=JSON.stringify(h.row());
- if(replay)await page.getByRole('button',{name:/Erneut lesen — Episode 5/}).click();else await page.locator(`[data-episode-id="${E5}"]`).click();
+ const row=page.locator(`[data-episode-id="${E5}"]`);
+ await expect(row).toHaveAttribute('data-state',replay?'completed':'available');
+ if(replay)await page.getByRole('button',{name:/Erneut lesen — Episode 5/}).click();else{await expect(row).toHaveAttribute('role','button');await row.click();}
+ await expect(page.getByTestId('story-stage')).toHaveAttribute('data-scene-id','s2e5_01');
+ expect(h.fifthActions).toEqual(replay?[]:[{kind:'start'}]);
  await untilE5Beat(page,'s2e5_01',1,replay);await expect(page.getByTestId('story-stage')).toHaveAttribute('data-translation','reviewed');
  const clue=await e5EdgeFrame(page,[[.12,.48,.455,.77],[.58,.48,.94,.77]]);await page.screenshot({path:info.outputPath(`clue-${width}.png`)});
  await untilE5Beat(page,'s2e5_01',2,replay);const top=await e5EdgeFrame(page,[[.40,.023,.625,.18],[.61,.17,.71,.29],[.35,.35,.47,.44]]);await page.screenshot({path:info.outputPath(`jacket-${width}.png`)});
