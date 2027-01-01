@@ -1,3 +1,4 @@
+import {WHITE_NOISE_S2_ENABLED} from '../../api/whiteNoiseSeason2';
 import {SoundSettings} from '../audio/SoundControl';
 import {useReaderAudio} from '../audio/useReaderAudio';
 import { HomeWaterSurface } from './homeArt/HomeWaterSurface';
@@ -108,6 +109,7 @@ function countLabel(count: number, forms: [string, string, string]): string {
 }
 
 function season2Published(story:(typeof STORY_CATALOG)[number],lastOnlineS2E3Available:boolean,lastOnlineS2E4Available:boolean,lastOnlineS2E5Available:boolean):number {
+ if(story.id==='white-noise')return WHITE_NOISE_S2_ENABLED?1:0;
  const count=story.additionalPublishedEpisodes??0;
  return story.id==='last-online'?Math.min(count,!lastOnlineS2E3Available?2:!lastOnlineS2E4Available?3:!lastOnlineS2E5Available?4:5):count;
 }
@@ -121,6 +123,7 @@ function episodeCount(count: number): string {
 
 // These are published S2 illustrations, not additional catalog entries.
 const season2Covers: Record<string, string> = {
+  'white-noise': 'assets/white-noise/season-2/ep1/room-box-close.webp',
   'last-online': 'assets/last-online/season-2/ep1/screening.webp',
   'house-of-black-roses': 'assets/house-of-black-roses/season-2/ep1/ash-rose.webp',
 };

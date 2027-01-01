@@ -1,10 +1,11 @@
+import {WHITE_NOISE_S2_ENABLED} from '../../api/whiteNoiseSeason2';
 import {useId} from 'react';
 import {tr} from '../../i18n/language';
 
 // These stories have no published continuation or authoritative S2 endpoint.
 // This presentation must not call Season2Gate or infer access from local S1 progress.
 export function hasPlannedSeason2(storyId: string): boolean {
-  return ['memory-for-two','midnight-pulse','white-noise'].includes(storyId);
+  return storyId==='white-noise'?!WHITE_NOISE_S2_ENABLED:['memory-for-two','midnight-pulse'].includes(storyId);
 }
 
 export function PlannedSeason2() {

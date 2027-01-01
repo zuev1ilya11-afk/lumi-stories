@@ -3,6 +3,9 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { trackEvent } from './analytics/events';
 import { EpisodeRecap } from './features/shell/EpisodeRecap';
 import { Season2Screen } from './features/shell/Season2Screen';
+import { WhiteNoiseSeason2Screen } from './features/shell/WhiteNoiseSeason2Screen';
+import {WHITE_NOISE_S2_ENABLED} from './api/whiteNoiseSeason2';
+const canOpenSeason2=(id:string)=>id==='last-online'||id==='house-of-black-roses'||id==='white-noise'&&WHITE_NOISE_S2_ENABLED;
 import { RosesSeason2DraftScreen } from './features/shell/RosesSeason2DraftScreen';
 import rosesDraft from './content/house-of-black-roses/season-2/episode-1.json';
 import rosesContinuation from './content/house-of-black-roses/season-2/episode-2.json';
@@ -146,7 +149,7 @@ function StoryFrame(props: StoryFrameProps) {
       // The selected second volume opens its existing signed season screen,
       // never resumes S1; that screen still requires server-attested eligibility.
       if(season===2){
-        setScreen((storyId==='last-online'||storyId==='house-of-black-roses')&&props.readerInitData?'season2':'season');
+        setScreen(canOpenSeason2(storyId)&&props.readerInitData?'season2':'season');
         return;
       }
       if (directResume) openSavedEpisode();
@@ -196,6 +199,7 @@ function StoryFrame(props: StoryFrameProps) {
     lastOnlineS2E4Available={props.lastOnlineS2E4Available}
     lastOnlineS2E5Available={props.lastOnlineS2E5Available}
   />;
+  if(screen==='season2'&&props.storyId==='white-noise'&&WHITE_NOISE_S2_ENABLED&&props.readerInitData)return <WhiteNoiseSeason2Screen key={props.readerInitData} initData={props.readerInitData} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} third={rosesThirdEpisode} fourth={rosesFourthEpisode} fifth={rosesFifthEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} episode3Available={props.lastOnlineS2E3Available} episode4Available={props.lastOnlineS2E4Available} episode5Available={props.lastOnlineS2E5Available} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
@@ -217,7 +221,7 @@ function StoryFrame(props: StoryFrameProps) {
     whiteNoiseE7Available={props.whiteNoiseE7Available}
     memoryE5Available={props.memoryE5Available}
     onPlay={openSavedEpisode}
-    onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
+    onOpenSeason2={canOpenSeason2(props.storyId)&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
     season2InitData={props.readerInitData}
     onOpenRecap={openRecap}
     onReread={rereadFromStart}
@@ -252,7 +256,7 @@ function StoryFrame(props: StoryFrameProps) {
         onNextEpisode={props.onNextEpisode}
         onMenu={() => setScreen('season')}
         season2InitData={props.readerInitData}
-        onOpenSeason2={(props.storyId==='last-online'||props.storyId==='house-of-black-roses')&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
+        onOpenSeason2={canOpenSeason2(props.storyId)&&props.readerInitData&&props.status==='ready'?()=>setScreen('season2'):undefined}
         onOpenLibrary={() => {setStartTab('stories');setScreen('start');}}
         disabled={props.status === 'loading' || props.status === 'saving' || props.status === 'error'}
         analytics={props.analytics}
@@ -308,7 +312,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
   function selectStory(nextStoryId: string, season?:2) {
     setStoryId(nextStoryId);
     const checkpoint = progress.storyProgress?.[nextStoryId];
-    setInitialScreen(season===2?(nextStoryId==='last-online'||nextStoryId==='house-of-black-roses'?'season2':'season'):checkpoint && !isCompleted(checkpoint) ? 'story' : 'season');
+    setInitialScreen(season===2?(canOpenSeason2(nextStoryId)?'season2':'season'):checkpoint && !isCompleted(checkpoint) ? 'story' : 'season');
     setSelectionRevision(revision => revision + 1);
   }
 

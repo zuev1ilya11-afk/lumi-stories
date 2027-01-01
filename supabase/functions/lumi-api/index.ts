@@ -23,6 +23,7 @@ import { handleCreateEpisodeRewindInvoice, handleCreateSeasonInvoice, handleEpis
 import { createReferralStore, handleReferralOffer } from './routes/referral.ts';
 import { createChapterDispatchStore, handleChapterDispatch, sendChapterTelegramMessage, verifyReleasedChapter } from './routes/chapter-dispatch.ts';
 import { createChapterSubscriptionStore, handleChapterSubscription } from './routes/chapter-subscriptions.ts';
+import {createWnSeason2Store,handleWnSeason2} from './routes/white-noise-season2-premiere.ts';
 import { createSeason2Store, handleSeason2 } from './routes/season2.ts';
 import { createRosesSeason2Store, handleRosesSeason2 } from './routes/roses-season2-draft.ts';
 import { createRosesContinuationStore,handleRosesContinuation,verifiedRosesPremiere,createRosesS2Preapproval } from './routes/roses-season2-continuation.ts';
@@ -263,7 +264,7 @@ Deno.serve(async (request: Request) => {
   const lastOnlinePreview=createSeason2Store(credentials.supabaseUrl,credentials.secretKey);
   const hasCompletedLastOnlineS2Preview=async(playerId:string)=>lastOnlineS2E2Enabled&&verifiedLastOnlinePremiere(await lastOnlinePreview.get(playerId));
 
-  const releaseEnabled=(story:string,season:string)=>story==='white-noise'&&season==='season-1'?whiteNoiseE2Enabled:story==='house-of-black-roses'&&season==='season-2'?rosesS2E2Enabled:story==='last-online'&&season==='season-2'?lastOnlineS2E2Enabled:true;
+  const releaseEnabled=(story:string,season:string)=>story==='white-noise'&&season==='season-2'?false:story==='white-noise'&&season==='season-1'?whiteNoiseE2Enabled:story==='house-of-black-roses'&&season==='season-2'?rosesS2E2Enabled:story==='last-online'&&season==='season-2'?lastOnlineS2E2Enabled:true;
 
   if (url.pathname.endsWith('/telegram/webhook')) {
     const webhookSecret = await deriveTelegramWebhookSecret(botToken);
@@ -343,6 +344,13 @@ Deno.serve(async (request: Request) => {
   }
   if(url.pathname.endsWith('/roses-season2-premiere')) {
     return handleRosesSeason2(request,{enabled:ROSES_S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_ROSES_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createRosesSeason2Store(credentials.supabaseUrl,credentials.secretKey)});
+  }
+  if(url.pathname.endsWith('/white-noise-season2-premiere')){
+    const accessPolicy=Deno.env.get('LUMI_WN_S2_PREMIERE_ACCESS')??'preview';
+    const enabled=whiteNoiseE7Enabled&&(Deno.env.get('LUMI_WN_S2_PREMIERE_ENABLED')??'true')==='true'&&accessPolicy==='preview';
+    return handleWnSeason2(request,{enabled,botToken,nowSeconds,repository,store:createWnSeason2Store(credentials.supabaseUrl,credentials.secretKey),
+      canAccessS1:async player=>(await seasonEntitlement(player,'white-noise','season-1',{store:paymentStore,seasonFree:false,hasReferralReward:referrals.hasReward})).owned,
+      canAccessPremiere:async player=>accessPolicy==='preview'});
   }
   if(url.pathname.endsWith('/season2-premiere')) {
     return handleSeason2(request,{enabled:S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createSeason2Store(credentials.supabaseUrl,credentials.secretKey)});

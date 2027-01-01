@@ -1,5 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { season2Request, type S2Snapshot } from '../../api/season2';
+import {whiteNoiseSeason2Request} from '../../api/whiteNoiseSeason2';
 import { rosesSeason2Request } from '../../api/rosesSeason2Draft';
 import { tr } from '../../i18n/language';
 
@@ -10,17 +11,18 @@ type GateStatus = S2Snapshot['status'] | 'loading' | 'error';
 export function Season2Gate({initData,onOpen,storyId='last-online',variant='catalog',fallback}:{initData:string;onOpen:()=>void;storyId?:string;variant?:'catalog'|'finale';fallback?:ReactNode}) {
   const [status,setStatus] = useState<GateStatus>('loading');
   const [attempt,setAttempt] = useState(0);
+  const [accessRequired,setAccessRequired]=useState(false);
   useEffect(()=>{
     const abort = new AbortController();
-    const request=storyId==='house-of-black-roses'?rosesSeason2Request:season2Request;
+    const request=storyId==='white-noise'?whiteNoiseSeason2Request:storyId==='house-of-black-roses'?rosesSeason2Request:season2Request;
     request(initData,undefined,abort.signal)
-      .then(data=>{if(!abort.signal.aborted)setStatus(data.status);})
+      .then(data=>{if(!abort.signal.aborted){setStatus(data.status);setAccessRequired(data.status==='blocked'&&'reason' in data&&data.reason==='ACCESS_REQUIRED');}})
       .catch(()=>{if(!abort.signal.aborted)setStatus('error');});
     return ()=>abort.abort();
   },[initData,attempt,storyId]);
   const available=status==='eligible'||status==='confirm'||status==='ready';
   const note=<>
-    {status==='blocked'&&<p className="lumi-season-gate-note" role="status">{tr(variant==='finale'?"Сначала нужен подтверждённый завершённый финал первого сезона.":"После завершения первого сезона")}</p>}
+    {status==='blocked'&&<p className="lumi-season-gate-note" role="status">{tr(accessRequired?'Проверить доступ':variant==='finale'?"Сначала нужен подтверждённый завершённый финал первого сезона.":"После завершения первого сезона")}</p>}
     {status==='loading'&&<p className="lumi-season-gate-note" role="status">{tr("Загружаем историю…")}</p>}
     {status==='error'&&<div className="lumi-season-gate-note" role="status"><span>{tr("Не удалось загрузить историю.")}</span><button type="button" onClick={()=>{setStatus('loading');setAttempt(x=>x+1);}}>{tr("Повторить")}</button></div>}
   </>;
