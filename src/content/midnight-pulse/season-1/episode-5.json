@@ -199,7 +199,7 @@
         {
           "text": "Мара показывает на карте место наклейки-стрелки, оставленной на лестнице. Пикси садится рядом с пластиной. Семь ступеней вывели их к металлической двери, за которой пахло мокрым асфальтом.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-02-stairs-0-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-9-85e99cc61457.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -267,7 +267,7 @@
         {
           "text": "Из щели в верхней кассе слышится дыхание. Лея подносит лампу. Под стеклом десятки тёплых плёнок; одна надорвана.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-upper-cashier-0-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-13-a23f1375c9bf.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -518,7 +518,7 @@
         {
           "text": "Ника кладёт поочерёдно на стойку собственный билет и квитанцию о споре, не отдавая серебряный браслет.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-05-3-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-05-3-429f68e59c25.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -527,7 +527,7 @@
         {
           "text": "Кассир тянется к кнопке. Пикси становится между ручкой и краем книги. Его подвеска светится, но кнопку за других он не нажимает.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-05-4-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-29-4304314db9b0.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -618,7 +618,7 @@
         {
           "text": "Кассир печатает два номера. Ни одно поле не имеет права удалить другое.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-06-separate-2-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-33-06c45779daf0.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -661,7 +661,7 @@
         {
           "text": "Кассир печатает два отдельных номера.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-06-memory-2-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-33-06c45779daf0.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -908,7 +908,7 @@
         {
           "text": "Мара находит на карте старое правило: свидетельство принимается без цены. Пикси прижимает бирку к его эмблеме.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-09-1-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-49-fd45c8805672.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1300,7 +1300,7 @@
         {
           "text": "Пикси направляет гостей к считывателю собственных билетов. Сохранённый перечень позволит проверить, какой рассвет ещё не возвращён.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-12-inventory-1-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-70-5a0234305fea.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1529,7 +1529,7 @@
         {
           "text": "Пикси садится на печать старого свидетеля. Ника подтверждает, что перед ней два человека и никто не давал согласия за другого.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-14-witness-0-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-82-a50577e170d6.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1760,7 +1760,7 @@
         {
           "text": "Кассир прикрывает ладонью журнал, будто можно удержать весь зал одной рукой. Другая Лея подвигает к нему обе записи. Чернила вокруг имён рассыпаются, две подписи остаются раздельными.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-destroy-action-1-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-95-25a9c0301924.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1935,7 +1935,7 @@
         {
           "text": "Мара подносит лампу к двум раздельным номерам. У Ники повреждён самый край удержанного рассвета; на экране её шаг всё ещё повторяется. Рядом сохраняется личная запись первой Леи из той ночи.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-offer-0-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-offer-0-e3c4e47ef2ce.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -1944,7 +1944,7 @@
         {
           "text": "В ней Лея поднимает с пола вторую серебряную половинку звезды и сжимает обе. Именно тот звук толпы и холод металла на ладони она помнит до сих пор. Другая Лея не прикасается к записи — это не её номер.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-offer-1-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-108-e17f245c99d0.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -2096,7 +2096,7 @@
         {
           "text": "Остальные незавершённые номера не загораются. Лея велит сохранить их по прежнему решению, не запускать новых сделок. Из-за кассы видно, как Пикси показывает людям настоящий выход. Никто не должен оставаться здесь ради своего прошлого.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-action-2-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-117-0358793d3e5f.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -2193,7 +2193,7 @@
         {
           "text": "Ника достаёт телефон: старый чат появляется снова. Не все снимки вернулись; несколько мест остаются пустыми. Она не листает их дальше. Сжимает руку Леи.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-17-2-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-124-ccdfa149733d.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -3200,7 +3200,7 @@
         {
           "text": "У витрины магазина «Луна» Лея видит на билете старый знак белой летучей мыши, теперь без надписи о цене. Пикси садится на её плечо.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-23-0-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-176-403f66adcced.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -3228,7 +3228,7 @@
         {
           "text": "Он разворачивается, словно ещё хочет проверить, никто ли не остался за дверью. Может быть, этот знак нужен и другим. Но он не договор.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-23-3-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-179-28bce7d5f5cc.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -3377,7 +3377,7 @@
         {
           "text": "Ника рассказывает, что её рассвет теперь не прерывается. Другие незавершённые номера остаются на отдельном перечне. Ника кладёт свою серебряную половинку звезды рядом с половинкой Леи.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-end-sacrifice-0-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-185-efd1fb0f0b9f.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -3386,7 +3386,7 @@
         {
           "text": "Лея смотрит на браслеты. Она не помнит то одно мгновение в клубе. Она всё ещё помнит Нику, и сейчас сама выбирает этот новый день. Потеря осталась её потерей, а не обязанностью подруги.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-end-sacrifice-0-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-185-efd1fb0f0b9f.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -3498,7 +3498,7 @@
         {
           "text": "Они идут вдоль воды. Пикси мелькает в отражении вывески; впервые это просто маленький белый силуэт, а не билет.",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-noel-ending-3-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-191-b073f2107d5c.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
@@ -3507,7 +3507,7 @@
         {
           "text": "КОНЕЦ СЕЗОНА 1 · «ПУЛЬС ПОЛУНОЧИ»",
           "presentation": {
-            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-noel-ending-3-approved.webp",
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-191-b073f2107d5c.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "cut"
