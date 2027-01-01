@@ -1,3 +1,4 @@
+import { shotRuns } from './reader-shot-runs.ts';
 /** Non-destructive editorial audit: metrics flag shots for human review, never force a cut. */
 import { readdirSync,readFileSync } from 'node:fs';
 import { join,relative } from 'node:path';
@@ -34,7 +35,7 @@ function audit(file:string){
   if(longest>=7)staticScenes++;
   maxStatic=Math.max(maxStatic,longest);
  }
- return {id:episode.id,file:relative(root,file),scenes:episode.scenes.length,chatScenes,visualBeats,uniqueShots:shots.size,explicitMotion,actualArtChanges,cameraChanges,maxStatic,staticScenes,reactionAssets:Object.fromEntries([...reactions].map(([id,paths])=>[id,paths.size])),review:review.sort((a,b)=>b.length-a.length)};
+ return {id:episode.id,acrossScenes:shotRuns(episode),file:relative(root,file),scenes:episode.scenes.length,chatScenes,visualBeats,uniqueShots:shots.size,explicitMotion,actualArtChanges,cameraChanges,maxStatic,staticScenes,reactionAssets:Object.fromEntries([...reactions].map(([id,paths])=>[id,paths.size])),review:review.sort((a,b)=>b.length-a.length)};
 }
 const result=walk(root).sort().map(audit);
-console.log(JSON.stringify({note:'Review runs of >=7 identical visual beats within a scene; no automatic pass/fail. Visual semantics, facial expression authenticity, sound audibility, and actual mobile playback need human QA.',episodes:result},null,2));
+console.log(JSON.stringify({note:'Review CG triples and alternating pairs across all structural branches, including potentially exclusive flags; also review >=7 identical beats within a scene; no automatic pass/fail. Visual semantics, facial expression authenticity, sound audibility, and actual mobile playback need human QA.',episodes:result},null,2));

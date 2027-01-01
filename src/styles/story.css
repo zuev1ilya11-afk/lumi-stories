@@ -11173,7 +11173,7 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 
 /* WN2 portrait: keep the eyes inside the compact chapter-end banner. */
 [data-reader-episode="white-noise-s2-e1"] .lumi-paywall[data-chapter-ending="true"] > img {
- object-position: 50% 27%;
+ object-position: 50% 43%;
 }
 @media (max-height:650px) {
  [data-reader-episode="white-noise-s2-e1"] .lumi-paywall[data-chapter-ending="true"] > img {
@@ -11186,5 +11186,32 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
 @media (orientation:portrait) and (max-width:350px) and (max-height:650px) {
  .lumi-story[data-story-id="white-noise"][data-scene-id="wn_s2e1_start_restore"] .lumi-stage-layers[data-depth-stage="false"] .lumi-camera > .lumi-story__backdrop[src$="/room-box-close.webp"]:not(.lumi-art-previous) {
    transform:translateY(-42px) !important;
+ }
+}
+
+/* White Noise S2E1: reframe object inserts without moving or reducing the
+   tap targets. Keep the full-width source, feather the top/bottom natively
+   and reserve the actual text panel for reading, including long locales. */
+@media (orientation:portrait) and (max-width:350px) and (max-height:650px) {
+ .lumi-story[data-story-id="white-noise"][data-scene-id^="wn_s2e1_"] .lumi-stage-layers[data-depth-stage="false"] .lumi-camera > .lumi-story__backdrop:is([src$="/eve-type.webp"],[src$="/eve-still.webp"],[src$="/eve-friday.webp"]):not(.lumi-art-previous) {
+  transform:translateY(-56px) !important;
+  --art-fade:linear-gradient(transparent,#000 6%,#000 85%,transparent);
+ }
+ .lumi-story[data-story-id="white-noise"][data-scene-id^="wn_s2e1_"][data-scene-id$="_restore"] .lumi-stage-layers[data-depth-stage="false"] .lumi-camera > .lumi-story__backdrop[src$="/eve-files.webp"]:not(.lumi-art-previous) {
+  transform:translateY(-88px) !important;
+  --art-fade:linear-gradient(transparent,#000 6%,#000 85%,transparent);
+ }
+ .lumi-story[data-story-id="white-noise"][data-scene-id="wn_s2e1_end"] .lumi-stage-layers[data-depth-stage="false"] .lumi-camera > .lumi-story__backdrop[src$="/eve-hand.webp"]:not(.lumi-art-previous) {
+  transform:translateY(-22px) !important;
+ }
+}
+
+@media (orientation:portrait) and (max-width:350px) and (max-height:650px) {
+ .lumi-story[data-story-id="white-noise"][data-scene-id^="wn_s2e1_"] .lumi-stage-layers[data-depth-stage="false"] .lumi-camera > .lumi-story__backdrop:is([src$="/eve-phone.webp"],[src$="/eve-square.webp"]):not(.lumi-art-previous) {
+  transform:translateY(-72px) !important;
+  --art-fade:linear-gradient(transparent,#000 6%,#000 85%,transparent);
+ }
+ .lumi-story[data-story-id="white-noise"][data-scene-id$="_restore"] .lumi-stage-layers[data-depth-stage="false"] .lumi-camera > .lumi-story__backdrop[src$="/eve-phone.webp"]:not(.lumi-art-previous) {
+  transform:translateY(-112px) !important;
  }
 }

@@ -260,16 +260,16 @@
           "text": "Я убрала коробку со стола. Мама уже стояла в дверях.",
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/room-mother.webp",
-            "camera": "medium",
-            "motion": "reveal",
+            "camera": "wide",
+            "motion": "pull-out",
             "transition": "crossfade"
           }
         },
         {
           "text": "Тебе коробку побольше принести?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-mother.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/am-mother-door.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -278,8 +278,8 @@
         {
           "text": "Не надо. Там всё помещается.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-mother.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/am-nika-reflect.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -289,7 +289,7 @@
           "text": "А на кухню придёшь? Я сегодня до обеда дома.",
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/room-mother.webp",
-            "camera": "medium",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -300,7 +300,7 @@
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
             "camera": "medium",
-            "motion": "push-in",
+            "motion": "none",
             "transition": "crossfade"
           }
         }
@@ -449,7 +449,7 @@
         {
           "text": "Последнее сообщение от Марка было коротким. Я знала, что не стану сейчас отвечать, и всё равно перечитала его имя. В старом чате компании появилась фотография с чужого дня рождения. Я чуть не написала: «Как вы там?»",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-phone-detail.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -458,7 +458,7 @@
         {
           "text": "Вместо этого открыла заметку, где когда-то оставила себе список фильмов. Первый уже видела. Второй так и не включила.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-nika-read-profile.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -467,8 +467,8 @@
         {
           "text": "Чай остывает.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/am-mother-door.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -477,8 +477,8 @@
         {
           "text": "Иду.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/am-nika-reflect.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -488,14 +488,14 @@
           "text": "Я засунула телефон в карман. Мне не стало легче ровно в ту секунду, когда я его убрала. Это просто была секунда, в которой не пришлось никого ждать.",
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/phone-away.webp",
-            "camera": "medium",
-            "motion": "none",
+            "camera": "wide",
+            "motion": "pull-out",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/am-phone-detail.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -513,7 +513,7 @@
         {
           "text": "Марк прислал фотографию старой колонки.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-phone-detail.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -522,17 +522,17 @@
         {
           "text": "В пять заеду. Не пропадай.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-phone-detail.webp",
             "camera": "medium",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "cut"
           },
           "speaker": "Марк (сообщение)"
         },
         {
           "text": "Я пока не знаю, освобожусь ли к пяти.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-nika-read-profile.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -542,7 +542,7 @@
         {
           "text": "Ты опять всё заранее расписываешь.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-nika-read-profile.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -573,13 +573,13 @@
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/phone-smile.webp",
             "camera": "medium",
-            "motion": "none",
+            "motion": "slow-zoom",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/am-phone-detail.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -597,7 +597,7 @@
         {
           "text": "В верхней строке чата была вчерашняя фотография двух стаканов чая. Мы действительно начали встречаться снова. Первую неделю Марк старался приходить вовремя. На последней встрече уже сказал, что я слишком много спрашиваю.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-phone-detail.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -606,7 +606,7 @@
         {
           "text": "Сегодня нормально увидимся? Без разговоров про Вадима.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-nika-read-profile.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -616,7 +616,7 @@
         {
           "text": "Посмотрю. У меня могут быть дела.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-nika-read-profile.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -636,15 +636,15 @@
         {
           "text": "Я не знала, почему слово «хорошо» вдруг стало чем-то, на что надо надеяться целое утро.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
-            "motion": "none",
+            "cg": "assets/white-noise/season-2/ep1/am-nika-reflect.webp",
+            "camera": "close",
+            "motion": "slow-zoom",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/am-phone-detail.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -662,7 +662,7 @@
         {
           "text": "Мама поставила на стол ещё одну кружку.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-breakfast-seated.webp",
             "camera": "wide",
             "motion": "reveal",
             "transition": "crossfade"
@@ -680,7 +680,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
+        "cg": "assets/white-noise/season-2/ep1/am-breakfast-seated.webp",
         "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
@@ -823,8 +823,8 @@
         {
           "text": "Я подала подборку на открытый просмотр. Пока ответа нет. Не знаю, возьмут ли.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/am-breakfast-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -832,8 +832,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/am-breakfast-nika.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -850,8 +850,8 @@
         {
           "text": "Лера обещала написать, если будет смена. Собирать заказы. Платят за часы, не за то, что я там просто появляюсь.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/am-breakfast-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -859,8 +859,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/am-breakfast-nika.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -877,8 +877,8 @@
         {
           "text": "Пока никуда не подаюсь. Хочу немного пожить без дедлайнов.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/am-breakfast-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -886,8 +886,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/am-breakfast-nika.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -904,7 +904,7 @@
         {
           "text": "А фотографировать будешь?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-breakfast-seated.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
@@ -914,8 +914,8 @@
         {
           "text": "Не знаю. Наверное. Мне нравится.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/am-breakfast-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -924,7 +924,7 @@
         {
           "text": "Мама протёрла пролитую воду у края стола.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/breakfast-mother.webp",
+            "cg": "assets/white-noise/season-2/ep1/am-breakfast-wipe.webp",
             "camera": "medium",
             "motion": "reveal",
             "transition": "crossfade"
@@ -944,14 +944,14 @@
           "text": "Я вдруг поняла, что ждала вопроса про работу, институт или «а что дальше?». Она его не задала. Может, просто торопилась. Может, действительно услышала.",
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/breakfast-end.webp",
-            "camera": "wide",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/breakfast-wide.webp",
+        "cg": "assets/white-noise/season-2/ep1/am-breakfast-seated.webp",
         "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
@@ -969,16 +969,16 @@
         {
           "text": "Мне написала Лера.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
-            "motion": "reveal",
+            "motion": "none",
             "transition": "crossfade"
           }
         },
         {
           "text": "Ник, вот это ты разрешала печатать?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -988,26 +988,26 @@
         {
           "text": "Ссылка. Незнакомое название, «Между домов». Маленькое местное издание. На обложке мой старый снимок знакомой остановки. Скамейка, два следа от ботинок, кусочек неба между крышей и дорогой.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-article.webp",
             "camera": "medium",
-            "motion": "push-in",
+            "motion": "reveal",
             "transition": "crossfade"
           }
         },
         {
           "text": "Под фотографией: «Заброшенный районный бассейн: чья история осталась за кадром». Подпись — «Фото со страницы проекта „Гул“, автор не указан».",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-article.webp",
             "camera": "medium",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "cut"
           }
         },
         {
           "text": "Я посмотрела туда ещё раз. Остановка вообще не возле бассейна. Я сняла её по другой причине, ещё до той ночи.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-desk.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           }
@@ -1015,8 +1015,8 @@
         {
           "text": "Это вроде тот кадр из твоей серии остановок. Посмотри внимательно.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-desk.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -1025,8 +1025,8 @@
         {
           "text": "Я открыла материал целиком. В тексте было сказано, что помещение не работает после происшествия и разбирательства с оборудованием. Потом длинное рассуждение о «новом поколении, которое расплачивается за ошибки». Ни имени Ангелины, ни имени Марка в тексте не было. Пока.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
@@ -1034,16 +1034,16 @@
         {
           "text": "Наверное, было бы легче, если бы они напечатали совсем чужую фотографию.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-            "camera": "medium",
-            "motion": "none",
+            "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+            "camera": "close",
+            "motion": "push-in",
             "transition": "crossfade"
           }
         },
         {
           "text": "Моя. Я не давала разрешения.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-hesitate.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1053,7 +1053,7 @@
         {
           "text": "Тогда реши, чего хочешь от них. Я могу подсказать контакт, но писать за тебя не буду.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-hesitate.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1062,7 +1062,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1080,16 +1080,16 @@
         {
           "text": "Как поступить с публикацией?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-desk.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/day-desk.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -1143,7 +1143,7 @@
         {
           "text": "Я нашла почту редакции и пересмотрела вложения. Выбрала маленькую копию моего исходника для сверки, не весь архив.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-evidence.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1152,25 +1152,25 @@
         {
           "text": "Я автор изображения остановки на обложке. Я не согласовывала его использование. Пожалуйста, временно уберите фотографию, пока не выясним источник и подпись.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-email.webp",
             "camera": "medium",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "cut"
           },
           "speaker": "Ника (письмо)"
         },
         {
           "text": "Отправила. Не написала «украли», хотя хотелось. Не знала, кто именно дал им файл.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-evidence.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1188,7 +1188,7 @@
         {
           "text": "Это моя фотография обычной остановки. Она не документирует место происшествия. Прошу не связывать её с обстоятельствами падения. Если вы хотите оставить снимок, сначала обсудим условия и авторство.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-email.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1198,15 +1198,15 @@
         {
           "text": "Мне всегда было страшно писать слова «мои условия». Я прочла письмо с конца. Оно не звучало грубо. Даже если кто-то прочтёт иначе.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-email.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1224,16 +1224,16 @@
         {
           "text": "Я записала дату, адрес страницы и сохранила копию материала. Нашла исходный файл у себя. На снимке не было чужих лиц. Я положила его в отдельную папку, а ссылку отправила Лере.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-evidence.webp",
             "camera": "medium",
-            "motion": "none",
+            "motion": "reveal",
             "transition": "crossfade"
           }
         },
         {
           "text": "Давай пока не будем писать большой пост. Мне нужно понять, откуда снимок.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-hesitate.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1243,7 +1243,7 @@
         {
           "text": "Договорились. Только не забудь, что они могут за это время менять страницу.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1253,15 +1253,15 @@
         {
           "text": "Я поставила напоминание на вечер. В этот момент почувствовала себя тише, чем десять минут назад.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/nik-laptop-email.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-evidence.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1279,16 +1279,16 @@
         {
           "text": "Мне хотелось набрать Гелю сразу. И почти так же сильно — не говорить ей, что в интернете опять обсуждают площадку.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
-            "motion": "none",
+            "cg": "assets/white-noise/season-2/ep1/day-quiet.webp",
+            "camera": "wide",
+            "motion": "pull-out",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/day-quiet.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -1367,16 +1367,16 @@
         {
           "text": "Как было в первом сезоне?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/phone-away.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/phone-away.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -1430,7 +1430,7 @@
         {
           "text": "Помнишь снимок остановки? Его использовали в статье про закрытие «Гула». Тебя там по имени не называют. Ссылка нужна?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1440,7 +1440,7 @@
         {
           "text": "Через несколько минут пришёл ответ.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-hesitate.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1449,7 +1449,7 @@
         {
           "text": "Не сейчас. Позже посмотрю.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-hesitate.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1458,7 +1458,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1476,7 +1476,7 @@
         {
           "text": "Я отправила короткое сообщение без прикреплённого материала.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1485,7 +1485,7 @@
         {
           "text": "Мой старый снимок остановки взяли в статью. Про твою ситуацию без имени. Я не буду обсуждать тебя с ними.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1495,7 +1495,7 @@
         {
           "text": "Хорошо. Не хочу читать.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-hesitate.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1504,7 +1504,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1522,7 +1522,7 @@
         {
           "text": "Я спросила, удобно ли сейчас сказать одну вещь.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1531,7 +1531,7 @@
         {
           "text": "Пиши после шести, я на приёме.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-hesitate.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1541,15 +1541,15 @@
         {
           "text": "Я не отправляла больше ничего до вечера.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/phone-away.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1567,16 +1567,16 @@
         {
           "text": "Я вспомнила наш последний разговор.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -1655,16 +1655,16 @@
         {
           "text": "Как было в первом сезоне?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/day-reaction.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -1718,7 +1718,7 @@
         {
           "text": "Только не отвечай за меня, хорошо?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1727,7 +1727,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1807,7 +1807,7 @@
         {
           "text": "Пожалуйста, опять не надо объяснять мне, что Марк ни при чём.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+            "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -1816,7 +1816,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
+        "cg": "assets/white-noise/season-2/ep1/day-arrival.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -1896,16 +1896,16 @@
         {
           "text": "Я не открывала старые фотографии Гели.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/day-quiet.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/room-reading-phone.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/day-quiet.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -1932,8 +1932,8 @@
         {
           "text": "В другой ситуации я бы сначала спросила, как он. Сейчас смотрела на это сообщение и слышала, как резко гудят машины за стеклом.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-read.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
@@ -2030,8 +2030,8 @@
         {
           "text": "Нет. Фото без согласования. Про статью я тоже узнала сегодня.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-type.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2040,8 +2040,8 @@
         {
           "text": "Можем встретиться на десять минут?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-read.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2106,8 +2106,8 @@
         {
           "text": "Я ни с кем ещё не связывалась.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-type.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2115,8 +2115,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/street-type.webp",
+        "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2133,8 +2133,8 @@
         {
           "text": "Я попросила разобраться с моим снимком, не с твоей историей.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-type.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2142,8 +2142,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/street-type.webp",
+        "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2160,8 +2160,8 @@
         {
           "text": "Приезжай тогда, обсудим нормально.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-read.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2169,8 +2169,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/street-read.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2197,8 +2197,8 @@
         {
           "text": "Я тоже не хотела открывать этот текст. Но фотография моя.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-type.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2207,8 +2207,8 @@
         {
           "text": "Давай хотя бы выпьем чай. В пять тебе удобно?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-read.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2234,7 +2234,7 @@
         {
           "text": "Я помнила, как легко бывает снова оказаться там, где кто-то заранее выбрал время.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
+            "cg": "assets/white-noise/season-2/ep1/street-pause.webp",
             "camera": "wide",
             "motion": "slow-zoom",
             "transition": "crossfade"
@@ -2242,7 +2242,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
+        "cg": "assets/white-noise/season-2/ep1/street-pause.webp",
         "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
@@ -2260,7 +2260,7 @@
         {
           "text": "Что ответить на просьбу о встрече?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
+            "cg": "assets/white-noise/season-2/ep1/street-pause.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
@@ -2268,7 +2268,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
+        "cg": "assets/white-noise/season-2/ep1/street-pause.webp",
         "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
@@ -2323,8 +2323,8 @@
         {
           "text": "Напиши, что именно тебя беспокоит. Сегодня я не встречаюсь.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-type.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2333,17 +2333,17 @@
         {
           "text": "Он прислал три коротких голосовых. Первое оборвалось на звонке, во втором он спорил с кем-то рядом, в третьем попросил меня сказать редакции, что он не виноват.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
-            "motion": "none",
+            "cg": "assets/white-noise/season-2/ep1/street-listen.webp",
+            "camera": "close",
+            "motion": "slow-zoom",
             "transition": "crossfade"
           }
         },
         {
           "text": "Я могу говорить только о своих словах и фотографии.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-read.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2352,7 +2352,7 @@
         {
           "text": "Телефон замолчал.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
+            "cg": "assets/white-noise/season-2/ep1/street-pause.webp",
             "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
@@ -2360,8 +2360,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/snowy-passage.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/street-type.webp",
+        "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2388,7 +2388,7 @@
           "text": "Ну вот, нормально сидим. Я только хочу, чтоб это всё закончилось.",
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/cafe-mark-close.webp",
-            "camera": "medium",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2397,8 +2397,8 @@
         {
           "text": "И как ты предлагаешь?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/cafe-mark-wide.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-cafe-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2408,7 +2408,7 @@
           "text": "Пусть напишут, что там не было ничего криминального.",
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/cafe-mark-close.webp",
-            "camera": "medium",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2429,8 +2429,8 @@
           "presentation": {
             "cg": "assets/white-noise/season-2/ep1/cafe-spoon.webp",
             "camera": "medium",
-            "motion": "none",
-            "transition": "cut"
+            "motion": "reveal",
+            "transition": "crossfade"
           }
         }
       ],
@@ -2515,8 +2515,8 @@
         {
           "text": "Мы не возвращаемся к отношениям этим разговором.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/cafe-mark-wide.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-cafe-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2524,8 +2524,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/cafe-mark-wide.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/street-cafe-nika.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2542,8 +2542,8 @@
         {
           "text": "Увидимся в другой день. Сегодня я ухожу по своим делам.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/cafe-mark-wide.webp",
-            "camera": "wide",
+            "cg": "assets/white-noise/season-2/ep1/street-cafe-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2551,8 +2551,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/cafe-mark-wide.webp",
-        "camera": "wide",
+        "cg": "assets/white-noise/season-2/ep1/street-cafe-nika.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2595,16 +2595,16 @@
         {
           "text": "Я вернулась к своим делам.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
-            "motion": "none",
+            "cg": "assets/white-noise/season-2/ep1/eve-return.webp",
+            "camera": "wide",
+            "motion": "reveal",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-return.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2683,7 +2683,7 @@
         {
           "text": "На почте был ответ открытого просмотра: подборка зарегистрирована, организаторы приглашают на разбор портфолио в пятницу. Участие в самом показе ещё не обещали.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-inbox.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -2691,7 +2691,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-inbox.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -2709,8 +2709,8 @@
         {
           "text": "Пятница. Три часа, 1 050 рублей после сортировки. Нужно решить до завтра. Другая девочка тоже может выйти.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-side.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2718,8 +2718,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-side.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2736,8 +2736,8 @@
         {
           "text": "Ангелина переслала картинку с пустым сквером.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-            "camera": "close",
+            "cg": "assets/white-noise/season-2/ep1/eve-square.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           }
@@ -2745,8 +2745,8 @@
         {
           "text": "Потом, когда рука перестанет мешать, можно там пройтись?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-            "camera": "close",
+            "cg": "assets/white-noise/season-2/ep1/eve-message.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -2755,16 +2755,16 @@
         {
           "text": "Я посмотрела на свою свободную пятницу.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-friday.webp",
             "camera": "medium",
-            "motion": "none",
+            "motion": "slow-zoom",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-        "camera": "close",
+        "cg": "assets/white-noise/season-2/ep1/eve-square.webp",
+        "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2781,16 +2781,16 @@
         {
           "text": "Работа или пауза. Что я выбираю на пятницу?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-decision.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-decision.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2832,16 +2832,16 @@
         {
           "text": "Я решила не отменять прежний план.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-side.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-side.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -2920,16 +2920,16 @@
         {
           "text": "Я решила пока не брать новый срок.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -3008,7 +3008,7 @@
         {
           "text": "Я подтвердила разбор портфолио.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-type.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3017,8 +3017,8 @@
         {
           "text": "Принесу своё. Не обещаю новую серию за три дня.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -3026,7 +3026,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-type.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3086,7 +3086,7 @@
         {
           "text": "Я согласилась на три часа, записала точное время. Деньги ещё не получены.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-friday.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3094,7 +3094,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-friday.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3154,7 +3154,7 @@
         {
           "text": "Я оставила день свободным.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-friday.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3163,7 +3163,7 @@
         {
           "text": "Как будет удобно. Не обязательно пятница.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-message.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3172,7 +3172,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-friday.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3232,7 +3232,7 @@
         {
           "text": "Я спросила, есть ли следующий разбор. Ответ: в листе ожидания, места не обещаны.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-inbox.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3240,7 +3240,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-inbox.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3300,7 +3300,7 @@
         {
           "text": "Я освободила смену до начала. Лера поблагодарила, что предупредила.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-message.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3308,7 +3308,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-message.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3368,7 +3368,7 @@
         {
           "text": "Я выключила напоминание о прогулке, которое сама поспешила поставить; Гелю предупредила, что ей не нужно подстраиваться.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-phone.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3376,7 +3376,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-phone.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3436,7 +3436,7 @@
         {
           "text": "К семи вечера Лера прислала контакт сотрудницы редакции — Саши.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-inbox.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3444,7 +3444,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-inbox.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3474,7 +3474,7 @@
         {
           "text": "Здравствуйте. Я автор фотографии остановки. Скажите, пожалуйста, откуда вы получили файл?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-type.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3483,7 +3483,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-type.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3501,27 +3501,27 @@
         {
           "text": "Саша ответила мне не сразу.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
-            "motion": "none",
+            "cg": "assets/white-noise/season-2/ep1/eve-overlook.webp",
+            "camera": "wide",
+            "motion": "pull-out",
             "transition": "crossfade"
           }
         },
         {
           "text": "Ваше обращение получила. Если фото ваше, давайте сверим. Мы обнаружили файл в папке материалов старой площадки. Мне передали его как часть прежней подготовки к выставке. Подпись нужно проверить.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-inbox.webp",
             "camera": "medium",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "cut"
           },
           "speaker": "Саша (письмо)"
         },
         {
           "text": "От кого папка?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -3530,8 +3530,8 @@
         {
           "text": "От Андрея. Как пояснение к истории площадки, а не как ответ на ваш запрос. Я сейчас у него уточню, откуда был файл и что именно было согласовано.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-side.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -3540,16 +3540,16 @@
         {
           "text": "Моё сердце забилось быстрее. Я вспомнила, что Лера когда-то предлагала прислать три пробных кадра Андрею.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
-            "motion": "none",
+            "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
+            "camera": "close",
+            "motion": "slow-zoom",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-overlook.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -3628,16 +3628,16 @@
         {
           "text": "Как было в первом сезоне?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-decision.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-decision.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -3691,7 +3691,7 @@
         {
           "text": "Он уже видел мою подборку.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-still.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3699,7 +3699,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-still.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3717,7 +3717,7 @@
         {
           "text": "Я собирала отбор сама.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-still.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3725,7 +3725,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-still.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3743,16 +3743,16 @@
         {
           "text": "Я помнила, какой снимок спрятала по просьбе Марка.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-decision.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-decision.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -3831,7 +3831,7 @@
         {
           "text": "Как было в первом сезоне?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-files.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3839,7 +3839,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-files.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3894,16 +3894,16 @@
         {
           "text": "Я скрыла автопортрет. Фото остановки ещё могло оставаться в профиле.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-side.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/eve-side.webp",
+        "camera": "wide",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -3920,7 +3920,7 @@
         {
           "text": "Я скрыла именно публичный снимок остановки. До этого его видели другие.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-still.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -3928,7 +3928,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-still.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -3946,8 +3946,8 @@
         {
           "text": "Само наличие файла не было доказательством моего согласия.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+            "camera": "close",
             "motion": "none",
             "transition": "crossfade"
           }
@@ -3955,18 +3955,18 @@
         {
           "text": "Мой снимок не иллюстрирует травму.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-type.webp",
             "camera": "medium",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "cut"
           },
           "speaker": "Ника (письмо)"
         },
         {
           "text": "Поняла. Я отмечу это. Обложку пока заменю нейтральной.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
+            "cg": "assets/white-noise/season-2/ep1/eve-side.webp",
+            "camera": "wide",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -3975,27 +3975,27 @@
         {
           "text": "Я увидела, как на странице вместо остановки появилась фотография здания с закрытыми воротами. Ссылка осталась прежней. Я сделала вдох.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-gates.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-gates.webp",
             "camera": "medium",
-            "motion": "none",
+            "motion": "reveal",
             "transition": "crossfade"
           }
         },
         {
           "text": "Потом пришло ещё одно письмо.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-inbox.webp",
             "camera": "medium",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "cut"
           }
         },
         {
           "text": "Мы собирали голоса участников истории. Один человек говорит, что вы можете рассказать, как всё было у крыльца. Мы хотим добавить ваши слова. Можете обсудить? Даже коротко.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-            "camera": "medium",
-            "motion": "none",
+            "cg": "assets/white-noise/season-2/ep1/eve-decision.webp",
+            "camera": "close",
+            "motion": "slow-zoom",
             "transition": "crossfade"
           },
           "speaker": "Саша (письмо)"
@@ -4003,16 +4003,16 @@
         {
           "text": "Я посмотрела на папку с моими уточнениями для Ирины на экране ноутбука.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-files.webp",
             "camera": "medium",
             "motion": "none",
-            "transition": "crossfade"
+            "transition": "cut"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
-        "camera": "medium",
+        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+        "camera": "close",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -4071,7 +4071,7 @@
         {
           "text": "Как было в первом сезоне?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-files.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -4079,7 +4079,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-files.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -4122,7 +4122,7 @@
         {
           "text": "Я видела ту ночь. Но не всё, что они хотели знать.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
             "camera": "close",
             "motion": "none",
             "transition": "crossfade"
@@ -4130,7 +4130,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
         "camera": "close",
         "motion": "none",
         "transition": "crossfade",
@@ -4174,7 +4174,7 @@
         {
           "text": "Пальцы перестали двигаться над клавиатурой.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-hand.webp",
             "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
@@ -4183,7 +4183,7 @@
         {
           "text": "Кто сказал им, что я могу рассказать за всех?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-final.webp",
             "camera": "close",
             "motion": "push-in",
             "transition": "crossfade"
@@ -4192,7 +4192,7 @@
         {
           "text": "КОНЕЦ ЭПИЗОДА 1 · «ЧУЖАЯ ПОДПИСЬ»",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-final.webp",
             "camera": "close",
             "motion": "none",
             "transition": "crossfade"
@@ -4200,7 +4200,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-desk.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-hand.webp",
         "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
@@ -4217,8 +4217,8 @@
         {
           "text": "Про старую площадку вышла статья с моей фотографией. Тебя там по имени не называют. Я не буду обсуждать тебя с ними.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-            "camera": "close",
+            "cg": "assets/white-noise/season-2/ep1/eve-message.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           },
@@ -4226,8 +4226,8 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-        "camera": "close",
+        "cg": "assets/white-noise/season-2/ep1/eve-message.webp",
+        "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -4244,16 +4244,16 @@
         {
           "text": "Геля ответила после шести.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-            "camera": "close",
+            "cg": "assets/white-noise/season-2/ep1/eve-phone.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-        "camera": "close",
+        "cg": "assets/white-noise/season-2/ep1/eve-phone.webp",
+        "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -4332,16 +4332,16 @@
         {
           "text": "Как было в первом сезоне?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-            "camera": "close",
+            "cg": "assets/white-noise/season-2/ep1/eve-phone.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-        "camera": "close",
+        "cg": "assets/white-noise/season-2/ep1/eve-phone.webp",
+        "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
@@ -4395,7 +4395,7 @@
         {
           "text": "Только не отвечай за меня, хорошо?",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
             "camera": "close",
             "motion": "none",
             "transition": "crossfade"
@@ -4404,7 +4404,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
         "camera": "close",
         "motion": "none",
         "transition": "crossfade",
@@ -4422,7 +4422,7 @@
         {
           "text": "Пожалуйста, опять не надо объяснять мне, что Марк ни при чём.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+            "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
             "camera": "close",
             "motion": "none",
             "transition": "crossfade"
@@ -4431,7 +4431,7 @@
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
+        "cg": "assets/white-noise/season-2/ep1/eve-pause.webp",
         "camera": "close",
         "motion": "none",
         "transition": "crossfade",
@@ -4449,16 +4449,16 @@
         {
           "text": "Вечером прочла: «Ладно. Сам разберусь». Я не могла понять, что он уже сделал, а чего только хотел. Не стала спрашивать за него.",
           "presentation": {
-            "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-            "camera": "close",
+            "cg": "assets/white-noise/season-2/ep1/eve-message.webp",
+            "camera": "medium",
             "motion": "none",
             "transition": "crossfade"
           }
         }
       ],
       "presentation": {
-        "cg": "assets/white-noise/season-2/ep1/evening-nika.webp",
-        "camera": "close",
+        "cg": "assets/white-noise/season-2/ep1/eve-message.webp",
+        "camera": "medium",
         "motion": "none",
         "transition": "crossfade",
         "mode": "cinematic",
