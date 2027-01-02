@@ -1,0 +1,535 @@
+{
+  "sourceSha256": "0ac4722dc289c72bfe67d0a4abc221a7666584265a874f91120818a9225852cb",
+  "sourceStatus": "CANONICAL_SOURCE_AND_APPROVED_ART_VERIFIED_PENDING_FINAL_RELEASE",
+  "previousGraphSha": "8ac854ec0597da5f30837f47c1c147a573706867450d5b3859da90a63f098a96",
+  "graphSha": "3de02d6445f6062bec37654bd2994c47fd096287d377748f58a18d395c62fe9a",
+  "episode": {
+    "id": "house-of-black-roses-s2-e4",
+    "startSceneId": "br2e4_start",
+    "scenes": [
+      {
+        "id": "br2e4_start",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_yard"
+      },
+      {
+        "id": "br2e4_yard",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_outside"
+      },
+      {
+        "id": "br2e4_outside",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_evidence_gate"
+      },
+      {
+        "id": "br2e4_evidence_gate",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "nextSceneId": "br2e4_evidence_copy",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e3_evidence",
+                "value": "copy"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "br2e4_evidence_remove",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e3_evidence",
+                "value": "remove"
+              }
+            ]
+          }
+        ],
+        "nextSceneId": "br2e4_evidence_leave"
+      },
+      {
+        "id": "br2e4_evidence_copy",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_witness_gate"
+      },
+      {
+        "id": "br2e4_evidence_remove",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_witness_gate"
+      },
+      {
+        "id": "br2e4_evidence_leave",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_witness_gate"
+      },
+      {
+        "id": "br2e4_witness_gate",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "nextSceneId": "br2e4_witness_log",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e3_approach",
+                "value": "witness"
+              }
+            ]
+          }
+        ],
+        "nextSceneId": "br2e4_witness_mark"
+      },
+      {
+        "id": "br2e4_witness_log",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_clock_room"
+      },
+      {
+        "id": "br2e4_witness_mark",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_clock_room"
+      },
+      {
+        "id": "br2e4_clock_room",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_clue_choice"
+      },
+      {
+        "id": "br2e4_clue_choice",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "br2e4_trace_clock",
+            "nextSceneId": "br2e4_clock_clue",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_investigation",
+                "value": "clock"
+              }
+            ]
+          },
+          {
+            "id": "br2e4_trace_order",
+            "nextSceneId": "br2e4_order_clue",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_investigation",
+                "value": "order"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "br2e4_clock_clue",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_invitation"
+      },
+      {
+        "id": "br2e4_order_clue",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_invitation"
+      },
+      {
+        "id": "br2e4_invitation",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_choice"
+      },
+      {
+        "id": "br2e4_choice",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "br2e4_relationship_adrian",
+            "nextSceneId": "br2e4_adrian_history",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_relationship",
+                "value": "adrian"
+              }
+            ]
+          },
+          {
+            "id": "br2e4_relationship_lucian",
+            "nextSceneId": "br2e4_lucian_history",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_relationship",
+                "value": "lucian"
+              }
+            ]
+          },
+          {
+            "id": "br2e4_relationship_independent",
+            "nextSceneId": "br2e4_independent",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_relationship",
+                "value": "independent"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "br2e4_adrian_history",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "nextSceneId": "br2e4_adrian_same",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e2_night",
+                "value": "adrian"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "br2e4_adrian_other",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e2_night",
+                "value": "lucian"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "br2e4_adrian_prior",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e1_s1_final",
+                "value": "adrian"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "br2e4_adrian_other",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e1_s1_final",
+                "value": "lucian"
+              }
+            ]
+          }
+        ],
+        "nextSceneId": "br2e4_adrian_new"
+      },
+      {
+        "id": "br2e4_adrian_same",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_adrian_conflict"
+      },
+      {
+        "id": "br2e4_adrian_prior",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_adrian_conflict"
+      },
+      {
+        "id": "br2e4_adrian_other",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_adrian_conflict"
+      },
+      {
+        "id": "br2e4_adrian_new",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_adrian_conflict"
+      },
+      {
+        "id": "br2e4_adrian_conflict",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_adrian_boundary"
+      },
+      {
+        "id": "br2e4_adrian_boundary",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "br2e4_adrian_accept",
+            "nextSceneId": "br2e4_adrian_accept",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_boundary",
+                "value": "romantic"
+              }
+            ]
+          },
+          {
+            "id": "br2e4_adrian_friend",
+            "nextSceneId": "br2e4_adrian_friend",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_boundary",
+                "value": "friend"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "br2e4_adrian_accept",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_adrian_private"
+      },
+      {
+        "id": "br2e4_adrian_private",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "br2e4_adrian_stay",
+            "nextSceneId": "br2e4_adrian_stay",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_private_time",
+                "value": "adrian"
+              }
+            ]
+          },
+          {
+            "id": "br2e4_adrian_rest",
+            "nextSceneId": "br2e4_adrian_rest",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_private_time",
+                "value": "alone"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "br2e4_adrian_stay",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_adrian_morning"
+      },
+      {
+        "id": "br2e4_adrian_morning",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_morning"
+      },
+      {
+        "id": "br2e4_adrian_rest",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_morning"
+      },
+      {
+        "id": "br2e4_adrian_friend",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_morning"
+      },
+      {
+        "id": "br2e4_lucian_history",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "nextSceneId": "br2e4_lucian_same",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e2_night",
+                "value": "lucian"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "br2e4_lucian_other",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e2_night",
+                "value": "adrian"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "br2e4_lucian_prior",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e1_s1_final",
+                "value": "lucian"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "br2e4_lucian_other",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e1_s1_final",
+                "value": "adrian"
+              }
+            ]
+          }
+        ],
+        "nextSceneId": "br2e4_lucian_new"
+      },
+      {
+        "id": "br2e4_lucian_same",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_lucian_conflict"
+      },
+      {
+        "id": "br2e4_lucian_prior",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_lucian_conflict"
+      },
+      {
+        "id": "br2e4_lucian_other",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_lucian_conflict"
+      },
+      {
+        "id": "br2e4_lucian_new",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_lucian_conflict"
+      },
+      {
+        "id": "br2e4_lucian_conflict",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_lucian_boundary"
+      },
+      {
+        "id": "br2e4_lucian_boundary",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "br2e4_lucian_accept",
+            "nextSceneId": "br2e4_lucian_accept",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_boundary",
+                "value": "romantic"
+              }
+            ]
+          },
+          {
+            "id": "br2e4_lucian_friend",
+            "nextSceneId": "br2e4_lucian_friend",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_boundary",
+                "value": "friend"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "br2e4_lucian_accept",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_lucian_private"
+      },
+      {
+        "id": "br2e4_lucian_private",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "br2e4_lucian_stay",
+            "nextSceneId": "br2e4_lucian_stay",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_private_time",
+                "value": "lucian"
+              }
+            ]
+          },
+          {
+            "id": "br2e4_lucian_rest",
+            "nextSceneId": "br2e4_lucian_rest",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "br2e4_private_time",
+                "value": "alone"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "br2e4_lucian_stay",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_lucian_morning"
+      },
+      {
+        "id": "br2e4_lucian_morning",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_morning"
+      },
+      {
+        "id": "br2e4_lucian_rest",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_morning"
+      },
+      {
+        "id": "br2e4_lucian_friend",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_morning"
+      },
+      {
+        "id": "br2e4_independent",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_morning"
+      },
+      {
+        "id": "br2e4_morning",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_proof_gate"
+      },
+      {
+        "id": "br2e4_proof_gate",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "nextSceneId": "br2e4_proof_clock",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "br2e4_investigation",
+                "value": "clock"
+              }
+            ]
+          }
+        ],
+        "nextSceneId": "br2e4_proof_order"
+      },
+      {
+        "id": "br2e4_proof_clock",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_proof"
+      },
+      {
+        "id": "br2e4_proof_order",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_proof"
+      },
+      {
+        "id": "br2e4_proof",
+        "kind": "narrative",
+        "nextSceneId": "br2e4_end"
+      },
+      {
+        "id": "br2e4_end",
+        "kind": "terminal"
+      }
+    ]
+  }
+}

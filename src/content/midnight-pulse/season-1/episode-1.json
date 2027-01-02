@@ -1,0 +1,2072 @@
+{
+  "id": "midnight-pulse-s1-e1",
+  "title": "Приглашение без адреса",
+  "startSceneId": "cold_open",
+  "requiredSceneIds": [
+    "cold_open",
+    "thrift",
+    "ticket_choice",
+    "message_choice",
+    "reaction",
+    "vanish",
+    "search",
+    "deal_choice",
+    "reveal_end"
+  ],
+  "scenes": [
+    {
+      "id": "cold_open",
+      "kind": "narrative",
+      "text": "05:12. Лея стоит под дождём и сжимает браслет Ники. Она точно помнит, как они пришли сюда вдвоём. Но в её телефоне не осталось ни одной фотографии подруги.\n\nТелефон звонит. На экране — её собственное имя. Она отвечает и слышит себя. Только этот голос звучит так, будто уже знает, чем кончится ночь.\n\nГолос Леи: Ты держишь браслет Ники? Хорошо. Я не успела. Но ты ещё можешь. Иди на крышу, возьми билет. Не позволяй им забрать рассвет.\n\nНа востоке светлеет. Лея смотрит на крышу и вдруг понимает: голос не просил её спастись. Он просил не дать наступить тому, что уже случилось.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Улица за клубом · 05:12",
+        "cg": "assets/midnight-pulse/ep1/alley.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "05:12. Лея стоит под дождём и сжимает браслет Ники. Она точно помнит, как они пришли сюда вдвоём. Но в её телефоне не осталось ни одной фотографии подруги.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-alley-loss.webp"
+          }
+        },
+        {
+          "text": "Телефон звонит. На экране — её собственное имя. Она отвечает и слышит себя. Только этот голос звучит так, будто уже знает, чем кончится ночь.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/alley.webp"
+          }
+        },
+        {
+          "speaker": "Голос Леи",
+          "text": "Ты держишь браслет Ники? Хорошо. Я не успела. Но ты ещё можешь. Иди на крышу, возьми билет. Не позволяй им забрать рассвет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-alley-look.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На востоке светлеет. Лея смотрит на крышу и вдруг понимает: голос не просил её спастись. Он просил не дать наступить тому, что уже случилось.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-alley-look.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "thrift"
+    },
+    {
+      "id": "thrift",
+      "kind": "narrative",
+      "text": "Десятью часами раньше. Двадцатидвухлетняя Лея прячется от дождя в секонд-хенде «Луна». На её запястье серебряная половинка звезды. Вторую носит Ника — ещё с тех пор, когда им казалось, что они никогда не потеряют друг друга.\n\nНика: Я хочу выглядеть так, будто меня пригласили на чужие похороны и я там самая красивая.\n\nЛея: У тебя уже получилось. Осталось выяснить, чьи похороны.\n\nНика смеётся громче обычного, будто боится тишины. Лея задерживается у последней вешалки: графитовая винтажная куртка, внутренний карман зашит красной ниткой.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Секонд-хенд «Луна» · 18:47",
+        "cg": "assets/midnight-pulse/ep1/thrift.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Десятью часами раньше. Двадцатидвухлетняя Лея прячется от дождя в секонд-хенде «Луна». На её запястье серебряная половинка звезды. Вторую носит Ника — ещё с тех пор, когда им казалось, что они никогда не потеряют друг друга.",
+          "presentation": {
+            "motion": "drift-right",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Я хочу выглядеть так, будто меня пригласили на чужие похороны и я там самая красивая.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "У тебя уже получилось. Осталось выяснить, чьи похороны.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ника смеётся громче обычного, будто боится тишины. Лея задерживается у последней вешалки: графитовая винтажная куртка, внутренний карман зашит красной ниткой.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "ticket"
+    },
+    {
+      "id": "ticket",
+      "kind": "narrative",
+      "text": "Продавщица распускает стежок. Из кармана выскальзывает матовый чёрный билет. На нём знак: белая летучая мышь и маленький полумесяц.\n\nNOCTURNE. Вход в 00:00. Адрес отсутствует. Под знаком белой мыши медленно проступают слова: «Одно желание. Один рассвет». На миг Лее кажется, будто крылья на рисунке дрогнули.\n\nНика: Пожалуйста, пойдём. Я уже столько недель отменяю всё, что хочу, потому что кому-то от меня опять что-то нужно. Сегодня хотя бы раз — для нас.\n\nЛея: Билет из чужого кармана и вечеринка без адреса? Потрясающий план. Но… если пойдём, я тебя одну не оставлю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Секонд-хенд «Луна» · 18:47",
+        "cg": "assets/midnight-pulse/ep1/ticket.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Продавщица распускает стежок. Из кармана выскальзывает матовый чёрный билет. На нём знак: белая летучая мышь и маленький полумесяц.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "close",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/continuity/ticket.webp"
+          }
+        },
+        {
+          "text": "NOCTURNE. Вход в 00:00. Адрес отсутствует. Под знаком белой мыши медленно проступают слова: «Одно желание. Один рассвет». На миг Лее кажется, будто крылья на рисунке дрогнули.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Пожалуйста, пойдём. Я уже столько недель отменяю всё, что хочу, потому что кому-то от меня опять что-то нужно. Сегодня хотя бы раз — для нас.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Билет из чужого кармана и вечеринка без адреса? Потрясающий план. Но… если пойдём, я тебя одну не оставлю.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp"
+          }
+        }
+      ],
+      "nextSceneId": "ticket_choice"
+    },
+    {
+      "id": "ticket_choice",
+      "kind": "narrative",
+      "text": "Ника берёт билет двумя пальцами. На секунду бумага становится тёплой. Лея чувствует, что это не просто реклама.\n\nЧто сделать с приглашением?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Секонд-хенд «Луна» · 18:47",
+        "cg": "assets/midnight-pulse/ep1/ticket.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника берёт билет двумя пальцами. На секунду бумага становится тёплой. Лея чувствует, что это не просто реклама.",
+          "presentation": {
+            "motion": "tension",
+            "effect": "none",
+            "camera": "medium",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/continuity/ticket.webp"
+          }
+        },
+        {
+          "text": "Что сделать с приглашением?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "ticket_choice-inspect",
+          "text": "Рассмотреть билет внимательнее",
+          "nextSceneId": "inspect",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-ticket",
+              "value": "inspect"
+            }
+          ]
+        },
+        {
+          "id": "ticket_choice-joke",
+          "text": "Согласиться ради Ники",
+          "nextSceneId": "joke",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-ticket",
+              "value": "joke"
+            }
+          ]
+        },
+        {
+          "id": "ticket_choice-warn",
+          "text": "Предупредить Нику о странной надписи",
+          "nextSceneId": "warn",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-ticket",
+              "value": "warn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspect",
+      "kind": "narrative",
+      "text": "На обратной стороне билет выглядит пустым. Лея подносит его к лампе, и под чёрным слоем проступает крошечное число: 05:12.\n\nЛея: Это не номер места. Это время — уже после полуночи. Зачем его прятать?\n\nОна фотографирует находку. На снимке — сплошная чернота. Лея стискивает билет: если что-то исчезнет, число 05:12 она запомнит сама.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Секонд-хенд «Луна» · 18:47",
+        "cg": "assets/midnight-pulse/ep1/ticket.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На обратной стороне билет выглядит пустым. Лея подносит его к лампе, и под чёрным слоем проступает крошечное число: 05:12.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "close",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/continuity/ticket-back.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Это не номер места. Это время — уже после полуночи. Зачем его прятать?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она фотографирует находку. На снимке — сплошная чернота. Лея стискивает билет: если что-то исчезнет, число 05:12 она запомнит сама.",
+          "presentation": {
+            "camera": "close",
+            "motion": "pull-out",
+            "cg": "assets/midnight-pulse/ep1/continuity/ticket-back.webp"
+          }
+        }
+      ],
+      "nextSceneId": "depart"
+    },
+    {
+      "id": "joke",
+      "kind": "narrative",
+      "text": "Лея: Ладно. Но если это секта, разводить костёр будешь ты.\n\nНика смеётся и касается своего браслета — на нём другая половинка той же звезды. Лея отвечает привычным жестом. Между ними это давно означает: «Я рядом».\n\nНика: Условимся: если теряемся, встречаемся у входа. Даже если я вдруг найду кого-то круче тебя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Секонд-хенд «Луна» · 18:47",
+        "cg": "assets/midnight-pulse/ep1/thrift.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Лея",
+          "text": "Ладно. Но если это секта, разводить костёр будешь ты.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp"
+          }
+        },
+        {
+          "text": "Ника смеётся и касается своего браслета — на нём другая половинка той же звезды. Лея отвечает привычным жестом. Между ними это давно означает: «Я рядом».",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Условимся: если теряемся, встречаемся у входа. Даже если я вдруг найду кого-то круче тебя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-laugh.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "depart"
+    },
+    {
+      "id": "warn",
+      "kind": "narrative",
+      "text": "Лея: Если кто-то начнёт требовать деньги, документы или обещания, мы сразу уходим.\n\nНика перестаёт смеяться. Она смотрит на Лею так, будто впервые за весь день кто-то всерьёз спросил, чего она сама хочет.\n\nНика: Хорошо. Не оставляем друг друга. Если я вдруг начну вести себя странно, напомни мне об этом разговоре.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Секонд-хенд «Луна» · 18:47",
+        "cg": "assets/midnight-pulse/ep1/thrift.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Лея",
+          "text": "Если кто-то начнёт требовать деньги, документы или обещания, мы сразу уходим.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp"
+          }
+        },
+        {
+          "text": "Ника перестаёт смеяться. Она смотрит на Лею так, будто впервые за весь день кто-то всерьёз спросил, чего она сама хочет.",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Хорошо. Не оставляем друг друга. Если я вдруг начну вести себя странно, напомни мне об этом разговоре.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/continuity/thrift-worry.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "depart"
+    },
+    {
+      "id": "depart",
+      "kind": "narrative",
+      "text": "На улице они расходятся: Ника заедет домой переодеться. Лея остаётся у витрины.\n\nВ витрине над её плечом мелькает белая фигурка с ушами и розовыми крыльями. Лея оборачивается — никого. На подоконнике лежит тонкий белый волосок.\n\nВ кармане куртки что-то царапает подкладку. Лея достаёт билет. Белая мышь на нём кажется точно такой же, как тень в витрине.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · ночь",
+        "cg": "assets/midnight-pulse/ep1/shop-window.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На улице они расходятся: Ника заедет домой переодеться. Лея остаётся у витрины.",
+          "presentation": {
+            "motion": "drift-right",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В витрине над её плечом мелькает белая фигурка с ушами и розовыми крыльями. Лея оборачивается — никого. На подоконнике лежит тонкий белый волосок.",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension",
+            "cg": "assets/midnight-pulse/ep1/continuity/window.webp"
+          }
+        },
+        {
+          "text": "В кармане куртки что-то царапает подкладку. Лея достаёт билет. Белая мышь на нём кажется точно такой же, как тень в витрине.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "pull-out"
+          }
+        }
+      ],
+      "nextSceneId": "room"
+    },
+    {
+      "id": "room",
+      "kind": "narrative",
+      "text": "В комнате Лея кладёт билет рядом с украшениями и выключает настольную лампу.\n\nБилет светится. Маршрут ведёт через станцию, под арку, к двери, которой нет на карте. Лея пытается найти её в приложении — и улица исчезает с экрана.\n\nНика пишет: «Я уже по пути. Не опаздывай, лунная девочка». Лея тянется позвонить ей, когда рядом всплывает уведомление с неизвестного номера.\n\n«В полночь не произноси вслух своё желание».",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Леи · 21:36",
+        "cg": "assets/midnight-pulse/ep1/room.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В комнате Лея кладёт билет рядом с украшениями и выключает настольную лампу.",
+          "presentation": {
+            "motion": "slow-zoom",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/continuity/room.webp"
+          }
+        },
+        {
+          "text": "Билет светится. Маршрут ведёт через станцию, под арку, к двери, которой нет на карте. Лея пытается найти её в приложении — и улица исчезает с экрана.",
+          "presentation": {
+            "camera": "close",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/phone.webp"
+          }
+        },
+        {
+          "text": "Ника пишет: «Я уже по пути. Не опаздывай, лунная девочка». Лея тянется позвонить ей, когда рядом всплывает уведомление с неизвестного номера.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-room-alert.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "«В полночь не произноси вслух своё желание».",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension",
+            "cg": "assets/midnight-pulse/ep1/phone.webp"
+          }
+        }
+      ],
+      "nextSceneId": "message_choice"
+    },
+    {
+      "id": "message_choice",
+      "kind": "narrative",
+      "text": "Лея перечитывает предупреждение. Поле имени стирается каждый раз, когда она пытается сохранить номер. Ника уже в пути. Отступить одной — значит оставить её без предупреждения.\n\nОтветить незнакомцу?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Леи · 21:36",
+        "cg": "assets/midnight-pulse/ep1/phone.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея перечитывает предупреждение. Поле имени стирается каждый раз, когда она пытается сохранить номер. Ника уже в пути. Отступить одной — значит оставить её без предупреждения.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-room-alert.webp"
+          }
+        },
+        {
+          "text": "Ответить незнакомцу?",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/phone.webp"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "message_choice-answer",
+          "text": "«Кто ты? Что это за место?»",
+          "nextSceneId": "answer",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-message",
+              "value": "answer"
+            }
+          ]
+        },
+        {
+          "id": "message_choice-ignore",
+          "text": "Не отвечать и идти за Никой",
+          "nextSceneId": "ignore",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-message",
+              "value": "ignore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "kind": "narrative",
+      "text": "Ответ приходит без звука: «Тот, кто помнит, чем это закончилось». Лея внезапно понимает, почему незнакомец не написал «чем закончится».\n\nЛея пытается позвонить, но слышит лишь короткое дыхание. Новое сообщение: «Ищи белые крылья». Она вспоминает тень в витрине и рисунок на билете.\n\nЛея делает скриншот. Он исчезает прямо в галерее.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Леи · 21:36",
+        "cg": "assets/midnight-pulse/ep1/phone.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ответ приходит без звука: «Тот, кто помнит, чем это закончилось». Лея внезапно понимает, почему незнакомец не написал «чем закончится».",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "close",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/phone.webp"
+          }
+        },
+        {
+          "text": "Лея пытается позвонить, но слышит лишь короткое дыхание. Новое сообщение: «Ищи белые крылья». Она вспоминает тень в витрине и рисунок на билете.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-room-alert.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лея делает скриншот. Он исчезает прямо в галерее.",
+          "presentation": {
+            "camera": "close",
+            "motion": "pull-out",
+            "cg": "assets/midnight-pulse/ep1/phone.webp"
+          }
+        }
+      ],
+      "nextSceneId": "entrance"
+    },
+    {
+      "id": "ignore",
+      "kind": "narrative",
+      "text": "Лея закрывает переписку. Если кто-то пытается заставить её бояться, она не подарит ему ещё и свой ответ. Но Нику она всё равно встретит.\n\nОна надевает куртку и замечает мелкую белую шерстинку на воротнике. Откуда она взялась?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Комната Леи · 21:36",
+        "cg": "assets/midnight-pulse/ep1/room.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея закрывает переписку. Если кто-то пытается заставить её бояться, она не подарит ему ещё и свой ответ. Но Нику она всё равно встретит.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-room-alert.webp"
+          }
+        },
+        {
+          "text": "Она надевает куртку и замечает мелкую белую шерстинку на воротнике. Откуда она взялась?",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/continuity/room.webp"
+          }
+        }
+      ],
+      "nextSceneId": "entrance"
+    },
+    {
+      "id": "entrance",
+      "kind": "narrative",
+      "text": "23:59. Лея выходит из мокрого подземного перехода. Клуба нет ни на одной вывеске, только узкая стальная дверь в кирпичной стене.\n\nНика уже ждёт у двери. В полночь кирпичи рядом с замком заливает розовый свет. Дверь раскрывается сама.\n\nНика: Если это сон, не буди меня. Только не уходи без меня, ладно?\n\nНа стекле появляется надпись: NOCTURNE. Вход свободный. Выход — по правилам.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · вход",
+        "cg": "assets/midnight-pulse/ep1/entrance.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "23:59. Лея выходит из мокрого подземного перехода. Клуба нет ни на одной вывеске, только узкая стальная дверь в кирпичной стене.",
+          "presentation": {
+            "motion": "push-in",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/entrance.webp"
+          }
+        },
+        {
+          "text": "Ника уже ждёт у двери. В полночь кирпичи рядом с замком заливает розовый свет. Дверь раскрывается сама.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-entrance-pair.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Если это сон, не буди меня. Только не уходи без меня, ладно?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-entrance-pair.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На стекле появляется надпись: NOCTURNE. Вход свободный. Выход — по правилам.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/entrance.webp"
+          }
+        }
+      ],
+      "nextSceneId": "inside"
+    },
+    {
+      "id": "inside",
+      "kind": "narrative",
+      "text": "Музыка вибрирует в рёбрах. Неон отражается на чёрном полу. Здесь танцуют люди с серебряными цепочками, цветными волосами и масками, но никто не снимает видео.\n\nВозле сцены — часы без стрелок. Лея замечает, что напитки в бокалах не убывают, а один и тот же танцор в третий раз проходит мимо неё, повторяя движение до мелочей.\n\nУ турникета незнакомка в чёрно-розовых наушниках ловит её взгляд.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · танцпол",
+        "cg": "assets/midnight-pulse/ep1/dancefloor.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Музыка вибрирует в рёбрах. Неон отражается на чёрном полу. Здесь танцуют люди с серебряными цепочками, цветными волосами и масками, но никто не снимает видео.",
+          "presentation": {
+            "motion": "drift-right",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/dancefloor.webp"
+          }
+        },
+        {
+          "text": "Возле сцены — часы без стрелок. Лея замечает, что напитки в бокалах не убывают, а один и тот же танцор в третий раз проходит мимо неё, повторяя движение до мелочей.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/dancefloor.webp"
+          }
+        },
+        {
+          "text": "У турникета незнакомка в чёрно-розовых наушниках ловит её взгляд.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "pull-out",
+            "cg": "assets/midnight-pulse/ep1/mara.webp"
+          }
+        }
+      ],
+      "nextSceneId": "mara"
+    },
+    {
+      "id": "mara",
+      "kind": "narrative",
+      "text": "Мара: Новенькая? Я Мара. Держи пропуск на запястье. И не бери бесплатный коктейль, даже если его предложат твоей подруге.\n\nЛея: Нам уже дали бесплатный вход.\n\nМара: Вот именно. Здесь бесплатным бывает только то, за что уже заплатил кто-то другой. И ты не всегда узнаешь, чем.\n\nМара видит белую мышь на билете. Её уверенное лицо меняется. На секунду она выглядит не человеком, который знает правила, а человеком, который их боится.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · диджейская",
+        "cg": "assets/midnight-pulse/ep1/mara.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Мара",
+          "text": "Новенькая? Я Мара. Держи пропуск на запястье. И не бери бесплатный коктейль, даже если его предложат твоей подруге.",
+          "presentation": {
+            "motion": "none",
+            "effect": "none",
+            "camera": "medium",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/mara.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Нам уже дали бесплатный вход.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-mara-warning.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "Вот именно. Здесь бесплатным бывает только то, за что уже заплатил кто-то другой. И ты не всегда узнаешь, чем.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/mara.webp"
+          }
+        },
+        {
+          "text": "Мара видит белую мышь на билете. Её уверенное лицо меняется. На секунду она выглядит не человеком, который знает правила, а человеком, который их боится.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/mara-concern.webp"
+          }
+        }
+      ],
+      "nextSceneId": "mara_whisper"
+    },
+    {
+      "id": "mara_whisper",
+      "kind": "narrative",
+      "text": "Мара: Где ты это нашла?\n\nЛея: В подкладке куртки.\n\nМара выключает микрофон, наклоняется ближе.\n\nМара: Слушай. Если со сцены назовут твоё имя, не отвечай. И если твоя подруга вдруг исчезнет — не отдавай клубу своё имя, чтобы вернуть её. Никому здесь не доверяй настолько.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · диджейская",
+        "cg": "assets/midnight-pulse/ep1/mara.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Мара",
+          "text": "Где ты это нашла?",
+          "presentation": {
+            "motion": "none",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/mara-concern.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "В подкладке куртки.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-mara-warning.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мара выключает микрофон, наклоняется ближе.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/mara-concern.webp"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "Слушай. Если со сцены назовут твоё имя, не отвечай. И если твоя подруга вдруг исчезнет — не отдавай клубу своё имя, чтобы вернуть её. Никому здесь не доверяй настолько.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-mara-warning.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "stage"
+    },
+    {
+      "id": "stage",
+      "kind": "narrative",
+      "text": "На сцене появляется Ноэль. Серебристые волосы ловят холодный свет. Он не поёт первые несколько секунд: просто смотрит на зал, словно проверяет, кто сегодня пришёл.\n\nКогда голос наконец раздаётся из динамиков, Лея чувствует, как её пульс подстраивается под ритм.\n\nНоэль замечает Лею. Песня обрывается на полуслове; его лицо теряет привычную холодность. На секунду он выглядит так, будто увидел человека, которого боялся встретить.\n\nНоэль: Лея.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · сцена",
+        "cg": "assets/midnight-pulse/ep1/noel-stage.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На сцене появляется Ноэль. Серебристые волосы ловят холодный свет. Он не поёт первые несколько секунд: просто смотрит на зал, словно проверяет, кто сегодня пришёл.",
+          "presentation": {
+            "motion": "push-in",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/noel-stage.webp"
+          }
+        },
+        {
+          "text": "Когда голос наконец раздаётся из динамиков, Лея чувствует, как её пульс подстраивается под ритм.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/noel-stage.webp"
+          }
+        },
+        {
+          "text": "Ноэль замечает Лею. Песня обрывается на полуслове; его лицо теряет привычную холодность. На секунду он выглядит так, будто увидел человека, которого боялся встретить.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-noel-stunned.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Ноэль",
+          "text": "Лея.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-noel-stunned.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "reaction"
+    },
+    {
+      "id": "reaction",
+      "kind": "narrative",
+      "text": "Ника толкает её локтем. Мара смотрит из-за пульта и медленно качает головой.\n\nОн знает её имя. Более того — произнёс его так, будто произносил десятки раз. Лея понимает: любой ответ сейчас будет замечен.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · сцена",
+        "cg": "assets/midnight-pulse/ep1/noel-stage.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника толкает её локтем. Мара смотрит из-за пульта и медленно качает головой.",
+          "presentation": {
+            "motion": "push-in",
+            "effect": "none",
+            "camera": "medium",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/mara-concern.webp"
+          }
+        },
+        {
+          "text": "Он знает её имя. Более того — произнёс его так, будто произносил десятки раз. Лея понимает: любой ответ сейчас будет замечен.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-leya-stage.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "reaction-silent",
+          "text": "Не отвечать. Последовать предупреждению Мары",
+          "nextSceneId": "silent",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-noel",
+              "value": "silent"
+            }
+          ]
+        },
+        {
+          "id": "reaction-gaze",
+          "text": "Встретиться взглядом с Ноэлем, не называя себя",
+          "nextSceneId": "gaze",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-noel",
+              "value": "gaze"
+            }
+          ]
+        },
+        {
+          "id": "reaction-challenge",
+          "text": "Спросить, откуда он знает имя",
+          "nextSceneId": "challenge",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-noel",
+              "value": "challenge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "kind": "narrative",
+      "text": "Лея отступает в тень, не произнося ни звука. Ноэль коротко кивает — не как артист зрителю, а как человек, чьё предупреждение услышали.\n\nС края сцены на пол падает бумажный кружок. На нём нарисована дверь и цифра 7. Лея подбирает его.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · сцена",
+        "cg": "assets/midnight-pulse/ep1/paper-door.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея отступает в тень, не произнося ни звука. Ноэль коротко кивает — не как артист зрителю, а как человек, чьё предупреждение услышали.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-noel-stunned.webp"
+          }
+        },
+        {
+          "text": "С края сцены на пол падает бумажный кружок. На нём нарисована дверь и цифра 7. Лея подбирает его.",
+          "presentation": {
+            "camera": "close",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/paper-door.webp"
+          }
+        }
+      ],
+      "nextSceneId": "bar"
+    },
+    {
+      "id": "gaze",
+      "kind": "narrative",
+      "text": "Лея смотрит прямо в серебристые глаза Ноэля. Он едва заметно прижимает палец к губам. И в этот миг музыка возвращается.\n\nОт его взгляда ей становится странно спокойно. Но это пугает почти сильнее: она видит в чужом лице знакомое облегчение, которого не заслужила. Она запоминает это чувство, не доверяя ему.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · сцена",
+        "cg": "assets/midnight-pulse/ep1/noel-stage.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея смотрит прямо в серебристые глаза Ноэля. Он едва заметно прижимает палец к губам. И в этот миг музыка возвращается.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-noel-stunned.webp"
+          }
+        },
+        {
+          "text": "От его взгляда ей становится странно спокойно. Но это пугает почти сильнее: она видит в чужом лице знакомое облегчение, которого не заслужила. Она запоминает это чувство, не доверяя ему.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-leya-stage.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "bar"
+    },
+    {
+      "id": "challenge",
+      "kind": "narrative",
+      "text": "Лея: Откуда ты знаешь моё имя?\n\nМузыка обрывается. Разом шесть человек смотрят на Лею: не удивлённо, а так, будто услышали нужный пароль. Теперь она уже не просто зритель.\n\nНоэль опускает микрофон. Его губы беззвучно складываются в «Потом». На запястье Леи нагревается пропуск. Она не назвала себя, но клуб уже услышал её голос.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · сцена",
+        "cg": "assets/midnight-pulse/ep1/noel-stage.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Лея",
+          "text": "Откуда ты знаешь моё имя?",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-leya-stage.webp"
+          }
+        },
+        {
+          "text": "Музыка обрывается. Разом шесть человек смотрят на Лею: не удивлённо, а так, будто услышали нужный пароль. Теперь она уже не просто зритель.",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension",
+            "cg": "assets/midnight-pulse/ep1/dancefloor.webp"
+          }
+        },
+        {
+          "text": "Ноэль опускает микрофон. Его губы беззвучно складываются в «Потом». На запястье Леи нагревается пропуск. Она не назвала себя, но клуб уже услышал её голос.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-noel-stunned.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "bar"
+    },
+    {
+      "id": "bar",
+      "kind": "narrative",
+      "text": "Ника возвращается с двумя стаканами газировки. Лея отказывается от напитка, увидев, что на дне одного стакана словно лежит светящаяся монета.\n\nЛея: Ты за них заплатила?\n\nНика: Нет. Сказали, что сегодня угощают тех, кто хочет начать новую жизнь.\n\nНика улыбается, но её пальцы дрожат. Лея узнаёт этот взгляд: подруга всегда улыбается так, когда хочет, чтобы никто не спросил, как она на самом деле.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · бар",
+        "cg": "assets/midnight-pulse/ep1/bar.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника возвращается с двумя стаканами газировки. Лея отказывается от напитка, увидев, что на дне одного стакана словно лежит светящаяся монета.",
+          "presentation": {
+            "motion": "drift-left",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/bar.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Ты за них заплатила?",
+          "presentation": {
+            "camera": "close",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/bar.webp"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Нет. Сказали, что сегодня угощают тех, кто хочет начать новую жизнь.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-nika-truth.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ника улыбается, но её пальцы дрожат. Лея узнаёт этот взгляд: подруга всегда улыбается так, когда хочет, чтобы никто не спросил, как она на самом деле.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-nika-truth.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "nika_truth"
+    },
+    {
+      "id": "nika_truth",
+      "kind": "narrative",
+      "text": "Ника: Знаешь, я постоянно нужна кому-то, Лей. Если я говорю «нет», все обижаются. А когда мне самой плохо, никто даже не замечает. Я хочу хотя бы одну ночь, когда я больше никому ничего не должна.\n\nЛея: Ты не обязана нравиться всем, Ник. И мне не обязана. Мне жаль, что я не спросила раньше, что с тобой происходит.\n\nНика прячет лицо у плеча Леи. Впервые её улыбка не кажется защитой. За их спинами на стекле появляется надпись: «Желание принято к рассмотрению». Лея ещё не видит её.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · бар",
+        "cg": "assets/midnight-pulse/ep1/bar.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника",
+          "text": "Знаешь, я постоянно нужна кому-то, Лей. Если я говорю «нет», все обижаются. А когда мне самой плохо, никто даже не замечает. Я хочу хотя бы одну ночь, когда я больше никому ничего не должна.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-nika-truth.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Ты не обязана нравиться всем, Ник. И мне не обязана. Мне жаль, что я не спросила раньше, что с тобой происходит.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-nika-truth.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ника прячет лицо у плеча Леи. Впервые её улыбка не кажется защитой. За их спинами на стекле появляется надпись: «Желание принято к рассмотрению». Лея ещё не видит её.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-friendship-hug.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "dance"
+    },
+    {
+      "id": "dance",
+      "kind": "narrative",
+      "text": "Красный свет становится молочно-розовым. Ника кружится и смеётся, уже не оглядываясь на окружающих. Лея смеётся вместе с ней. Ей хочется, чтобы подруга запомнила именно эту минуту.\n\nУ колонки появляется крошечное белое существо с розоватыми крыльями. На шее — полумесяц, как на билете. Оно смотрит не на танцующих, а прямо на Лею, словно пытается предупредить её.\n\nЛея смотрит на него одну секунду. Всего одну. Свет гаснет, и часы без стрелок вспыхивают цифрой 05:12.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · танцпол",
+        "cg": "assets/midnight-pulse/ep1/dancefloor.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Красный свет становится молочно-розовым. Ника кружится и смеётся, уже не оглядываясь на окружающих. Лея смеётся вместе с ней. Ей хочется, чтобы подруга запомнила именно эту минуту.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-nika-dance.webp"
+          }
+        },
+        {
+          "text": "У колонки появляется крошечное белое существо с розоватыми крыльями. На шее — полумесяц, как на билете. Оно смотрит не на танцующих, а прямо на Лею, словно пытается предупредить её.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-pixie-recognition.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лея смотрит на него одну секунду. Всего одну. Свет гаснет, и часы без стрелок вспыхивают цифрой 05:12.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "tension",
+            "effect": "dark-pulse",
+            "cg": "assets/midnight-pulse/ep1/dancefloor.webp"
+          }
+        }
+      ],
+      "nextSceneId": "vanish"
+    },
+    {
+      "id": "vanish",
+      "kind": "narrative",
+      "text": "Свет возвращается. Диджейский трек не прерывался, толпа продолжает двигаться.\n\nНики нет. На полу лежит её браслет — вторая половинка звезды. Лея выхватывает телефон, чтобы позвать подругу. Вместо её фотографии — пустой круг. Номер исчезает прямо на глазах.\n\nЛея: Ника? Ника, не смешно. Ответь мне.\n\nЛея спрашивает пару рядом: где девушка, которая только что танцевала с ней? Они искренне недоумевают. «Вы пришли одна». И снова поворачиваются к сцене.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · исчезающий танцпол",
+        "cg": "assets/midnight-pulse/ep1/bracelet-floor.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Свет возвращается. Диджейский трек не прерывался, толпа продолжает двигаться.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "dark-pulse",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/dancefloor.webp"
+          }
+        },
+        {
+          "text": "Ники нет. На полу лежит её браслет — вторая половинка звезды. Лея выхватывает телефон, чтобы позвать подругу. Вместо её фотографии — пустой круг. Номер исчезает прямо на глазах.",
+          "presentation": {
+            "camera": "close",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/bracelet-floor.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Ника? Ника, не смешно. Ответь мне.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-leya-loss.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лея спрашивает пару рядом: где девушка, которая только что танцевала с ней? Они искренне недоумевают. «Вы пришли одна». И снова поворачиваются к сцене.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/leya-shocked.webp"
+          }
+        }
+      ],
+      "nextSceneId": "search"
+    },
+    {
+      "id": "search",
+      "kind": "narrative",
+      "text": "Лея пробивается через толпу, до боли сжимая обе половинки звезды. Если клуб стирает Нику из памяти других, она не позволит стереть её из своей. Мара спускается с пульта; Ноэль уже ушёл со сцены.\n\nМара показывает на коридор. Белая мышь с полумесяцем летит в другую сторону и упорно возвращается к Лее. «Буду звать тебя Пикси. Ты знаешь дорогу?» — шепчет Лея, глядя на крошечное существо.\n\nКому довериться сейчас?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · танцпол",
+        "cg": "assets/midnight-pulse/ep1/dancefloor.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея пробивается через толпу, до боли сжимая обе половинки звезды. Если клуб стирает Нику из памяти других, она не позволит стереть её из своей. Мара спускается с пульта; Ноэль уже ушёл со сцены.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-mara-crowd.webp"
+          }
+        },
+        {
+          "text": "Мара показывает на коридор. Белая мышь с полумесяцем летит в другую сторону и упорно возвращается к Лее. «Буду звать тебя Пикси. Ты знаешь дорогу?» — шепчет Лея, глядя на крошечное существо.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-pixie-recognition.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Кому довериться сейчас?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-leya-loss.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "search-mara_path",
+          "text": "Пойти за Марой",
+          "nextSceneId": "mara_path",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-guide",
+              "value": "mara_path"
+            }
+          ]
+        },
+        {
+          "id": "search-pixie_path",
+          "text": "Проследить за белой летучей мышью",
+          "nextSceneId": "pixie_path",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-guide",
+              "value": "pixie_path"
+            }
+          ]
+        },
+        {
+          "id": "search-noel_path",
+          "text": "Найти Ноэля и потребовать ответ",
+          "nextSceneId": "noel_path",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-guide",
+              "value": "noel_path"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mara_path",
+      "kind": "narrative",
+      "text": "Мара проводит Лею за штору. Диджейская наклейка на двери прикрывает маленький список имён.\n\nМара: Ника попала в список желаний. Я могу вывести тебя до рассвета, но её — пока нет. Я знаю, что ты хочешь услышать другое. Не буду тебе врать.\n\nМара срывает страницу и отдаёт её Лее. На ней имя Ники и знак замка. «Это не пропажа. Это договор». Лея впервые держит доказательство, что подруга не выдумана.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · служебный коридор",
+        "cg": "assets/midnight-pulse/ep1/mara-corridor.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара проводит Лею за штору. Диджейская наклейка на двери прикрывает маленький список имён.",
+          "presentation": {
+            "motion": "drift-right",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "Ника попала в список желаний. Я могу вывести тебя до рассвета, но её — пока нет. Я знаю, что ты хочешь услышать другое. Не буду тебе врать.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in"
+          }
+        },
+        {
+          "text": "Мара срывает страницу и отдаёт её Лее. На ней имя Ники и знак замка. «Это не пропажа. Это договор». Лея впервые держит доказательство, что подруга не выдумана.",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension"
+          }
+        }
+      ],
+      "nextSceneId": "mirror_entry"
+    },
+    {
+      "id": "pixie_path",
+      "kind": "narrative",
+      "text": "Белая мышь садится на перила. Она чуть больше ладони. Лея достаёт билет: полумесяц на его рисунке совпадает с подвеской на шее существа. Случайностью это уже не выглядит.\n\nЛея: Ты была на моём билете. Ты знаешь, куда забрали Нику?\n\nСущество пищит и толкает носом треснувшее зеркало. Из щели оно вытаскивает серебряный жетон с цифрой семь и оставляет его перед Леей. Оно будто точно знает, какой замок откроет этот жетон.\n\nЛея берёт жетон. «Пикси. Ну что, проводник, показывай дорогу». Мышь разворачивается, словно ждала именно этого.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · лестничная площадка",
+        "cg": "assets/midnight-pulse/ep1/pixie.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Белая мышь садится на перила. Она чуть больше ладони. Лея достаёт билет: полумесяц на его рисунке совпадает с подвеской на шее существа. Случайностью это уже не выглядит.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-pixie-stairs-first.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Ты была на моём билете. Ты знаешь, куда забрали Нику?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-pixie-stairs-first.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Существо пищит и толкает носом треснувшее зеркало. Из щели оно вытаскивает серебряный жетон с цифрой семь и оставляет его перед Леей. Оно будто точно знает, какой замок откроет этот жетон.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-pixie-stairs.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лея берёт жетон. «Пикси. Ну что, проводник, показывай дорогу». Мышь разворачивается, словно ждала именно этого.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "pull-out",
+            "cg": "assets/midnight-pulse/ep1/pixie.webp"
+          }
+        }
+      ],
+      "nextSceneId": "mirror_entry"
+    },
+    {
+      "id": "noel_path",
+      "kind": "narrative",
+      "text": "Ноэль ждёт возле аварийного выхода, будто знал, что она придёт.\n\nЛея: Где моя подруга?\n\nНоэль: Во внутреннем зале. Я не могу открыть его без чужого приглашения. Но ты ещё можешь сделать то, чего я не могу.\n\nОн снимает с шеи серебряный ключ и протягивает его Лее, не касаясь её руки. «Я не прошу верить мне. Просто проверь замок». Она принимает ключ, но не обещает доверия.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · служебный коридор",
+        "cg": "assets/midnight-pulse/ep1/noel-key.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ноэль ждёт возле аварийного выхода, будто знал, что она придёт.",
+          "presentation": {
+            "motion": "push-in",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/noel-key.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Где моя подруга?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-noel-corridor.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Ноэль",
+          "text": "Во внутреннем зале. Я не могу открыть его без чужого приглашения. Но ты ещё можешь сделать то, чего я не могу.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-noel-corridor.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он снимает с шеи серебряный ключ и протягивает его Лее, не касаясь её руки. «Я не прошу верить мне. Просто проверь замок». Она принимает ключ, но не обещает доверия.",
+          "presentation": {
+            "camera": "medium",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/noel-key.webp"
+          }
+        }
+      ],
+      "nextSceneId": "mirror_entry"
+    },
+    {
+      "id": "mirror_entry",
+      "kind": "narrative",
+      "text": "Все три дороги приводят к залу с зеркалами. Некоторые отражают бесконечный коридор. Некоторые — только пустоту.\n\nВ одном зеркале Лея видит себя — только отражение стоит иначе. На его запястье нет пропуска. Лея поднимает руку, отражение не успевает повторить движение.\n\nЗа её спиной в зеркале появляется Ника. Лея резко оборачивается и видит пустую комнату. Когда она снова смотрит на стекло, Ника уже плачет.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · зеркальный зал",
+        "cg": "assets/midnight-pulse/ep1/mirror-nika.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Все три дороги приводят к залу с зеркалами. Некоторые отражают бесконечный коридор. Некоторые — только пустоту.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-mirror-empty.webp"
+          }
+        },
+        {
+          "text": "В одном зеркале Лея видит себя — только отражение стоит иначе. На его запястье нет пропуска. Лея поднимает руку, отражение не успевает повторить движение.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-mirror-leya.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "За её спиной в зеркале появляется Ника. Лея резко оборачивается и видит пустую комнату. Когда она снова смотрит на стекло, Ника уже плачет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-mirror-nika.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "mirror_nika"
+    },
+    {
+      "id": "mirror_nika",
+      "kind": "narrative",
+      "text": "Ника: Не трогай дверь, Лея. Я сама согласилась. Я знала, что это странное место, но думала, что здесь просто играют с нами.\n\nЛея: На что ты согласилась? Ника, посмотри на меня. Я здесь. И я помню тебя.\n\nНика: На одну ночь, где я больше никому ничего не должна. Они просто спросили, чего я хочу. А потом сказали, что я уже согласилась заплатить.\n\nНа стекле вырастают буквы: «Исполнить желание. Забрать следующий рассвет». Ника пытается сказать что-то ещё. Её отражение распадается на тёмные полосы, не дав Лее услышать ответ.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · зеркальный зал",
+        "cg": "assets/midnight-pulse/ep1/mirror-nika.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника",
+          "text": "Не трогай дверь, Лея. Я сама согласилась. Я знала, что это странное место, но думала, что здесь просто играют с нами.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-nika-in-glass.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "На что ты согласилась? Ника, посмотри на меня. Я здесь. И я помню тебя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-mirror-nika.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "На одну ночь, где я больше никому ничего не должна. Они просто спросили, чего я хочу. А потом сказали, что я уже согласилась заплатить.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-nika-in-glass.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На стекле вырастают буквы: «Исполнить желание. Забрать следующий рассвет». Ника пытается сказать что-то ещё. Её отражение распадается на тёмные полосы, не дав Лее услышать ответ.",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension",
+            "effect": "dark-pulse",
+            "cg": "assets/midnight-pulse/ep1/mirror-nika.webp"
+          }
+        }
+      ],
+      "nextSceneId": "rules"
+    },
+    {
+      "id": "rules",
+      "kind": "narrative",
+      "text": "В центре комнаты лежит книга с металлической обложкой. Лея читает мелкий текст, не касаясь бумаги.\n\nПрочитав первые строки, Лея понимает цену. Клуб не убивает должника. Он запирает его внутри, отнимает следующий рассвет и стирает следы его жизни снаружи. Именно поэтому исчезли фотографии Ники.\n\nДолжника может найти свидетель — тот, кто продолжает помнить его после закрытия дверей. Лея касается двух половинок звезды. Если она единственная, кто сейчас помнит Нику, забывать ей нельзя.\n\nВ книге — пустая строка для имени свидетеля. «Подпись нельзя отозвать». Лея смотрит на неё и впервые ясно видит: пытаясь вытащить Нику, она может оказаться запертой рядом.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · закрытая комната",
+        "cg": "assets/midnight-pulse/ep1/contract.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В центре комнаты лежит книга с металлической обложкой. Лея читает мелкий текст, не касаясь бумаги.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "close",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/contract.webp"
+          }
+        },
+        {
+          "text": "Прочитав первые строки, Лея понимает цену. Клуб не убивает должника. Он запирает его внутри, отнимает следующий рассвет и стирает следы его жизни снаружи. Именно поэтому исчезли фотографии Ники.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-contract-face.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Должника может найти свидетель — тот, кто продолжает помнить его после закрытия дверей. Лея касается двух половинок звезды. Если она единственная, кто сейчас помнит Нику, забывать ей нельзя.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-contract-decision.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В книге — пустая строка для имени свидетеля. «Подпись нельзя отозвать». Лея смотрит на неё и впервые ясно видит: пытаясь вытащить Нику, она может оказаться запертой рядом.",
+          "presentation": {
+            "camera": "close",
+            "motion": "tension",
+            "cg": "assets/midnight-pulse/ep1/contract.webp"
+          }
+        }
+      ],
+      "nextSceneId": "deal_choice"
+    },
+    {
+      "id": "deal_choice",
+      "kind": "narrative",
+      "text": "Мара кричит из коридора: до последнего выхода осталось несколько минут. Ноэль держит дверь. Из щели снова появляется Пикси; белая мышь бьёт крыльями о стекло рядом со строкой для свидетеля.\n\nПодпись гарантирует Лее повторный вход — но даёт клубу власть над ней. Без подписи она сохранит свободу, но придётся найти лазейку, пока Нику ещё есть кому помнить.\n\nЧто выберет Лея?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · закрытая комната",
+        "cg": "assets/midnight-pulse/ep1/contract.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара кричит из коридора: до последнего выхода осталось несколько минут. Ноэль держит дверь. Из щели снова появляется Пикси; белая мышь бьёт крыльями о стекло рядом со строкой для свидетеля.",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-contract-face.webp"
+          }
+        },
+        {
+          "text": "Подпись гарантирует Лее повторный вход — но даёт клубу власть над ней. Без подписи она сохранит свободу, но придётся найти лазейку, пока Нику ещё есть кому помнить.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/contract.webp"
+          }
+        },
+        {
+          "text": "Что выберет Лея?",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-contract-decision.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "deal_choice-sign",
+          "text": "Подписать имя свидетеля и взять долг на себя",
+          "nextSceneId": "sign",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-witness",
+              "value": "sign"
+            }
+          ]
+        },
+        {
+          "id": "deal_choice-refuse",
+          "text": "Не подписывать. Забрать доказательство и искать лазейку",
+          "nextSceneId": "refuse",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-witness",
+              "value": "refuse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sign",
+      "kind": "narrative",
+      "text": "Лея вписывает имя. Её сердце так сильно бьётся, что трудно держать ручку. Она заставляет себя не добавлять ни одного слова, ни единого обещания.\n\nСеребряная печать ложится на её запястье. Где-то за стеной звонит колокольчик, и Ника снова становится видимой в одном из зеркал.\n\nЛея: Я вернусь за тобой. И я не позволю им решить, сколько стоит наша дружба.\n\nВ книге проступает строка: «Свидетелю назначен повторный вход». Лея понимает, что получила не спасение, а второй шанс — и теперь клуб знает, как её звать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · закрытая комната",
+        "cg": "assets/midnight-pulse/ep1/seal.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея вписывает имя. Её сердце так сильно бьётся, что трудно держать ручку. Она заставляет себя не добавлять ни одного слова, ни единого обещания.",
+          "presentation": {
+            "motion": "push-in",
+            "effect": "none",
+            "camera": "close",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/contract.webp"
+          }
+        },
+        {
+          "text": "Серебряная печать ложится на её запястье. Где-то за стеной звонит колокольчик, и Ника снова становится видимой в одном из зеркал.",
+          "presentation": {
+            "camera": "close",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/seal.webp"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Я вернусь за тобой. И я не позволю им решить, сколько стоит наша дружба.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-contract-decision.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В книге проступает строка: «Свидетелю назначен повторный вход». Лея понимает, что получила не спасение, а второй шанс — и теперь клуб знает, как её звать.",
+          "presentation": {
+            "camera": "close",
+            "motion": "push-in",
+            "cg": "assets/midnight-pulse/ep1/contract.webp"
+          }
+        }
+      ],
+      "nextSceneId": "escape"
+    },
+    {
+      "id": "refuse",
+      "kind": "narrative",
+      "text": "Лея закрывает книгу ладонью, не подписывая. «Нет. Если я отдам вам своё имя, кто будет помнить Нику, когда вы заберёте и меня?»\n\nОна вырывает незаполненный отрывной лист с номером договора Ники. Чернила немедленно исчезают; остаётся рельеф знака замка.\n\nВ зеркале Ника едва заметно улыбается. У Леи теперь есть доказательство без имени — но ни обещанного повторного входа, ни подруги рядом. Ей придётся самой найти путь обратно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · закрытая комната",
+        "cg": "assets/midnight-pulse/ep1/contract.webp",
+        "camera": "close",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея закрывает книгу ладонью, не подписывая. «Нет. Если я отдам вам своё имя, кто будет помнить Нику, когда вы заберёте и меня?»",
+          "presentation": {
+            "motion": "reveal",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/rework-contract-decision.webp"
+          }
+        },
+        {
+          "text": "Она вырывает незаполненный отрывной лист с номером договора Ники. Чернила немедленно исчезают; остаётся рельеф знака замка.",
+          "presentation": {
+            "camera": "close",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/contract.webp"
+          }
+        },
+        {
+          "text": "В зеркале Ника едва заметно улыбается. У Леи теперь есть доказательство без имени — но ни обещанного повторного входа, ни подруги рядом. Ей придётся самой найти путь обратно.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-nika-in-glass.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "escape"
+    },
+    {
+      "id": "escape",
+      "kind": "narrative",
+      "text": "Стены вздрагивают. Клуб объявляет: «До закрытия — три минуты». Лея видит зеркало, за которым осталась Ника, и делает шаг к нему. Мара окликает её. Ещё один шаг — и выход может закрыться.\n\nМара поднимает аварийную штору. Ноэль держит дверь, пока лампа горит красным. Теперь Лея видит, что ни один из них не выходит первым.\n\nНоэль: На следующую ночь вход будет в другом месте. Не ищи этот адрес.\n\nПикси догоняет её у двери и садится на плечо. Лея сжимает браслет Ники и выходит под дождь. Пока она помнит, это не конец.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · служебный коридор",
+        "cg": "assets/midnight-pulse/ep1/escape.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Стены вздрагивают. Клуб объявляет: «До закрытия — три минуты». Лея видит зеркало, за которым осталась Ника, и делает шаг к нему. Мара окликает её. Ещё один шаг — и выход может закрыться.",
+          "presentation": {
+            "motion": "tension",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/escape.webp"
+          }
+        },
+        {
+          "text": "Мара поднимает аварийную штору. Ноэль держит дверь, пока лампа горит красным. Теперь Лея видит, что ни один из них не выходит первым.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-escape-trio.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Ноэль",
+          "text": "На следующую ночь вход будет в другом месте. Не ищи этот адрес.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-escape-trio.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Пикси догоняет её у двери и садится на плечо. Лея сжимает браслет Ники и выходит под дождь. Пока она помнит, это не конец.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "pull-out",
+            "cg": "assets/midnight-pulse/ep1/continuity/alley-pixie.webp"
+          }
+        }
+      ],
+      "nextSceneId": "street_after"
+    },
+    {
+      "id": "street_after",
+      "kind": "narrative",
+      "text": "Город снова шумит: машины, шаги, редкие птицы. На месте входа теперь глухая кирпичная стена.\n\nЛея открывает переписку с Никой. Чат пуст. Все совместные фотографии исчезли. Остались только даты. Она ищет на экране хоть одно подтверждение — и находит лишь собственное лицо.\n\nТолько браслет в руке не исчез. Пикси тихо пищит. Лея повторяет имя Ники вслух. Ей впервые страшно, что если она замолчит, то тоже забудет.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Улица за клубом · 05:12",
+        "cg": "assets/midnight-pulse/ep1/alley.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Город снова шумит: машины, шаги, редкие птицы. На месте входа теперь глухая кирпичная стена.",
+          "presentation": {
+            "motion": "pull-out",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/alley.webp"
+          }
+        },
+        {
+          "text": "Лея открывает переписку с Никой. Чат пуст. Все совместные фотографии исчезли. Остались только даты. Она ищет на экране хоть одно подтверждение — и находит лишь собственное лицо.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-alley-loss.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Только браслет в руке не исчез. Пикси тихо пищит. Лея повторяет имя Ники вслух. Ей впервые страшно, что если она замолчит, то тоже забудет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-alley-loss.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "call"
+    },
+    {
+      "id": "call",
+      "kind": "narrative",
+      "text": "Телефон звонит: «Лея». Собственное имя, собственная фотография.\n\nГолос её самой. Хриплый, измученный. Лея слышит в нём не предупреждение незнакомца, а ужас человека, который уже потерял то, что она пытается спасти.\n\nГолос Леи: Ты держишь браслет Ники? Хорошо. Я не успела. Но ты ещё можешь. Иди на крышу, возьми билет. Не позволяй им забрать рассвет.\n\nНа экране время вызова: 05:12. Лея не успевает спросить, откуда эта другая Лея знает про браслет. Связь обрывается.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · предрассветные часы",
+        "cg": "assets/midnight-pulse/ep1/alley.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Телефон звонит: «Лея». Собственное имя, собственная фотография.",
+          "presentation": {
+            "motion": "push-in",
+            "effect": "none",
+            "camera": "close",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/alley.webp"
+          }
+        },
+        {
+          "text": "Голос её самой. Хриплый, измученный. Лея слышит в нём не предупреждение незнакомца, а ужас человека, который уже потерял то, что она пытается спасти.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-alley-look.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "speaker": "Голос Леи",
+          "text": "Ты держишь браслет Ники? Хорошо. Я не успела. Но ты ещё можешь. Иди на крышу, возьми билет. Не позволяй им забрать рассвет.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-alley-look.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На экране время вызова: 05:12. Лея не успевает спросить, откуда эта другая Лея знает про браслет. Связь обрывается.",
+          "presentation": {
+            "camera": "close",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/alley.webp"
+          }
+        }
+      ],
+      "nextSceneId": "roof"
+    },
+    {
+      "id": "roof",
+      "kind": "narrative",
+      "text": "Лея поднимается на крышу соседнего дома. Билет в её кармане переворачивается сам: теперь он белый.\n\nНа востоке светлеет. Лея ждёт первого луча. Минута, вторая. Она смотрит на часы: 05:12. Цифры не меняются. И солнце не выходит.\n\nПикси раскрывает крылья. У горизонта словно выключают свет. Лея больше не может считать это чужим кошмаром: для неё рассвет так и не наступил.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Крыши · 05:12",
+        "cg": "assets/midnight-pulse/ep1/roof.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "rain",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея поднимается на крышу соседнего дома. Билет в её кармане переворачивается сам: теперь он белый.",
+          "presentation": {
+            "motion": "drift-right",
+            "effect": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/roof.webp"
+          }
+        },
+        {
+          "text": "На востоке светлеет. Лея ждёт первого луча. Минута, вторая. Она смотрит на часы: 05:12. Цифры не меняются. И солнце не выходит.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-roof-pixie.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Пикси раскрывает крылья. У горизонта словно выключают свет. Лея больше не может считать это чужим кошмаром: для неё рассвет так и не наступил.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "effect": "dark-pulse",
+            "cg": "assets/midnight-pulse/ep1/rework-roof-pixie.webp",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "reveal_end"
+    },
+    {
+      "id": "reveal_end",
+      "kind": "terminal",
+      "text": "На билете проступает новая строка: «Ночь № 2. Приглашённые: Лея. Ника. Ноэль».\n\nПод списком появляется четвёртое имя, написанное почерком Леи: «Лея, 05:12. Уже была здесь».\n\nКто-то уже пережил эту ночь. И теперь Лея знает, кого ей предстоит найти: ту версию себя, которая позвонила в 05:12 и не смогла вернуть Нику. Если она проиграет снова, рассвет для них обеих может не наступить.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Крыши · 05:12",
+        "cg": "assets/midnight-pulse/ep1/roof.webp",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На билете проступает новая строка: «Ночь № 2. Приглашённые: Лея. Ника. Ноэль».",
+          "presentation": {
+            "motion": "push-in",
+            "effect": "none",
+            "camera": "medium",
+            "transition": "crossfade",
+            "cg": "assets/midnight-pulse/ep1/roof.webp"
+          }
+        },
+        {
+          "text": "Под списком появляется четвёртое имя, написанное почерком Леи: «Лея, 05:12. Уже была здесь».",
+          "presentation": {
+            "camera": "wide",
+            "motion": "reveal",
+            "cg": "assets/midnight-pulse/ep1/rework-roof-pixie.webp",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Кто-то уже пережил эту ночь. И теперь Лея знает, кого ей предстоит найти: ту версию себя, которая позвонила в 05:12 и не смогла вернуть Нику. Если она проиграет снова, рассвет для них обеих может не наступить.",
+          "presentation": {
+            "camera": "wide",
+            "motion": "none",
+            "cg": "assets/midnight-pulse/ep1/rework-roof-pixie.webp",
+            "transition": "crossfade"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "sourceSha": "9f50830ecc4a2eb73c86d26363ffc74cbb776813cb97fecd1dbe59ee121b2327",
+  "graphSha": "5f7c75b2c149f67aa00bc684f035e0b7215c1d25367a5d32ab6ad909c46f47e5",
+  "episode": {
+    "id": "white-noise-s2-e2",
+    "startSceneId": "wn_s2e2_start",
+    "requiredSceneIds": [
+      "wn_s2e2_start",
+      "wn_s2e2_arrival",
+      "wn_s2e2_source",
+      "wn_s2e2_admission",
+      "wn_s2e2_witness_gate",
+      "wn_s2e2_q4",
+      "wn_s2e2_exit_lab",
+      "wn_s2e2_park",
+      "wn_s2e2_park_reply",
+      "wn_s2e2_park-gelya",
+      "wn_s2e2_q5",
+      "wn_s2e2_park-exit",
+      "wn_s2e2_friday-gate",
+      "wn_s2e2_call-gate",
+      "wn_s2e2_call-answer",
+      "wn_s2e2_end"
+    ],
+    "scenes": [
+      {
+        "id": "wn_s2e2_start",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_arrival"
+      },
+      {
+        "id": "wn_s2e2_arrival",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_source"
+      },
+      {
+        "id": "wn_s2e2_source",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_source_unknown",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_source_a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c6",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_source_b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c6",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_source_c",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c6",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_source_a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c6",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_source_b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c6",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_source_c",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c6",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_source_a",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_admission"
+      },
+      {
+        "id": "wn_s2e2_source_b",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_admission"
+      },
+      {
+        "id": "wn_s2e2_source_c",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_admission"
+      },
+      {
+        "id": "wn_s2e2_source_unknown",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_admission"
+      },
+      {
+        "id": "wn_s2e2_admission",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_context_hold",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_photo_remove",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_photo1",
+                "value": "remove"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_photo_credit",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_photo1",
+                "value": "credit"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_photo_record",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_photo1",
+                "value": "record"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_photo_remove",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_witness_gate"
+      },
+      {
+        "id": "wn_s2e2_photo_credit",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_witness_gate"
+      },
+      {
+        "id": "wn_s2e2_photo_record",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_witness_gate"
+      },
+      {
+        "id": "wn_s2e2_witness_gate",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_witness_unknown",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_witness_a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c8",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_witness_b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c8",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_witness_a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c8",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_witness_b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c8",
+                "value": "B"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_witness_a",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_q4"
+      },
+      {
+        "id": "wn_s2e2_witness_b",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_witness_b_other",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_witness_b_danya",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c10",
+                "value": "A"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_witness_b_danya",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_q4"
+      },
+      {
+        "id": "wn_s2e2_witness_b_other",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_q4"
+      },
+      {
+        "id": "wn_s2e2_witness_unknown",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_q4"
+      },
+      {
+        "id": "wn_s2e2_q4",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "wn_s2e2_q4_written",
+            "nextSceneId": "wn_s2e2_written",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "wn_s2_record2",
+                "value": "written"
+              }
+            ]
+          },
+          {
+            "id": "wn_s2e2_q4_off",
+            "nextSceneId": "wn_s2e2_off",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "wn_s2_record2",
+                "value": "off"
+              }
+            ]
+          },
+          {
+            "id": "wn_s2e2_q4_decline",
+            "nextSceneId": "wn_s2e2_decline",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "wn_s2_record2",
+                "value": "decline"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_written",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_exit_lab"
+      },
+      {
+        "id": "wn_s2e2_off",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_exit_lab"
+      },
+      {
+        "id": "wn_s2e2_decline",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_exit_lab"
+      },
+      {
+        "id": "wn_s2e2_exit_lab",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park"
+      },
+      {
+        "id": "wn_s2e2_park",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park_unknown",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_park_a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c8",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_park_b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c8",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_park_a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c8",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_park_b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c8",
+                "value": "B"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_park_a",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park_reply"
+      },
+      {
+        "id": "wn_s2e2_park_b",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park_reply"
+      },
+      {
+        "id": "wn_s2e2_park_unknown",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park_reply"
+      },
+      {
+        "id": "wn_s2e2_park_reply",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park-past-unknown",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_park-past-b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c11",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_park-past-accurate",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c11",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_park-past-accurate",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c11",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_park-past-b",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park-gelya"
+      },
+      {
+        "id": "wn_s2e2_park-past-accurate",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park-gelya"
+      },
+      {
+        "id": "wn_s2e2_park-past-unknown",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park-gelya"
+      },
+      {
+        "id": "wn_s2e2_park-gelya",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_q5"
+      },
+      {
+        "id": "wn_s2e2_q5",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "wn_s2e2_q5_review",
+            "nextSceneId": "wn_s2e2_review",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "wn_s2_friend2",
+                "value": "review"
+              }
+            ]
+          },
+          {
+            "id": "wn_s2e2_q5_space",
+            "nextSceneId": "wn_s2e2_space",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "wn_s2_friend2",
+                "value": "space"
+              }
+            ]
+          },
+          {
+            "id": "wn_s2e2_q5_honest",
+            "nextSceneId": "wn_s2e2_honest",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "wn_s2_friend2",
+                "value": "honest"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_review",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park-exit"
+      },
+      {
+        "id": "wn_s2e2_space",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park-exit"
+      },
+      {
+        "id": "wn_s2e2_honest",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_park-exit"
+      },
+      {
+        "id": "wn_s2e2_park-exit",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_friday-gate"
+      },
+      {
+        "id": "wn_s2e2_friday-gate",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_context_hold_friday",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_friday-keep",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_plan1",
+                "value": "keep"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_friday-delay",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_plan1",
+                "value": "delay"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_friday-keep",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_context_hold_friday",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_keep-a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c22",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_keep-b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c22",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_keep-c",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c22",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_keep-a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c22",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_keep-b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c22",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_keep-c",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c22",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_friday-delay",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_context_hold_friday",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_delay-a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c22",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_delay-b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c22",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_delay-c",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c22",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_delay-a",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c22",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_delay-b",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c22",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_delay-c",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_context_c22",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_keep-a",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-gate"
+      },
+      {
+        "id": "wn_s2e2_keep-b",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-gate"
+      },
+      {
+        "id": "wn_s2e2_keep-c",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-gate"
+      },
+      {
+        "id": "wn_s2e2_delay-a",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-gate"
+      },
+      {
+        "id": "wn_s2e2_delay-b",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-gate"
+      },
+      {
+        "id": "wn_s2e2_delay-c",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-gate"
+      },
+      {
+        "id": "wn_s2e2_call-gate",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_context_hold_contact",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_call-text",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_contact1",
+                "value": "text"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_call-public",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_contact1",
+                "value": "public"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_call-later",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_s2_contact1",
+                "value": "later"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_call-text",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-answer"
+      },
+      {
+        "id": "wn_s2e2_call-public",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-answer"
+      },
+      {
+        "id": "wn_s2e2_call-later",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_call-answer"
+      },
+      {
+        "id": "wn_s2e2_call-answer",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_debt-unknown",
+        "transitions": [
+          {
+            "nextSceneId": "wn_s2e2_debt-owed",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c12",
+                "value": "B"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_debt-none",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c12",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "nextSceneId": "wn_s2e2_debt-none",
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "wn_c12",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wn_s2e2_debt-owed",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_end"
+      },
+      {
+        "id": "wn_s2e2_debt-none",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_end"
+      },
+      {
+        "id": "wn_s2e2_debt-unknown",
+        "kind": "narrative",
+        "nextSceneId": "wn_s2e2_end"
+      },
+      {
+        "id": "wn_s2e2_end",
+        "kind": "terminal"
+      },
+      {
+        "id": "wn_s2e2_context_hold",
+        "kind": "narrative"
+      },
+      {
+        "id": "wn_s2e2_context_hold_friday",
+        "kind": "narrative"
+      },
+      {
+        "id": "wn_s2e2_context_hold_contact",
+        "kind": "narrative"
+      }
+    ]
+  }
+}

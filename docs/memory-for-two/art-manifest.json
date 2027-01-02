@@ -1,0 +1,292 @@
+[
+  {
+    "file": "public/assets/memory-for-two/ep1/lia-lab.webp",
+    "bytes": 146478,
+    "sha256": "0fbf46174039b574bf977850c53e5db85398eec5177d1cdce4381fadfd2eafea"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/wedding.webp",
+    "bytes": 200928,
+    "sha256": "1636f6464abded2e227a4defc7a33ec5d1880902983fa771d28656ac45c1a33d"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/city.webp",
+    "bytes": 305088,
+    "sha256": "0da9312c669de057cd7b2ed22962d559710b9d5743b51814e771108c290d88a7"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/rey-lab.webp",
+    "bytes": 165554,
+    "sha256": "26b10000480b11faca3b4cf8e6c1636a1eeeb3a8eeb430f615ade9d03d88ada4"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/archive.webp",
+    "bytes": 127932,
+    "sha256": "bbc5656b07ceb94d237a4b6b42f0a8671a2fe6f47602a39540825ab8abc5ca02"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/kael-station.webp",
+    "bytes": 148994,
+    "sha256": "fe25c83535191edeca1955f50fd50b1370e41072bd6cf176bb13d6f16edd9ea7"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/rey-call-warm.webp",
+    "bytes": 70186,
+    "sha256": "359644c5cfde76e89fcacde11822e38f15ae3baf3894261e56b58cdac5141d7d"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/rey-call-attentive.webp",
+    "bytes": 69644,
+    "sha256": "824a42faca2103ee8ee4078534eb83f2e27719175b3f01b4edbbee6c5677365e"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/watch-crack.webp",
+    "bytes": 136650,
+    "sha256": "0dae2063b7be584a0156c02488fcf1b1e92b4f2bd16e58b991b8801e2903b7db"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/watch-synchron.webp",
+    "bytes": 136344,
+    "sha256": "792cb5e9646aa0c98a8ef6c697c8bccc554f57a8c276c58c55f68f655c108e8b"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/lia-station-guarded.webp",
+    "bytes": 64524,
+    "sha256": "91c479a5e18eb55547f019d24552c8d5f6f18b877af2819e29039679337370fa"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/train-window.webp",
+    "bytes": 114294,
+    "sha256": "520e24d1522f76d8b39d9a145b6b5e269bdbeb8eb9241c19863cd8b74b93e888"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/bridge-lia-hopeful.webp",
+    "bytes": 71238,
+    "sha256": "35d9544c2f78718a7c25be9a31bc5267977c21a83f1c66dc3d86e6900eeec628"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/greenhouse-jasmine.webp",
+    "bytes": 78052,
+    "sha256": "b2bebe8962e82637c1657311ad9d89c2490e1c4d0a336cda1b128ae13b3033b5"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/greenhouse-kael-uncertain.webp",
+    "bytes": 55512,
+    "sha256": "3154c51702861313d92c2820fc568d09c451e168f657fe39a51b950df89c9224"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/greenhouse-photo-reflection.webp",
+    "bytes": 77866,
+    "sha256": "088bf5eb0b16512dd90e80f94460d13beddef49d1bd6a9ca784c1e7754288ac5"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/greenhouse-wedding-photo.webp",
+    "bytes": 48302,
+    "sha256": "070d23e6d01d03fe9e0d4ab009a5608c45579053ef99d9a3b2ac45a60ae2818b"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/passage-lia-firm.webp",
+    "bytes": 56230,
+    "sha256": "ec0bfc6ce3f5ba42c2c3f2b7457ce579dc1676d76a29d5e4cdb12f36704aac84"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/passage-rey-remorse.webp",
+    "bytes": 51762,
+    "sha256": "1d284006cb8dc907fed26a0f41866755e8a5d7a0b46c702a8db7a32d98512a97"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/station-call-firm.webp",
+    "bytes": 64658,
+    "sha256": "8b20b69e13630559fc555243a6b74ef9fdc6bbd7a773061c29b697ef7aa09d62"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/station-call-worried.webp",
+    "bytes": 55540,
+    "sha256": "002006d87903c800cd7dab3c81f8097a4431c0b49349f55672e5cdb5370a1821"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/train-kael-shaken.webp",
+    "bytes": 46702,
+    "sha256": "95c53caffd3e6ef34e071b86e8be4434224d20b71842fe6a21bdba1040627216"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/train-lia-question.webp",
+    "bytes": 55712,
+    "sha256": "d81d779e53a5f79ed65fe26d56c80ca34475d3c2d96f63ef80cb8ec329af0084"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/train-rey-remorse.webp",
+    "bytes": 51056,
+    "sha256": "cbd04ebcf30c426f314b4d0f090ccf830352a00780f8dd256cbe2742dce6482f"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/train-three-arrived.webp",
+    "bytes": 61270,
+    "sha256": "b348444b5871c6a686ce8da7b1b8647253b7edc0c04145fe1779688813ad81dd"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/bridge-rey-speaking.webp",
+    "bytes": 82346,
+    "sha256": "ca4100658f58cf292ef3dd13a8d91bc937634992fbbfb3df44b60026379645ea"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/certification-clerk.webp",
+    "bytes": 49658,
+    "sha256": "eecf157c54d0e8869277800f00e56e2c8fe0bab6617a4b1365b8754bb38f3416"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/certification-form-l.webp",
+    "bytes": 35712,
+    "sha256": "1081f554d2e7b553fd75da46cb8f306103ab13c9cae230ed33e9d82966dfa850"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/certification-kael-warning.webp",
+    "bytes": 44862,
+    "sha256": "fc12ccb816971dc694cc373bac9593df24082eb2175a8c049dea0d60ed5ea3d5"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/certification-printer.webp",
+    "bytes": 46542,
+    "sha256": "70f6bbfafe9c99563af9f4be4b46bd5df51b9920267a674c9124839384fed54b"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/certification-rey-counter.webp",
+    "bytes": 55756,
+    "sha256": "ec0e57113e9bff778be7ad04145ac2c50da3d5e19ec414ffcedc530f3e73d44b"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/certification-rey-phone.webp",
+    "bytes": 40856,
+    "sha256": "6d19b85c3816bc2fb3e5a1f95a598fcd1f09530e1bfc8a7064376f2bd51c99ca"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/certification-rey-serious.webp",
+    "bytes": 44586,
+    "sha256": "893940617a090e3ebbd333e32109b3ed3e61ff11da28d942635974d9107d68e2"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/lia-resolve.webp",
+    "bytes": 97218,
+    "sha256": "1eb44acf66c20cf95d6142ab1476f77cf42784fb0a7ad1533e00844b5423a665"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/workshop-clockmaker.webp",
+    "bytes": 80932,
+    "sha256": "6da0e8fab0fecfadebd22adbe7d357738fefec21fb911bc5657427245c22c055"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/workshop-lia-phone.webp",
+    "bytes": 51246,
+    "sha256": "210b290e17152086890cdac72be986f8591bb8ae11483ad107d57df809bd502d"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/workshop-lia-startled.webp",
+    "bytes": 46628,
+    "sha256": "056db71256393dd782a268f4975d134caf1fbd978ecba6fe0e5ea5315bb760d7"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/workshop-open-letter.webp",
+    "bytes": 71308,
+    "sha256": "7356fcf791e987b4d44762902a45406be3913d8dc6a2771b532fd8a55584723a"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/workshop-sealed-envelope.webp",
+    "bytes": 73910,
+    "sha256": "5b368238881fdc9c9479d533affbe371d88be2a238d002a46c25ad6220e9e111"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/workshop-watch-intact.webp",
+    "bytes": 93360,
+    "sha256": "61c2751b39808fbbdbb26cf8e0cd393787bb1b172cfa1d41da38b5ef6cd436ad"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep1/kael-bracelet-mark.webp",
+    "bytes": 53840,
+    "sha256": "981d7b6fa37a52df9c5a06aadaa1cd690e609c11d2f7806605f4bfffa89b6339"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/mother-photo-station.webp",
+    "bytes": 64956,
+    "sha256": "03409aa93eba3b2b80f69fa6a79c9b26b18b22838f188886cce57a480cf23c9d"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/mother-photo-clue.webp",
+    "bytes": 82570,
+    "sha256": "d70deac36a270357cf29406f5b911666bdaea0243b1c01ec827ac4ff963fe8fc"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep2/northline-lia-phone.webp",
+    "bytes": 53922,
+    "sha256": "113d1534823012f8a8f10b4c00c63b4ad7416a3b4db337cc4124355409d8a440"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/archive-door.webp",
+    "bytes": 36094,
+    "sha256": "e9a72e6bf2123654cd0899cc5b5001699eef43889150cc0632fc60f98b0b5b06"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/demo.webp",
+    "bytes": 36330,
+    "sha256": "4c497f161c74923046b20395361275563cfee09e1a27e1486de7375cee6beee9"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/docs.webp",
+    "bytes": 41056,
+    "sha256": "425d84715e4b539fb672b8a8401fe1a44f932648afc88b8326aceb12828fbcd7"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/double.webp",
+    "bytes": 41188,
+    "sha256": "ec4f5330d3c1c0136352725f36a6ca989b7d5c88fc212fed200499d46d8bfe21"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/kael.webp",
+    "bytes": 64762,
+    "sha256": "1762a134ce86eaa71994fd5685fc31a5a03f78a11a965cbac04a484eb74d4ddc"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/lia.webp",
+    "bytes": 53954,
+    "sha256": "01fb3a17cd462193dc16ae3bf4ae96cb93adc3a69343349cf7c85a72fd0a3728"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/lobby.webp",
+    "bytes": 63628,
+    "sha256": "8ad36b8ad309df6905ce446dbf5079687525f2709ada3200e428f266eb49ee31"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/marek-grave.webp",
+    "bytes": 46196,
+    "sha256": "8fb8521fa9b073918842cf518fc0105e4f68f0d2b92321bf2b8aa01b9a7c89f0"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/marek.webp",
+    "bytes": 55974,
+    "sha256": "d98b3f07a365f1367119fec52faf86039b7b9a22d01226b126bab10fa997ff01"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/nora-smile.webp",
+    "bytes": 73004,
+    "sha256": "827fd585884553555cff4d782f4ffbb9432623262da274347d158d79bb0f3c91"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/nora.webp",
+    "bytes": 70492,
+    "sha256": "4c903b002b7ff2eec22a73d5754d721d22e4f0691dbb090ded2f07044af9b098"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/rey.webp",
+    "bytes": 62886,
+    "sha256": "214db431bc9c235e05158a09fe30294efabba425949575f7fd041e6cfe68a5da"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/kael-scanner.webp",
+    "bytes": 46024,
+    "sha256": "1ffa0a31c921f35b7125f3a7de5c6ef6be6dc29121758e74b2ae22cbca35914a"
+  },
+  {
+    "file": "public/assets/memory-for-two/ep3/tram-meeting.webp",
+    "bytes": 60736,
+    "sha256": "5ccdc16da549fcb56576b478c86e0a18c539ca5d8abb7ad4dbd79aa29b2ea87f"
+  }
+]

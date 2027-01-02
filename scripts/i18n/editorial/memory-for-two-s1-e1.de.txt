@@ -1,0 +1,169 @@
+[mem_ep1_city]
+In Astera wäscht der Regen die Vergangenheit nicht fort. Man kann sie in einer Glaskapsel bewahren, wie den letzten Sonnenstrahl in einem Zimmer.
+Lia gibt den Menschen zurück, was sie zu verlieren fürchteten. Heute ahnt sie noch nicht, dass sie nach ihren eigenen Erinnerungen suchen wird.
+[mem_ep1_delivery]
+Siebter Stock des Archivs. Unter dem Schreibtisch summt leise die Kühlung. Lia nimmt eine Kapsel ohne Namen des Besitzers entgegen. Sie trägt nur einen Vermerk: „Vollständige Wiederherstellung untersagt.“
+Sie hält die Kapsel an den Scanner. Für einen Augenblick blitzt im Glas ein fremder Ring auf. An einer Hand, die sie als ihre eigene erkennt.
+Das bin nicht ich. Diesen Tag hat es nie gegeben.
+[mem_ep1_wedding]
+Warmes Licht. Weiße Blumen unter einer Glaskuppel. Lia steht neben einem Mann im dunklen Anzug.
+Was auch geschieht, ich werde mich für uns beide erinnern.
+Sie hört ihr eigenes Lachen. Keine Aufnahme ihrer Stimme, sondern das Gefühl, in diesem Augenblick glücklich gewesen zu sein. Die Erinnerung bricht ab.
+[mem_ep1_first]
+Auf dem Bildschirm stehen drei sichere Möglichkeiten zur Wahl. Die Aufzeichnung ist beschädigt; Lia entscheidet, was sie zuerst wiederherstellt.
+?Das emotionale Fragment wiederherstellen
+?Zuerst die Metadaten prüfen
+?Die Aufzeichnung isolieren und Rey rufen
+[mem_ep1_restore]
+Lia erlaubt nur die Wiedergabe des Abschnitts, der die übrige Erinnerung unberührt lässt.
+Im Bild richtet der Fremde die Blume an seinem Revers. Er sieht sie an, als hätten sie sehr lange auf diesen Tag gewartet.
+Wie heißt du?
+Die Erinnerung antwortet nicht. Sie ist kein Gegenüber, sondern die Spur eines bereits geschehenen oder aufgezeichneten Ereignisses.
+Für einen Moment hört sie einen Zug, dann riecht sie Jasmin. Lia notiert diese Einzelheiten separat: Gefühle können bei der Suche helfen, beweisen für sich genommen aber nichts.
+[mem_ep1_verify]
+Sie schaltet das Bild aus und öffnet die technischen Daten der Aufzeichnung. Zwei benachbarte Zeilen enthalten unterschiedliche Daten, beide vom selben Archiv signiert.
+Eine Markierung verweist auf einen Tag im vergangenen Jahr, die andere auf eine erneute Aufzeichnung vor drei Wochen. In einem gewöhnlichen Familienarchiv dürfte das nicht vorkommen.
+Lia erstellt eine Kontrollkopie der Vermerke. Das Bild könnte gefälscht sein, und die Signatur muss unabhängig geprüft werden.
+Am Ende des Berichts erscheint die Kennung K-17. Sie trägt sie in ihr Notizbuch ein, ohne die persönlichen Inhalte zu öffnen.
+[mem_ep1_quarantine]
+Lia trennt die Station vom Netz. Die Kontrollleuchte wird schwächer. Die Kapsel kann untersucht werden, ohne ihre Inhalte nach außen zu übertragen.
+Sie bittet Rey lediglich ins Labor, ohne ihm das Archiv selbst zu schicken. Vor seiner Ankunft sichert sie eine Momentaufnahme des Dateikopfs.
+Normalerweise rufst du an, wenn das System schon raucht.
+Noch raucht nichts. Aber heute möchte ich einen Zeugen haben.
+Er hört auf zu lächeln. Zum ersten Mal seit Langem fällt ihr auf, wie aufmerksam er sie ansieht.
+[mem_ep1_cooldown]
+Lia beendet die Wiedergabe. Die fremde Stimme ist verstummt, doch die Wärme bleibt auf ihrer Haut. Hinter dem Glas ziehen Züge wie lange leuchtende Fäden durch die Stadt.
+Sie holt ihren Kalender hervor. Für jede Woche gibt es einen kurzen Eintrag: Schichten, Rechnungen, Nachrichten ihrer Mutter. Kein einziges Wort über die Begegnung mit dem Mann aus der Kapsel.
+An ein Jahr erinnert sie sich merkwürdig: als würde sie Fotos eines fremden Urlaubs durchblättern. Sie kennt die Ereignisse, kann sich aber nicht aus eigener Sicht an sie erinnern.
+Sie versucht nicht, sich in aller Eile „selbst zurückzugewinnen“. Ist die Aufzeichnung falsch, wird sie durch Hast nur überzeugender. Ist sie echt, bleibt Zeit für eine Entscheidung.
+Es klingelt an der Tür. Lia lässt die Kapsel im Schrank zurück. Noch nie zuvor wollte sie ein Arbeitsarchiv vor ihren Kollegen verbergen.
+[mem_ep1_rey_arrives]
+Rey zieht seine Jacke aus, bemerkt die Warnung auf dem Bedienfeld und hört auf, sich nach Kaffee umzusehen.
+Woher hast du einen Behälter im alten Format? Solche nimmt das Archiv seit zwei Jahren nicht mehr an.
+Er wurde mir ohne Namen gebracht. Im Eingangsprotokoll finde ich keinen Eintrag.
+Er beugt sich zum ausgeschalteten Terminal hinunter und erkennt die Markierung.
+K-17. Das ist keine Abteilung des Archivs. Es ist eine geschlossene Forschungseinrichtung am Nordbahnhof.
+Du hast gerade einen Code genannt, den ich dir gar nicht gezeigt habe.
+Rey betrachtet die Kapsel wie einen Gegenstand, der unerwartet zu ihm zurückgekehrt ist. Ein paar Sekunden lang ist nur der Regen zu hören.
+Ich habe dort gearbeitet. Nicht lange. Ich bin gegangen, als mir klar wurde, dass manche Aufzeichnungen nicht existieren sollten.
+Zum ersten Mal hört Lia von seiner früheren Arbeit. Sie kennen sich seit fast zwei Jahren, doch bisher hatte er immer das Thema gewechselt.
+[mem_ep1_rey_choice]
+Rey schlägt vor, den Behälter ins Depot zurückzubringen und nichts weiter zu öffnen. Lia entscheidet, wie sie darauf reagiert.
+?Rey bitten, das Archiv gemeinsam zu prüfen
+?Eine unabhängige Kopie sichern
+?Fragen, was er verheimlicht
+[mem_ep1_trust_rey]
+Bring ihn nicht zurück. Hilf mir, das zu verstehen. Aber nur zu Bedingungen, die ich selbst bestimme.
+Einverstanden. Zuerst der Dateikopf, dann einigen wir uns darauf, was genau wir lesen.
+Er trennt den beschädigten Teil von den technischen Einträgen und zeigt ihr den Verlauf der Prüfung auf einem separaten Bildschirm.
+Dort stehen die Adresse des Bahnhofs und ein Zeitfenster für heute. Jemand hat einen Weg hinterlassen, keine zufälligen Daten.
+Lia erkennt, dass Rey tatsächlich mit diesem System umzugehen weiß. Doch auch seine hilfreiche Unterstützung macht seine Geschichte nicht vollständig.
+[mem_ep1_keep_copy]
+Lia behält nur die bestätigten technischen Angaben. Keine persönlichen Bilder: den Dateikopf, die Eingangszeit und die Prüfsumme.
+Vertraust du mir nicht?
+Ich vertraue dem Archiv nicht. Wenn morgen eine andere Version auftaucht, haben wir noch die heutige.
+Er nickt und tritt vom Bildschirm zurück. In dieser einfachen Geste liegt überraschend mehr Respekt als in seinem ersten Vorschlag, alles zurückzugeben.
+Die unabhängige Aufzeichnung enthält die Adresse des Nordbahnhofs. Lia beschließt, sie persönlich zu überprüfen.
+[mem_ep1_ask_rey]
+Warum hast du mir nie von K-17 erzählt?
+Weil ich versprochen habe, nicht über die Arbeit der Einrichtung zu sprechen. Manche Menschen betrifft das noch immer.
+Und jetzt betrifft es mich. Ein Versprechen an andere darf nicht wichtiger sein als mein Recht, Bescheid zu wissen.
+Er widerspricht nicht. Er holt einen alten Ausweis mit abgegriffener Ecke hervor und legt ihn auf den Tisch, ohne sie zu drängen, ihn zu nehmen.
+Überprüf den Nordbahnhof. Wenn du jemanden mit demselben Zeichen findest, lass dich nicht von ihm drängen.
+Lia notiert die Adresse und gibt den Ausweis zurück. Das ist vorerst ein Rat, keine Antwort.
+[mem_ep1_route]
+Das Archiv ist bis zum Abend geschlossen. Lia ruft ein Fahrzeug. Die Straße riecht nach Regen und nassem Stein, obwohl die Hälfte der Gehwege aus beheiztem Verbundmaterial besteht.
+Im Wagen sieht sich eine Passagierin ein gespeichertes Video an: Ein Kind am Meer winkt ihr durch eine dünne Glasscheibe zu. Aus Gewohnheit schaut Lia weg. Eine fremde Erinnerung bleibt fremd, selbst wenn man sie sehen kann.
+Als der Zug sich über die Straßen erhebt, fällt ihr ein Detail der Hochzeit ein: Hinter den Blumen glänzten ebensolche Schienen. Vielleicht findet das Treffen ganz woanders statt, als sie vermutet.
+Vor ihr taucht der Bahnhof auf. Hinter einem Glasbogen sind Bäume zu sehen, die das ganze Jahr blühen. Lia steigt aus und behält einen elektronischen Nachweis ihrer Route bei sich.
+Nicht der Gedanke beunruhigt sie, dass ein Fremder ihre Vergangenheit kennen könnte. Sie fürchtet, jemand könnte entschieden haben, welche Vergangenheit sie haben darf.
+[mem_ep1_station]
+Am letzten Ausgang, wo die Menschen vom Bahnsteig in Richtung Altstadt hinuntergehen, steht ein Mann. Dieselbe Schulterlinie, dunkles Haar, ruhiger Blick. Kein Foto.
+Er bemerkt Lia und macht einen Schritt, hält aber sofort inne.
+Ich bin Kael. Ich weiß nicht, was genau du schon gesehen hast.
+Hast du die Kapsel geschickt?
+Ich habe dafür gesorgt, dass sie dir zugestellt werden kann, falls das offizielle Archiv erneut ablehnt. Heute hat es endlich funktioniert.
+Er benutzt keinen Kosenamen und sagt kein Wort darüber, dass sie zusammengehören müssten. Lia überrascht, wie dankbar sie ihm dafür ist.
+Glaub meiner Geschichte nicht allein deshalb, weil sie dem ähnelt, was du gesehen hast. Ich habe selbst Lücken.
+Das Signal eines einfahrenden Zuges ertönt. Menschen gehen zwischen ihnen hindurch, doch Kael bleibt stehen und lässt ihr die Möglichkeit zu gehen.
+[mem_ep1_kael_detail]
+Du hast immer zweimal mit dem Finger gegen das Glas geklopft, wenn ich mich nicht mehr ablenken lassen sollte.
+Unwillkürlich senkt Lia die Hand, mit der sie gerade das Geländer berührt hat. Diese Gewohnheit ist tatsächlich ihre, doch er könnte auf andere Weise davon erfahren haben.
+Das ist zu persönlich, um Zufall zu sein. Und zu einfach, um als Beweis zu gelten.
+Er zeigt ihr ein silbernes Armband. Er hält es ihr nicht näher hin; an seiner Innenseite ist ein altes Zeichen zu sehen, das der Markierung des Behälters ähnelt.
+Diese Armbänder bekamen die Teilnehmer von K-17. Vergleiche das Zeichen dort, wo die Aufzeichnung verarbeitet wurde. Ich kann die Einrichtung nicht betreten, ohne Spuren zu hinterlassen.
+Was soll ich deiner Meinung nach herausfinden?
+Nicht was du sollst. Was du möchtest. Meine Erinnerung hat kein Recht zu entscheiden, wer du sein wirst.
+Sie möchte ihm glauben, doch genau das verbietet sie sich im Augenblick.
+[mem_ep1_kael_choice]
+Lia kann das Gespräch beenden, ohne die Suche nach der Wahrheit aufzugeben. Wie antwortet sie Kael?
+?Seine Geschichte anhören
+?Die Markierung und das Indiz überprüfen
+?Gehen und alles über Rey überprüfen
+[mem_ep1_listen]
+Kael erzählt, sie hätten sich im Archiv kennengelernt. Gemeinsam sammelten sie Aussagen von Menschen, die nach der Schließung der Einrichtung einen Teil ihres Lebens verloren hatten.
+Er erinnert sich an einen kleinen Garten unter Glas, an die Hochzeitsvorbereitungen und daran, wie sie ihn einmal bat, ein paar Tage lang nicht nach ihr zu suchen. Danach reißt alles ab.
+Ich weiß nicht, wann die Abfolge unterbrochen wurde. Nur dass du mich später wie einen Fremden angesehen hast.
+Wenn das stimmt, kann ich dir trotzdem nicht versprechen, mich an dich zu erinnern, so wie du dich an mich erinnerst.
+Ich weiß.
+In seinem Blick liegt kein Groll. Lia wertet das nicht als Indiz, sondern als Chance, das Gespräch irgendwann fortzusetzen.
+[mem_ep1_show_proof]
+Sie zeigt Kael nur den Code aus dem Dateikopf. Er vergleicht ihn mit der Markierung auf dem Armband; die letzten drei Ziffern stimmen überein.
+Kael verspricht, eine signierte Kopie seiner eigenen Aufzeichnung separat zu übergeben, damit Lia sie ohne ihn prüfen kann.
+Dann können wir beide Versionen vergleichen, ohne uns auf deine Worte verlassen zu müssen.
+Oder auf die von irgendjemand anderem.
+Sie trägt die Markierung ins Notizbuch ein, ohne Vermutungen über die Hochzeit hinzuzufügen. Das ist die erste Verbindung, die sich unabhängig überprüfen lässt.
+[mem_ep1_leave]
+Lia bittet um Zeit und notiert eine sichere Möglichkeit, Kael zu kontaktieren. Er folgt ihr nicht.
+Im Wagen schickt sie Rey nur die Markierung, ohne Bilder und ohne Geständnisse.
+Rey antwortet: „Komm zurück ins Labor. Ich finde ein Archivterminal, an dem wir sie überprüfen können, ohne eine neue Spur zu hinterlassen.“
+Lia spürt Erleichterung: Sie muss keine Entscheidungen in Gegenwart eines Menschen treffen, der sich besser an sie erinnert als sie selbst. Zu überprüfbaren Fakten zurückzukehren gibt ihr Halt.
+[mem_ep1_return_lab]
+Auf dem Rückweg leuchten die Abendlichter der Stadt bereits auf. Eine riesige Tafel über dem Bahnsteig verspricht: „Holen Sie Ihren glücklichsten Tag zurück.“ Lia bleibt stehen, während die Menge um sie herumströmt.
+Sobald eine Aufzeichnung zur Ware wird, kann man sie leicht für wahr halten, nur weil sie schön ist. Zum ersten Mal erkennt sie, wie verletzlich die Menschen waren, die auf der Suche nach ihrer Vergangenheit zu ihr kamen.
+Sie erinnert sich an ihre Kunden: eine Frau, die die Stimme ihrer Mutter vergessen hatte, einen Mann, der versuchte, den ersten Lebenstag seines Sohnes wiederherzustellen. Keinem hätte sie geraten, die Gegenwart gegen ein fremdes Versprechen einzutauschen.
+Deshalb beschließt Lia, für sich dasselbe zu tun wie für sie: die Herkunft der Datei prüfen, Belege von Gefühlen trennen und sich das Recht vorbehalten, aufzuhören.
+Im Labor brennt bereits das Licht. Niemand hat ihr eine Lösung geschickt; sie muss sie selbst finden.
+[mem_ep1_proof]
+Lia lädt den Dateikopf in ein separates Terminal, das Eingangsprotokolle statt der Erinnerungen selbst speichert.
+Die technische Signatur des Behälters stimmt nicht mit dem aktuellen Absendereintrag überein. Dafür stimmt ein Teil mit der Markierung ihrer früheren Arbeitsberechtigung überein.
+Sie vergleicht die Zahlen erneut. Die zweite Markierung trägt ein Datum, an das sie sich als ihren ersten Arbeitstag hier erinnert. Tatsächlich wurde sie an diesem Tag bereits zum dritten Mal zum System zugelassen.
+Nein. Hätte ich meine Arbeit zweimal verloren, hätte ich Unterlagen darüber gesehen.
+Auf dem Bildschirm erscheinen drei identische geschlossene Einträge. Ihre persönliche Kennung ist jedes Mal dieselbe. In jedem steht kein Wiederherstellen, sondern ein Löschen.
+Sie kopiert nur das Protokoll; die emotionale Datei bleibt versiegelt. In der Bestätigungsspalte fehlt eine überprüfbare Unterschrift des Kunden.
+Lia sucht nicht länger nach einem Beweis für die Hochzeit. Jetzt muss sie verstehen, wer über ihre Vergangenheit bestimmt hat und warum.
+[mem_ep1_proof_choice]
+Sie kann einen Teil der privaten Kapsel öffnen oder sie verschlossen lassen. Die Entscheidung verändert, was Lia im nächsten Kapitel weiß.
+?Die persönliche Aufzeichnung verschlossen lassen
+?Rey mit der Prüfung betrauen
+?Kael bitten, die Aufzeichnung zu bestätigen
+[mem_ep1_save_private]
+Lia sichert das unabhängige Protokoll, spielt die Gefühle aber nicht nochmals ab. Wenn sie möchte, kann sie später darauf zurückkommen.
+Sie hinterlegt den Vermerk: „Nicht ohne meine Zustimmung öffnen.“ Diese Zeile erscheint ihr wichtiger als jede technische Markierung.
+Die Vergangenheit darf existieren. Heute muss sie nicht an Lias Stelle antworten.
+[mem_ep1_share_rey]
+Lia bittet Rey zum Terminal und zeigt ihm den bestätigten Teil des Protokolls. Das persönliche Fragment bleibt in der Kapsel.
+Rey betrachtet die drei geschlossenen Einträge und gibt zu, dass dieses Muster nie für gewöhnliche Wiederherstellungen verwendet wurde.
+Ich kann dir helfen, den nächsten Beleg anzufordern. Aber ich möchte nicht, dass ohne dich eine Entscheidung fällt.
+Lia bemerkt, dass er diesmal nicht vorschlägt, den Behälter zurückzugeben.
+[mem_ep1_share_kael]
+Lia schickt Kael nur die Kontrollmarkierung, ohne den persönlichen Inhalt zu öffnen. Wenige Minuten später kommt seine Antwort.
+Sie stimmt mit meiner Kopie überein. Ich erinnere mich, wie du mich gebeten hast, eine überprüfbare Version zu sichern. Nicht den Inhalt, sondern die Signatur selbst.
+Lia legt beide Bestätigungen an unterschiedlichen Orten ab. Verschwindet eine Aufzeichnung, bleibt die andere erhalten.
+Sie schreibt ihm nichts von ihren Gefühlen. Heute ist es für beide wichtiger, das Geschehene überprüfen zu können.
+[mem_ep1_signature]
+Die letzte Ebene des Protokolls wird erst nach Wiederherstellung der Prüfsumme zugänglich.
+Lia sieht vier Felder. Das erste enthält die Behälternummer. Das zweite das Datum der letzten Übertragung. Das dritte wird von einer Warnung verdeckt.
+Im vierten Feld steht ihre eigene Kennung, bestätigt durch den Schlüssel, den sie jetzt verwendet. Kein ähnlicher Name, keine zufällige Übereinstimmung.
+Das ist mein Eintrag.
+Sie versteht nicht, weshalb ihre Signatur in einer fremden Kapsel verblieben ist. Doch nun ist ihr klar, dass die Erinnerung an den Fremden und der verlorene Zeitraum zusammenhängen.
+Ganz unten erscheint eine Zeile: „Löschung autobiografischer Erinnerungen Nr. 03. Nutzerin: Lia. Status: abgeschlossen.“
+Im Glas sieht sie das Spiegelbild einer Frau, die der unbeschwerten Braut nicht ähnelt. Das ist sie selbst, jetzt. Und genau für diese Frau wird sie kämpfen.
+[mem_ep1_warning]
+Die letzte Nachricht der Kapsel wird wiederhergestellt. Das Hochzeitsbild zittert und verschwindet, bis nur warmes Licht auf dem Glas bleibt.
+Lia, wenn du das siehst, habe ich dich wieder verloren.
+Über der Aufzeichnung erscheint eine Mitteilung auf dem Terminal. Der Absender ist unbekannt. Die Nachricht besteht aus nur wenigen Worten.
+DAS VIERTE ARCHIV NICHT WIEDERHERSTELLEN.
+[mem_ep1_end]
+Lia schaltet das Terminal aus, löscht die Kopien aber nicht. Über der Stadt fällt noch immer Regen.
+Ihre Vergangenheit ist keine Leerstelle mehr. Sie ist zu einer Frage geworden, die niemand an ihrer Stelle beantworten darf.

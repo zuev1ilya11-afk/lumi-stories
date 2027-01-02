@@ -1,0 +1,37 @@
+[
+  {
+    "file": "public/assets/house-of-black-roses/v1/reactions/adrian-grief-hall.webp",
+    "bytes": 83168,
+    "sha256": "7ced3b2ff41f8fccbaeb337a328e738212f2bccb86d6c0001ceea2cc2f2c4aa7"
+  },
+  {
+    "file": "public/assets/house-of-black-roses/v1/reactions/evelyn-startled-bedroom.webp",
+    "bytes": 109156,
+    "sha256": "45061fd4c38abb956d65766e5d25634fe7e67bbbd5629c1e22b96afe9005e72d"
+  },
+  {
+    "file": "public/assets/house-of-black-roses/v1/reactions/garden-after-rose.webp",
+    "bytes": 158856,
+    "sha256": "a8187f0157ab04c1a54ed57f9a3ffae796166ec7c3db77d7c2ee2d58dfbc5568"
+  },
+  {
+    "file": "public/assets/house-of-black-roses/v1/reactions/garden-confession.webp",
+    "bytes": 124624,
+    "sha256": "8f2431c9318a9daa2dbdd9a6f0304d3c3557ec18aedddf1417b87aec24b1b541"
+  },
+  {
+    "file": "public/assets/house-of-black-roses/v1/reactions/isabel-worried-archive.webp",
+    "bytes": 88244,
+    "sha256": "5874ab886708322b2f03e977ab6bd45e9940b74329d929d2e1cd18e1a850ae83"
+  },
+  {
+    "file": "public/assets/house-of-black-roses/v1/reactions/lucian-concerned-chapel.webp",
+    "bytes": 107950,
+    "sha256": "3f4b2df1bfaf9d2eb70eb0d9766e9eee1423ab2c6be8711d87b684951082023d"
+  },
+  {
+    "file": "public/assets/house-of-black-roses/v1/reactions/mirror-persuasive.webp",
+    "bytes": 104446,
+    "sha256": "0d981f7d6ad804724f3f6798490dc5b2a70592696269d2d3aa121835d5015598"
+  }
+]

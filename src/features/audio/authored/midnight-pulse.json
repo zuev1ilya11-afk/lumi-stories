@@ -1,0 +1,457 @@
+{
+  "storyId": "midnight-pulse",
+  "scenes": {
+    "thrift": {
+      "ambient": "rain-indoor"
+    },
+    "ticket": {
+      "ambient": "rain-indoor"
+    },
+    "ticket_choice": {
+      "ambient": "rain-indoor"
+    },
+    "inspect": {
+      "ambient": "rain-indoor"
+    },
+    "joke": {
+      "ambient": "rain-indoor"
+    },
+    "warn": {
+      "ambient": "rain-indoor"
+    },
+    "room": {
+      "ambient": "rain-indoor"
+    },
+    "message_choice": {
+      "ambient": "rain-indoor"
+    },
+    "answer": {
+      "ambient": "rain-indoor"
+    },
+    "ignore": {
+      "ambient": "rain-indoor"
+    },
+    "entrance": {
+      "beats": {
+        "1": "door"
+      }
+    },
+    "challenge": {
+      "ambientBeats": {
+        "1": null,
+        "2": null
+      }
+    },
+    "escape": {
+      "ambientBeats": {
+        "3": "rain"
+      }
+    },
+    "street_after": {
+      "beats": {
+        "0": "footstep"
+      }
+    },
+    "reveal_end": {
+      "ambient": "rain"
+    },
+    "e2_roof": {
+      "ambient": "rain"
+    },
+    "e2_city": {
+      "ambientBeats": {
+        "3": "city",
+        "4": "city"
+      },
+      "beats": {
+        "1": "knock"
+      }
+    },
+    "e2_map_choice": {
+      "ambient": "city"
+    },
+    "e2_station": {
+      "ambient": "hall"
+    },
+    "e2_platform": {
+      "ambient": "hall",
+      "beats": {
+        "1": "footstep"
+      }
+    },
+    "e2_platform_part1_branch0": {
+      "ambient": "hall",
+      "beats": {
+        "0": null
+      }
+    },
+    "e2_platform_part1_branch1": {
+      "ambient": "hall"
+    },
+    "e2_platform_part1_branch2": {
+      "ambient": "hall"
+    },
+    "e2_platform_part2_branch0": {
+      "ambient": "hall"
+    },
+    "e2_platform_part2_branch1": {
+      "ambient": "hall"
+    },
+    "e2_platform_part3": {
+      "ambient": "hall",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "e2_nika_balcony": {
+      "beats": {
+        "0": "footstep"
+      },
+      "ambient": null
+    },
+    "e2_dance_pixie": {
+      "beats": {
+        "1": "footstep"
+      },
+      "ambient": null
+    },
+    "e2_inner": {
+      "ambient": "room"
+    },
+    "e2_copy": {
+      "ambient": "room"
+    },
+    "e2_cut": {
+      "ambient": "room"
+    },
+    "e2_ledger": {
+      "ambient": "room"
+    },
+    "e2_pull": {
+      "beats": {
+        "4": "door"
+      }
+    },
+    "e2_staff": {
+      "ambient": "room"
+    },
+    "e2_truth_choice": {
+      "ambient": "room"
+    },
+    "e2_noel_truth": {
+      "ambient": "room"
+    },
+    "e2_noel_action": {
+      "ambient": "room"
+    },
+    "e2_mirror_clock": {
+      "beats": {
+        "1": "glass-knock"
+      }
+    },
+    "e3_voice": {
+      "ambient": "room",
+      "beats": {
+        "0": "click",
+        "5": "footstep"
+      }
+    },
+    "e3_mara": {
+      "ambient": "hall",
+      "beats": {
+        "0": "clatter",
+        "2": "click"
+      }
+    },
+    "e3_pixie": {
+      "ambient": "hall",
+      "beats": {
+        "1": "click",
+        "5": "door"
+      }
+    },
+    "e3_record_room": {
+      "ambient": "room",
+      "beats": {
+        "1": null
+      }
+    },
+    "e3_tape_choice": {
+      "ambient": "room"
+    },
+    "e3_tape_nika": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "e3_tape_leya": {
+      "ambient": "room",
+      "beats": {
+        "0": "chime"
+      }
+    },
+    "e3_tape_cashier": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "e3_mara_shift": {
+      "ambient": "room",
+      "beats": {
+        "1": "creak"
+      }
+    },
+    "e3_bond_mara": {
+      "ambient": "room"
+    },
+    "e3_register": {
+      "ambient": "hall",
+      "beats": {
+        "0": "creak"
+      }
+    },
+    "e3_witness_choice": {
+      "ambient": "room"
+    },
+    "e3_witness_leya": {
+      "ambient": "hall",
+      "beats": {
+        "1": "click"
+      }
+    },
+    "e3_witness_other": {
+      "ambient": "hall",
+      "beats": {
+        "0": null
+      }
+    },
+    "e3_witness_crew": {
+      "ambient": "room"
+    },
+    "e3_exit_map": {
+      "ambient": "room"
+    },
+    "e3_end": {
+      "ambient": "hall",
+      "beats": {
+        "0": "creak",
+        "3": "footstep",
+        "5": "click"
+      }
+    },
+    "sign": {
+      "beats": {
+        "1": "chime"
+      }
+    },
+    "e2_corridor_part2": {
+      "beats": {
+        "2": "footstep"
+      }
+    },
+    "e3_cashier": {
+      "ambient": "hall",
+      "beats": {
+        "5": "creak"
+      }
+    },
+    "e3_nika_memory": {
+      "ambient": "room",
+      "beats": {
+        "6": "click"
+      }
+    },
+    "e3_cassette_part2": {
+      "ambient": "room",
+      "beats": {
+        "1": null
+      }
+    },
+    "e2_tram": {
+      "ambientBeats": {
+        "1": "tram"
+      }
+    },
+    "e2_tram_part2": {
+      "beats": {
+        "1": "click"
+      }
+    },
+    "e2_dance_pixie_part1_branch0": {
+      "ambient": null
+    },
+    "e2_dance_pixie_part1_branch1": {
+      "ambient": null
+    },
+    "e2_dance_pixie_part2": {
+      "ambient": null
+    },
+    "e4_drawer": {
+      "ambient": null
+    },
+    "e4_offer": {
+      "ambient": null,
+      "beats": {
+        "5": "glass-thud"
+      }
+    },
+    "e4_bargain_choice": {
+      "ambient": null
+    },
+    "e4_dispute": {
+      "ambient": null
+    },
+    "e4_inventory": {
+      "ambient": null
+    },
+    "e4_guests": {
+      "ambient": null
+    },
+    "e4_unlock": {
+      "ambient": null
+    },
+    "e4_unlock_part1_branch0": {
+      "ambient": null
+    },
+    "e4_unlock_part1_branch1": {
+      "ambient": null
+    },
+    "e4_unlock_part1_branch2": {
+      "ambient": null
+    },
+    "e4_unlock_part2": {
+      "ambient": null
+    },
+    "e4_unlock_part3_branch0": {
+      "ambient": null
+    },
+    "e4_unlock_part3_branch1": {
+      "ambient": null
+    },
+    "e4_unlock_part3_branch2": {
+      "ambient": null
+    },
+    "e4_unlock_part3_branch3": {
+      "ambient": null
+    },
+    "e4_unlock_part4": {
+      "ambient": null
+    },
+    "e4_unlock_part5_branch0": {
+      "ambient": null
+    },
+    "e4_unlock_part5_branch1": {
+      "ambient": null
+    },
+    "e4_unlock_part5_branch2": {
+      "ambient": null
+    },
+    "e4_unlock_part5_branch3": {
+      "ambient": null
+    },
+    "e4_unlock_part6": {
+      "ambient": null
+    },
+    "e4_nika": {
+      "ambient": null
+    },
+    "e4_nika_part1_branch0": {
+      "ambient": null
+    },
+    "e4_nika_part1_branch1": {
+      "ambient": null
+    },
+    "e4_nika_terms": {
+      "ambient": null
+    },
+    "e4_double_choice": {
+      "ambient": null
+    },
+    "e4_separate": {
+      "ambient": null
+    },
+    "e4_memory": {
+      "ambient": null
+    },
+    "e4_double_proof": {
+      "ambient": null
+    },
+    "e4_dawn_map": {
+      "ambient": null
+    },
+    "e4_backstage": {
+      "ambient": null
+    },
+    "e4_workers_choice": {
+      "ambient": null
+    },
+    "e4_release_mara": {
+      "ambient": null
+    },
+    "e4_release_noel": {
+      "ambient": null
+    },
+    "e4_release_both": {
+      "ambient": null
+    },
+    "e4_workers_converge": {
+      "ambient": null
+    },
+    "e4_workers_converge_part1_branch0": {
+      "ambient": null
+    },
+    "e4_workers_converge_part1_branch1": {
+      "ambient": null
+    },
+    "e4_workers_converge_part1_branch2": {
+      "ambient": null
+    },
+    "e4_workers_converge_part2": {
+      "ambient": null
+    },
+    "e4_cashier_history": {
+      "ambient": null
+    },
+    "e4_offer_again": {
+      "ambient": null
+    },
+    "e4_route_choice": {
+      "ambient": null
+    },
+    "e4_route_stage": {
+      "ambient": null,
+      "beats": {
+        "2": "footstep"
+      }
+    },
+    "e4_route_stairs": {
+      "ambient": null,
+      "beats": {
+        "2": "door"
+      }
+    },
+    "e4_route_cash": {
+      "ambient": null,
+      "beats": {
+        "2": "door"
+      }
+    },
+    "e4_exit_inspection": {
+      "ambient": null
+    },
+    "e4_roof": {
+      "ambient": null
+    },
+    "e4_conflict": {
+      "ambient": null
+    },
+    "e4_final": {
+      "ambient": null,
+      "beats": {
+        "5": "tick"
+      }
+    }
+  }
+}

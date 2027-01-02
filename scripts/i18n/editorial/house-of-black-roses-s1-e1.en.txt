@@ -1,0 +1,270 @@
+[gothic_ep1_arrival]
+Just thirty days at Ravenhall, and the house will be hers. Evelyn has yet to learn why, of all possible conditions, the will should specify this one.
+The car stops at the gates. The driver frowns. "On foot from here, miss. I'll be back in the morning if you change your mind."
+Evelyn steps out into the rain. The car's red lights dissolve into the mist. There is no turning back now, not until dawn.
+Towers emerge from the mist, warm light glowing in a handful of windows. Someone has been expecting her. Somehow, that only makes her feel colder.
+
+[gothic_ep1_letter]
+The solicitor's letter is in her pocket: "The heiress shall reside continuously at Ravenhall Estate for thirty days."
+After that she can sell the house, pay off her student debts, and for the first time choose somewhere to live without worrying about the price.
+Her mother once said, "Our surname isn't our whole story." The family never spoke of Ravenhall again.
+Now there is no one left to ask. Evelyn slips the letter into her pocket and walks towards the light.
+
+[gothic_ep1_foyer]
+The door has a bronze knocker shaped like a rose, polished by countless hands. Evelyn raises her hand to knock.
+The door opens before she can, as though the man behind it had been watching her approach all along.
+He is young, with dark hair and pale eyes, and carries himself as though the house belongs to him.
+Welcome home, Miss Raven.
+
+[gothic_ep1_adrian_intro]
+Home? I've never been here before.
+He studies her face a little too long, as if searching for something familiar. Then he steps aside to let her in.
+Of course. Forgive me. Adrian Vale, the estate manager. Your room is ready, and the fire has been lit.
+The solicitor said you would answer my questions.
+Those I have answers to.
+
+[gothic_ep1_hall]
+The hall rises towards a double staircase and a stained-glass window of roses. People watch Evelyn from the walls whose surname might once have been hers.
+Do you live here alone?
+Tonight it's just us. The staff arrive in the morning.
+The east staircase leads to your bedroom. The library is through the arch. If you need anything, tell me.
+Evelyn is about to ask about the keys when Adrian stops by the stairs. All trace of his distracted cordiality has vanished.
+
+[gothic_ep1_rules_choice]
+Before you go upstairs, please observe three rules. First, do not open your bedroom door after midnight.
+Second: do not enter the west wing, by day or by night.
+And third: never pick the black roses in the garden.
+The last rule sounds absurd. But Adrian isn't smiling, and somehow Evelyn cannot smile either.
+Are these terms of the will, or rules of your own?
+They are a request from someone who knows this house.
+?"Why? What will happen?"
+?"I don't like being told what I can't do."
+?"All right. I'll remember."
+
+[gothic_ep1_question_rules]
+~Why? What will happen?
+Why? What will happen?
+Adrian's shoulders relax a fraction. He seems to like the question better than the unquestioning assent he had just been seeking.
+The most useful question. And the hardest to answer on your first night.
+Is the floor in the west wing unsafe? Are the roses poisonous? It's easier for me to follow a rule if I understand why.
+The west wing has been closed a long time. And roses have thorns you don't always see at first. We'll discuss the rest in the morning.
+He says "morning" almost like a promise. Evelyn notes that he hasn't explained the bedroom door at all.
+You're right to ask. Just don't try to get every answer in one night.
+She decides to remember both the rules and his evasiveness. Trust need not begin with the truth; sometimes it begins with admitting that the truth is being withheld.
+
+[gothic_ep1_defy_rules]
+~I don't like being told what I can't do.
+I don't like being told what I can't do.
+Adrian regards her calmly. That makes arguing harder: his face betrays neither irritation nor delight at another person's dependence.
+I noticed. But my request still stands, even if you dislike the way it was phrased.
+In a month this house will be mine. I'd rather not ask permission each time I take a step.
+Owning a house and knowing it are different things. I hope you'll have time to discover that without incident.
+He neither moves closer nor blocks her way. The choice remains hers; somehow that feels more serious than a prohibition.
+Evelyn folds her hands in front of her so he won't see how cold they are. Leaving now would mean admitting that his words frightened her.
+She has no intention of doing that, to him or to herself. Yet the three rules are already repeating themselves in her head.
+
+[gothic_ep1_accept_rules]
+~All right. I'll remember.
+All right. I'll remember.
+For the first time, something like relief crosses his face. Brief, almost painful, as if this were exactly the reply he had hoped for.
+Thank you. I would like your stay here to be peaceful.
+Judging by your introduction, you're not sure it will be.
+He has already turned towards the stairs when he stops. When he speaks again, his voice is quieter, and Evelyn instinctively leans closer.
+And if you hear your name at night, do not answer.
+Evelyn waits for more. An explanation. A hint that he's joking, at least. Adrian merely looks at the clock before meeting her eyes again.
+She nods a second time. This nod is harder than the first. Now she hopes the house won't make another sound until morning.
+
+[gothic_ep1_landing]
+~Upstairs, the sound of the rain returns: the windows come right up to the staircase here. The glass reflects two figures separated by a few steps.
+Upstairs, the sound of the rain returns: the windows come right up to the staircase here. The glass reflects two figures separated by a few steps.
+Adrian doesn't hurry her. When she pauses to look down, he waits too, without a question.
+Have you been managing the estate long?
+Long enough to know where the floor creaks.
+She notices the floor doesn't creak under his steps at all. Almost every board responds to hers.
+At the bedroom door, he shows her a simple thumb-turn lock on the inside. There is no key on the outside. Somehow that little detail reassures her.
+You're tired. The rest can wait.
+He remains outside the threshold while she enters. No attempt to keep her there, no last glance over his shoulder. Just a quiet, "Good night, Miss Raven."
+
+[gothic_ep1_room]
+~The room smells of burning wood and clean linen. The bed has been turned down; an armchair and a low footrest stand by the fire.
+The room smells of burning wood and clean linen. The bed has been turned down; an armchair and a low footrest stand by the fire.
+Evelyn leaves her suitcase by the bed, takes off her wet coat and hangs it well away from the flames. Her blouse underneath is almost dry.
+Her phone shows one bar of signal, then none. A message she has typed remains marked with a tiny clock instead of a sent tick.
+Wonderful. A house with character and no internet.
+She approaches the window. Beyond the glass she can make out the garden paths and a round gazebo. The rain makes the bushes black, as if drawn in ink.
+There is blank paper on the writing desk, with an ordinary modern pen beside it. Among all the old things, it seems an unexpected little kindness.
+She can live here. Read, walk, sort out the papers. Evelyn repeats this to herself until every rustle no longer sounds like movement beyond the door.
+
+[gothic_ep1_roses]
+~She doesn't notice the roses immediately. A small vase stands on a table near the window, away from the fire, its dark buds blending with the reflection of the garden.
+She doesn't notice the roses immediately. A small vase stands on a table near the window, away from the fire, its dark buds blending with the reflection of the garden.
+Up close, their colour seems almost impossible. Not deep red, not violet. Black, with a thin silver edge wherever the light falls.
+Evelyn remembers the final rule. Don't pick the roses in the garden. Someone has already cut these, or do the rules not apply to everyone?
+A drop clings to one petal. The stems are fresh; a pale cut is visible through the smoky glass. They were brought in very recently.
+She leaves the flowers untouched. She merely moves the paper beside the vase so the water on its rim won't drip onto it.
+Her reflection watches her from the mirror opposite. For a second, the girl in the glass seems to stand a little straighter and hold her head differently.
+Evelyn blinks. Nothing changes. The same blouse, a damp strand at her temple, eyes tired from travelling.
+
+[gothic_ep1_waiting]
+~She washes her face, checks the lock and sits by the fire. Not a word in the solicitor's letter about roses, the west wing or nocturnal visitors.
+She washes her face, checks the lock and sits by the fire. Not a word in the solicitor's letter about roses, the west wing or nocturnal visitors.
+She can call in the morning. Ask for a copy of the complete will. Find out why the sole heiress knew nothing of her inheritance until last week.
+For now, Evelyn writes the three rules on a sheet of paper. They look even stranger in writing, but at least they stop tangling in her head.
+The fire settles. The house sounds different from a city flat: you can hear the distance between sounds. Rain far away, fire close by, clocks somewhere downstairs.
+At twenty-three, she can travel alone and scrutinise unfamiliar contracts. It would be silly to fear a beautiful house because of a stranger's solemn voice.
+And yet she leaves her boots beside the chair, toes pointing towards the door. Habit, she tells herself. Nothing more.
+The hands of the little clock on the mantel meet at the top. Evelyn looks up before she hears the first strike.
+
+[gothic_ep1_voice]
+~The hall clock begins striking twelve. The sound travels through the floors, deep and slow, as if the house were counting along.
+The hall clock begins striking twelve. The sound travels through the floors, deep and slow, as if the house were counting along.
+After the fourth strike Evelyn hears something else. Not in the room. Beyond the door.
+Evelyn…
+She sits upright. Her name is spoken so softly and so close that someone must be standing almost against the wooden panel.
+The fifth strike. The sixth. She watches the gap beneath the door, but sees neither movement nor shadow.
+Evelyn…
+A woman's voice. Unfamiliar, yet somehow like the sound of her own name in a recording on her phone.
+She does not answer. She counts the strikes to the end. The last fades, and still the person beyond the door waits.
+
+[gothic_ep1_door_choice]
+~The brass handle dips slowly. No sudden jerk: someone is carefully testing whether the door will give.
+The brass handle dips slowly. No sudden jerk: someone is carefully testing whether the door will give.
+Evelyn rises and pulls on her boots. The floor is cold even through the soles. Adrian's rule suddenly ceases to be the whim of a man in an old house.
+The handle pauses, then returns to its former position. She could stay here. Wait for morning. No one has tried to break the lock yet.
+But someone beyond the door might need help. And if this is a cruel prank, she refuses to spend the night a prisoner in her own room.
+Evelyn lays her palm against the cool wood and listens once more. This time she will have to choose without an explanation.
+?Open the door
+?Keep the door closed
+
+[gothic_ep1_opened_door]
+~She turns the lock, takes a step back and opens the door. Wide enough that nobody could be hiding behind it.
+She turns the lock, takes a step back and opens the door. Wide enough that nobody could be hiding behind it.
+The corridor is empty. Closed doors and irregular pools of moonlight stretch in both directions. No one there, no retreating footsteps.
+The air is noticeably colder than in her bedroom. The candles in their wall sconces burn steadily: there is no draught that might have moved the handle.
+Black petals lie on the floor by the threshold. One clings to the edge of the carpet; two more darken the polished wood.
+Evelyn remembers the vase by the window and glances back. The flowers are where they were. As far as she can tell, every bud is intact.
+She has already broken the first rule. Adrian will probably know by morning. Right now it matters more to find out who called her name.
+Evelyn holds the door to keep it from slamming and steps outside. The only warm rectangle of light remains behind her.
+
+[gothic_ep1_ignored_door]
+~She withdraws her hand and steps back. Let whoever is outside explain what they want. Her name alone is no reason to open the door in the middle of the night.
+She withdraws her hand and steps back. Let whoever is outside explain what they want. Her name alone is no reason to open the door in the middle of the night.
+The whisper does not return. The handle doesn't move again. Evelyn waits a minute, then another, without taking her eyes off the wood.
+At last the ordinary sounds return: rain against glass, a brief crackle of embers, the rustle of her own breath.
+The crash of breaking glass comes from downstairs, followed by a dull thud and silence. This is no longer a voice she can simply refuse to answer.
+If a frame has fallen or someone is injured, she can't wait until morning. She takes her phone: still no signal. She cannot call Adrian from her room.
+Evelyn goes to the door. She listens. The silence lasts long enough for fear to give way to worry about whoever might be downstairs.
+She unlocks the door and steps out. A black petal lies beneath it. The woman who called her has left no other trace.
+
+[gothic_ep1_corridor]
+~One petal. A little further on, another.
+One petal. A little further on, another.
+They lead along the carpet towards the stairs. Not scattered as from a toppled vase: the space between them is almost uniform.
+Droplets glimmer on the dark wood. Someone has brought flowers in from outside, through the rain, after the front door was already closed.
+Evelyn walks slowly, choosing places where the boards creak less. Now she wants to hear a stranger's footsteps before she hears their voice.
+Her bedroom is still visible behind her. She notes that, and memorises the number of doors between it and the stairs.
+
+[gothic_ep1_stair_trail]
+~The next petal lies on the third step.
+The next petal lies on the third step.
+Another on the seventh. Beyond that the trail curves with the stairs and disappears into the hall.
+The stained glass casts rose-coloured shadows on the banister, though there is only cold moonlight outside.
+She doesn't touch the banister. Not because she's afraid—her hands are cold enough already. Evelyn notices how many explanations she has had to invent tonight.
+At the last step, she pauses. The clock is still ticking. Unexpectedly, the sound reassures her: something in this house is still behaving as it should.
+
+[gothic_ep1_hall_trail]
+~The candles have grown shorter. A shard of glass gleams on the wall behind the clock; several more lie beside an empty frame on a low table.
+The candles have grown shorter. A shard of glass gleams on the wall behind the clock; several more lie beside an empty frame on a low table.
+No blood. Evelyn exhales, only now realising what she had been afraid to see.
+The petals skirt the glass in a perfect arc. They could not have been scattered like that by accident.
+The trail leads to a half-open door beneath the eastern arch. The west wing is in the other direction; at least she hasn't broken the second rule yet.
+Beyond the door it smells of wax and old varnish. Somewhere deep inside, a floorboard creaks briefly.
+
+[gothic_ep1_petals_choice]
+~Frames are visible through the gap. Portraits line the wall so far into the distance that the last ones disappear into darkness.
+Frames are visible through the gap. Portraits line the wall so far into the distance that the last ones disappear into darkness.
+One intact bud lies at the threshold. Its stem is broken. All the other petals seem to have led to this one.
+Evelyn can go in alone. Or call the man who promised answers in the morning, and seems to have known in advance that the night would be restless.
+The house is quiet. Now Adrian's absence troubles her almost as much as the possibility of finding him beyond the next door.
+She stops at the threshold. Until now someone has been choosing her path for her. This step she wants to take of her own free will.
+?Go in alone
+?Call Adrian
+
+[gothic_ep1_enter_gallery]
+~Evelyn pushes the door open and walks in. Asking "Is anyone there?" seems pointless when someone has already called her by name.
+Evelyn pushes the door open and walks in. Asking "Is anyone there?" seems pointless when someone has already called her by name.
+The gallery is longer than it looked from outside. Candle flames reflect in the frames, making the faces within seem nearer, then further away.
+She passes an elderly man with a book, a girl in white, and a woman holding a closed fan to her breast. The unfamiliar Ravens are no help.
+Evelyn is looking for an explanation for the trail, not a family likeness. But at the last alcove she stops before she has understood why.
+Moonlight touches the gilded edge of a large frame. The right side of the canvas recedes into the alcove; glare on the old varnish makes it hard to see from here.
+A rustle behind her makes her turn. The door is still ajar. Nobody in the corridor, only light spilling from the hall.
+She turns back. One more look at the painting, then she can go back. That is how Evelyn persuades herself to come closer.
+
+[gothic_ep1_call_adrian_scene]
+~Adrian?
+Adrian?
+He appears at the neighbouring arch almost immediately. Neither out of breath nor sleepy. Evelyn hasn't even had a chance to call again.
+You should have stayed in your room.
+Then explain why someone led me here.
+His gaze slides over the petals and lingers on the broken bud. He doesn't ask what voice she heard.
+Were you nearby the whole time?
+Adrian doesn't answer. Now he looks past her towards the large frame at the end of the gallery. An expression crosses his face that she has never seen before.
+He stays at the entrance as Evelyn walks ahead. He doesn't stop her. That, it seems, is what costs him the most.
+
+[gothic_ep1_portrait]
+~First Evelyn makes out the dress. High collar, fine lace, a long row of cloth-covered buttons.
+First Evelyn makes out the dress. High collar, fine lace, a long row of cloth-covered buttons.
+The oil paint is uneven. Brushstrokes show in the pale folds; in the shadows, a web of tiny cracks tells of genuine age, not something painted over a photograph.
+The skirt falls to the carved leg of an armchair. Everything about the clothes speaks of a time when this house was new and the people on the neighbouring walls still walked its stairs.
+Evelyn leans in. She wants to see the artist's signature, any comprehensible detail that will turn someone's nocturnal game into something explicable.
+Instead her gaze settles on the woman's hands. They rest peacefully in her lap, making no effort to please the person painting her portrait.
+Slender fingers. At the wrist, the pale skin folds exactly the way her own does when she bends her hand over a page.
+That can still be called coincidence. Evelyn is already prepared to do so.
+
+[gothic_ep1_portrait_face]
+~Then moonlight reaches the face.
+Then moonlight reaches the face.
+Evelyn doesn't immediately understand why she has stopped breathing. She sees the familiar curve of an eyebrow, the line of a cheekbone, the small shadow beneath the lower lip.
+This is the face you know not from memory but from a thousand accidental reflections: a train window, a dark screen, a bathroom mirror.
+The woman wears her hair differently, swept up in a soft wave. Her gaze is colder, her pose motionless, as though she had been told to sit still for a long time.
+But beneath all that is Evelyn's own face. Not a resemblance. Hers.
+That's… me.
+She speaks quietly, almost voicelessly, and immediately wants to take the words back. Spoken aloud, they are no longer a trick of the light.
+
+[gothic_ep1_nameplate]
+~A brass plaque is fixed beneath the painting. Wax has run into one of the flourishes on the frame, but the lettering has been carefully cleaned.
+A brass plaque is fixed beneath the painting. Wax has run into one of the flourishes on the frame, but the lettering has been carefully cleaned.
+EVELYN RAVEN
+1879–1901
+She reads the name first, then the dates. And again. Nothing changes, however long she looks.
+Twenty-two years old. The woman in the painting died younger than she is. A hundred and twenty-five years ago.
+Evelyn searches for a little inscription: "copy", "reconstruction", even the slightest sign that someone is playing an expensive, hideous prank.
+But the old paint is cracked on the woman's cheek and on her lace collar alike. Time has passed through the entire canvas evenly.
+
+[gothic_ep1_recognition]
+~Thirty days in the house. An unfamiliar manager who recognised her at the threshold. A voice that needed only her name.
+Thirty days in the house. An unfamiliar manager who recognised her at the threshold. A voice that needed only her name.
+An hour ago she could have sorted these things into separate boxes: a strange will, a strange man, weariness from the journey.
+Now the boxes won't close.
+Evelyn examines the woman for a difference. Anything she can cling to. She finds only the expression: this woman seems to know everything already.
+Who are you?
+No answer. But to the right, beyond a stripe of glare on the varnish, there is a sliver of a dark sleeve. More than one figure is in the painting.
+The canvas is wider than it looked. Evelyn steps to the left until the light stops reflecting off the old varnish.
+
+[gothic_ep1_adrian_portrait]
+~A young man stands beside the woman. Dark suit, a sliver of pale collar, the calm bearing of someone accustomed to waiting.
+A young man stands beside the woman. Dark suit, a sliver of pale collar, the calm bearing of someone accustomed to waiting.
+Evelyn recognises him before she manages to see his whole face.
+The same cheekbones. The same hair. Pale eyes looking a little to the side, as though the artist had never managed to make him look straight ahead.
+Adrian?..
+In just a few hours she has learned his face well enough. There isn't a single feature she could explain away as resemblance to an ancestor.
+He looks exactly as he does today. No older, no younger. As though he had stepped out of the frame to meet her at the door.
+The date in the corner reads 1901. Evelyn looks back at the man's face. Now even her clenched palms feel cold.
+
+[gothic_ep1_end]
+~A floorboard creaks softly behind her. This time Evelyn does not turn straight away: she is afraid to see beside her the proof of what lies before her.
+A floorboard creaks softly behind her. This time Evelyn does not turn straight away: she is afraid to see beside her the proof of what lies before her.
+Adrian stands several paces away. He looks at the portrait, and for the first time his face does not conceal its sorrow.
+She has dozens of questions. Why hasn't he aged? Who is that woman? Why did the house call her, of all people?
+Not a single question has time to become words.
+I had hoped we would have more time.

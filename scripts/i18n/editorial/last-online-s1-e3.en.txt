@@ -1,0 +1,334 @@
+[ep3_elevator]
+The elevator doors open again. Taeyun's last words still echo in the metal cabin.
+Don't pretend this is just about me.
+Lera looks from one to the other. The B-17 card remains in Taeyun's hand.
+I'm right here. And I can hear both of you.
+
+[ep3_card_returned]
+You promised to return the card after using the reader.
+Taeyun hands it straight to Lera. This time, she slips the pass into her own pocket.
+You're right. I'm sorry.
+Junho finally lowers his hand from the door. Lera keeps it open with her finger on the button.
+
+[ep3_card_kept]
+I didn't take the card. He's keeping it until Han arrives.
+Junho looks at Lera, not the pass. Taeyun puts the card in the same outer pocket.
+All right. Then let's get out and wait for her.
+He steps aside. Lera is the first to cross the threshold.
+
+[ep3_card_photo]
+I sent you that photo so you'd know where we were. Not so you could decide who gets what.
+Junho takes a moment to answer. Taeyun puts the card in his outer pocket: Lera gave it back after taking the picture.
+Understood. I went too far.
+For the first time that evening, his brief reply is enough.
+
+[ep3_boundary]
+Han's voice comes over the radio at the desk: she's on her way. The B17 door will stay locked until she arrives.
+He wants us to wait again.
+I want her out of here.
+They talk about Lera as if her decision were a blank space in their argument.
+?Stop the argument and wait for Han
+?Ask Taeyun to explain his accusation
+?Ask Junho to stay nearby
+
+[ep3_stop_argument]
+Enough. Neither of you speaks for me.
+Taeyun steps away from the panel. Junho nods, his jaw tight.
+We'll wait for Han. And we'll ask one question at a time.
+Now there is room between them not just for an old quarrel, but for her voice.
+
+[ep3_ask_taeyun]
+"Too late" for what? Tell me, not him.
+For the moment when it was still possible to stop everything.
+That's still not an answer.
+Taeyun looks at the floor. In three years he's learned how to voice his accusation, but still can't finish telling his own story.
+
+[ep3_ask_junho]
+Stay. But if I ask you something, answer, even if you don't like the question.
+I'll stay.
+He stands beside her, leaving the passage clear. His shoulder almost touches hers.
+The second part matters more than the first.
+I heard both.
+
+[ep3_han]
+Han arrives with the attendant. Mina follows, holding two forgotten badges.
+Nobody is going downstairs today. I'll log the pass and take it back in front of you all.
+They put the card on the desk. Han records B-17 and slips it into a clear official envelope.
+The custodian found the original recording medium. They'll check the damaged segment tomorrow. If it's readable, I'll call.
+Not an enhanced image. What actually survived.
+Exactly. We can't create new footage out of thin air.
+
+[ep3_exit]
+At the service exit, Taeyun slows down: people are already waiting for him beyond the glass.
+Someone spots Lera before the guard can open the side door.
+That's the girl from the livestream! Is she with him?
+Mina takes Lera by the elbow. A flash turns the rain into white specks.
+
+[ep3_public_choice]
+Lera sees her own pink cardigan on the nearest phone. They're already filming her.
+Taeyun asks them to let them through. Every move he makes is immediately interpreted by someone else.
+There's a covered passage to the left. I'm with you.
+?Leave with Mina through the side passage
+?Ask Taeyun to stop the filming
+?Ask them yourself not to publish your face
+
+[ep3_public_leave]
+Lera nods to Mina and turns into the covered passage. Taeyun stays by the door, drawing attention to himself.
+You don't have to look at them. Look at me.
+Around the next corner, the flashes are gone. Lera notices for the first time that her knees are shaking.
+I haven't done anything. Why do I feel like I owe them an explanation?
+Because they looked at you as if you did.
+
+[ep3_public_taeyun]
+Tell them. They won't listen to me.
+Taeyun turns to face the cameras. No smile.
+She helped with the university livestream. Please don't publish her face or follow her.
+He doesn't mention her name. The guard clears the side passage.
+Thank you.
+You don't need to thank me for that.
+
+[ep3_public_speak]
+I'm not a member of the group. I didn't give anyone permission to publish my face.
+One phone drops. Two stay where they are.
+Please let me through.
+Mina walks beside her. Her words don't switch the cameras off, but they give Lera her own voice back.
+Taeyun stays at the entrance until they disappear around the corner.
+
+[ep3_morning]
+The next morning, Mina meets Lera in the far corner of a café. Her phone is already face down.
+I reported the post. A few others asked for the photo to be taken down, too.
+The picture shows Lera and Taeyun at the exit. Its caption turns four random seconds into a secret date.
+They don't even know my name.
+And I'm not going to help them find it out.
+
+[ep3_mina_archive]
+I'm glad you asked me to come to the archive yesterday. I saw the same recording.
+Sometimes I feel like I imagined half of it.
+No. 02:26. Taeyun's reflection. Then a gap. I wrote it down.
+She slides her notebook over to Lera. There isn't a single assumption beside the numbers.
+
+[ep3_mina_other]
+I was with Han yesterday. If you want to look at the recording again, we'll go together.
+Aren't you tired of everyone else's secrets?
+Of secrets, yes. Of you, no.
+Lera wraps both hands around her cup. For once, the coffee has time to cool before she forgets it.
+
+[ep3_recovery_call]
+Han calls. Suddenly the café feels too loud.
+One section was readable. From 02:19. Not the whole night, just a few seconds.
+Does Taeyun know?
+Yes. He consented to a viewing and a copy of the frame showing his face; the other faces are obscured. Come with Mina. The custodian has the original.
+Immediately after the call, a message arrives from Taeyun: "Watch it yourself first. Then ask me."
+
+[ep3_viewing]
+Han shows them two tracks: the old copy and the segment read from the original medium.
+Yesterday we had 02:26. Today we can read part of an earlier recording. The gap between them hasn't gone away.
+Mina puts her phone in her bag. Lera moves closer to the screen.
+02:19. The same B-17 door. The same reflective panel on the wall beside it.
+
+[ep3_restored]
+Taeyun is at B17. This time he's directly visible. He raises a hand toward the closed door, but never knocks. There's no view of what's inside.
+He turns at a sound from the corridor. The recording breaks into grey stripes.
+Seven minutes before he ran toward her.
+We don't know what's happening behind the door.
+But he was already here. And he never told us.
+
+[ep3_limits]
+Han pauses the recording. The image seems more certain than anything it proves.
+That's where this segment ends. The camera can't tell us why he was standing at the door.
+He said, "I saw her too late." Too late for what?
+Mina writes: 02:17 — call. 02:19 — door. 02:26 — corridor. There is still no answer between the numbers.
+
+[ep3_evidence_choice]
+Lera has an authorized copy of the short clip. No other faces appear; the original is stored separately.
+Junho wrote, "I'm here." Taeyun: "I'm ready to talk."
+No one receives the clip automatically. Lera decides for herself who to show it to first.
+?Show Junho first
+?Show Taeyun first
+?Keep the recording to yourself for now
+
+[ep3_show_junho]
+That evening, Lera meets Junho on her floor and shows him the recording. He watches it once, then again with the sound off.
+He was standing outside.
+Did you know?
+No. I remember him in the corridor later. I didn't know about this.
+I showed you evidence. I haven't decided who's guilty.
+I understand. And I won't ask you to send me a copy.
+
+[ep3_show_taeyun]
+Before leaving VANTA, Lera finds Taeyun near the roof access. He recognizes the frame before she starts playback.
+I thought that part hadn't survived.
+Is that why you talked about 02:26?
+No. Yes… I hoped I wouldn't have to start earlier.
+He asks her to play it again. He doesn't touch the phone or suggest deleting the file.
+
+[ep3_keep_evidence]
+Lera closes the file and saves a separate copy. Neither Junho nor Taeyun will receive the recording for now.
+Want me to stay while you make the call?
+Yes. Right now I need someone who wasn't in that corridor.
+Mina sits beside her. Lera texts Taeyun: "What were you doing at the door at 02:19?"
+
+[ep3_contact_taeyun]
+Later, Lera calls Taeyun from her apartment. She asks only about the time and the door; the file stays wherever she decided to keep it.
+02:19. You're standing at B17 and you don't go in.
+The other end of the line goes quiet.
+I know which part they recovered.
+It's not the footage I want to understand. It's you.
+
+[ep3_taeyun_answer]
+I got to the door after the call. I heard voices. One was hers.
+Why didn't you say that yesterday?
+Because the next question is one I still answer differently every time I ask myself.
+Did you go in?
+He is silent for a long time.
+I don't want to disguise another half-truth as protecting you. Give me until tomorrow. I'll tell you in order.
+
+[ep3_taeyun_answer_phone]
+I got to the door after the call. I heard voices. One was hers.
+Why didn't you say that yesterday?
+Because the next question is one I still answer differently every time I ask myself.
+Did you go in?
+Only his breathing comes through the speaker.
+I don't want to disguise another half-truth as protecting you. Give me until tomorrow. I'll tell you in order.
+
+[ep3_answer_boundary]
+At home after the conversation, Lera writes down his words exactly. "I heard voices." Not "I saw her."
+A promise to explain tomorrow isn't an answer today.
+A notification from SOA appears on her phone.
+
+[ep3_soa_pressure]
+~SOA: Now he'll say he wanted to protect you. Lera: How do you know what I asked? SOA: People rarely change their words. Only the people they say them to. Lera: The recording doesn't show everything. I won't make up the rest. Message read.
+Now he'll say he wanted to protect you.
+How do you know what I asked?
+People rarely change their words. Only the people they say them to.
+The recording doesn't show everything. I won't make up the rest.
+Message read.
+!Later that day
+
+[ep3_breathing]
+Lera sets her phone down. She wants to hear a voice that doesn't demand she immediately pick a side.
+Junho suggests coming out under the awning by her building. Taeyun texts that after rehearsal he can meet at the café near campus.
+Mina's message is the shortest: "Tea or silence?"
+
+[ep3_closeness]
+The investigation doesn't make Lera invulnerable. She's tired of being someone else's photo, someone else's question, and someone else's reason to be afraid.
+Today she can choose who to take a breath beside. It doesn't mean she promises to believe everything.
+?Go outside to Junho
+?Meet Taeyun at the café
+?Stay with Mina
+
+[ep3_junho_arrival]
+Junho waits downstairs. Rain rustles against the glass canopy, separating the street from their small dry space.
+He sets down a second cup without asking why Lera chose him.
+Five minutes without Soa, VANTA, or other people's cameras. Can we?
+We can.
+
+[ep3_junho_close]
+Lera moves closer of her own accord. Their shoulders touch; Junho doesn't pull away.
+I'm always bracing myself for you to leave after my next answer.
+Then don't make me leave because you won't give one.
+He turns toward her. So close that the usual sternness of his face no longer shields anyone.
+All right.
+This time Lera lets herself believe just that word. For five minutes.
+
+[ep3_junho_careful]
+Lera stands beside him, leaving a little space between them. Junho doesn't close the distance.
+We can just stand here.
+You really can do that without warnings?
+He watches the rain. The corner of his mouth moves almost imperceptibly.
+I'm learning.
+For the first time, silence doesn't feel like a locked door.
+
+[ep3_junho_exit]
+When the rain eases, Junho holds the entrance door and waits for Lera to take a step herself.
+Tomorrow I'll tell you why I came to B17. From the beginning.
+I'll ask uncomfortable questions.
+I know.
+She goes back upstairs alone. Her cup is still warm.
+
+[ep3_taeyun_arrival]
+The café is almost empty. Taeyun takes a table away from the window and puts his phone in his pocket.
+If you're uncomfortable here, we can leave. Or I can.
+Stay. And don't rehearse this conversation, at least.
+He exhales and sets his cup down too close to the edge. Lera moves it back.
+
+[ep3_taeyun_close]
+With you, I keep forgetting how I'm supposed to look.
+Right now? Like someone who almost knocked over his tea.
+He laughs. To her own surprise, Lera laughs too.
+Taeyun rests his hand on the table. She touches his fingers herself, briefly, without promises.
+Feeling good around you doesn't make my questions go away.
+I want you to ask them. Even if I'm afraid of the answer.
+
+[ep3_taeyun_careful]
+Taeyun stops adjusting his collar. Away from the camera, his eyes look unexpectedly tired.
+Do you always smile when you're scared?
+It usually works.
+With me, you can try something different.
+He nods. They drink tea on opposite sides of the table. The distance doesn't get in the way of their conversation.
+
+[ep3_taeyun_exit]
+At the exit, Taeyun stops so he won't be caught in the same shot as Lera through the window.
+Tomorrow I'll tell you what happened after the door. Not the version that's easier to live with.
+I'll remember that you said it yourself.
+He stays by the counter until Mina meets Lera outside. This time there won't be a stranger's photo.
+
+[ep3_mina_evening]
+Mina arrives with tea and a bag of mandarins. For the first ten minutes they discuss the broken vending machine at university.
+I keep thinking that if I like one of them, I'll stop noticing what's right in front of me.
+Then check the facts. No one's forbidding you from liking anyone.
+Mina splits a mandarin in two and gives Lera the bigger half.
+What if I don't want to choose?
+Then you won't choose today.
+
+[ep3_night_notes]
+Late that evening, Lera spreads out her notes. 02:17 — call. 02:19 — Taeyun outside the closed door. 02:26 — Soa in the corridor.
+The last frame shows a man in a jacket and Taeyun's reflection. Nobody has told the whole story of that night yet.
+Tomorrow I'll tell you my part. Not just about Taeyun — about myself. I promise.
+The phone lights up, although the sound is muted.
+
+[ep3_soa_question]
+~SOA: Who did you show the recording to? Lera: Why are you asking? SOA: I want to know who you believe. Lera: Those are two different questions.
+Who did you show the recording to?
+Why are you asking?
+I want to know who you believe.
+Those are two different questions.
+!Later that day
+
+[ep3_reply_choice]
+Lera's finger hovers over the reply field. Even now SOA expects her to explain herself first.
+She can demand proof. She can draw a boundary. She can save the conversation without replying.
+?"Prove you're Soa"
+?"My decisions aren't yours to make"
+?Save the conversation and stay silent
+
+[ep3_reply_proof]
+~Lera: Prove you're Soa. Don't ask another question instead of answering. Message read. SOA: Do you only ask for proof from people you're afraid to lose?
+Prove you're Soa. Don't ask another question instead of answering.
+Message read.
+Do you only ask for proof from people you're afraid to lose?
+!Later that day
+
+[ep3_reply_boundary]
+~Lera: My decisions aren't yours to make. If you want to help, tell me about that night. Message read. SOA: You sound almost like her.
+My decisions aren't yours to make. If you want to help, tell me about that night.
+Message read.
+You sound almost like her.
+!Later that day
+
+[ep3_reply_silent]
+Lera saves the conversation and dismisses the keyboard. No new message is sent in her name.
+The status changes to "typing…" Then it disappears.
+The reply comes anyway.
+
+[ep3_soa_final]
+~SOA: You've already chosen the wrong one. SOA is offline.
+You've already chosen the wrong one.
+SOA is offline.
+!Later that day
+
+[ep3_end]
+Lera reads the last line again. Even if she gave nobody the recording, SOA has already assigned her a choice.
+A familiar melody sounds briefly through the wall. The phone stays dark.
+Tomorrow two people have promised to tell the truth. Today each has kept a part of the story to themselves.
+END OF EPISODE 3 · "Everyone Lies"

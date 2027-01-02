@@ -1,0 +1,1511 @@
+{
+  "id": "white-noise-s1-e6",
+  "title": "Пока не поздно",
+  "startSceneId": "wn6_start",
+  "requiredSceneIds": [
+    "wn6_start",
+    "wn6_choice18",
+    "wn6_dad",
+    "wn6_print",
+    "wn6_photo",
+    "wn6_debt",
+    "wn6_dan",
+    "wn6_cafe",
+    "wn6_choice19",
+    "wn6_after",
+    "wn6_friend",
+    "wn6_choice20",
+    "wn6_mount"
+  ],
+  "scenes": [
+    {
+      "id": "wn6_start",
+      "kind": "narrative",
+      "text": "Телефон лежал рядом с листом подписей для стенда. Марк написал, что его отстранили от репетиций. Я снова почувствовала себя ответственной за чужую жизнь.\n\nВ сообщении не было ни суммы ремонта, ни договорённости с Вадимом. Только обвинение.\n\nЯ открыла чат Леры: «Подписи готовы?». В воскресенье монтаж.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · среда, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Телефон лежал рядом с листом подписей для стенда. Марк написал, что его отстранили от репетиций. Я снова почувствовала себя ответственной за чужую жизнь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-start0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В сообщении не было ни суммы ремонта, ни договорённости с Вадимом. Только обвинение.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-start1-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я открыла чат Леры: «Подписи готовы?». В воскресенье монтаж.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-start2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_choice18"
+    },
+    {
+      "id": "wn6_choice18",
+      "kind": "narrative",
+      "text": "Как Ника отреагирует на обвинение Марка?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · среда, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Как Ника отреагирует на обвинение Марка?",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-choice-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "c18_a",
+          "text": "Сказать, что его обязательства перед Вадимом не мои, и не оправдываться",
+          "nextSceneId": "wn6_boundary",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c18",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c18_b",
+          "text": "Спросить, что он уже сделал, чтобы самому решить долг",
+          "nextSceneId": "wn6_ask",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c18",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c18_c",
+          "text": "Не вступать в спор сейчас, отложить телефон до завтра",
+          "nextSceneId": "wn6_pause",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c18",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn6_boundary",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Я не отвечаю за твой договор с Вадимом. Я не выдумывала факты про тебя.\n\nМарк (сообщение): Ну конечно. Сама всегда права.\n\nЯ остановилась на этом. Не стала писать, какая я хорошая.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · среда, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника (сообщение)",
+          "text": "Я не отвечаю за твой договор с Вадимом. Я не выдумывала факты про тебя.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-send-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Марк (сообщение)",
+          "text": "Ну конечно. Сама всегда права.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-boundary1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я остановилась на этом. Не стала писать, какая я хорошая.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-boundary2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_dad"
+    },
+    {
+      "id": "wn6_ask",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Что ты сам договорился сделать? Есть оценка ремонта?\n\nМарк (сообщение): Да ничего ещё. Вадим сказал без денег не приходить. Меня никто не слушает.\n\nЯ прочла сообщение. Оно не объясняло, зачем я должна платить или молчать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · среда, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника (сообщение)",
+          "text": "Что ты сам договорился сделать? Есть оценка ремонта?",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-send-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Марк (сообщение)",
+          "text": "Да ничего ещё. Вадим сказал без денег не приходить. Меня никто не слушает.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-ask1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я прочла сообщение. Оно не объясняло, зачем я должна платить или молчать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-ask2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_dad"
+    },
+    {
+      "id": "wn6_pause",
+      "kind": "narrative",
+      "text": "Я убрала телефон в ящик. Через десять минут хотела достать, ещё через десять стало легче.\n\nСела писать два предложения о снимке остановки. Марк не получил моего ответа сегодня.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · среда, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я убрала телефон в ящик. Через десять минут хотела достать, ещё через десять стало легче.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-pause0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Села писать два предложения о снимке остановки. Марк не получил моего ответа сегодня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-w6-pause1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_dad"
+    },
+    {
+      "id": "wn6_dad",
+      "kind": "narrative",
+      "text": "Папа постучал. Я удивилась: раньше двери в моей комнате открывались, когда было удобно взрослым.\n\nПапа: Мама сказала, у тебя будет стенд. Как туда попасть?\n\nЯ показала адрес. Сказала, что ничего торжественного, всего неделя и несколько фотографий.\n\nОн поставил напоминание прямо при мне. Я не стала считать это посещением, пока не увидела его у стенда.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · среда, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Папа постучал. Я удивилась: раньше двери в моей комнате открывались, когда было удобно взрослым.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dad-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Папа: Мама сказала, у тебя будет стенд. Как туда попасть?",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dad-1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я показала адрес. Сказала, что ничего торжественного, всего неделя и несколько фотографий.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dad-2-address-v3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он поставил напоминание прямо при мне. Я не стала считать это посещением, пока не увидела его у стенда.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dad-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_print"
+    },
+    {
+      "id": "wn6_print",
+      "kind": "narrative",
+      "text": "В четверг мы утвердили заказ. Лера разложила образцы и напомнила, какой формат я выбрала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория · четверг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В четверг мы утвердили заказ. Лера разложила образцы и напомнила, какой формат я выбрала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-print-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_print_small",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c16",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn6_print_format"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c16",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn6_print_work"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c16",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn6_print_small"
+        }
+      ]
+    },
+    {
+      "id": "wn6_print_format",
+      "kind": "narrative",
+      "text": "Шесть небольших снимков стоили 960. Рамки приготовила библиотека. Я оплатила ровно эту сумму и сохранила чек.\n\nПримерила подписи. На маленькой бумаге нужно было внимательнее выбрать, что останется в кадре.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория · четверг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Шесть небольших снимков стоили 960. Рамки приготовила библиотека. Я оплатила ровно эту сумму и сохранила чек.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-print-format0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Примерила подписи. На маленькой бумаге нужно было внимательнее выбрать, что останется в кадре.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-print-format1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_photo"
+    },
+    {
+      "id": "wn6_print_work",
+      "kind": "narrative",
+      "text": "После своей смены я могла оплатить шесть больших отпечатков за 2 400. Я проверила, что оплата прошла, и положила чек в папку.\n\nЯ сама заработала ещё 1 400 рублей. Не рассчитывала на деньги Марка.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория · четверг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "После своей смены я могла оплатить шесть больших отпечатков за 2 400. Я проверила, что оплата прошла, и положила чек в папку.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-print-work0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я сама заработала ещё 1 400 рублей. Не рассчитывала на деньги Марка.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-print-work1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_photo"
+    },
+    {
+      "id": "wn6_print_small",
+      "kind": "narrative",
+      "text": "Я заплатила 480 за три небольших отпечатка. Остальные крючки останутся свободными.\n\nЛера положила три готовых рамки на стол. Мне понравилось, что между ними есть пространство.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория · четверг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я заплатила 480 за три небольших отпечатка. Остальные крючки останутся свободными.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-print-small0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лера положила три готовых рамки на стол. Мне понравилось, что между ними есть пространство.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-print-small1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_photo"
+    },
+    {
+      "id": "wn6_photo",
+      "kind": "narrative",
+      "text": "Один снимок заставил меня остановиться. Я вспомнила, что тогда решила показать Марку и другим.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория · четверг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Один снимок заставил меня остановиться. Я вспомнила, что тогда решила показать Марку и другим.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-photo0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_photo_b",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn6_photo_a"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn6_photo_b"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn6_photo_c"
+        }
+      ]
+    },
+    {
+      "id": "wn6_photo_a",
+      "kind": "narrative",
+      "text": "Я не скрывала работу по его просьбе. Теперь выбирала, входит ли она в стенд, исходя из самой серии, а не его реакции.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория · четверг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я не скрывала работу по его просьбе. Теперь выбирала, входит ли она в стенд, исходя из самой серии, а не его реакции.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-photo-a0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_debt"
+    },
+    {
+      "id": "wn6_photo_b",
+      "kind": "narrative",
+      "text": "Подборку я обещала собрать сама. Публичный снимок остановки не заменял личный кадр, который оставляла для себя.\n\nЯ убрала личный отпечаток в конверт.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория · четверг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Подборку я обещала собрать сама. Публичный снимок остановки не заменял личный кадр, который оставляла для себя.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-photo-b0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я убрала личный отпечаток в конверт.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-photo-b1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_debt"
+    },
+    {
+      "id": "wn6_photo_c",
+      "kind": "narrative",
+      "text": "Снимок, скрытый в профиле по его просьбе, лежал передо мной на бумаге. Я сама выбрала его для серии, не возвращала в соцсеть автоматически.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Фотолаборатория · четверг",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Снимок, скрытый в профиле по его просьбе, лежал передо мной на бумаге. Я сама выбрала его для серии, не возвращала в соцсеть автоматически.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-photo-c0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_debt"
+    },
+    {
+      "id": "wn6_debt",
+      "kind": "narrative",
+      "text": "Вечером я проверила деньги и посмотрела, осталось ли между мной и Марком финансовое обязательство.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · четверг, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Вечером я проверила деньги и посмотрела, осталось ли между мной и Марком финансовое обязательство.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-debt0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_debt_none",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn6_debt_b"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn6_debt_none"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn6_debt_none"
+        }
+      ]
+    },
+    {
+      "id": "wn6_debt_b",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Я просила вернуть 1 800 рублей до конца недели. Назови реальный срок.\n\nМарк (сообщение): Я сейчас без репетиций, откуда? Потом.\n\nЯ записала долг отдельно. Не рассчитывала на него в бюджете и не отправляла ещё денег.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · четверг, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника (сообщение)",
+          "text": "Я просила вернуть 1 800 рублей до конца недели. Назови реальный срок.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-debt-b0-V3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Марк (сообщение)",
+          "text": "Я сейчас без репетиций, откуда? Потом.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-debt-b1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я записала долг отдельно. Не рассчитывала на него в бюджете и не отправляла ещё денег.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-debt-b2-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_dan"
+    },
+    {
+      "id": "wn6_debt_none",
+      "kind": "narrative",
+      "text": "Деньги Марку я не переводила. Он снова намекнул, что из-за отстранения остался без репетиций.\n\nЯ не предложила оплатить его старый долг. Мои расходы на печать и его ремонт — разные вещи.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · четверг, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Деньги Марку я не переводила. Он снова намекнул, что из-за отстранения остался без репетиций.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-debt-none0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не предложила оплатить его старый долг. Мои расходы на печать и его ремонт — разные вещи.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-debt-none1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_dan"
+    },
+    {
+      "id": "wn6_dan",
+      "kind": "narrative",
+      "text": "На следующий день у остановки я встретила Даню. Он был один, держал пакет с продуктами. Спросил, ответила ли Ангелина на извинение.\n\nНика: Спроси у неё, если она сама захочет говорить. Я не передаю её ответы.\n\nДаня отвёл взгляд. Сказал, что с Вадимом составил список повреждений, договорился отдельно о своей части старого долга. За Марка говорить не будет.\n\nЯ услышала конкретное действие, а не рассказ, кто всех обидел. Не означало, что Геля обязана его принять.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Сквер у остановки · день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На следующий день у остановки я встретила Даню. Он был один, держал пакет с продуктами. Спросил, ответила ли Ангелина на извинение.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dan0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника: Спроси у неё, если она сама захочет говорить. Я не передаю её ответы.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dan1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Даня отвёл взгляд. Сказал, что с Вадимом составил список повреждений, договорился отдельно о своей части старого долга. За Марка говорить не будет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dan2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я услышала конкретное действие, а не рассказ, кто всех обидел. Не означало, что Геля обязана его принять.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-dan3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_cafe"
+    },
+    {
+      "id": "wn6_cafe",
+      "kind": "narrative",
+      "text": "Марк позвал меня в то же людное кафе, где признался, что ушёл с крыльца. Я пришла, потому что сама хотела закончить разговор, не из-за его обвинений.\n\nОн положил телефон на стол. Показал письмо Вадима: отстранение до договорённости по оборудованию.\n\nМарк: Я же не пропал насовсем. Вадим написал, что могу прийти, когда будет план. Но мне всё это надоело.\n\nНика: Ты можешь составить план. Я не могу сделать его вместо тебя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · пятница",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Марк позвал меня в то же людное кафе, где признался, что ушёл с крыльца. Я пришла, потому что сама хотела закончить разговор, не из-за его обвинений.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-cafe0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он положил телефон на стол. Показал письмо Вадима: отстранение до договорённости по оборудованию.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-cafe1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Марк: Я же не пропал насовсем. Вадим написал, что могу прийти, когда будет план. Но мне всё это надоело.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-cafe2-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника: Ты можешь составить план. Я не могу сделать его вместо тебя.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-cafe3-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_choice19"
+    },
+    {
+      "id": "wn6_choice19",
+      "kind": "narrative",
+      "text": "Какую границу Ника выбирает в отношениях сейчас?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · пятница",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Какую границу Ника выбирает в отношениях сейчас?",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-choice19-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "c19_a",
+          "text": "Закончить отношения сейчас, не оставляя обещаний вернуться",
+          "nextSceneId": "wn6_end_relation",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c19",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c19_b",
+          "text": "Взять паузу без встреч и денег, не обещать продолжения",
+          "nextSceneId": "wn6_pause_relation",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c19",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c19_c",
+          "text": "Остаться с Марком, но не брать на себя его долги и не соглашаться на давление",
+          "nextSceneId": "wn6_terms_relation",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c19",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn6_end_relation",
+      "kind": "narrative",
+      "text": "Ника: Я больше не хочу таких отношений. Не буду обещать, что потом вернусь.\n\nМарк перестал мять салфетку. Спросил, серьёзно ли я.\n\nЯ повторила ответ один раз. Встала и ушла, оставив остывший чай. Не чувствовала себя победителем. Мне было больно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · пятница",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника",
+          "text": "Я больше не хочу таких отношений. Не буду обещать, что потом вернусь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-end-relation0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Марк перестал мять салфетку. Спросил, серьёзно ли я.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-end-relation1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я повторила ответ один раз. Встала и ушла, оставив остывший чай. Не чувствовала себя победителем. Мне было больно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-relation-exit-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_after"
+    },
+    {
+      "id": "wn6_pause_relation",
+      "kind": "narrative",
+      "text": "Ника: Мне нужна пауза. Не звони ночью, не проси денег, не устраивай встреч у Дани.\n\nМарк начал спрашивать, сколько она продлится. Я ответила, что не обязана назначать дату.\n\nЯ вышла, не договорившись о следующей встрече.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · пятница",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника",
+          "text": "Мне нужна пауза. Не звони ночью, не проси денег, не устраивай встреч у Дани.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-pause-relation0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Марк начал спрашивать, сколько она продлится. Я ответила, что не обязана назначать дату.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-pause-relation1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я вышла, не договорившись о следующей встрече.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-relation-exit-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_after"
+    },
+    {
+      "id": "wn6_terms_relation",
+      "kind": "narrative",
+      "text": "Ника: Я не хочу сейчас расставаться. Но чужие долги я платить больше не буду. И врать не буду.\n\nМарк: Ну вот, а я думал, ты всё уже решила. Ладно. Не будем об этом.\n\nОн перестал хмуриться и спросил, как выставка. На минуту стало легко, как раньше. Мы договорились остаться вместе. Его плана по ремонту от этого не появилось.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кафе у остановки · пятница",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я не хочу сейчас расставаться. Но чужие долги я платить больше не буду. И врать не буду.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-terms-relation0-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ну вот, а я думал, ты всё уже решила. Ладно. Не будем об этом.",
+          "speaker": "Марк",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-terms-relation1-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он перестал хмуриться и спросил, как выставка. На минуту стало легко, как раньше. Мы договорились остаться вместе. Его плана по ремонту от этого не появилось.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-terms-relation2-V2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_after"
+    },
+    {
+      "id": "wn6_after",
+      "kind": "narrative",
+      "text": "Дома я зарылась лицом в подушку. Грустила не только из-за Марка, а из-за того, как сильно хотела, чтобы человек наконец выбрал меня.\n\nМама спросила из-за двери, можно ли войти. Я сказала, что пока хочу побыть одна. Она передала кружку чая позже, не устроив допрос.\n\nЯ не стала делать из одиночества доказательство, что ошиблась.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ники · пятница, вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Дома я зарылась лицом в подушку. Грустила не только из-за Марка, а из-за того, как сильно хотела, чтобы человек наконец выбрал меня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-after0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мама спросила из-за двери, можно ли войти. Я сказала, что пока хочу побыть одна. Она передала кружку чая позже, не устроив допрос.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-after1-bed-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не стала делать из одиночества доказательство, что ошиблась.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-after2-blanket-v3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_friend"
+    },
+    {
+      "id": "wn6_friend",
+      "kind": "narrative",
+      "text": "В субботу Ангелина предложила увидеться ненадолго. Рука ещё болела, но она сама выбрала время и место.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ангелины · суббота",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В субботу Ангелина предложила увидеться ненадолго. Рука ещё болела, но она сама выбрала время и место.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-f0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_friend_b",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c14",
+              "value": "A"
+            }
+          ],
+          "nextSceneId": "wn6_friend_a"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c14",
+              "value": "B"
+            }
+          ],
+          "nextSceneId": "wn6_friend_b"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c14",
+              "value": "C"
+            }
+          ],
+          "nextSceneId": "wn6_friend_c"
+        }
+      ]
+    },
+    {
+      "id": "wn6_friend_a",
+      "kind": "narrative",
+      "text": "Геля сказала, что слышала моё извинение. Ей не нужно снова всё обсуждать сегодня.\n\nЯ вспомнила наш недопитый чай. На этот раз мы говорили про её любимый сериал, потом она спросила про стенд.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ангелины · суббота",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Геля сказала, что слышала моё извинение. Ей не нужно снова всё обсуждать сегодня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fa0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я вспомнила наш недопитый чай. На этот раз мы говорили про её любимый сериал, потом она спросила про стенд.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fa1-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_choice20"
+    },
+    {
+      "id": "wn6_friend_b",
+      "kind": "narrative",
+      "text": "Геля сказала, что пауза помогла ей немного прийти в себя. Не обещала, что всё станет как раньше.\n\nЯ не пыталась добиться обещания. Расспросила, как рука.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ангелины · суббота",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Геля сказала, что пауза помогла ей немного прийти в себя. Не обещала, что всё станет как раньше.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fb0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не пыталась добиться обещания. Расспросила, как рука.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fb1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_choice20"
+    },
+    {
+      "id": "wn6_friend_c",
+      "kind": "narrative",
+      "text": "Геля встретила меня сдержанно. Сказала, что прочитала извинение, но ещё не готова вернуться к прежней дружбе.\n\nЯ ответила, что понимаю. Не перебила её и не начала снова говорить о Марке.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ангелины · суббота",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Геля встретила меня сдержанно. Сказала, что прочитала извинение, но ещё не готова вернуться к прежней дружбе.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fc0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я ответила, что понимаю. Не перебила её и не начала снова говорить о Марке.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fc1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_choice20"
+    },
+    {
+      "id": "wn6_choice20",
+      "kind": "narrative",
+      "text": "Что Ника расскажет Ангелине о стенде и своей жизни?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ангелины · суббота",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Что Ника расскажет Ангелине о стенде и своей жизни?",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fchoice-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "c20_a",
+          "text": "Пригласить на выставку без давления, оставить выбор за ней",
+          "nextSceneId": "wn6_invite",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c20",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c20_b",
+          "text": "Показать два кадра лично и не ждать, что она придёт",
+          "nextSceneId": "wn6_show",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c20",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c20_c",
+          "text": "Спросить, нужна ли ей конкретная помощь, а выставку пока не обсуждать",
+          "nextSceneId": "wn6_help",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c20",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn6_invite",
+      "kind": "narrative",
+      "text": "Ника: На следующей неделе маленький стенд в библиотеке. Если захочешь — приходи. Даже если не сможешь долго стоять.\n\nАнгелина: Посмотрю по руке. Спасибо, что спросила.\n\nЯ не стала рассчитывать её визит как подтверждение нашей дружбы.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ангелины · суббота",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника",
+          "text": "На следующей неделе маленький стенд в библиотеке. Если захочешь — приходи. Даже если не сможешь долго стоять.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fi0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ангелина",
+          "text": "Посмотрю по руке. Спасибо, что спросила.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fi1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не стала рассчитывать её визит как подтверждение нашей дружбы.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fi2-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_mount"
+    },
+    {
+      "id": "wn6_show",
+      "kind": "narrative",
+      "text": "Я показала снимки остановки и окна. Геля долго смотрела на второй. Сказала, что видит там именно мой взгляд.\n\nМы не обсуждали, приедет ли она. Мне стало теплее от самого разговора.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ангелины · суббота",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Я показала снимки остановки и окна. Геля долго смотрела на второй. Сказала, что видит там именно мой взгляд.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fshow0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мы не обсуждали, приедет ли она. Мне стало теплее от самого разговора.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fshow1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_mount"
+    },
+    {
+      "id": "wn6_help",
+      "kind": "narrative",
+      "text": "Ника: Тебе завтра к врачу? Могу помочь донести вещи, если надо.\n\nАнгелина: Спасибо. Завтра мама со мной. Если понадобится, напишу.\n\nЯ не предложила отменить собственный монтаж.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Ангелины · суббота",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Ника",
+          "text": "Тебе завтра к врачу? Могу помочь донести вещи, если надо.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fh0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ангелина",
+          "text": "Спасибо. Завтра мама со мной. Если понадобится, напишу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fh1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не предложила отменить собственный монтаж.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-fh2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_mount"
+    },
+    {
+      "id": "wn6_mount",
+      "kind": "narrative",
+      "text": "В воскресенье мы с Лерой проверили стенд: свет падал слева, табличка влезала по ширине, у прохода оставалось место.\n\nЗаведующая подписала перечень работ на неделю. Лера дала мне уровень, а сама держала рамки, пока я примеряла высоту.\n\nЯ хотела, чтобы теперь всё было идеально. Но когда первая рамка повисла немного криво, просто сняла её и поправила.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · воскресенье",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В воскресенье мы с Лерой проверили стенд: свет падал слева, табличка влезала по ширине, у прохода оставалось место.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Заведующая подписала перечень работ на неделю. Лера дала мне уровень, а сама держала рамки, пока я примеряла высоту.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun1-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я хотела, чтобы теперь всё было идеально. Но когда первая рамка повисла немного криво, просто сняла её и поправила.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn6_end"
+    },
+    {
+      "id": "wn6_end",
+      "kind": "terminal",
+      "text": "Перед закрытием я сняла телефон с полки. На нём было сообщение от Марка: «Можешь хоть на выставку меня позвать? Я хочу увидеть, чем ты так занята».\n\nЯ посмотрела на стенд, на пустые места между рамками, на свою фамилию в подписи. Его присутствие не было условием, чтобы это случилось.\n\nКОНЕЦ ГЛАВЫ.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Библиотека · воскресенье",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Перед закрытием я сняла телефон с полки. На нём было сообщение от Марка: «Можешь хоть на выставку меня позвать? Я хочу увидеть, чем ты так занята».",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun-end0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я посмотрела на стенд, на пустые места между рамками, на свою фамилию в подписи. Его присутствие не было условием, чтобы это случилось.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun-end1-caption-v3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "КОНЕЦ ГЛАВЫ.",
+          "presentation": {
+            "cg": "assets/white-noise/ep6/approved/WN-E6-root-sun-end1-caption-v3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    }
+  ]
+}

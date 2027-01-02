@@ -1,0 +1,2 @@
+# Память на двоих — согласованный пилот
+Approved by Ilya on 28 December: concept and Lia/Kael/Rei art; see https://chatgpt.com/space/page_404759e10ff4819197330bda7393d71e . Chapter 1 free, four consequential decisions, wedding memory, digital proof, three memory wipes and warning about fourth archive. 5 planned episodes; only E1 implemented. Original two seasons unchanged. No season purchase/price until decided. Restore/replay existing rules; no real Stars or player data. Sandbox only.

@@ -1,0 +1,2376 @@
+{
+  "id": "last-online-s2-e2",
+  "title": "За кадром",
+  "startSceneId": "s2e2_01",
+  "requiredSceneIds": [
+    "s2e2_01",
+    "s2e2_01_context",
+    "s2e2_02",
+    "s2e2_03",
+    "s2e2_04",
+    "s2e2_05",
+    "s2e2_06",
+    "s2e2_06_context",
+    "s2e2_07",
+    "s2e2_08",
+    "s2e2_09",
+    "s2e2_10",
+    "s2e2_11",
+    "s2e2_12",
+    "s2e2_13",
+    "s2e2_14",
+    "s2e2_15",
+    "s2e2_15_restore",
+    "s2e2_16",
+    "s2e2_17",
+    "s2e2_18",
+    "s2e2_19",
+    "s2e2_20",
+    "s2e2_21",
+    "s2e2_22",
+    "s2e2_23",
+    "s2e2_24",
+    "s2e2_25",
+    "s2e2_26",
+    "s2e2_27",
+    "s2e2_28",
+    "s2e2_29",
+    "s2e2_30",
+    "s2e2_30_restore",
+    "s2e2_30_junho",
+    "s2e2_30_taeyun",
+    "s2e2_30_self",
+    "s2e2_31_junho",
+    "s2e2_31_taeyun",
+    "s2e2_31_self"
+  ],
+  "scenes": [
+    {
+      "id": "s2e2_01",
+      "kind": "narrative",
+      "text": "Вода в чайнике успела остыть. Лера сидит над письмом Дживона с открытым календарём. Премьеру назначили на сегодняшний вечер, и у неё нет ни одной полученной по законному запросу звуковой дорожки.\n\nМина присылает фотографию витрины кампусного книжного: студенты уже клеят объявление о фильме.\n\nМина (чат): Попросила убрать твоё имя из афиши, пока не проверили. Не спорила про содержание.\n\nЛера надевает куртку. Сегодня ей предстоит работать с людьми, которые привыкли к закрытым дверям.",
+      "beats": [
+        {
+          "text": "Вода в чайнике успела остыть. Лера сидит над письмом Дживона с открытым календарём. Премьеру назначили на сегодняшний вечер, и у неё нет ни одной полученной по законному запросу звуковой дорожки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мина присылает фотографию витрины кампусного книжного: студенты уже клеят объявление о фильме.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Попросила убрать твоё имя из афиши, пока не проверили. Не спорила про содержание.",
+          "speaker": "Мина (чат)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера надевает куртку. Сегодня ей предстоит работать с людьми, которые привыкли к закрытым дверям.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen-coat.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade",
+            "location": "Прихожая Леры · 08:15"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кухня Леры · 08:15",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp"
+      },
+      "nextSceneId": "s2e2_01_context",
+      "transitions": [
+        {
+          "nextSceneId": "s2e2_02",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_next",
+              "value": "university"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_03",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_next",
+              "value": "hold"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_04",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_next",
+              "value": "lawyer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_01_context",
+      "kind": "narrative",
+      "text": "Лера решает начать с факультета: просит предоставить копию её согласия и исходную запись.",
+      "beats": [
+        {
+          "text": "Лера решает начать с факультета: просит предоставить копию её согласия и исходную запись.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кухня Леры · 08:15",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp"
+      },
+      "nextSceneId": "s2e2_05"
+    },
+    {
+      "id": "s2e2_02",
+      "kind": "narrative",
+      "text": "Факультет присылает скан её подписанного согласия: запись интервью для студенческой выставки и внутреннего архива; передача сторонним лицам требует нового согласования.\n\nВ приложении ответ хранителя: выдача подрядчику отмечена как «материалы выставки», без разрешения на фильм.\n\nПодпись действительно её. Назначение — другое. Она сохраняет полную страницу, дату и номер обращения, не пересылает файл незнакомым людям.",
+      "beats": [
+        {
+          "text": "Факультет присылает скан её подписанного согласия: запись интервью для студенческой выставки и внутреннего архива; передача сторонним лицам требует нового согласования.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В приложении ответ хранителя: выдача подрядчику отмечена как «материалы выставки», без разрешения на фильм.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Подпись действительно её. Назначение — другое. Она сохраняет полную страницу, дату и номер обращения, не пересылает файл незнакомым людям.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Леры · утро",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp"
+      },
+      "nextSceneId": "s2e2_05"
+    },
+    {
+      "id": "s2e2_03",
+      "kind": "narrative",
+      "text": "Студия присылает краткое письмо: «Просьбу получили. Проверка поручена Квону Хэсолю. До решения публикация не отменяется».\n\nЛера фиксирует ответ. На её прямое возражение студия уже не сможет сказать, что ничего не знала.\n\nОна дополняет запросом о полном согласии и первичном интервью; факультет регистрирует U-41, обещает ответ до полудня.",
+      "beats": [
+        {
+          "text": "Студия присылает краткое письмо: «Просьбу получили. Проверка поручена Квону Хэсолю. До решения публикация не отменяется».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Лера фиксирует ответ. На её прямое возражение студия уже не сможет сказать, что ничего не знала.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она дополняет запросом о полном согласии и первичном интервью; факультет регистрирует U-41, обещает ответ до полудня.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Леры · утро",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp"
+      },
+      "nextSceneId": "s2e2_05"
+    },
+    {
+      "id": "s2e2_04",
+      "kind": "narrative",
+      "text": "Юрист звонит в 08:16.\n\nЮрист: На скане твоей формы не видно пунктов о целях использования. Я запросил исходник у факультета, а у студии — ведомость прав. По телефону не будем делать выводов.\n\nЛера: Моего имени в письме журналистам пока не должно быть без моего решения.\n\nЮрист: Зафиксирую это в запросе.\n\nЛера получает копию регистрационного письма. На юридическую экспертизу уйдёт время, но не нужно выбирать между согласием на чужую версию и поспешным обвинением.",
+      "beats": [
+        {
+          "text": "Юрист звонит в 08:16.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen-phone.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "На скане твоей формы не видно пунктов о целях использования. Я запросил исходник у факультета, а у студии — ведомость прав. По телефону не будем делать выводов.",
+          "speaker": "Юрист",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen-phone.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Моего имени в письме журналистам пока не должно быть без моего решения.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen-phone.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Зафиксирую это в запросе.",
+          "speaker": "Юрист",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen-phone.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера получает копию регистрационного письма. На юридическую экспертизу уйдёт время, но не нужно выбирать между согласием на чужую версию и поспешным обвинением.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира Леры · утро",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-kitchen-phone.webp"
+      },
+      "nextSceneId": "s2e2_05"
+    },
+    {
+      "id": "s2e2_05",
+      "kind": "narrative",
+      "text": "Дживон ждёт у стеклянной двери. Молодой человек в серой толстовке крутит шнур от наушников. На доске расписано время учебных записей.\n\nДживон: До вчерашнего показа я думал, что это только предварительные материалы. В зале понял, что их уже включили в фильм.\n\nЛера: Что именно ты передал?\n\nДживон: Ничего студии лично. Наш подрядчик собирал папки со выставки. Я выписывал полный список. Он же оформлял возврат.\n\nОн открывает журнал на экране в присутствии хранителя учебного архива; имена других студентов скрыты.",
+      "beats": [
+        {
+          "text": "Дживон ждёт у стеклянной двери. Молодой человек в серой толстовке крутит шнур от наушников. На доске расписано время учебных записей.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "До вчерашнего показа я думал, что это только предварительные материалы. В зале понял, что их уже включили в фильм.",
+          "speaker": "Дживон",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-jwoon.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Что именно ты передал?",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ничего студии лично. Наш подрядчик собирал папки со выставки. Я выписывал полный список. Он же оформлял возврат.",
+          "speaker": "Дживон",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-jwoon.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он открывает журнал на экране в присутствии хранителя учебного архива; имена других студентов скрыты.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кампус · студия записи",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp"
+      },
+      "nextSceneId": "s2e2_06"
+    },
+    {
+      "id": "s2e2_06",
+      "kind": "narrative",
+      "text": "У строки «Пакет 17» две даты. Первая — месяц назад, вторая — позавчера, 02:41. Пометка «замена» стоит у результата повторной выгрузки.\n\nЛера: 02:41. То же время, что в наших материалах о Соа…\n\nДживон: Здесь дата совершенно другая. У нас ночная обработка файлов. Это не запись той ночи.\n\nКопия журнала с видимыми датами снимает ложную связь. Лера вычеркивает из заметки стрелку между двумя «02:41». Остаётся не тайный шифр, а факт замены файла.",
+      "beats": [
+        {
+          "text": "У строки «Пакет 17» две даты. Первая — месяц назад, вторая — позавчера, 02:41. Пометка «замена» стоит у результата повторной выгрузки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "02:41. То же время, что в наших материалах о Соа…",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-jwoon.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Здесь дата совершенно другая. У нас ночная обработка файлов. Это не запись той ночи.",
+          "speaker": "Дживон",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-jwoon.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Копия журнала с видимыми датами снимает ложную связь. Лера вычеркивает из заметки стрелку между двумя «02:41». Остаётся не тайный шифр, а факт замены файла.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Студия записи · 09:03",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp"
+      },
+      "nextSceneId": "s2e2_06_context",
+      "transitions": [
+        {
+          "nextSceneId": "s2e2_07",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_evidence",
+              "value": "clip"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_08",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_evidence",
+              "value": "request"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_09",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2e1_evidence",
+              "value": "credits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_06_context",
+      "kind": "narrative",
+      "text": "Лера просит хранителя предоставить исходную запись и сверить её с журналом показа.",
+      "beats": [
+        {
+          "text": "Лера просит хранителя предоставить исходную запись и сверить её с журналом показа.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Студия записи · 09:03",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp"
+      },
+      "nextSceneId": "s2e2_10"
+    },
+    {
+      "id": "s2e2_07",
+      "kind": "narrative",
+      "text": "Лера показывает Дживону снятый локально экран.\n\nОн просит прослушать несколько секунд, только с её согласия. Студент на заднем ряду узнаёт не себя, а обычный фон аудитории в кадре фильма.\n\nДживон: Это точно наш визуальный материал. Но фон дорожки продолжает звучать после того, как на экране меняется комната. Я не могу определить происхождение по записи с телефона.\n\nОн вписывает в запрос 20:46 — время по часам кинозала. Точный таймкод фрагмента просят сверить с журналом показа.",
+      "beats": [
+        {
+          "text": "Лера показывает Дживону снятый локально экран.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он просит прослушать несколько секунд, только с её согласия. Студент на заднем ряду узнаёт не себя, а обычный фон аудитории в кадре фильма.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/recording-detail.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Это точно наш визуальный материал. Но фон дорожки продолжает звучать после того, как на экране меняется комната. Я не могу определить происхождение по записи с телефона.",
+          "speaker": "Дживон",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-jwoon.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он вписывает в запрос 20:46 — время по часам кинозала. Точный таймкод фрагмента просят сверить с журналом показа.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/recording-detail.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Звуковая кабина",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp"
+      },
+      "nextSceneId": "s2e2_10"
+    },
+    {
+      "id": "s2e2_08",
+      "kind": "narrative",
+      "text": "Лера кладёт рядом с журналом свой номер обращения F-17. Хранитель проверяет его: студия уже указала F-17 в новом запросе на разрешение.\n\nХранитель: Это запрос после показа. Более раннего разрешения на фильм у нас нет.\n\nОн предлагает заверенную выписку с очередностью заявлений.\n\nЛера отмечает: позднее заявление не доказывает умысел, но позволяет отделить предварительные слова студии от того, что произошло на самом деле.",
+      "beats": [
+        {
+          "text": "Лера кладёт рядом с журналом свой номер обращения F-17. Хранитель проверяет его: студия уже указала F-17 в новом запросе на разрешение.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Это запрос после показа. Более раннего разрешения на фильм у нас нет.",
+          "speaker": "Хранитель",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он предлагает заверенную выписку с очередностью заявлений.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера отмечает: позднее заявление не доказывает умысел, но позволяет отделить предварительные слова студии от того, что произошло на самом деле.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Студия записи",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp"
+      },
+      "nextSceneId": "s2e2_10"
+    },
+    {
+      "id": "s2e2_09",
+      "kind": "narrative",
+      "text": "Лера показывает сохранённые титры. Хранитель узнаёт организацию-консультанта, не человека: студия подавала запрос через компанию «К-Архив».\n\nВ журнале выдачи та же организация, а получатель указан как К. Хэсоль. Дживон фотографирует только разрешённую выписку.\n\nДживон: Теперь можем спросить, кто подписал замену, не прося доступ ко всем работам факультета.\n\nЭто первый след, соединяющий титры фильма с реальной передачей материалов.",
+      "beats": [
+        {
+          "text": "Лера показывает сохранённые титры. Хранитель узнаёт организацию-консультанта, не человека: студия подавала запрос через компанию «К-Архив».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В журнале выдачи та же организация, а получатель указан как К. Хэсоль. Дживон фотографирует только разрешённую выписку.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Теперь можем спросить, кто подписал замену, не прося доступ ко всем работам факультета.",
+          "speaker": "Дживон",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-jwoon.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Это первый след, соединяющий титры фильма с реальной передачей материалов.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "tension",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Студия записи",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp"
+      },
+      "nextSceneId": "s2e2_10"
+    },
+    {
+      "id": "s2e2_10",
+      "kind": "narrative",
+      "text": "Хранитель выдаёт Лере копию именно её интервью после проверки номера обращения. Остальные файлы не передают. Дживон нажимает воспроизведение.\n\nЛера (оригинальная запись): Я знала, что произошло с документами, только после того, как мы нашли реестр. И решила больше не молчать о том, как заголовки подменяют факты.\n\nОна слышит голоса за стеной, звон кружки, свой смех в самом конце. Это её запись. В фильме смысл оказался противоположным.\n\nИсходник не содержит фразы целиком. Но пока нет монтажного проекта, нельзя утверждать, каким способом она получилась.",
+      "beats": [
+        {
+          "text": "Хранитель выдаёт Лере копию именно её интервью после проверки номера обращения. Остальные файлы не передают. Дживон нажимает воспроизведение.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я знала, что произошло с документами, только после того, как мы нашли реестр. И решила больше не молчать о том, как заголовки подменяют факты.",
+          "speaker": "Лера (оригинальная запись)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/recording-detail.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она слышит голоса за стеной, звон кружки, свой смех в самом конце. Это её запись. В фильме смысл оказался противоположным.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-jwoon.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Исходник не содержит фразы целиком. Но пока нет монтажного проекта, нельзя утверждать, каким способом она получилась.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Звуковая кабина",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp"
+      },
+      "nextSceneId": "s2e2_11"
+    },
+    {
+      "id": "s2e2_11",
+      "kind": "narrative",
+      "text": "Исходник не совпадает с фрагментом фильма. Как лучше сохранить разницу для проверки?",
+      "beats": [
+        {
+          "text": "Исходник не совпадает с фрагментом фильма. Как лучше сохранить разницу для проверки?",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Звуковая кабина",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp"
+      },
+      "choices": [
+        {
+          "id": "s2e2_proof_verified",
+          "text": "Попросить Дживона составить письменное сравнение с таймкодами",
+          "nextSceneId": "s2e2_12",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_proof",
+              "value": "verified"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_proof_readable",
+          "text": "Прослушать оригинал с Миной, подготовить понятную выписку для коррекции",
+          "nextSceneId": "s2e2_13",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_proof",
+              "value": "readable"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_proof_chain",
+          "text": "Передать оригинал напрямую юристу, не открывать новые копии для других",
+          "nextSceneId": "s2e2_14",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_proof",
+              "value": "chain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_12",
+      "kind": "narrative",
+      "text": "Дживон ставит три отметки: начало вопроса, слова о документах, окончание ответа. В графе «сравнение» пишет, что фильм показывает другую последовательность и несколько слов отсутствуют в оригинале.\n\nДживон: Я не эксперт по подделкам. Но могу подтвердить, что сданный мною файл был вот этим.\n\nЛера просит добавить имя хранителя, дату выдачи и номер запроса. Она получит проверяемый след, который позже можно предъявить специалисту.",
+      "beats": [
+        {
+          "text": "Дживон ставит три отметки: начало вопроса, слова о документах, окончание ответа. В графе «сравнение» пишет, что фильм показывает другую последовательность и несколько слов отсутствуют в оригинале.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/recording-detail.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не эксперт по подделкам. Но могу подтвердить, что сданный мною файл был вот этим.",
+          "speaker": "Дживон",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-jwoon.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера просит добавить имя хранителя, дату выдачи и номер запроса. Она получит проверяемый след, который позже можно предъявить специалисту.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Звуковая кабина",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/recording-detail.webp"
+      },
+      "nextSceneId": "s2e2_15"
+    },
+    {
+      "id": "s2e2_13",
+      "kind": "narrative",
+      "text": "Мина переписывает ответ целиком и подчёркивает «больше не молчать». Рядом набирает слова фильма.\n\nМина: Тут видна проблема даже без технических знаний. Но давай подпишем: сравниваем с доступной записью, не утверждаем пока, что это единственный источник.\n\nЛера соглашается. Она получает короткий и читаемый документ, пригодный для будущего ответа зрителям без всей записи.",
+      "beats": [
+        {
+          "text": "Мина переписывает ответ целиком и подчёркивает «больше не молчать». Рядом набирает слова фильма.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-reading-mina.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "typing"
+          }
+        },
+        {
+          "text": "Тут видна проблема даже без технических знаний. Но давай подпишем: сравниваем с доступной записью, не утверждаем пока, что это единственный источник.",
+          "speaker": "Мина",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-reading-mina.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера соглашается. Она получает короткий и читаемый документ, пригодный для будущего ответа зрителям без всей записи.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-reading-mina.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Кампус · читальный зал",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-reading-mina.webp"
+      },
+      "nextSceneId": "s2e2_15"
+    },
+    {
+      "id": "s2e2_14",
+      "kind": "narrative",
+      "text": "Лера просит хранителя отправить экземпляр прямо юристу, отметив дату и источник. Ей не нужно разносить доказательство по мессенджерам.\n\nЮрист (чат): Получено. До проверки никому не передаём. Для сравнительного заключения понадобятся материалы студии.\n\nЛера закрывает видеофрагмент у себя. Она впервые чувствует, что может не держать каждый взрослый спор на собственном телефоне.",
+      "beats": [
+        {
+          "text": "Лера просит хранителя отправить экземпляр прямо юристу, отметив дату и источник. Ей не нужно разносить доказательство по мессенджерам.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Получено. До проверки никому не передаём. Для сравнительного заключения понадобятся материалы студии.",
+          "speaker": "Юрист (чат)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Лера закрывает видеофрагмент у себя. Она впервые чувствует, что может не держать каждый взрослый спор на собственном телефоне.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-recording-pair.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Студия записи",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-archive-keeper.webp"
+      },
+      "nextSceneId": "s2e2_15"
+    },
+    {
+      "id": "s2e2_15",
+      "kind": "narrative",
+      "text": "К полудню факультет подтверждает письменным ответом: разрешение на использование её интервью в коммерческом документальном фильме не найдено. Лера сохраняет оригинал согласия и зарегистрированную выписку независимо от того, какой документ получила первым.\n\nМина звонит: Ерин готова встретиться в монтажной студии, но Хэсоль настаивает, чтобы разговор занял десять минут.\n\nЛера: Десять минут хватит на один вопрос. Ответить можно письменно.",
+      "beats": [
+        {
+          "text": "К полудню факультет подтверждает письменным ответом: разрешение на использование её интервью в коммерческом документальном фильме не найдено. Лера сохраняет оригинал согласия и зарегистрированную выписку независимо от того, какой документ получила первым.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-walkway.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мина звонит: Ерин готова встретиться в монтажной студии, но Хэсоль настаивает, чтобы разговор занял десять минут.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-walkway.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Десять минут хватит на один вопрос. Ответить можно письменно.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-walkway.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Университетский переход · 11:30",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-walkway.webp"
+      },
+      "nextSceneId": "s2e2_15_restore",
+      "transitions": [
+        {
+          "nextSceneId": "s2e2_16",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_17",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_18",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "self"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_16",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_17",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_18",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_15_restore",
+      "kind": "narrative",
+      "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+      "beats": [
+        {
+          "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-walkway.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Университетский переход · 11:30",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-walkway.webp"
+      },
+      "choices": [
+        {
+          "id": "s2e2_15_restore_junho",
+          "text": "Лера осталась с Джунхо",
+          "nextSceneId": "s2e2_16",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_15_restore_taeyun",
+          "text": "Лера выбрала Тэюна",
+          "nextSceneId": "s2e2_17",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_15_restore_self",
+          "text": "Лера выбрала собственный путь",
+          "nextSceneId": "s2e2_18",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_16",
+      "kind": "narrative",
+      "text": "Джунхо забирает из мастерской отремонтированный микрофон. Лера встречает его у окна, где висит афиша его открытого микрофона.\n\nДжунхо: Вчера я отменил выступление сам. Не потому что ты должна мне за это.\n\nЛера: Сегодня не отменяй.\n\nОн показывает два билета на вечер; один оставит ей, если освободится.\n\nКогда Лера рассказывает о сравнении записей, Джунхо спрашивает, нужна ли ей компания до студии. Он не требует немедленного ответа.",
+      "beats": [
+        {
+          "text": "Джунхо забирает из мастерской отремонтированный микрофон. Лера встречает его у окна, где висит афиша его открытого микрофона.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-music-shop.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Вчера я отменил выступление сам. Не потому что ты должна мне за это.",
+          "speaker": "Джунхо",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-music-shop.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сегодня не отменяй.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-music-shop.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он показывает два билета на вечер; один оставит ей, если освободится.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-music-shop.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Когда Лера рассказывает о сравнении записей, Джунхо спрашивает, нужна ли ей компания до студии. Он не требует немедленного ответа.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-music-shop.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "музыкальный магазин",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-music-shop.webp"
+      },
+      "nextSceneId": "s2e2_19"
+    },
+    {
+      "id": "s2e2_17",
+      "kind": "narrative",
+      "text": "Тэюн ждёт в тихой части репетиционного комплекса. Его группа ещё на паузе: заседания и контракты продолжаются. Он показывает письмо команды: никто не давал согласия на публичные комментарии от её лица.\n\nТэюн: Они хотят, чтобы мы ответили одним текстом. Я не подпишу слова за тебя.\n\nЛера: Я не прошу тебя быть моим адвокатом.\n\nТэюн: Понял. Если нужна машина до студии, могу помочь, но не буду заходить без приглашения.\n\nЛера берёт его за руку на секунду, затем отпускает, когда приходит уведомление о встрече.",
+      "beats": [
+        {
+          "text": "Тэюн ждёт в тихой части репетиционного комплекса. Его группа ещё на паузе: заседания и контракты продолжаются. Он показывает письмо команды: никто не давал согласия на публичные комментарии от её лица.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-taeyun.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Они хотят, чтобы мы ответили одним текстом. Я не подпишу слова за тебя.",
+          "speaker": "Тэюн",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-taeyun.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не прошу тебя быть моим адвокатом.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-taeyun.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Понял. Если нужна машина до студии, могу помочь, но не буду заходить без приглашения.",
+          "speaker": "Тэюн",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-taeyun.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера берёт его за руку на секунду, затем отпускает, когда приходит уведомление о встрече.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-taeyun.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "крытая терраса",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-taeyun.webp"
+      },
+      "nextSceneId": "s2e2_19"
+    },
+    {
+      "id": "s2e2_18",
+      "kind": "narrative",
+      "text": "Мина вытягивает Леру из-за стола и ведёт на террасу.\n\nМина: Я отправила заявку на наш университетский сборник. Твоё имя осталось в авторской строке как ты просила. Ты не обязана бросать этот материал из-за одного фильма.\n\nЛера: Спасибо.\n\nОни едят булочки из соседней пекарни и обсуждают, сколько времени выделить встрече. У Леры остаётся своё дело за пределами скандала.",
+      "beats": [
+        {
+          "text": "Мина вытягивает Леру из-за стола и ведёт на террасу.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-reading-mina.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я отправила заявку на наш университетский сборник. Твоё имя осталось в авторской строке как ты просила. Ты не обязана бросать этот материал из-за одного фильма.",
+          "speaker": "Мина",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-mina.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "cut",
+            "location": "Терраса у редакции"
+          }
+        },
+        {
+          "text": "Спасибо.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-mina.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "location": "Терраса у редакции"
+          }
+        },
+        {
+          "text": "Они едят булочки из соседней пекарни и обсуждают, сколько времени выделить встрече. У Леры остаётся своё дело за пределами скандала.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-terrace-mina.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade",
+            "location": "Терраса у редакции"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "привычная редакция",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-reading-mina.webp"
+      },
+      "nextSceneId": "s2e2_19"
+    },
+    {
+      "id": "s2e2_19",
+      "kind": "narrative",
+      "text": "Мягкий свет мониторов; на стенах карточки героев и шкала времени. Ерин встречает Леру в кабинете без камер. Хэсоль сидит напротив.\n\nЛера: Я получила исходную запись и согласие. Здесь нет слов, которые вы приписали мне.\n\nХэсоль не смотрит на копию.\n\nХэсоль: Зритель должен понять общую мысль. Мы переработали материал.\n\nЛера: Из «больше не молчать» получилось «решила промолчать». Это другая мысль.\n\nЕрин просит продюсера открыть журнал прав. Он отвечает, что документы у подрядчика и покажет их после проверки.",
+      "beats": [
+        {
+          "text": "Мягкий свет мониторов; на стенах карточки героев и шкала времени. Ерин встречает Леру в кабинете без камер. Хэсоль сидит напротив.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-room.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я получила исходную запись и согласие. Здесь нет слов, которые вы приписали мне.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-room.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Хэсоль не смотрит на копию.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Зритель должен понять общую мысль. Мы переработали материал.",
+          "speaker": "Хэсоль",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Из «больше не молчать» получилось «решила промолчать». Это другая мысль.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-room.webp",
+            "motion": "tension",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ерин просит продюсера открыть журнал прав. Он отвечает, что документы у подрядчика и покажет их после проверки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Северный кадр · монтажная",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-room.webp"
+      },
+      "nextSceneId": "s2e2_20"
+    },
+    {
+      "id": "s2e2_20",
+      "kind": "narrative",
+      "text": "Хэсоль и Ерин ждут продолжения разговора. До премьеры остаётся меньше восьми часов. На чём сосредоточиться?",
+      "beats": [
+        {
+          "text": "Хэсоль и Ерин ждут продолжения разговора. До премьеры остаётся меньше восьми часов. На чём сосредоточиться?",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Северный кадр · переговорная",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp"
+      },
+      "choices": [
+        {
+          "id": "s2e2_studio_erin",
+          "text": "Попросить режиссёра остановить показ именно спорного фрагмента",
+          "nextSceneId": "s2e2_21",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_studio",
+              "value": "erin"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_studio_producer",
+          "text": "Спросить Хэсоля, кто разрешил переработать документальное свидетельство",
+          "nextSceneId": "s2e2_22",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_studio",
+              "value": "producer"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_studio_record",
+          "text": "Зафиксировать письменный запрос и не спорить без документов",
+          "nextSceneId": "s2e2_23",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_studio",
+              "value": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_21",
+      "kind": "narrative",
+      "text": "Ерин открывает рабочий календарь.\n\nЕрин: Я могу убрать свой финальный допуск, но доступ у прокатчика. Придётся письменно отозвать подтверждение.\n\nЛера: Тогда сделайте это сегодня. Не ради меня, а потому что в фильме ложное свидетельство.\n\nЕрин отправляет запрос при Лере и сохраняет номер. Она не обещает, что фильм точно не выйдет: решение зависит не только от неё.",
+      "beats": [
+        {
+          "text": "Ерин открывает рабочий календарь.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-conference-erin.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я могу убрать свой финальный допуск, но доступ у прокатчика. Придётся письменно отозвать подтверждение.",
+          "speaker": "Ерин",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-conference-erin.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Тогда сделайте это сегодня. Не ради меня, а потому что в фильме ложное свидетельство.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-conference.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ерин отправляет запрос при Лере и сохраняет номер. Она не обещает, что фильм точно не выйдет: решение зависит не только от неё.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-conference-erin.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Северный кадр · переговорная",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-conference-erin.webp"
+      },
+      "nextSceneId": "s2e2_24"
+    },
+    {
+      "id": "s2e2_22",
+      "kind": "narrative",
+      "text": "Хэсоль: Я много лет работаю с несовершенными архивами. Зрителю всегда нужно объяснение, иначе он теряет нить.\n\nЛера: Где ваше разрешение на мой голос?\n\nОн перелистывает папку и не находит отдельного листа; на корешке «VANTA / внешние коммуникации» Лера замечает старый логотип.\n\nХэсоль: Это архивная папка. Не имеет отношения к нынешнему фильму.\n\nЛера записывает пометку как наблюдение, не фотографирует закрытые бумаги.",
+      "beats": [
+        {
+          "text": "Я много лет работаю с несовершенными архивами. Зрителю всегда нужно объяснение, иначе он теряет нить.",
+          "speaker": "Хэсоль",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Где ваше разрешение на мой голос?",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-conference.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Он перелистывает папку и не находит отдельного листа; на корешке «VANTA / внешние коммуникации» Лера замечает старый логотип.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/conference-detail.webp",
+            "motion": "tension",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Это архивная папка. Не имеет отношения к нынешнему фильму.",
+          "speaker": "Хэсоль",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера записывает пометку как наблюдение, не фотографирует закрытые бумаги.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/conference-detail.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Северный кадр · переговорная",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp"
+      },
+      "nextSceneId": "s2e2_24"
+    },
+    {
+      "id": "s2e2_23",
+      "kind": "narrative",
+      "text": "Лера передаёт распечатку с четырьмя пунктами: полный фрагмент, исходная запись, право передачи, решение по отзыву.\n\nЛера: Ответ по каждому пункту отдельно, пожалуйста.\n\nЕрин расписывается в получении. Хэсоль просит помощника зарегистрировать встречу; в реестре появляется NC-07.\n\nТеперь Лера может прекратить разговор, не оставив своё возражение только устным.",
+      "beats": [
+        {
+          "text": "Лера передаёт распечатку с четырьмя пунктами: полный фрагмент, исходная запись, право передачи, решение по отзыву.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/conference-detail.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ответ по каждому пункту отдельно, пожалуйста.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-conference.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ерин расписывается в получении. Хэсоль просит помощника зарегистрировать встречу; в реестре появляется NC-07.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-conference-erin.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Теперь Лера может прекратить разговор, не оставив своё возражение только устным.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-editing-haesol.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Северный кадр · переговорная",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/conference-detail.webp"
+      },
+      "nextSceneId": "s2e2_24"
+    },
+    {
+      "id": "s2e2_24",
+      "kind": "narrative",
+      "text": "Ерин выходит следом, когда Хэсоль возвращается в кабинет.\n\nЕрин: Я не знала, что это был факультетский материал. Он сказал, что ты дала согласие через архив. Я должна была проверить.\n\nОна показывает собственную промежуточную расшифровку: до поздней замены в ней стояла другая фраза, без обвинения Леры.\n\nЛера: Кто утвердил замену?\n\nЕрин говорит не имя, а место: «Система прав продюсера». Там должны остаться подпись и номер.",
+      "beats": [
+        {
+          "text": "Ерин выходит следом, когда Хэсоль возвращается в кабинет.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-stair-erine.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не знала, что это был факультетский материал. Он сказал, что ты дала согласие через архив. Я должна была проверить.",
+          "speaker": "Ерин",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-stair-erine.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она показывает собственную промежуточную расшифровку: до поздней замены в ней стояла другая фраза, без обвинения Леры.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-stair-erine.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Кто утвердил замену?",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-stair-erine.webp",
+            "motion": "tension",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ерин говорит не имя, а место: «Система прав продюсера». Там должны остаться подпись и номер.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-stair-erine.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Лестница студии",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-stair-erine.webp"
+      },
+      "nextSceneId": "s2e2_25"
+    },
+    {
+      "id": "s2e2_25",
+      "kind": "narrative",
+      "text": "Хан Сора приходит на короткую встречу с Лерой и юристом. Без старого телефона. Она объясняет, что Квон Хэсоль работал во внешних коммуникациях VANTA во время исчезновения Соа: его отдел готовил внешние сводки.\n\nХан: Я видела его подпись на сопроводительном листе, но не знаю, какие формулировки он менял лично.\n\nОна даёт номер публично доступного документа по старому расследованию. Юрист сверяет: Хэсоль действительно входил в список ответственных за распространение сводок.\n\nЛера: Это связь. Ещё не виновность в том, что случилось с моим голосом.",
+      "beats": [
+        {
+          "text": "Хан Сора приходит на короткую встречу с Лерой и юристом. Без старого телефона. Она объясняет, что Квон Хэсоль работал во внешних коммуникациях VANTA во время исчезновения Соа: его отдел готовил внешние сводки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я видела его подпись на сопроводительном листе, но не знаю, какие формулировки он менял лично.",
+          "speaker": "Хан",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она даёт номер публично доступного документа по старому расследованию. Юрист сверяет: Хэсоль действительно входил в список ответственных за распространение сводок.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Это связь. Ещё не виновность в том, что случилось с моим голосом.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Площадь у суда · 15:10",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court.webp"
+      },
+      "nextSceneId": "s2e2_26"
+    },
+    {
+      "id": "s2e2_26",
+      "kind": "narrative",
+      "text": "Лера не хочет, чтобы Хан снова говорила за других. Как продолжить проверку?",
+      "beats": [
+        {
+          "text": "Лера не хочет, чтобы Хан снова говорила за других. Как продолжить проверку?",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Площадь у суда",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp"
+      },
+      "choices": [
+        {
+          "id": "s2e2_han_document",
+          "text": "Попросить только проверяемое свидетельство о должности Хэсоля",
+          "nextSceneId": "s2e2_27",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_han",
+              "value": "document"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_han_testimony",
+          "text": "Попросить её дать письменное пояснение о том, что она знает и чего не знает",
+          "nextSceneId": "s2e2_28",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_han",
+              "value": "testimony"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_han_boundary",
+          "text": "Не вовлекать её дальше, перепроверить публичный документ самостоятельно",
+          "nextSceneId": "s2e2_29",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2e2_han",
+              "value": "boundary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_27",
+      "kind": "narrative",
+      "text": "Хан переписывает номер регистрации и название отдела. Не просит Леру о доверии.\n\nХан: Сопроводительный лист находится в материалах дела. Не буду передавать тебе копию от себя.\n\nЮрист регистрирует запрос к хранителю. У Леры есть связь продюсера с VANTA из проверяемого источника, но не чужая исповедь.",
+      "beats": [
+        {
+          "text": "Хан переписывает номер регистрации и название отдела. Не просит Леру о доверии.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-court-han-note.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сопроводительный лист находится в материалах дела. Не буду передавать тебе копию от себя.",
+          "speaker": "Хан",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Юрист регистрирует запрос к хранителю. У Леры есть связь продюсера с VANTA из проверяемого источника, но не чужая исповедь.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Площадь у суда",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-court-han-note.webp"
+      },
+      "nextSceneId": "s2e2_30"
+    },
+    {
+      "id": "s2e2_28",
+      "kind": "narrative",
+      "text": "Хан пишет короткое пояснение: видела подпись, работала в другом отделе, не присутствовала при создании внешнего текста. Готова ответить на уточнения через юриста.\n\nЛера: Не называйте его виновным за меня.\n\nХан: Я не стану. После прошлого раза я не могу позволить себе ещё один такой выбор.\n\nОна подписывает только свои наблюдения.",
+      "beats": [
+        {
+          "text": "Хан пишет короткое пояснение: видела подпись, работала в другом отделе, не присутствовала при создании внешнего текста. Готова ответить на уточнения через юриста.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-court-han-note.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Не называйте его виновным за меня.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не стану. После прошлого раза я не могу позволить себе ещё один такой выбор.",
+          "speaker": "Хан",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она подписывает только свои наблюдения.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-court-han-note.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Площадь у суда",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-court-han-note.webp"
+      },
+      "nextSceneId": "s2e2_30"
+    },
+    {
+      "id": "s2e2_29",
+      "kind": "narrative",
+      "text": "Лера благодарит Хан за номер и не раскрывает ей детали подделки.\n\nЛера: Я не хочу, чтобы мы снова делали человека приманкой. В том числе вас.\n\nХан кивает и уходит. Лера сверяет публичный список вместе с юристом. Никаких новых сведений о жизни Соа они не запрашивают.",
+      "beats": [
+        {
+          "text": "Лера благодарит Хан за номер и не раскрывает ей детали подделки.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не хочу, чтобы мы снова делали человека приманкой. В том числе вас.",
+          "speaker": "Лера",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Хан кивает и уходит. Лера сверяет публичный список вместе с юристом. Никаких новых сведений о жизни Соа они не запрашивают.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Площадь у суда",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-court-han.webp"
+      },
+      "nextSceneId": "s2e2_30"
+    },
+    {
+      "id": "s2e2_30",
+      "kind": "narrative",
+      "text": "Приходит уведомление: организатор релиза сообщил, что основной фильм задержан «по техническим причинам». Ерин подтверждает, что потребовала убрать спорный фрагмент. Но на официальном канале студии уже опубликована новая минутная версия тизера.\n\nПод старой фотографией появляется другая реплика: «Мы рассказали ей всё. Она знала». Голос мужчины.\n\nЛера слышит мужской голос, но не делает вывода, пока не проверит контекст.",
+      "beats": [
+        {
+          "text": "Приходит уведомление: организатор релиза сообщил, что основной фильм задержан «по техническим причинам». Ерин подтверждает, что потребовала убрать спорный фрагмент. Но на официальном канале студии уже опубликована новая минутная версия тизера.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "reveal",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Под старой фотографией появляется другая реплика: «Мы рассказали ей всё. Она знала». Голос мужчины.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "tension",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера слышит мужской голос, но не делает вывода, пока не проверит контекст.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Премьера · 20:54",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp"
+      },
+      "nextSceneId": "s2e2_30_restore",
+      "transitions": [
+        {
+          "nextSceneId": "s2e2_30_junho",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_30_taeyun",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_30_self",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "ep5_ending",
+              "value": "self"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_30_junho",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_30_taeyun",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "s2e2_30_self",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_30_restore",
+      "kind": "narrative",
+      "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+      "beats": [
+        {
+          "text": "Контекст выбранного финала не сохранился. Вспомни, какое решение Лера приняла в первом сезоне. Это не меняет прежнее сохранение.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Премьера · 20:54",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp"
+      },
+      "choices": [
+        {
+          "id": "s2e2_30_restore_junho",
+          "text": "Лера осталась с Джунхо",
+          "nextSceneId": "s2e2_30_junho",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "junho"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_30_restore_taeyun",
+          "text": "Лера выбрала Тэюна",
+          "nextSceneId": "s2e2_30_taeyun",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "taeyun"
+            }
+          ]
+        },
+        {
+          "id": "s2e2_30_restore_self",
+          "text": "Лера выбрала собственный путь",
+          "nextSceneId": "s2e2_30_self",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "s2_context_restored",
+              "value": "self"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2e2_30_junho",
+      "kind": "narrative",
+      "text": "Это голос Джунхо.\n\nНи одна реплика ещё не проверена по оригиналу. В титре: «Близкие Леры подтверждают её осведомлённость».",
+      "beats": [
+        {
+          "text": "Это голос Джунхо.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ни одна реплика ещё не проверена по оригиналу. В титре: «Близкие Леры подтверждают её осведомлённость».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Премьера · 20:54",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp"
+      },
+      "nextSceneId": "s2e2_31_junho"
+    },
+    {
+      "id": "s2e2_30_taeyun",
+      "kind": "narrative",
+      "text": "Это голос Тэюна.\n\nНи одна реплика ещё не проверена по оригиналу. В титре: «Близкие Леры подтверждают её осведомлённость».",
+      "beats": [
+        {
+          "text": "Это голос Тэюна.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ни одна реплика ещё не проверена по оригиналу. В титре: «Близкие Леры подтверждают её осведомлённость».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Премьера · 20:54",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp"
+      },
+      "nextSceneId": "s2e2_31_taeyun"
+    },
+    {
+      "id": "s2e2_30_self",
+      "kind": "narrative",
+      "text": "В нарезке звучат голоса Джунхо и Тэюна.\n\nНи одна реплика ещё не проверена по оригиналу. В титре: «Близкие Леры подтверждают её осведомлённость».",
+      "beats": [
+        {
+          "text": "В нарезке звучат голоса Джунхо и Тэюна.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "push-in",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ни одна реплика ещё не проверена по оригиналу. В титре: «Близкие Леры подтверждают её осведомлённость».",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Премьера · 20:54",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp"
+      },
+      "nextSceneId": "s2e2_31_self"
+    },
+    {
+      "id": "s2e2_31_junho",
+      "kind": "terminal",
+      "text": "Мина присылает ссылку на сообщение прокатчика: «Новая дата фильма скоро». Тизер набирает просмотры.\n\nЛера открывает старые заметки о признаниях Джунхо и Тэюна. Ни один из них не говорил, что во время исчезновения Соа она знала о случившемся. Но теперь зрители могут поверить, что близкие люди уже дали показания против неё.\n\nНа экране входящий звонок от Джунхо.\n\nЛера (про себя): Я не позволю чужой нарезке ответить за Джунхо. Сначала услышу его сама.\n\nКОНЕЦ ЭПИЗОДА 2 · «ЗА КАДРОМ»",
+      "beats": [
+        {
+          "text": "Мина присылает ссылку на сообщение прокатчика: «Новая дата фильма скоро». Тизер набирает просмотры.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Лера открывает старые заметки о признаниях Джунхо и Тэюна. Ни один из них не говорил, что во время исчезновения Соа она знала о случившемся. Но теперь зрители могут поверить, что близкие люди уже дали показания против неё.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-notes.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На экране входящий звонок от Джунхо.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "tension",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Я не позволю чужой нарезке ответить за Джунхо. Сначала услышу его сама.",
+          "speaker": "Лера (про себя)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "КОНЕЦ ЭПИЗОДА 2 · «ЗА КАДРОМ»",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-notes.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Хансу · 21:00",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp"
+      }
+    },
+    {
+      "id": "s2e2_31_taeyun",
+      "kind": "terminal",
+      "text": "Мина присылает ссылку на сообщение прокатчика: «Новая дата фильма скоро». Тизер набирает просмотры.\n\nЛера открывает старые заметки о признаниях Джунхо и Тэюна. Ни один из них не говорил, что во время исчезновения Соа она знала о случившемся. Но теперь зрители могут поверить, что близкие люди уже дали показания против неё.\n\nНа экране входящий звонок от Тэюна.\n\nЛера (про себя): Он обещал говорить своим голосом. Я не позволю чужому монтажу решить, что он сказал.\n\nКОНЕЦ ЭПИЗОДА 2 · «ЗА КАДРОМ»",
+      "beats": [
+        {
+          "text": "Мина присылает ссылку на сообщение прокатчика: «Новая дата фильма скоро». Тизер набирает просмотры.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Лера открывает старые заметки о признаниях Джунхо и Тэюна. Ни один из них не говорил, что во время исчезновения Соа она знала о случившемся. Но теперь зрители могут поверить, что близкие люди уже дали показания против неё.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-notes.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На экране входящий звонок от Тэюна.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "tension",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Он обещал говорить своим голосом. Я не позволю чужому монтажу решить, что он сказал.",
+          "speaker": "Лера (про себя)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "КОНЕЦ ЭПИЗОДА 2 · «ЗА КАДРОМ»",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-notes.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Хансу · 21:00",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp"
+      }
+    },
+    {
+      "id": "s2e2_31_self",
+      "kind": "terminal",
+      "text": "Мина присылает ссылку на сообщение прокатчика: «Новая дата фильма скоро». Тизер набирает просмотры.\n\nЛера открывает старые заметки о признаниях Джунхо и Тэюна. Ни один из них не говорил, что во время исчезновения Соа она знала о случившемся. Но теперь зрители могут поверить, что близкие люди уже дали показания против неё.\n\nМина звонит и спрашивает, хочет ли Лера сразу запросить объяснения у обоих.\n\nЛера (про себя): Я выбрала собственную историю. Ни Джунхо, ни Тэюн, ни человек за монтажным столом не будут говорить от моего имени.\n\nКОНЕЦ ЭПИЗОДА 2 · «ЗА КАДРОМ»",
+      "beats": [
+        {
+          "text": "Мина присылает ссылку на сообщение прокатчика: «Новая дата фильма скоро». Тизер набирает просмотры.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Лера открывает старые заметки о признаниях Джунхо и Тэюна. Ни один из них не говорил, что во время исчезновения Соа она знала о случившемся. Но теперь зрители могут поверить, что близкие люди уже дали показания против неё.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-notes.webp",
+            "motion": "slow-zoom",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мина звонит и спрашивает, хочет ли Лера сразу запросить объяснения у обоих.",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp",
+            "motion": "tension",
+            "camera": "wide",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Я выбрала собственную историю. Ни Джунхо, ни Тэюн, ни человек за монтажным столом не будут говорить от моего имени.",
+          "speaker": "Лера (про себя)",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night.webp",
+            "motion": "none",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "КОНЕЦ ЭПИЗОДА 2 · «ЗА КАДРОМ»",
+          "presentation": {
+            "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-notes.webp",
+            "motion": "pull-out",
+            "camera": "wide",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Хансу · 21:00",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none",
+        "cg": "assets/last-online/season-2/ep2/wardrobe-canon-phone-night-reaction.webp"
+      }
+    }
+  ]
+}

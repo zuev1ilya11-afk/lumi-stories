@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'./e2e',testMatch:'roses-s2-locales.spec.ts',timeout:45000,workers:1,use:{baseURL:'http://127.0.0.1:4176',viewport:{width:390,height:844},launchOptions:process.env.LUMI_CHROMIUM_PATH?{executablePath:process.env.LUMI_CHROMIUM_PATH}:undefined},webServer:{command:'npx --no-install vite preview --host 127.0.0.1 --port 4176',url:'http://127.0.0.1:4176',reuseExistingServer:false},outputDir:'/tmp/roses-locales-results'});

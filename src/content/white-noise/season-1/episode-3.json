@@ -1,0 +1,3108 @@
+{
+  "id": "white-noise-s1-e3",
+  "title": "Не говори никому",
+  "startSceneId": "wn3_start",
+  "requiredSceneIds": [
+    "wn3_start",
+    "wn3_pool_open",
+    "wn3_pool_corridor",
+    "wn3_porch",
+    "wn3_help",
+    "wn3_witness_mom",
+    "wn3_home_open",
+    "wn3_home_mom",
+    "wn3_choice10",
+    "wn3_report",
+    "wn3_suspicion",
+    "wn3_car",
+    "wn3_hospital_witness",
+    "wn3_hospital_home",
+    "wn3_wait",
+    "wn3_angelina_message",
+    "wn3_mark_intro",
+    "wn3_mark_witness",
+    "wn3_mark_report",
+    "wn3_mark_suspect",
+    "wn3_c9_callback",
+    "wn3_c9_accept",
+    "wn3_c9_leave",
+    "wn3_c9_stay",
+    "wn3_c9_skip",
+    "wn3_irina",
+    "wn3_choice11",
+    "wn3_disclose_a",
+    "wn3_a_witness",
+    "wn3_a_report",
+    "wn3_a_suspect",
+    "wn3_disclose_b",
+    "wn3_b_witness",
+    "wn3_b_report",
+    "wn3_b_suspect",
+    "wn3_b_mark",
+    "wn3_disclose_c",
+    "wn3_c_witness",
+    "wn3_c_report",
+    "wn3_c_suspect",
+    "wn3_disclose_end",
+    "wn3_morning_home",
+    "wn3_visit",
+    "wn3_visit_witness",
+    "wn3_visit_home",
+    "wn3_friend_question",
+    "wn3_friend_a",
+    "wn3_friend_b",
+    "wn3_friend_c",
+    "wn3_visit_end",
+    "wn3_exhibition",
+    "wn3_exhibit_a",
+    "wn3_exhibit_b",
+    "wn3_exhibit_c",
+    "wn3_cost_callback",
+    "wn3_cost_accept",
+    "wn3_cost_stay",
+    "wn3_mark_money",
+    "wn3_end"
+  ],
+  "scenes": [
+    {
+      "id": "wn3_start",
+      "kind": "narrative",
+      "text": "Пять минут. Вот сколько иногда проходит между обычной жизнью и той, в которой уже ничего не объяснить одним сообщением.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "23:19",
+        "cg": "assets/white-noise/ep3/clock-neutral.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Пять минут. Вот сколько иногда проходит между обычной жизнью и той, в которой уже ничего не объяснить одним сообщением.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/clock-neutral.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_home_open",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_pool_open",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_pool_open",
+      "kind": "narrative",
+      "text": "Песня оборвалась на середине. Кто-то свистнул из дальнего угла. Даня, стоявший возле стойки, вытащил наушник и посмотрел на Марка.\n\nДаня: В смысле, всё? Ты же сам сказал ещё раз сыграем.\n\nМарк: Да тише ты. Вадим уже третий раз звонит.\n\nМарк поставил на край сцены почти пустую бутылку. На его экране снова высветилось имя Вадима. Марк сбросил вызов.\n\nНика: Тебе до девяти возвращать пульт. Ты успеешь?\n\nМарк: Ник, я в курсе. Не надо ещё и тебе.\n\nПульт надо было унести, но ребята спорили, кто сложит провода. Марк заговорил громче, как будто ответ мог перекрыть шум остальных.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый бассейн · 23:21",
+        "cg": "assets/white-noise/ep3/pool-argument.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Песня оборвалась на середине. Кто-то свистнул из дальнего угла. Даня, стоявший возле стойки, вытащил наушник и посмотрел на Марка.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-argument.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "В смысле, всё? Ты же сам сказал ещё раз сыграем.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-argument.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "Да тише ты. Вадим уже третий раз звонит.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-argument.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Марк поставил на край сцены почти пустую бутылку. На его экране снова высветилось имя Вадима. Марк сбросил вызов.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-phone-debt.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Тебе до девяти возвращать пульт. Ты успеешь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-phone-debt.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ник, я в курсе. Не надо ещё и тебе.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-phone-debt.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Пульт надо было унести, но ребята спорили, кто сложит провода. Марк заговорил громче, как будто ответ мог перекрыть шум остальных.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-argument.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_pool_corridor"
+    },
+    {
+      "id": "wn3_pool_corridor",
+      "kind": "narrative",
+      "text": "Он велел Дане выйти поговорить. Ангелина взяла меня за рукав, потом отпустила.\n\nАнгелина: Я сейчас. Мне всё равно надо с ним поговорить.\n\nНика: Гель, он сейчас злой.\n\nАнгелина: Я же не с Марком разговариваю.\n\nОна пошла за ними. Дверь в боковой коридор скрипнула. Я вышла следом, не понимая, зачем всё это вообще было нужно.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый бассейн · 23:21",
+        "cg": "assets/white-noise/ep3/pool-friends-alert.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Он велел Дане выйти поговорить. Ангелина взяла меня за рукав, потом отпустила.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-friends-alert.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я сейчас. Мне всё равно надо с ним поговорить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-friends-alert.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Гель, он сейчас злой.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-friends-alert.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я же не с Марком разговариваю.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-friends-alert.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Она пошла за ними. Дверь в боковой коридор скрипнула. Я вышла следом, не понимая, зачем всё это вообще было нужно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-side-door.webp",
+            "camera": "medium",
+            "motion": "drift-left",
+            "transition": "crossfade",
+            "sound": "creak"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_porch"
+    },
+    {
+      "id": "wn3_porch",
+      "kind": "narrative",
+      "text": "Под лампой блестели мокрые ступени. С края свисал серый лёд. На улице музыка стала глухой, будто за стеной включили чужой телевизор.\n\nДаня: Ты опять всё на меня свалишь?\n\nМарк: Я тебе сказал: утром вернём. Чего орёшь-то?\n\nАнгелина: Даня, подожди. Не ори, нормально скажи, куда ты тогда пропал.\n\nДаня отступил в сторону. Геля попыталась обойти его. Её ботинок скользнул по мокрому краю ступени.\n\nЯ не успела даже произнести её имя. Раздался глухой звук, и в следующую секунду она оказалась у нижней ступени.\n\nНика: Гель?! Ты меня слышишь?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Боковое крыльцо · 23:24",
+        "cg": "assets/white-noise/ep3/porch-steps.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Под лампой блестели мокрые ступени. С края свисал серый лёд. На улице музыка стала глухой, будто за стеной включили чужой телевизор.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-steps.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ты опять всё на меня свалишь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-argument.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "Я тебе сказал: утром вернём. Чего орёшь-то?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-argument.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк"
+        },
+        {
+          "text": "Даня, подожди. Не ори, нормально скажи, куда ты тогда пропал.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-argument.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Даня отступил в сторону. Геля попыталась обойти его. Её ботинок скользнул по мокрому краю ступени.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-slip-context.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не успела даже произнести её имя. Раздался глухой звук, и в следующую секунду она оказалась у нижней ступени.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-after.webp",
+            "camera": "medium",
+            "motion": "shake",
+            "transition": "crossfade",
+            "sound": "thud"
+          }
+        },
+        {
+          "text": "Гель?! Ты меня слышишь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-after.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn3_help"
+    },
+    {
+      "id": "wn3_help",
+      "kind": "narrative",
+      "text": "Даня застыл на крыльце. Я опустилась рядом с Ангелиной, не пытаясь поднять её. Она открыла глаза.\n\nАнгелина: Ник… Очень больно.\n\nНика: Оля! Сюда!\n\nОля выбежала из здания и сразу позвонила в скорую. Она слушала диспетчера, а мы оставались рядом с Гелей.\n\nДаня наконец спустился. У него дрожали руки.\n\nДаня: Гель, извини. Я не успел… Чёрт.\n\nНика: Не сейчас. Подожди помощь рядом с нами.\n\nЯ обернулась. Марк стоял у двери. Посмотрел на меня, что-то быстро сказал Дане и направился к воротам.\n\nНика: Марк! Ты куда?\n\nОн даже не повернулся. Я больше не видела его во дворе до приезда медиков.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Боковое крыльцо · 23:24",
+        "cg": "assets/white-noise/ep3/porch-after.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Даня застыл на крыльце. Я опустилась рядом с Ангелиной, не пытаясь поднять её. Она открыла глаза.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-after.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ник… Очень больно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-after.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Оля! Сюда!",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-help.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Оля выбежала из здания и сразу позвонила в скорую. Она слушала диспетчера, а мы оставались рядом с Гелей.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-help.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "cut",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Даня наконец спустился. У него дрожали руки.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-help.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Гель, извини. Я не успел… Чёрт.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-help.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "Не сейчас. Подожди помощь рядом с нами.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/porch-help.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я обернулась. Марк стоял у двери. Посмотрел на меня, что-то быстро сказал Дане и направился к воротам.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/mark-leaving.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Марк! Ты куда?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/mark-leaving.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Он даже не повернулся. Я больше не видела его во дворе до приезда медиков.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/mark-leaving.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_witness_mom"
+    },
+    {
+      "id": "wn3_witness_mom",
+      "kind": "narrative",
+      "text": "Когда приехали медики, я рассказала, как Геля поскользнулась. Оля условилась узнать, куда её увезут.\n\nЯ позвонила маме. Не хотелось одной ехать в больницу; от одной этой мысли стало стыдно, как будто я снова была маленькой.\n\nМама: Где ты? Скажи адрес. Я сейчас подъеду.\n\nНика: Мам… Тут Ангелина упала. Я поеду к ней.\n\nМама: Хорошо. Стой там, где ждёшь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Старый бассейн · позже",
+        "cg": "assets/white-noise/ep3/ambulance-yard.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Когда приехали медики, я рассказала, как Геля поскользнулась. Оля условилась узнать, куда её увезут.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ambulance-yard.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я позвонила маме. Не хотелось одной ехать в больницу; от одной этой мысли стало стыдно, как будто я снова была маленькой.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-nika-phone.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Где ты? Скажи адрес. Я сейчас подъеду.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-nika-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Мама"
+        },
+        {
+          "text": "Мам… Тут Ангелина упала. Я поеду к ней.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-nika-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Хорошо. Стой там, где ждёшь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/pool-nika-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Мама"
+        }
+      ],
+      "nextSceneId": "wn3_hospital_witness"
+    },
+    {
+      "id": "wn3_home_open",
+      "kind": "narrative",
+      "text": "Я перевернула четвёртый отпечаток. На фотографии был пустой переход; обычно такие места успокаивали меня. В этот раз я никак не могла сосредоточиться.\n\nТелефон завибрировал. Не Марк. Не Геля. Оля.\n\nОля (по телефону): Ник, ты дома?\n\nНика: Да. Что случилось?\n\nОля (по телефону): Геля упала у бассейна. Мы вызвали скорую. Она в сознании. Больно ей, очень.\n\nНика: Где вы? Ты с ней?\n\nОля (по телефону): Да. У бокового крыльца. Даня рядом. Помощь едет.\n\nНика: Передай, что я на связи. Когда скажут, куда везут, напиши.\n\nЯ резко встала, стул ударился о стену. Набрала Гелю. Ответа не было.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:27",
+        "cg": "assets/white-noise/ep3/home-prints-night.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я перевернула четвёртый отпечаток. На фотографии был пустой переход; обычно такие места успокаивали меня. В этот раз я никак не могла сосредоточиться.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-prints-night.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Телефон завибрировал. Не Марк. Не Геля. Оля.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-call.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Ник, ты дома?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-call.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Оля (по телефону)"
+        },
+        {
+          "text": "Да. Что случилось?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-call.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Геля упала у бассейна. Мы вызвали скорую. Она в сознании. Больно ей, очень.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          },
+          "speaker": "Оля (по телефону)"
+        },
+        {
+          "text": "Где вы? Ты с ней?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Да. У бокового крыльца. Даня рядом. Помощь едет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Оля (по телефону)"
+        },
+        {
+          "text": "Передай, что я на связи. Когда скажут, куда везут, напиши.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-call.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я резко встала, стул ударился о стену. Набрала Гелю. Ответа не было.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "thud"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_home_mom"
+    },
+    {
+      "id": "wn3_home_mom",
+      "kind": "narrative",
+      "text": "Я надела пальто, написала маме: «Геля упала, вызвали скорую. Как узнаю больницу, поеду».\n\nМама перезвонила почти сразу.\n\nМама: Ты куда одна ночью собралась? Я уже еду домой. Подожди меня, отвезу.\n\nНика: Хорошо. Спасибо.\n\nЧерез несколько минут Оля прислала название больницы. У меня осталась открыта переписка с Даней.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:27",
+        "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я надела пальто, написала маме: «Геля упала, вызвали скорую. Как узнаю больницу, поеду».",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          }
+        },
+        {
+          "text": "Мама перезвонила почти сразу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Ты куда одна ночью собралась? Я уже еду домой. Подожди меня, отвезу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Мама"
+        },
+        {
+          "text": "Хорошо. Спасибо.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Через несколько минут Оля прислала название больницы. У меня осталась открыта переписка с Даней.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "cut",
+            "sound": "phone"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_choice10"
+    },
+    {
+      "id": "wn3_choice10",
+      "kind": "narrative",
+      "text": "Что Ника хочет узнать сейчас?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:27",
+        "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c10_a",
+          "text": "Спросить Даню только о том, что он видел сам.",
+          "nextSceneId": "wn3_report",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c10",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c10_b",
+          "text": "Сначала больница. Не выяснять чужую ссору сейчас.",
+          "nextSceneId": "wn3_suspicion",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c10",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_report",
+      "kind": "narrative",
+      "text": "Ника: Дань, напиши как сможешь. Что ты видел сам?\n\nДаня: Мы спорили про пульт. Геля вышла, поскользнулась. Я её не успел подхватить.\n\nНика: А Марк где был?\n\nДаня: На крыльце. Оля скорую вызвала, а он пошёл к воротам. Куда дальше — не знаю.\n\nНика: Ты сам видел, как он ушёл?\n\nДаня: Да. Ник, я сейчас не могу больше.\n\nЯ перечитала сообщение. Теперь знала, что сказал Даня. Но сама ничего этого не видела.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:27",
+        "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Дань, напиши как сможешь. Что ты видел сам?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Мы спорили про пульт. Геля вышла, поскользнулась. Я её не успел подхватить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "А Марк где был?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "На крыльце. Оля скорую вызвала, а он пошёл к воротам. Куда дальше — не знаю.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "Ты сам видел, как он ушёл?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Да. Ник, я сейчас не могу больше.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Даня"
+        },
+        {
+          "text": "Я перечитала сообщение. Теперь знала, что сказал Даня. Но сама ничего этого не видела.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_car"
+    },
+    {
+      "id": "wn3_suspicion",
+      "kind": "narrative",
+      "text": "Я закрыла чат. Спор мог подождать. Что с Гелей — не могло.\n\nЯ помнила только слова Оли о падении и наш звонок с Марком про аппаратуру. Где Марк находился в момент падения, не знала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 23:27",
+        "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я закрыла чат. Спор мог подождать. Что с Гелей — не могло.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-nika-shock.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я помнила только слова Оли о падении и наш звонок с Марком про аппаратуру. Где Марк находился в момент падения, не знала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/home-coat-phone.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_car"
+    },
+    {
+      "id": "wn3_car",
+      "kind": "narrative",
+      "text": "Мама встретила меня у подъезда. В машине я прижимала к себе сумку, будто там находилось что-то, что ещё можно было удержать.\n\nМама: А кто тебе позвонил?\n\nНика: Оля. Я сама там не была.\n\nМама: Поняла. Как доедем, узнаем.\n\nМама включила печку сильнее. За окном проезжали пустые остановки.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "По дороге в больницу",
+        "cg": "assets/white-noise/ep3/mother-car.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Мама встретила меня у подъезда. В машине я прижимала к себе сумку, будто там находилось что-то, что ещё можно было удержать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/mother-car.webp",
+            "camera": "medium",
+            "motion": "drift-right",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "А кто тебе позвонил?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/mother-car.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Мама"
+        },
+        {
+          "text": "Оля. Я сама там не была.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/mother-car.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Поняла. Как доедем, узнаем.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/mother-car.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Мама"
+        },
+        {
+          "text": "Мама включила печку сильнее. За окном проезжали пустые остановки.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/car-window.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_hospital_home"
+    },
+    {
+      "id": "wn3_hospital_witness",
+      "kind": "narrative",
+      "text": "Мама забрала меня у ворот и довезла до больницы. По дороге я повторяла одну и ту же фразу: «Она просто поскользнулась».\n\nЯ действительно видела падение. Не знала, насколько серьёзна травма, и не хотела делать вид, будто знаю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Приёмное отделение · 00:17",
+        "cg": "assets/white-noise/ep3/hospital-entry.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Мама забрала меня у ворот и довезла до больницы. По дороге я повторяла одну и ту же фразу: «Она просто поскользнулась».",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-entry.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я действительно видела падение. Не знала, насколько серьёзна травма, и не хотела делать вид, будто знаю.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-entry.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_wait"
+    },
+    {
+      "id": "wn3_hospital_home",
+      "kind": "narrative",
+      "text": "У больницы я почти бежала к дверям. Мама догнала меня у входа и сказала: «Не спеши, мы уже здесь».\n\nЯ повторяла себе: Оля вызвала помощь, Геля была в сознании. Остального я пока не знала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Приёмное отделение · 00:17",
+        "cg": "assets/white-noise/ep3/hospital-entry.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "У больницы я почти бежала к дверям. Мама догнала меня у входа и сказала: «Не спеши, мы уже здесь».",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-entry.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "door"
+          }
+        },
+        {
+          "text": "Я повторяла себе: Оля вызвала помощь, Геля была в сознании. Остального я пока не знала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-entry.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_wait"
+    },
+    {
+      "id": "wn3_wait",
+      "kind": "narrative",
+      "text": "Оля сидела у стены. У неё промокли рукава, волосы выбились из стрижки. На коленях лежал бордовый шарф Гели.\n\nОля: Её осматривают. Сказали, надо подождать.\n\nНика: Она что-нибудь говорила?\n\nОля: Про телефон спрашивала. И ругалась, что пальто испачкала.\n\nМама принесла воду. Я не знала, зачем она спросила сейчас, но её голос прозвучал не обвиняюще, а устало.\n\nМама: Это те ребята, с которыми ты давно общаешься?\n\nНика: Мам, пожалуйста. Потом.\n\nОна открыла рот. Закрыла. Села рядом. Не стала проверять телефон.\n\nМы ждали минут сорок. Потом в чате высветилось имя Гели. Я сначала испугалась открыть.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Приёмное отделение · 00:17",
+        "cg": "assets/white-noise/ep3/hospital-olya-scarf.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Оля сидела у стены. У неё промокли рукава, волосы выбились из стрижки. На коленях лежал бордовый шарф Гели.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-olya-scarf.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Её осматривают. Сказали, надо подождать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-olya-scarf.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Оля"
+        },
+        {
+          "text": "Она что-нибудь говорила?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-olya-scarf.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Про телефон спрашивала. И ругалась, что пальто испачкала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-olya-scarf.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Оля"
+        },
+        {
+          "text": "Мама принесла воду. Я не знала, зачем она спросила сейчас, но её голос прозвучал не обвиняюще, а устало.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-mother-water.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Это те ребята, с которыми ты давно общаешься?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-mother-water.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Мама"
+        },
+        {
+          "text": "Мам, пожалуйста. Потом.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-mother-water.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Она открыла рот. Закрыла. Села рядом. Не стала проверять телефон.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-mother-seat.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мы ждали минут сорок. Потом в чате высветилось имя Гели. Я сначала испугалась открыть.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-phone.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_angelina_message"
+    },
+    {
+      "id": "wn3_angelina_message",
+      "kind": "narrative",
+      "text": "Ангелина (сообщение): Оставляют до утра. Руку пока зафиксировали. Потом скажут точно. Зарядку привезёшь?\n\nНика: Конечно. Носки нужны?\n\nАнгелина (сообщение): Да. И мой торт никому не отдавай.\n\nЯ засмеялась и тут же закрыла лицо. Мама протянула салфетку. Я не стала прятать слёзы.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Приёмное отделение · 00:17",
+        "cg": "assets/white-noise/ep3/hospital-nika-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Оставляют до утра. Руку пока зафиксировали. Потом скажут точно. Зарядку привезёшь?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина (сообщение)"
+        },
+        {
+          "text": "Конечно. Носки нужны?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut",
+            "sound": "typing"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Да. И мой торт никому не отдавай.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина (сообщение)"
+        },
+        {
+          "text": "Я засмеялась и тут же закрыла лицо. Мама протянула салфетку. Я не стала прятать слёзы.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-mother-seat.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_mark_intro"
+    },
+    {
+      "id": "wn3_mark_intro",
+      "kind": "narrative",
+      "text": "Звонок Марка застал меня в пустом коридоре. Я знала, как сильно хотела услышать его голос. Именно поэтому стало страшно.\n\nМарк (по телефону): Как она?\n\nНика: В больнице. До утра оставляют.\n\nМарк (по телефону): Ну, слава богу. Я Дане писал, не отвечает.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Звонок Марка застал меня в пустом коридоре. Я знала, как сильно хотела услышать его голос. Именно поэтому стало страшно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Как она?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "В больнице. До утра оставляют.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ну, слава богу. Я Дане писал, не отвечает.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк (по телефону)"
+        }
+      ],
+      "nextSceneId": "wn3_mark_suspect",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_mark_witness",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_mark_report",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c10",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_mark_witness",
+      "kind": "narrative",
+      "text": "Ника: Я звала тебя. Ты ушёл, пока мы ждали помощь.\n\nМарк (по телефону): Я не мог там оставаться. Ты же видела, что я её не толкал.\n\nНика: Я и не говорю, что толкал. Почему ты ушёл?\n\nМарк (по телефону): Вадим меня уже ищет. Ирка по площадке тоже. Не хватало ещё туда скорой. Ник, только не говори, что я стоял у крыльца.\n\nНика: Геля там лежала. Ты просто ушёл.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я звала тебя. Ты ушёл, пока мы ждали помощь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я не мог там оставаться. Ты же видела, что я её не толкал.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Я и не говорю, что толкал. Почему ты ушёл?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Вадим меня уже ищет. Ирка по площадке тоже. Не хватало ещё туда скорой. Ник, только не говори, что я стоял у крыльца.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Геля там лежала. Ты просто ушёл.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn3_c9_callback"
+    },
+    {
+      "id": "wn3_mark_report",
+      "kind": "narrative",
+      "text": "Ника: Даня написал, что видел тебя у крыльца. Сказал, ты пошёл к воротам, пока Оля звонила в скорую.\n\nМарк (по телефону): Даня теперь что угодно наговорит.\n\nНика: Это правда?\n\nМарк (по телефону): Если тебя спросят, не говори, что я там был, ладно? У меня своих проблем хватает.\n\nНика: Я только знаю, что он мне написал. Сама не видела.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Даня написал, что видел тебя у крыльца. Сказал, ты пошёл к воротам, пока Оля звонила в скорую.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Даня теперь что угодно наговорит.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Это правда?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Если тебя спросят, не говори, что я там был, ладно? У меня своих проблем хватает.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Я только знаю, что он мне написал. Сама не видела.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn3_c9_callback"
+    },
+    {
+      "id": "wn3_mark_suspect",
+      "kind": "narrative",
+      "text": "Ника: Я не была там. Оля сказала, что Геля упала. Ты знаешь, что случилось?\n\nМарк (по телефону): Не сейчас, Ник. Если спросят, про меня вообще не говори.\n\nНика: Ты был у крыльца?\n\nМарк (по телефону): Не по телефону. Давай не делай мне хуже.\n\nЯ поняла только его просьбу. Это не было ответом на вопрос.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я не была там. Оля сказала, что Геля упала. Ты знаешь, что случилось?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Не сейчас, Ник. Если спросят, про меня вообще не говори.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Ты был у крыльца?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Не по телефону. Давай не делай мне хуже.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Я поняла только его просьбу. Это не было ответом на вопрос.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_c9_callback"
+    },
+    {
+      "id": "wn3_c9_callback",
+      "kind": "narrative",
+      "text": "Мы помолчали. В коридоре прошла медсестра, и Марк не слышал, как у меня дрогнул голос.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Мы помолчали. В коридоре прошла медсестра, и Марк не слышал, как у меня дрогнул голос.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_c9_skip",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_c9_accept",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_c9_leave",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_c9_stay",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_c9_accept",
+      "kind": "narrative",
+      "text": "Днём в квартире я решила остаться с ним. Потом он писал, будто мы теперь должны понимать друг друга без слов.\n\nМарк (по телефону): Мы же с тобой не чужие. Просто помоги мне сейчас.\n\nЯ услышала знакомое «не чужие». Мне стало холодно. Я не обещала скрывать чужие поступки.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Днём в квартире я решила остаться с ним. Потом он писал, будто мы теперь должны понимать друг друга без слов.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мы же с тобой не чужие. Просто помоги мне сейчас.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Я услышала знакомое «не чужие». Мне стало холодно. Я не обещала скрывать чужие поступки.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_irina"
+    },
+    {
+      "id": "wn3_c9_leave",
+      "kind": "narrative",
+      "text": "Днём я ушла из его квартиры. Вечером он написал, не обиделась ли я. Сейчас снова хотел, чтобы я сделала что-то ради него.\n\nМарк (по телефону): Ник, ну не надо ещё и с тобой ругаться.\n\nМне хотелось сказать, что мы не ругаемся. Но я не была обязана успокаивать его, чтобы он остался рядом.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Днём я ушла из его квартиры. Вечером он написал, не обиделась ли я. Сейчас снова хотел, чтобы я сделала что-то ради него.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ник, ну не надо ещё и с тобой ругаться.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Мне хотелось сказать, что мы не ругаемся. Но я не была обязана успокаивать его, чтобы он остался рядом.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_irina"
+    },
+    {
+      "id": "wn3_c9_stay",
+      "kind": "narrative",
+      "text": "Днём я осталась в квартире, но попросила не трогать меня. Мы разошлись без близости.\n\nМарк (по телефону): Ты же понимаешь меня. Вон, мы нормально сидели, разговаривали.\n\nНормально поговорить не означало стать его прикрытием. Тогда я впервые услышала, как он использует наши разговоры.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Днём я осталась в квартире, но попросила не трогать меня. Мы разошлись без близости.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ты же понимаешь меня. Вон, мы нормально сидели, разговаривали.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Нормально поговорить не означало стать его прикрытием. Тогда я впервые услышала, как он использует наши разговоры.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_irina"
+    },
+    {
+      "id": "wn3_c9_skip",
+      "kind": "narrative",
+      "text": "Днём я ушла после репетиции. Он не поехал за мной и почти не писал до вечера. Теперь голос звучал так, будто от меня зависело всё.\n\nМарк (по телефону): Ник. Ну выручи. Я потом всё объясню.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Днём я ушла после репетиции. Он не поехал за мной и почти не писал до вечера. Теперь голос звучал так, будто от меня зависело всё.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ник. Ну выручи. Я потом всё объясню.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        }
+      ],
+      "nextSceneId": "wn3_irina"
+    },
+    {
+      "id": "wn3_irina",
+      "kind": "narrative",
+      "text": "Пока мы говорили, пришло сообщение от Ирины Сергеевны, которая отвечает за площадку. Оля передала ей мой номер.\n\nИрина (сообщение): Ника, сначала убедимся, что Ангелине помогли. Мне нужно собрать факты по вечеру: кто был рядом и что видели. Не додумывайте, пожалуйста.\n\nМарк (по телефону): Вот видишь. Начинается. Просто скажи, что меня там не было. Я завтра верну пульт, всё решу.\n\nЯ снова посмотрела на дверь приёмного. Гелю осматривали. А Марк ждал ответа от меня.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Пока мы говорили, пришло сообщение от Ирины Сергеевны, которая отвечает за площадку. Оля передала ей мой номер.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Ника, сначала убедимся, что Ангелине помогли. Мне нужно собрать факты по вечеру: кто был рядом и что видели. Не додумывайте, пожалуйста.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ирина (сообщение)"
+        },
+        {
+          "text": "Вот видишь. Начинается. Просто скажи, что меня там не было. Я завтра верну пульт, всё решу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Я снова посмотрела на дверь приёмного. Гелю осматривали. А Марк ждал ответа от меня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_choice11"
+    },
+    {
+      "id": "wn3_choice11",
+      "kind": "narrative",
+      "text": "Как ответить на просьбу Марка?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "c11_a",
+          "text": "Не скрывать. Рассказать Ирине только то, что известно.",
+          "nextSceneId": "wn3_disclose_a",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c11",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "c11_b",
+          "text": "Прикрыть Марка, хотя я не могу подтвердить его версию.",
+          "nextSceneId": "wn3_disclose_b",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c11",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "id": "c11_c",
+          "text": "Не обещать скрывать. Отложить разговор до прояснения.",
+          "nextSceneId": "wn3_disclose_c",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_c11",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_disclose_a",
+      "kind": "narrative",
+      "text": "Ника: Я не буду обвинять тебя в том, чего не знаю. Прикрывать тоже не буду.\n\nМарк (по телефону): Ну серьёзно? Я же прошу по-человечески.\n\nЯ отключилась и открыла переписку с Ириной.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я не буду обвинять тебя в том, чего не знаю. Прикрывать тоже не буду.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ну серьёзно? Я же прошу по-человечески.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Я отключилась и открыла переписку с Ириной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_a_suspect",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_a_witness",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_a_report",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c10",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_a_witness",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Я видела, как Ангелина поскользнулась. Марк был у крыльца, потом пошёл к воротам, пока мы ждали помощь. Что было дальше, не знаю.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я видела, как Ангелина поскользнулась. Марк был у крыльца, потом пошёл к воротам, пока мы ждали помощь. Что было дальше, не знаю.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          },
+          "speaker": "Ника (сообщение)"
+        }
+      ],
+      "nextSceneId": "wn3_disclose_end"
+    },
+    {
+      "id": "wn3_a_report",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Меня не было на месте. Даня написал, что видел Марка у крыльца и его уход до приезда помощи. Лично подтвердить не могу.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Меня не было на месте. Даня написал, что видел Марка у крыльца и его уход до приезда помощи. Лично подтвердить не могу.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          },
+          "speaker": "Ника (сообщение)"
+        }
+      ],
+      "nextSceneId": "wn3_disclose_end"
+    },
+    {
+      "id": "wn3_a_suspect",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Меня там не было. О травме рассказала Оля. Марк просил меня не говорить о нём, но я не знаю, где он находился.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Меня там не было. О травме рассказала Оля. Марк просил меня не говорить о нём, но я не знаю, где он находился.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          },
+          "speaker": "Ника (сообщение)"
+        }
+      ],
+      "nextSceneId": "wn3_disclose_end"
+    },
+    {
+      "id": "wn3_disclose_b",
+      "kind": "narrative",
+      "text": "Я написала Ирине, что Марка у крыльца не было. Палец застыл над отправкой. Я всё-таки нажала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я написала Ирине, что Марка у крыльца не было. Палец застыл над отправкой. Я всё-таки нажала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_b_suspect",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_b_witness",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_b_report",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c10",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_b_witness",
+      "kind": "narrative",
+      "text": "Я помнила, как звала Марка. Только что сказала обратное. Словно один мой ответ мог отменить то, что случилось у меня на глазах.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я помнила, как звала Марка. Только что сказала обратное. Словно один мой ответ мог отменить то, что случилось у меня на глазах.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_b_mark"
+    },
+    {
+      "id": "wn3_b_report",
+      "kind": "narrative",
+      "text": "Это противоречило тому, что написал Даня. Я не проверила его рассказ и всё равно сделала вид, что знаю точный ответ.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Это противоречило тому, что написал Даня. Я не проверила его рассказ и всё равно сделала вид, что знаю точный ответ.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_b_mark"
+    },
+    {
+      "id": "wn3_b_suspect",
+      "kind": "narrative",
+      "text": "Я не могла знать, правда ли это. Но написала так, как будто видела его сама.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я не могла знать, правда ли это. Но написала так, как будто видела его сама.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_b_mark"
+    },
+    {
+      "id": "wn3_b_mark",
+      "kind": "narrative",
+      "text": "Марк (сообщение): Спасибо. Вот теперь можно нормально поговорить.\n\nМеня на секунду отпустило. Потом я поняла, почему: он больше не сердился. Ничего другого не изменилось.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Спасибо. Вот теперь можно нормально поговорить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "phone"
+          },
+          "speaker": "Марк (сообщение)"
+        },
+        {
+          "text": "Меня на секунду отпустило. Потом я поняла, почему: он больше не сердился. Ничего другого не изменилось.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_disclose_end"
+    },
+    {
+      "id": "wn3_disclose_c",
+      "kind": "narrative",
+      "text": "Ника: Я не обещаю ничего скрывать. Мне нужно разобраться.\n\nМарк (по телефону): Ладно. Только не спеши с ответом, хорошо?\n\nЯ закрыла его звонок и ответила Ирине.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я не обещаю ничего скрывать. Мне нужно разобраться.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-nika-tense.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ладно. Только не спеши с ответом, хорошо?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (по телефону)"
+        },
+        {
+          "text": "Я закрыла его звонок и ответила Ирине.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_c_suspect",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_c_witness",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_c_report",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "B"
+            },
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c10",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_c_witness",
+      "kind": "narrative",
+      "text": "Ника (сообщение): О падении рассказала медикам. О присутствии Марка отвечу, когда смогу спокойно изложить то, что видела.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "О падении рассказала медикам. О присутствии Марка отвечу, когда смогу спокойно изложить то, что видела.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          },
+          "speaker": "Ника (сообщение)"
+        }
+      ],
+      "nextSceneId": "wn3_disclose_end"
+    },
+    {
+      "id": "wn3_c_report",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Меня там не было. Мне написал Даня; хочу уточнить, что именно он видел сам.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Меня там не было. Мне написал Даня; хочу уточнить, что именно он видел сам.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          },
+          "speaker": "Ника (сообщение)"
+        }
+      ],
+      "nextSceneId": "wn3_disclose_end"
+    },
+    {
+      "id": "wn3_c_suspect",
+      "kind": "narrative",
+      "text": "Ника (сообщение): Меня там не было. Пока не знаю подробностей о Марке. Моё молчание не подтверждает ни одну версию.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Меня там не было. Пока не знаю подробностей о Марке. Моё молчание не подтверждает ни одну версию.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "typing"
+          },
+          "speaker": "Ника (сообщение)"
+        }
+      ],
+      "nextSceneId": "wn3_disclose_end"
+    },
+    {
+      "id": "wn3_disclose_end",
+      "kind": "narrative",
+      "text": "Ирина (сообщение): Поняла. Ангелине сейчас главное помощь. Остальное будем уточнять отдельно.\n\nЯ опустилась на пустую скамью. Впервые за этот вечер телефон не казался мне чем-то лёгким.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Коридор больницы · 01:02",
+        "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Поняла. Ангелине сейчас главное помощь. Остальное будем уточнять отдельно.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-text.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ирина (сообщение)"
+        },
+        {
+          "text": "Я опустилась на пустую скамью. Впервые за этот вечер телефон не казался мне чем-то лёгким.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/hospital-corridor-bench.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_morning_home"
+    },
+    {
+      "id": "wn3_morning_home",
+      "kind": "narrative",
+      "text": "Дома я поспала часа три. Мама постучала и спросила, можно ли войти. Раньше она так не делала.\n\nМама: Поедешь к Геле? Давай после завтрака.\n\nНика: Я соберу ей вещи.\n\nЯ переоделась в чёрный свитер, длинную юбку и тёплое пальто. В сумку положила зарядку, мягкие носки и её шарф.\n\nМама уже стояла в прихожей с ключами. Она не расспрашивала про Марка.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · 08:52",
+        "cg": "assets/white-noise/ep3/morning-new-goth.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Дома я поспала часа три. Мама постучала и спросила, можно ли войти. Раньше она так не делала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/morning-new-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade",
+            "sound": "knock"
+          }
+        },
+        {
+          "text": "Поедешь к Геле? Давай после завтрака.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/morning-new-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Мама"
+        },
+        {
+          "text": "Я соберу ей вещи.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/morning-new-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я переоделась в чёрный свитер, длинную юбку и тёплое пальто. В сумку положила зарядку, мягкие носки и её шарф.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/morning-bag.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мама уже стояла в прихожей с ключами. Она не расспрашивала про Марка.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/morning-bag.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_visit"
+    },
+    {
+      "id": "wn3_visit",
+      "kind": "narrative",
+      "text": "Персонал разрешил зайти ненадолго. Ангелина лежала у окна, рука была зафиксирована. Рядом тумбочка, стакан воды и свободный стул.\n\nАнгелина: О, мой курьер. Зарядка есть?\n\nНика: Есть, и носки. Торт оставила дома, чтоб его ещё не отобрали.\n\nОна улыбнулась. Через секунду поморщилась и поправила подушку свободной рукой.\n\nНика: Больно?\n\nАнгелина: Уже лучше. Врачи ещё смотрят. Просто всё достало.\n\nЯ положила зарядку на тумбочку, рядом с шарфом. За дверью проехала тележка.\n\nАнгелина: Мне уже пишут: одни на Даню гонят, другие на меня. Никто даже не спросил, как я.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Палата · 09:40",
+        "cg": "assets/white-noise/ep3/ward-visit.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Персонал разрешил зайти ненадолго. Ангелина лежала у окна, рука была зафиксирована. Рядом тумбочка, стакан воды и свободный стул.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-visit.webp",
+            "camera": "medium",
+            "motion": "reveal",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "О, мой курьер. Зарядка есть?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-visit.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Есть, и носки. Торт оставила дома, чтоб его ещё не отобрали.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-visit.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Она улыбнулась. Через секунду поморщилась и поправила подушку свободной рукой.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Больно?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Уже лучше. Врачи ещё смотрят. Просто всё достало.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я положила зарядку на тумбочку, рядом с шарфом. За дверью проехала тележка.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-charger.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мне уже пишут: одни на Даню гонят, другие на меня. Никто даже не спросил, как я.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn3_visit_home",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_visit_witness",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_visit_witness",
+      "kind": "narrative",
+      "text": "Ника: Я видела, как ты оступилась. Не хочу рассказывать за тебя остальное.\n\nАнгелина: Спасибо. Меня бесит, что все теперь считают себя свидетелями.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Палата · 09:40",
+        "cg": "assets/white-noise/ep3/ward-duo.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я видела, как ты оступилась. Не хочу рассказывать за тебя остальное.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Спасибо. Меня бесит, что все теперь считают себя свидетелями.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn3_friend_question"
+    },
+    {
+      "id": "wn3_visit_home",
+      "kind": "narrative",
+      "text": "Ника: Оля сказала, что ты оступилась. Я там не была. Сама расскажешь, если захочешь.\n\nАнгелина: Спасибо. Я пока сама не хочу это обсуждать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Палата · 09:40",
+        "cg": "assets/white-noise/ep3/ward-duo.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Оля сказала, что ты оступилась. Я там не была. Сама расскажешь, если захочешь.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Спасибо. Я пока сама не хочу это обсуждать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn3_friend_question"
+    },
+    {
+      "id": "wn3_friend_question",
+      "kind": "narrative",
+      "text": "Геля отвернулась к окну. Я думала, она попросит включить музыку. Вместо этого она спросила.\n\nАнгелина: Ник. Марк потом с тобой связывался?\n\nЯ посмотрела на зарядку. Сколько раз за вечер я уже выбирала, что ей сказать?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Палата · 09:40",
+        "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Геля отвернулась к окну. Я думала, она попросит включить музыку. Вместо этого она спросила.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ник. Марк потом с тобой связывался?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я посмотрела на зарядку. Сколько раз за вечер я уже выбирала, что ей сказать?",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-nika-goth.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_friend_c",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_friend_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_friend_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_friend_a",
+      "kind": "narrative",
+      "text": "Ника: Да. Просил не говорить о нём. Я не стала его прикрывать. Ирине написала только то, что знала.\n\nГеля долго смотрела на меня. Потом выдохнула.\n\nАнгелина: Ну хоть кто-то не делает из меня часть своей ссоры.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Палата · 09:40",
+        "cg": "assets/white-noise/ep3/ward-nika-goth.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Да. Просил не говорить о нём. Я не стала его прикрывать. Ирине написала только то, что знала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-nika-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Геля долго смотрела на меня. Потом выдохнула.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ну хоть кто-то не делает из меня часть своей ссоры.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "nextSceneId": "wn3_visit_end"
+    },
+    {
+      "id": "wn3_friend_b",
+      "kind": "narrative",
+      "text": "Ника: Да. Спросил, как ты.\n\nЯ не договорила. Даже сейчас мне хотелось, чтобы разговор оказался не про него.\n\nАнгелина: Понятно. Потом, значит.\n\nОна отвела взгляд. Не стала делать вид, что поверила.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Палата · 09:40",
+        "cg": "assets/white-noise/ep3/ward-nika-goth.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Да. Спросил, как ты.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-nika-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я не договорила. Даже сейчас мне хотелось, чтобы разговор оказался не про него.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-nika-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Понятно. Потом, значит.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Она отвела взгляд. Не стала делать вид, что поверила.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-angelina-tired.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_visit_end"
+    },
+    {
+      "id": "wn3_friend_c",
+      "kind": "narrative",
+      "text": "Ника: Да. Просил не говорить о нём. Я не обещала. Хочу сначала уточнить, что знаю, и тогда ответить.\n\nАнгелина: Ладно. Только давай не решать всё у меня за спиной.\n\nНика: Хорошо.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Палата · 09:40",
+        "cg": "assets/white-noise/ep3/ward-nika-goth.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Да. Просил не говорить о нём. Я не обещала. Хочу сначала уточнить, что знаю, и тогда ответить.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-nika-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Ладно. Только давай не решать всё у меня за спиной.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Хорошо.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "nextSceneId": "wn3_visit_end"
+    },
+    {
+      "id": "wn3_visit_end",
+      "kind": "narrative",
+      "text": "Ей нужно было отдохнуть. Я убрала сумку с прохода и попрощалась. Геля попросила написать, когда доеду.\n\nЯ вышла в коридор. Мама ждала у двери, не спрашивая, о чём мы говорили.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Палата · 09:40",
+        "cg": "assets/white-noise/ep3/ward-duo.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Ей нужно было отдохнуть. Я убрала сумку с прохода и попрощалась. Геля попросила написать, когда доеду.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-duo.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я вышла в коридор. Мама ждала у двери, не спрашивая, о чём мы говорили.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/ward-exit.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade",
+            "sound": "door"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_exhibition"
+    },
+    {
+      "id": "wn3_exhibition",
+      "kind": "narrative",
+      "text": "К вечеру я открыла почту. Письмо Леры было коротким, без привычного смайлика.\n\nЛера (сообщение): Ник, пока ничего не печатай для выставки. Площадка закрыта до разбора. Пульт не вернули к девяти, Вадим говорит, он повреждён. Андрей переносит показы. Даты пока нет.\n\nМне хотелось спросить, когда они всё уладят. Я не стала. Лера не обещала новую дату. Она и так написала всё, что знала.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-laptop.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "К вечеру я открыла почту. Письмо Леры было коротким, без привычного смайлика.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-laptop.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Ник, пока ничего не печатай для выставки. Площадка закрыта до разбора. Пульт не вернули к девяти, Вадим говорит, он повреждён. Андрей переносит показы. Даты пока нет.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-laptop.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Лера (сообщение)"
+        },
+        {
+          "text": "Мне хотелось спросить, когда они всё уладят. Я не стала. Лера не обещала новую дату. Она и так написала всё, что знала.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-nika-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_exhibit_c",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_exhibit_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_exhibit_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_exhibit_a",
+      "kind": "narrative",
+      "text": "Я решила не прятать свою работу и передать Андрею подборку. Теперь даже не знала, когда её можно будет показать.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-prints.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я решила не прятать свою работу и передать Андрею подборку. Теперь даже не знала, когда её можно будет показать.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-prints.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_cost_callback"
+    },
+    {
+      "id": "wn3_exhibit_b",
+      "kind": "narrative",
+      "text": "Я хотела собрать подборку сама. Передо мной лежали отпечатки, с которыми теперь было некуда идти.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-prints.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я хотела собрать подборку сама. Передо мной лежали отпечатки, с которыми теперь было некуда идти.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-prints.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_cost_callback"
+    },
+    {
+      "id": "wn3_exhibit_c",
+      "kind": "narrative",
+      "text": "Я вспомнила скрытый пост. Выставка, о которой толком не успела поговорить, отодвинулась ещё дальше.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-prints.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я вспомнила скрытый пост. Выставка, о которой толком не успела поговорить, отодвинулась ещё дальше.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-prints.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_cost_callback"
+    },
+    {
+      "id": "wn3_cost_callback",
+      "kind": "narrative",
+      "text": "Я провела пальцем по краю отпечатка и отложила его.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-prints.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Я провела пальцем по краю отпечатка и отложила его.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-prints.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_mark_money",
+      "transitions": [
+        {
+          "nextSceneId": "wn3_cost_accept",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn3_cost_stay",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c9",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn3_cost_accept",
+      "kind": "narrative",
+      "text": "Вчера я задержалась у Марка и не успела разобрать снимки к сроку, о котором спросила Лера. Теперь отправлять их было некуда.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-nika-goth.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Вчера я задержалась у Марка и не успела разобрать снимки к сроку, о котором спросила Лера. Теперь отправлять их было некуда.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-nika-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_mark_money"
+    },
+    {
+      "id": "wn3_cost_stay",
+      "kind": "narrative",
+      "text": "После квартиры я успела разобрать часть снимков. Они были готовы хотя бы для меня самой. Теперь оставалось ждать новой возможности.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-nika-goth.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "После квартиры я успела разобрать часть снимков. Они были готовы хотя бы для меня самой. Теперь оставалось ждать новой возможности.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-nika-goth.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_mark_money"
+    },
+    {
+      "id": "wn3_mark_money",
+      "kind": "narrative",
+      "text": "Телефон снова включил экран. Марк.\n\nМарк (сообщение): Ник, нам надо увидеться. С Вадимом проблемы. Можешь одолжить до завтра? Я потом всё верну.\n\nЯ посмотрела на письмо Леры, потом на его сообщение. Пальцы сами открыли ответ. И вдруг я не знала, чего именно боюсь больше: остаться без денег или остаться без него.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-mark-message.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Телефон снова включил экран. Марк.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-mark-message.webp",
+            "camera": "medium",
+            "motion": "push-in",
+            "transition": "crossfade",
+            "sound": "phone"
+          }
+        },
+        {
+          "text": "Ник, нам надо увидеться. С Вадимом проблемы. Можешь одолжить до завтра? Я потом всё верну.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-mark-message.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "cut"
+          },
+          "speaker": "Марк (сообщение)"
+        },
+        {
+          "text": "Я посмотрела на письмо Леры, потом на его сообщение. Пальцы сами открыли ответ. И вдруг я не знала, чего именно боюсь больше: остаться без денег или остаться без него.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-nika-goth.webp",
+            "camera": "medium",
+            "motion": "tension",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "nextSceneId": "wn3_end"
+    },
+    {
+      "id": "wn3_end",
+      "kind": "terminal",
+      "text": "Вчера я думала, что он зовёт меня, потому что я нужна. Сегодня ему снова что-то было нужно. Разница между этими двумя вещами пугала меня.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Квартира · вечер",
+        "cg": "assets/white-noise/ep3/evening-final.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "ambient": "none"
+      },
+      "beats": [
+        {
+          "text": "Вчера я думала, что он зовёт меня, потому что я нужна. Сегодня ему снова что-то было нужно. Разница между этими двумя вещами пугала меня.",
+          "presentation": {
+            "cg": "assets/white-noise/ep3/evening-final.webp",
+            "camera": "medium",
+            "motion": "slow-zoom",
+            "transition": "crossfade"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/adrian-kiss.webp",
+    "source": "c0d585b9-ea05-4408-839f-36225175f5af",
+    "sha256": "a114a0bee51324e3490e53e8eb61953d50702f5b489c1b1e6c216df86fc446c5",
+    "bytes": 101162,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/adrian-morning.webp",
+    "source": "011775da-76d1-4510-8fea-aeff816971c3",
+    "sha256": "debf227e40282b09456eec2f89a0924d966490795b310f5f779f1fccc884227d",
+    "bytes": 85994,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/adrian-reaction.webp",
+    "source": "94837a00-7259-47a4-82bc-317633d25605",
+    "sha256": "06ebabb12a1250c7e3138ad899a20838180b78aa1a5f49ee5cb2c11323d4513e",
+    "bytes": 85988,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/adrian-romance.webp",
+    "source": "86fa37ad-cd32-44d0-9a3b-cba1a3666453",
+    "sha256": "8c8017c556ff6cab2a2b101d11820260b3f8151257b24e0dcd721c962be1de59",
+    "bytes": 96136,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/archive-dates.webp",
+    "source": "127e6beb-52ce-4e11-89de-48b283930fd0",
+    "sha256": "708ead597c4dcf29f9bb3b8fd2f2c69eb7df198aa1644213ff2ae6e4a77e4097",
+    "bytes": 95716,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/archive-isabelle.webp",
+    "source": "f444a810-e1f2-4943-bc22-aa1457ead833",
+    "sha256": "c2d5cd8bd006cd60c73e4a5e3336851aba463c426f86e3efbe726f60f8f8cc0f",
+    "bytes": 78932,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/ash-rose.webp",
+    "source": "ep5/ash-rose.webp",
+    "sha256": "522d667171911fe6b347c4cadcaa69091852f9cb35aad3c43a2764b80e8ae265",
+    "bytes": 157214,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/cafe-night.webp",
+    "source": "33c75820-d463-4e95-91b4-48f71dbfc49c",
+    "sha256": "a72159de2bdf74ba7cd7ce67f8569fc9af815d4ceda67bfce2000a4c73851a1b",
+    "bytes": 130384,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/conservatory.webp",
+    "source": "96f425dc-4c24-4f26-8c0f-a18e35ef0e82",
+    "sha256": "2c51d45d7479825df995b1cca0906906c49bc71001fc8cdea4487e3e53a53296",
+    "bytes": 236510,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/double-key.webp",
+    "source": "6adcb49d-9bfc-435c-a315-4769b1524401",
+    "sha256": "59552ce2717ad523cfb35b13d7a02c8512ab1969b444184c351b6376039d976d",
+    "bytes": 117616,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/future-photo.webp",
+    "source": "9061bd23-c4ed-4b10-a254-b0439f7ee80e",
+    "sha256": "a11900464871a8d4d75cc38df20d2865920577debc4dca3ddf29ed619ef631c7",
+    "bytes": 85456,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/house-mirror.webp",
+    "source": "829ee899-47c1-4986-9d23-081f027b560a",
+    "sha256": "8961569009924ea20789b719668269b173cdf56d90c527c9fdf0258e46eea16f",
+    "bytes": 109554,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/ledger-book.webp",
+    "source": "03925983-6791-48d2-bdfd-efcbf561f756",
+    "sha256": "22a98f7983ead631e1d5c81d6aea77f2f17d39f44be38b7413e049263d9e6b0b",
+    "bytes": 94162,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/letter-petal.webp",
+    "source": "417aeb03-c2f1-4efb-a9f1-dd9cead6dfa4",
+    "sha256": "0d22dc860b122122707ec44964236acad9b13070301dee2cc780fee1ad6d31d9",
+    "bytes": 73304,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/lucian-kiss.webp",
+    "source": "12650949-feee-46c2-a8e1-0ab9f6839068",
+    "sha256": "8b97944c1395b054fa2b39cdae294bc01d44dd166f5bf9d13acbfba1f4847107",
+    "bytes": 161448,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/lucian-reaction.webp",
+    "source": "c1be850c-d6c4-43c9-bccc-b7780e53a8e3",
+    "sha256": "1011b0125593baf8fcf032212acb9ca23c211795e3f6bea0b6ea2b1a8134c708",
+    "bytes": 86148,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/lucian-romance.webp",
+    "source": "1c3f9826-0f9c-4a3f-bf2f-3c9002b63d63",
+    "sha256": "60fe8b7c70f34948b16f940827eb4b1da1591e193a201581495a44dd18fbc0d8",
+    "bytes": 79076,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/lucian-train.webp",
+    "source": "35dbcbff-e312-4b5a-8864-7d5fa40cd735",
+    "sha256": "7ce853c66ba5a17e213e4e39aee7c84dc8ddec1496c1cca4baea6e3016a412cb",
+    "bytes": 58252,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/museum-door.webp",
+    "source": "e39c2266-4075-4a1c-8a2d-045a0fd44ef0",
+    "sha256": "81a0d19abd3740aaf7ba0d18201beaa25b59f40db20d6334906ec19a01b8befd",
+    "bytes": 196826,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/phone-warning.webp",
+    "source": "6f9fc99d-5ada-4f78-a763-5555609331b0",
+    "sha256": "2bf50c5caf7ae17b621f4f54e7fbf6dd37856ac69dc07ae73a6d2b0b4a46a663",
+    "bytes": 68426,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/ravenhall-exterior.webp",
+    "source": "v1/ravenhall-exterior.webp",
+    "sha256": "abe5d6dabd573fdfe078d324db0cadef6cdb81eec2dd773b5801d2c9922f6792",
+    "bytes": 128874,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/reading-room.webp",
+    "source": "c34facb7-76c5-4663-b247-76002561cf5d",
+    "sha256": "1638744d47159171eb48d97008f9198a2d4c33e6307aab26a188b1f3183461d2",
+    "bytes": 71560,
+    "dimensions": [
+      768,
+      1152
+    ]
+  },
+  {
+    "file": "public/assets/house-of-black-roses/season-2/ep1/self-apartment.webp",
+    "source": "c43bb8a4-7f24-4f59-9a8e-c75b2c7cc449",
+    "sha256": "28b2c926e125b08df39573cb47fdce256e9417bbd9491e01317eef623a9f0d04",
+    "bytes": 114140,
+    "dimensions": [
+      768,
+      1152
+    ]
+  }
+]

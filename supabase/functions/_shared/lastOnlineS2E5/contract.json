@@ -1,0 +1,495 @@
+{
+  "sourceSha256": "357ce97baa301d7f26f7ea9e948704109dddcb288683c3cf5b4aced09092f559",
+  "previousGraphSha": "45322e0926760ca014a4a922c49098a8c33f40a32cc054ad0879c7617aeed4e5",
+  "graphSha": "565fd3795b94e092235cf61b19944df146d700d4e335ca639619c3ebfd257d9d",
+  "episode": {
+    "id": "last-online-s2-e5",
+    "startSceneId": "s2e5_01",
+    "scenes": [
+      {
+        "id": "s2e5_01",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_02"
+      },
+      {
+        "id": "s2e5_02",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e4_record",
+                "value": "chain"
+              }
+            ],
+            "nextSceneId": "s2e5_02_chain"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e4_record",
+                "value": "compare"
+              }
+            ],
+            "nextSceneId": "s2e5_02_compare"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e4_record",
+                "value": "request"
+              }
+            ],
+            "nextSceneId": "s2e5_02_request"
+          }
+        ],
+        "nextSceneId": "s2e5_02_request"
+      },
+      {
+        "id": "s2e5_02_chain",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_03"
+      },
+      {
+        "id": "s2e5_02_compare",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_03"
+      },
+      {
+        "id": "s2e5_02_request",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_03"
+      },
+      {
+        "id": "s2e5_03",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_04"
+      },
+      {
+        "id": "s2e5_04",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_05"
+      },
+      {
+        "id": "s2e5_05",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e4_account",
+                "value": "rights"
+              }
+            ],
+            "nextSceneId": "s2e5_05_rights"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e4_account",
+                "value": "versions"
+              }
+            ],
+            "nextSceneId": "s2e5_05_versions"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e4_account",
+                "value": "record"
+              }
+            ],
+            "nextSceneId": "s2e5_05_record"
+          }
+        ],
+        "nextSceneId": "s2e5_05_record"
+      },
+      {
+        "id": "s2e5_05_rights",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_06"
+      },
+      {
+        "id": "s2e5_05_versions",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_06"
+      },
+      {
+        "id": "s2e5_05_record",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_06"
+      },
+      {
+        "id": "s2e5_06",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_07"
+      },
+      {
+        "id": "s2e5_07",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_08"
+      },
+      {
+        "id": "s2e5_08",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "s2e5_08_statement",
+            "nextSceneId": "s2e5_08_statement",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2e5_correction",
+                "value": "statement"
+              }
+            ]
+          },
+          {
+            "id": "s2e5_08_comparison",
+            "nextSceneId": "s2e5_08_comparison",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2e5_correction",
+                "value": "comparison"
+              }
+            ]
+          },
+          {
+            "id": "s2e5_08_minimal",
+            "nextSceneId": "s2e5_08_minimal",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2e5_correction",
+                "value": "minimal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2e5_08_statement",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_09"
+      },
+      {
+        "id": "s2e5_08_comparison",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_09"
+      },
+      {
+        "id": "s2e5_08_minimal",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_09"
+      },
+      {
+        "id": "s2e5_09",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_10"
+      },
+      {
+        "id": "s2e5_10",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e3_reply",
+                "value": "article"
+              }
+            ],
+            "nextSceneId": "s2e5_10_article"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e3_reply",
+                "value": "brief"
+              }
+            ],
+            "nextSceneId": "s2e5_10_brief"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e3_reply",
+                "value": "sealed"
+              }
+            ],
+            "nextSceneId": "s2e5_10_sealed"
+          }
+        ],
+        "nextSceneId": "s2e5_10_sealed"
+      },
+      {
+        "id": "s2e5_10_article",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_11"
+      },
+      {
+        "id": "s2e5_10_brief",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_11"
+      },
+      {
+        "id": "s2e5_10_sealed",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_11"
+      },
+      {
+        "id": "s2e5_11",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_12"
+      },
+      {
+        "id": "s2e5_12",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "s2e5_12_author",
+            "nextSceneId": "s2e5_12_author",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2e5_future",
+                "value": "author"
+              }
+            ]
+          },
+          {
+            "id": "s2e5_12_mentor",
+            "nextSceneId": "s2e5_12_mentor",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2e5_future",
+                "value": "mentor"
+              }
+            ]
+          },
+          {
+            "id": "s2e5_12_pause",
+            "nextSceneId": "s2e5_12_pause",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2e5_future",
+                "value": "pause"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2e5_12_author",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_13"
+      },
+      {
+        "id": "s2e5_12_mentor",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_13"
+      },
+      {
+        "id": "s2e5_12_pause",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_13"
+      },
+      {
+        "id": "s2e5_13",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e2_han",
+                "value": "document"
+              }
+            ],
+            "nextSceneId": "s2e5_13_han_document"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e2_han",
+                "value": "testimony"
+              }
+            ],
+            "nextSceneId": "s2e5_13_han_testimony"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2e2_han",
+                "value": "boundary"
+              }
+            ],
+            "nextSceneId": "s2e5_13_han_boundary"
+          }
+        ],
+        "nextSceneId": "s2e5_14"
+      },
+      {
+        "id": "s2e5_14",
+        "kind": "narrative",
+        "transitions": [
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "ep5_ending",
+                "value": "junho"
+              }
+            ],
+            "nextSceneId": "s2e5_14_junho"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "ep5_ending",
+                "value": "taeyun"
+              }
+            ],
+            "nextSceneId": "s2e5_14_taeyun"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "ep5_ending",
+                "value": "self"
+              }
+            ],
+            "nextSceneId": "s2e5_14_self"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2_context_restored",
+                "value": "junho"
+              }
+            ],
+            "nextSceneId": "s2e5_14_junho"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2_context_restored",
+                "value": "taeyun"
+              }
+            ],
+            "nextSceneId": "s2e5_14_taeyun"
+          },
+          {
+            "conditions": [
+              {
+                "kind": "flagEquals",
+                "flag": "s2_context_restored",
+                "value": "self"
+              }
+            ],
+            "nextSceneId": "s2e5_14_self"
+          }
+        ],
+        "nextSceneId": "s2e5_14_restore"
+      },
+      {
+        "id": "s2e5_14_restore",
+        "kind": "narrative",
+        "choices": [
+          {
+            "id": "s2e5_14_restore_junho",
+            "nextSceneId": "s2e5_14_junho",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2_context_restored",
+                "value": "junho"
+              }
+            ]
+          },
+          {
+            "id": "s2e5_14_restore_taeyun",
+            "nextSceneId": "s2e5_14_taeyun",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2_context_restored",
+                "value": "taeyun"
+              }
+            ]
+          },
+          {
+            "id": "s2e5_14_restore_self",
+            "nextSceneId": "s2e5_14_self",
+            "effects": [
+              {
+                "kind": "setFlag",
+                "flag": "s2_context_restored",
+                "value": "self"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2e5_14_junho",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_15_junho"
+      },
+      {
+        "id": "s2e5_14_taeyun",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_15_taeyun"
+      },
+      {
+        "id": "s2e5_14_self",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_15_self"
+      },
+      {
+        "id": "s2e5_15_junho",
+        "kind": "terminal"
+      },
+      {
+        "id": "s2e5_15_taeyun",
+        "kind": "terminal"
+      },
+      {
+        "id": "s2e5_15_self",
+        "kind": "terminal"
+      },
+      {
+        "id": "s2e5_13_han_document",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_14"
+      },
+      {
+        "id": "s2e5_13_han_testimony",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_14"
+      },
+      {
+        "id": "s2e5_13_han_boundary",
+        "kind": "narrative",
+        "nextSceneId": "s2e5_14"
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+/* Library typefaces, distributed unmodified with OFL notices in libraryFonts. */
+@font-face{font-family:LibInter;src:url(./libraryFonts/Inter_400Regular.ttf);font-display:swap}
+@font-face{font-family:LibInter;src:url(./libraryFonts/Inter_700Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:LibLora;src:url(./libraryFonts/Lora_400Regular.ttf);font-display:swap}
+.lumi-start[data-tab=stories] {
+ --library-license-inter:url('./libraryFonts/inter-OFL.txt');
+ --library-license-lora:url('./libraryFonts/lora-OFL.txt');
+ --gold:#ffda99;--muted:#b3b5c3;--cream:#fff8ee;--pad:20px;
+ height:min(100dvh,var(--tg-viewport-stable-height,100dvh));gap:0;
+ padding-inline:calc(max(env(safe-area-inset-left,0px),var(--tg-safe-area-inset-left,0px)) + var(--tg-content-safe-area-inset-left,0px)) calc(max(env(safe-area-inset-right,0px),var(--tg-safe-area-inset-right,0px)) + var(--tg-content-safe-area-inset-right,0px));
+ padding-bottom:var(--lumi-safe-bottom);background:#0d0e17;color:var(--cream);
+ font:14px/1.35 LibInter,system-ui,sans-serif;
+}
+.lumi-start[data-tab=stories] .lumi-start__hero-art{display:none}
+.lumi-start[data-tab=stories] .lumi-start__nav{border:0;border-top:1px solid #292a35;border-radius:0;background:#11121b;flex:0 0 70px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.lumi-start[data-tab=stories] .lumi-start__nav button{font-size:11px;gap:6px;overflow-wrap:anywhere;line-height:1.15}
+.lumi-start[data-tab=stories] .lumi-start__nav button.is-active{background:none;border-color:transparent;color:var(--gold)}
+.lumi-start[data-tab=stories] .lumi-start__nav svg {width:22px;height:22px}
+.lib {min-height:0;flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:0 var(--pad) 24px;scrollbar-width:none;scroll-padding-bottom:6px}
+.lib button {background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.lib button:disabled{opacity:.55;cursor:default}
+.lib svg{width:20px;height:20px;flex-shrink:0}
+.lib-a11y{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+.lib-head,.lib-title,.lib-filters,.lib-head button,.lib-kicker,.lib-resume{display:flex;align-items:center}
+.lib-head{height:54px;margin-right:-10px}
+.lib-head button{width:44px;height:44px;justify-content:center}
+.lib-head .lib-logo{margin-right:auto;gap:7px;letter-spacing:4px;font-size:15px;font-weight:700;color:var(--gold);width:auto}
+.lib-logo svg{width:24px;height:24px}
+.lib-head button[aria-pressed=true],.lib-save[aria-pressed=true]{color:var(--gold)}
+.lib button[aria-pressed=true] svg{fill:currentColor}
+.lib-title{justify-content:space-between;margin:1px 0 11px;gap:6px}
+.lib-title h1,.lib h2,.lib-lead .lib-name{margin:0;font:400 31px/1.2 LibLora,Georgia,serif;letter-spacing:-.03em;overflow-wrap:anywhere}
+.lib-title>span{font-size:13px;color:var(--muted);text-align:right}
+.lib input{border:1px solid #414350;background:#1a1b27;border-radius:13px;padding:8px 14px;min-height:44px;color:inherit;width:100%;margin-bottom:10px;font-size:16px}
+.lib input::placeholder{color:var(--muted)}
+.lib-filters{overflow-x:auto;gap:8px;scrollbar-width:none;margin-inline:calc(-1 * var(--pad));padding:0 var(--pad) 10px;scroll-padding-inline:var(--pad)}
+.lib-filters::-webkit-scrollbar,.lib::-webkit-scrollbar{display:none}
+.lib-filters button,.lib-empty button{font-size:13px;flex:none;position:relative;min-height:44px;padding:0 15px;isolation:isolate}
+.lib-filters button:before,.lib-empty button:before{content:'';position:absolute;inset:4px 0;z-index:-1;background:#1a1b27;border:1px solid #323340;border-radius:30px}
+.lib-filters button[aria-pressed=true],.lib-empty button{color:#281c0e;font-weight:700}
+.lib-filters button[aria-pressed=true]:before,.lib-empty button:before{background:var(--gold);border-color:transparent}
+.lib-empty{text-align:center;padding:24px 0;color:var(--muted)}
+.lib .lumi-bookshelf{background:none;border:0;box-shadow:none;padding:0;min-width:0;isolation:isolate}
+.lib .lumi-bookshelf:after{display:none}
+.lib .lumi-story-card{width:100%;display:flex;position:relative;flex-direction:column;align-items:flex-start;color:inherit;line-height:1.25;overflow-wrap:anywhere;min-width:0}
+.lib-art{display:block;width:100%;position:relative;overflow:hidden;background:#272532}
+.lib-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.lib-art:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 0 1px #ffffff18;border-radius:inherit;pointer-events:none}
+.lib .lumi-content-rating{margin:0;border:1px solid #ffffff50;background:#100f18a8;color:var(--cream);font:700 10px/1.25 LibInter,sans-serif;letter-spacing:0;border-radius:5px;padding:2px 4px;display:inline-flex;vertical-align:middle}
+.lib-art .lumi-content-rating{position:absolute;top:10px;left:10px}
+.lib .lib-save{position:absolute;right:2px;top:2px;width:44px;height:44px;display:grid;place-items:center;z-index:2;border-radius:50%}
+.lib-save svg{background:#12101dbd;width:30px;height:30px;border-radius:50%;padding:7px}
+.lib .lib-lead{border-radius:20px;overflow:hidden;background:#211f2b}
+.lib-lead .lumi-story-card{padding:16px 18px 70px;min-height:184px;justify-content:center;isolation:isolate}
+.lib-lead .lib-art{position:absolute;inset:0 0 0 37%;width:auto;z-index:-1}
+.lib-lead .lib-art img{object-position:50% 22%}
+.lib-lead .lib-art:after{background:linear-gradient(90deg,#211f2b 0%,#211f2bde 11%,#211f2b22 60%,transparent),linear-gradient(0deg,#08081277,transparent 58%);box-shadow:none}
+.lib-lead .lumi-story-card:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 0 1px #ffffff23;border-radius:20px;pointer-events:none}
+.lib-kicker{font-size:12px;color:var(--gold);gap:7px;font-weight:700}
+.lib-kicker svg,.lib-resume svg{width:16px;height:16px}
+.lib-lead .lib-name{font-size:clamp(23px,7vw,29px);line-height:1.1;margin:8px 0;max-width:70%;text-shadow:0 1px 4px #191624}
+.lib-lead .lumi-content-rating{margin-left:7px;font-weight:400;background:#211f2b66}
+.lib-meta{display:block;max-width:100%;font-size:12px;line-height:1.4;color:var(--muted)}
+.lib-lead .lib-meta{font-size:13px;color:#e3dee4;max-width:72%;text-shadow:0 1px 3px #111}
+.lib-progress{width:144px;max-width:55%;height:3px;border-radius:4px;background:#ffffff30;margin-top:12px;overflow:hidden}
+.lib-progress span{display:block;background:var(--gold);height:100%;border-radius:inherit}
+.lib .lib-resume{position:absolute;bottom:15px;left:18px;gap:8px;justify-content:center;color:#251b0e;font-size:13px;font-weight:700;border-radius:11px;background:var(--gold);min-height:44px;padding:0 17px}
+.lib .lib-resume:focus-visible,.lib-filters [aria-pressed=true]:focus-visible{outline-color:#291b12}
+.lib h2{font-size:21px;margin:17px 0 13px}
+.lib-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 13px}
+.lib-tile .lib-art{aspect-ratio:1.55;border-radius:15px}
+.lib-tile .lib-name{font-weight:700;font-size:15px;letter-spacing:-.025em;margin:7px 0 3px;max-width:100%}
+.lib-tile[data-shelf-id=last-online] img{object-position:50% 33%}
+.lib-tile[data-shelf-id=house-of-black-roses] img{object-position:50% 43%}
+.lib-tile[data-shelf-id=midnight-pulse] img,.lib-tile[data-shelf-id=memory-for-two] img{object-position:50% 22%}
+@media (max-width:370px){
+ .lumi-start[data-tab=stories]{--pad:14px}
+ .lib-title h1{font-size:28px}.lib-head{height:48px}
+ .lib-lead .lumi-story-card{padding:15px 13px 72px}
+ .lib-lead .lib-art{left:41%}.lib .lib-resume{left:13px}
+ .lib-tile .lib-name{font-size:13px}.lib-meta{font-size:11px}
+ .lib-lead .lib-meta{font-size:12px}
+ .lib-grid{column-gap:11px}.lib-tile .lib-art{aspect-ratio:1.35}
+ :lang(de) .lumi-start[data-tab=stories] .lumi-start__nav button{font-size:10px;letter-spacing:-.03em}
+}
+/* One chapter selector, backed by the existing signed menus and their paywalls. */
+.lumi-season[data-story-id] {
+ --season-accent:#ffda99;--season-pad:20px;max-width:520px;margin-inline:auto;
+ font-family:LibInter,system-ui,sans-serif;background:#161620;
+}
+.lumi-season[data-story-id] .lumi-season__topbar{padding:9px var(--season-pad) 6px}
+.lumi-season__topbar .lib-close{width:44px;height:44px;display:grid;place-items:center;cursor:pointer;background:#100f19a8;color:#fff8ee;border-radius:50%;border:1px solid #ffffff20}
+.lumi-season[data-story-id] .lumi-season__hero {padding:4px var(--season-pad) 0}
+.lumi-season[data-story-id] .lumi-season-tabs{gap:4px;background:#242431;border-radius:13px;padding:4px;margin:0 0 14px}
+.lumi-season[data-story-id] .lumi-season-tabs button{font:400 14px LibInter,system-ui,sans-serif;background:none;color:#c3c2cf;border-radius:9px;border:none;padding:3px 6px}
+.lumi-season[data-story-id] .lumi-season-tabs button[aria-pressed=true]{background:#41414f;color:#fff8ec;font-weight:700}
+.lumi-season[data-story-id] .lumi-season__play {background:var(--season-accent);color:#251b0e;font-size:15px;box-shadow:none}
+.lumi-season[data-story-id] .lumi-season__hero h1{font-family:LibLora,Georgia,serif;letter-spacing:-.03em}
+.lumi-season[data-story-id] .lumi-season__feature {border-radius:16px;background:#222230;box-shadow:none}
+.lumi-season[data-story-id] .lumi-episodes{padding:19px var(--season-pad) 6px;gap:3px}
+.lumi-season[data-story-id] .lumi-episodes h2{font:400 22px LibLora,Georgia,serif}
+.lumi-season[data-story-id] .lumi-episode{background:none;border:0;border-radius:0;padding:12px 0;gap:10px}
+.lumi-season[data-story-id] .lumi-episode[data-art=yes]{grid-template-columns:58px minmax(0,1fr) 18px}
+.lumi-season[data-story-id] .lumi-episode strong{font:700 14px/1.29 LibInter,system-ui,sans-serif;color:#fff8ee;letter-spacing:-.02em;overflow-wrap:anywhere}
+.lumi-season[data-story-id] .lumi-episodes>.lumi-episode,
+.lumi-season[data-story-id] .lumi-episodes>.lumi-episode-pair{border-bottom:1px solid #30303e}
+.lumi-season[data-story-id] .lumi-episode-pair{align-items:center;gap:7px;grid-template-columns:minmax(0,1fr) minmax(64px,23%)}
+.lumi-season[data-story-id] .lumi-episode-pair .lumi-reread-action{border:1px solid #ffffff27;border-radius:12px;padding:4px;line-height:1.26;min-height:44px;font-size:11px;overflow-wrap:anywhere;background:#222230;color:var(--season-accent)}
+.lumi-season[data-story-id] .lumi-episode[data-state=completed] small{color:#bab9c6}
+.lumi-season[data-story-id] .lumi-episode--locked{opacity:.80}
+.lib-mini{display:block;width:100%;height:66px}
+.lib-mini img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:9px}
+.lib-chapter{display:block;font-size:11px;line-height:1.35;color:#bab9c6;margin-bottom:4px}
+.lumi-season.lumi-season2[data-story-id] .lumi-season__hero{display:flex;flex-direction:column;padding-top:0}
+.lumi-season.lumi-season2 .lumi-season__feature{order:-3;display:flex;flex-direction:column;align-items:stretch;gap:0;isolation:isolate;border:0;margin-inline:calc(-1 * var(--season-pad));padding:0;background:#161620;position:relative}
+.lumi-season.lumi-season2 .lumi-season__feature .lumi-season__cover{width:100%;height:clamp(170px,29vh,275px);object-position:50% 22%;border-radius:0;box-shadow:none;border:0;mask-image:linear-gradient(to bottom,#000 38%,transparent 100%)}
+.lumi-season.lumi-season2 .lumi-season__identity{padding-inline:var(--season-pad);margin-top:-76px;z-index:1;text-shadow:0 1px 5px #000}
+.lumi-season.lumi-season2 .lumi-season__identity h1{font-size:clamp(25px,7vw,32px)}
+.lumi-season.lumi-season2 .lumi-season__identity .lumi-eyebrow{display:none}
+.lumi-season.lumi-season2 .lumi-season__identity .lumi-season__genre{font-size:14px;color:#fff8ee;margin-bottom:5px}
+.lumi-season.lumi-season2 .lumi-season__hero .lumi-season__description{font-size:12px;line-height:1.4;margin:8px 0 12px;color:#b8b8c5;order:-2}
+.lumi-season.lumi-season2 .lumi-season__play{order:-1}
+.lumi-season.lumi-season2 .lumi-season-tabs{margin:16px 0 0}
+.lumi-season.lumi-season2 .lumi-episodes{padding-top:12px}
+@media (max-width:370px){
+ .lumi-season[data-story-id]{--season-pad:13px}
+ .lumi-season[data-story-id] .lumi-episode[data-art=yes]{grid-template-columns:43px minmax(0,1fr) 16px;gap:6px}
+ .lumi-season[data-story-id] .lumi-episode strong{font-size:13px}
+ .lumi-season .lib-mini{height:56px}
+ .lumi-season.lumi-season2 .lumi-season__identity{margin-top:-58px}
+ .lumi-season[data-story-id] .lumi-season__topbar{padding-block:5px}
+}
+.lumi-start[data-tab=stories] .lumi-start__nav{flex:0 0 70px;height:70px;min-height:70px}
+.lumi-start[data-tab=stories] .lumi-start__nav:lang(de){grid-template-columns:1fr 1.16fr .77fr 1.22fr}

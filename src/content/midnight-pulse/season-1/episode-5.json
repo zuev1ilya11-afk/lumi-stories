@@ -1,0 +1,3652 @@
+{
+  "id": "midnight-pulse-s1-e5",
+  "title": "Последний рассвет",
+  "startSceneId": "e5_01",
+  "requiredSceneIds": [
+    "e5_01",
+    "e5_02",
+    "e5_03",
+    "e5_04",
+    "e5_05",
+    "e5_06",
+    "e5_07",
+    "e5_08",
+    "e5_09",
+    "e5_10",
+    "e5_11",
+    "e5_12",
+    "e5_13",
+    "e5_14",
+    "e5_15",
+    "e5_16",
+    "e5_17",
+    "e5_18",
+    "e5_19",
+    "e5_20",
+    "e5_21",
+    "e5_22",
+    "e5_23",
+    "e5_24"
+  ],
+  "scenes": [
+    {
+      "id": "e5_01",
+      "kind": "narrative",
+      "text": "Луч над крышей касается мокрой трубы. Капля становится золотой, но не падает. Лея смотрит на телефон: 05:12.\n\nНа белом билете мигает «Обе?». Два поля имени, одна кнопка объединения. Если согласиться, одна история исчезнет из реестра.\n\nНика отходит от края крыши к двум Леям. Серебряная половинка звезды снова на её запястье.\n\nДругая Лея: Я больше не хочу отдавать имя. Даже если не помню, где живу.\n\nЛея: И не отдашь. Давай найдём выход для обеих.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Крыши · 05:12",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Луч над крышей касается мокрой трубы. Капля становится золотой, но не падает. Лея смотрит на телефон: 05:12.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-01-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На белом билете мигает «Обе?». Два поля имени, одна кнопка объединения. Если согласиться, одна история исчезнет из реестра.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-01-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника отходит от края крыши к двум Леям. Серебряная половинка звезды снова на её запястье.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-01-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Другая Лея",
+          "text": "Я больше не хочу отдавать имя. Даже если не помню, где живу.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-01-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "И не отдашь. Давай найдём выход для обеих.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-01-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_02"
+    },
+    {
+      "id": "e5_02",
+      "kind": "narrative",
+      "text": "Скрытая линия на карте приводит к верхней кассе. Они сверяют, каким путём пришли сюда: доказательство настоящего выхода понадобится у последней двери.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Крыши · 05:12",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Скрытая линия на карте приводит к верхней кассе. Они сверяют, каким путём пришли сюда: доказательство настоящего выхода понадобится у последней двери.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-02-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_02_cash",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-route",
+              "value": "stage"
+            }
+          ],
+          "nextSceneId": "e5_02_stage"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-route",
+              "value": "stairs"
+            }
+          ],
+          "nextSceneId": "e5_02_stairs"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-route",
+              "value": "cash"
+            }
+          ],
+          "nextSceneId": "e5_02_cash"
+        }
+      ]
+    },
+    {
+      "id": "e5_02_stage",
+      "kind": "narrative",
+      "text": "Мара открывает сохранённую отметку: «Выход по паузе, не по договору». Ника показывает на карте тот освещённый технический проход, через который они поднялись сюда.\n\nНоэль молчит. Никто не заставляет его петь, чтобы дверь осталась открытой.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Крыши · 05:12",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара открывает сохранённую отметку: «Выход по паузе, не по договору». Ника показывает на карте тот освещённый технический проход, через который они поднялись сюда.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-02-stage-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ноэль молчит. Никто не заставляет его петь, чтобы дверь осталась открытой.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-02-stage-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_03"
+    },
+    {
+      "id": "e5_02_stairs",
+      "kind": "narrative",
+      "text": "Мара показывает на карте место наклейки-стрелки, оставленной на лестнице. Пикси садится рядом с пластиной. Семь ступеней вывели их к металлической двери, за которой пахло мокрым асфальтом.\n\nЛея проверяет карту: настоящий двор, не отражение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Крыши · 05:12",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара показывает на карте место наклейки-стрелки, оставленной на лестнице. Пикси садится рядом с пластиной. Семь ступеней вывели их к металлической двери, за которой пахло мокрым асфальтом.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-9-85e99cc61457.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея проверяет карту: настоящий двор, не отражение.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-02-stairs-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_03"
+    },
+    {
+      "id": "e5_02_cash",
+      "kind": "narrative",
+      "text": "Ноэль показывает отметку «Выход без дополнительной платы» и стрелку у порога. Гости уже собрались внизу; путь не должен зависеть от нового имени.\n\nНика проверяет на карте, где заканчивается клубная рамка.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Крыши · 05:12",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ноэль показывает отметку «Выход без дополнительной платы» и стрелку у порога. Гости уже собрались внизу; путь не должен зависеть от нового имени.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-02-cash-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника проверяет на карте, где заканчивается клубная рамка.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-02-cash-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_03"
+    },
+    {
+      "id": "e5_03",
+      "kind": "narrative",
+      "text": "Из щели в верхней кассе слышится дыхание. Лея подносит лампу. Под стеклом десятки тёплых плёнок; одна надорвана.\n\nНа маленьком экране идёт фрагмент: человек стоял у двери, хотел увидеть солнце и снова попал в зал. Звук оборвался на вдохе.\n\nМара: Это не новый гость. Это отрывок удержанного утра. Они оставляли снимок момента в каждой записи.\n\nЛея не узнаёт лица. Это чужой материал, не доказательство того, кто создал клуб. Пикси перестаёт царапать стекло, когда она гасит воспроизведение.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Из щели в верхней кассе слышится дыхание. Лея подносит лампу. Под стеклом десятки тёплых плёнок; одна надорвана.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-13-a23f1375c9bf.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На маленьком экране идёт фрагмент: человек стоял у двери, хотел увидеть солнце и снова попал в зал. Звук оборвался на вдохе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-upper-cashier-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "Это не новый гость. Это отрывок удержанного утра. Они оставляли снимок момента в каждой записи.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-upper-cashier-2-v3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея не узнаёт лица. Это чужой материал, не доказательство того, кто создал клуб. Пикси перестаёт царапать стекло, когда она гасит воспроизведение.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-upper-cashier-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_04"
+    },
+    {
+      "id": "e5_04",
+      "kind": "narrative",
+      "text": "Они открывают перечень доказательств, с которыми начинали спор внизу. Старый спор нельзя подменить новым.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Они открывают перечень доказательств, с которыми начинали спор внизу. Старый спор нельзя подменить новым.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-04-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_04_dispute",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-strategy",
+              "value": "dispute"
+            }
+          ],
+          "nextSceneId": "e5_04_dispute"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-strategy",
+              "value": "inventory"
+            }
+          ],
+          "nextSceneId": "e5_04_inventory"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-strategy",
+              "value": "guests"
+            }
+          ],
+          "nextSceneId": "e5_04_guests"
+        }
+      ]
+    },
+    {
+      "id": "e5_04_dispute",
+      "kind": "narrative",
+      "text": "Лея кладёт запись оспоренной цены на стойку. Кассир пытался закрыть окошко, но спор зарегистрирован.\n\nЛея: Мы начали с цены. Сначала покажите, какое обязательство ещё действует.\n\nВместо подписи касса выдаёт перечень удержаний.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея кладёт запись оспоренной цены на стойку. Кассир пытался закрыть окошко, но спор зарегистрирован.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-04-dispute-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Мы начали с цены. Сначала покажите, какое обязательство ещё действует.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-04-dispute-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Вместо подписи касса выдаёт перечень удержаний.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-04-dispute-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_05"
+    },
+    {
+      "id": "e5_04_inventory",
+      "kind": "narrative",
+      "text": "Мара сверяет ведомость вскрытой кассы с новой витриной. У каждой плёнки свой номер, у надорванной — отметка повреждения.\n\nНика прикрывает ладонью блик на стекле. Теперь видны отдельные строки, а не одна сумма.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара сверяет ведомость вскрытой кассы с новой витриной. У каждой плёнки свой номер, у надорванной — отметка повреждения.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-04-inventory-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника прикрывает ладонью блик на стекле. Теперь видны отдельные строки, а не одна сумма.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-04-inventory-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_05"
+    },
+    {
+      "id": "e5_04_guests",
+      "kind": "narrative",
+      "text": "Гости, которых позвали у реестра, остаются в видимом проходе. Один держит свой билет, другой не хочет подходить к кассе.\n\nЛея просит никого не называть чужим именем. У каждого будет собственное решение о выходе.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Гости, которых позвали у реестра, остаются в видимом проходе. Один держит свой билет, другой не хочет подходить к кассе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-04-guests-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея просит никого не называть чужим именем. У каждого будет собственное решение о выходе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-04-guests-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_05"
+    },
+    {
+      "id": "e5_05",
+      "kind": "narrative",
+      "text": "Кассир поднимает бумажную полоску вместо лица. На ней появляются чернила: «Сохранить один оригинал».\n\nКассир: Если оставить два экземпляра, будут два долга.\n\nЛея: Вы уже приняли две отдельные записи. Никино желание получено, цена оспорена. Смены прекращены. Мы не открываем новое желание.\n\nНика кладёт поочерёдно на стойку собственный билет и квитанцию о споре, не отдавая серебряный браслет.\n\nКассир тянется к кнопке. Пикси становится между ручкой и краем книги. Его подвеска светится, но кнопку за других он не нажимает.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Кассир поднимает бумажную полоску вместо лица. На ней появляются чернила: «Сохранить один оригинал».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-05-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Кассир",
+          "text": "Если оставить два экземпляра, будут два долга.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-05-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Вы уже приняли две отдельные записи. Никино желание получено, цена оспорена. Смены прекращены. Мы не открываем новое желание.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-05-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника кладёт поочерёдно на стойку собственный билет и квитанцию о споре, не отдавая серебряный браслет.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-05-3-429f68e59c25.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кассир тянется к кнопке. Пикси становится между ручкой и краем книги. Его подвеска светится, но кнопку за других он не нажимает.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-29-4304314db9b0.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_06"
+    },
+    {
+      "id": "e5_06",
+      "kind": "narrative",
+      "text": "В реестре видна прежняя работа с двумя историями, которую они сделали в переговорной.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В реестре видна прежняя работа с двумя историями, которую они сделали в переговорной.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-06-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_06_separate",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-double",
+              "value": "separate"
+            }
+          ],
+          "nextSceneId": "e5_06_separate"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-double",
+              "value": "memory"
+            }
+          ],
+          "nextSceneId": "e5_06_memory"
+        }
+      ]
+    },
+    {
+      "id": "e5_06_separate",
+      "kind": "narrative",
+      "text": "Лея сверяет поля раздельной регистрации: «вход по приглашению» и «ранее удержанный повтор».\n\nДругая Лея: Я не буду ставить подпись, что мы одна запись.\n\nКассир печатает два номера. Ни одно поле не имеет права удалить другое.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея сверяет поля раздельной регистрации: «вход по приглашению» и «ранее удержанный повтор».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-06-separate-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Другая Лея",
+          "text": "Я не буду ставить подпись, что мы одна запись.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-06-separate-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кассир печатает два номера. Ни одно поле не имеет права удалить другое.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-33-06c45779daf0.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_07"
+    },
+    {
+      "id": "e5_06_memory",
+      "kind": "narrative",
+      "text": "Они показывают зарегистрированные отличия записей, которые уже предъявляли как доказательство двух историй.\n\nДругая Лея не пересказывает подробности вслух. Она сама подтверждает, что разные прожитые моменты принадлежат разным жизням.\n\nКассир печатает два отдельных номера.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Они показывают зарегистрированные отличия записей, которые уже предъявляли как доказательство двух историй.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-06-memory-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Другая Лея не пересказывает подробности вслух. Она сама подтверждает, что разные прожитые моменты принадлежат разным жизням.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-06-memory-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кассир печатает два отдельных номера.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-33-06c45779daf0.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_07"
+    },
+    {
+      "id": "e5_07",
+      "kind": "narrative",
+      "text": "Мара включает пустой канал без голоса. На панели отдельные записи смены и выступления. Обе прекратились, но их прежние рассветы ещё лежат в кассе.\n\nНоэль: Я не должен петь, чтобы доказать, что голос мой.\n\nМара: И я не должна доиграть ночь, которую не выбирала.\n\nНа стекле впервые одновременно отражаются оба лица. Лея поворачивает лампу: никакой монтажной подмены. Они стоят перед ней.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара включает пустой канал без голоса. На панели отдельные записи смены и выступления. Обе прекратились, но их прежние рассветы ещё лежат в кассе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-07-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ноэль",
+          "text": "Я не должен петь, чтобы доказать, что голос мой.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-07-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "И я не должна доиграть ночь, которую не выбирала.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-07-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На стекле впервые одновременно отражаются оба лица. Лея поворачивает лампу: никакой монтажной подмены. Они стоят перед ней.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-07-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_08"
+    },
+    {
+      "id": "e5_08",
+      "kind": "narrative",
+      "text": "Нужно проверить, какое доказательство освобождения сотрудников было первым, и не потерять второе.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Нужно проверить, какое доказательство освобождения сотрудников было первым, и не потерять второе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-08-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_08_both",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-workers",
+              "value": "mara"
+            }
+          ],
+          "nextSceneId": "e5_08_mara"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-workers",
+              "value": "noel"
+            }
+          ],
+          "nextSceneId": "e5_08_noel"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e4-workers",
+              "value": "both"
+            }
+          ],
+          "nextSceneId": "e5_08_both"
+        }
+      ]
+    },
+    {
+      "id": "e5_08_mara",
+      "kind": "narrative",
+      "text": "Мара показывает запись завершённой принятой смены и отдельное подтверждение Ноэля об отзыве подмены голоса.\n\nОни лежат рядом, но на разных листах.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара показывает запись завершённой принятой смены и отдельное подтверждение Ноэля об отзыве подмены голоса.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-08-mara-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Они лежат рядом, но на разных листах.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-08-mara-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_09"
+    },
+    {
+      "id": "e5_08_noel",
+      "kind": "narrative",
+      "text": "Ноэль показывает свою запись отказа от подменённого продления. Рядом — отдельная завершённая смена Мары.\n\nКассир не может приклеить одну подпись к другой.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ноэль показывает свою запись отказа от подменённого продления. Рядом — отдельная завершённая смена Мары.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-08-noel-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кассир не может приклеить одну подпись к другой.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-08-noel-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_09"
+    },
+    {
+      "id": "e5_08_both",
+      "kind": "narrative",
+      "text": "На панели всё ещё две отдельные строки отзыва. Мара и Ноэль сверяют каждую сами.\n\nНичья подпись не становится разрешением за другого.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На панели всё ещё две отдельные строки отзыва. Мара и Ноэль сверяют каждую сами.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-08-both-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ничья подпись не становится разрешением за другого.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-08-both-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_09"
+    },
+    {
+      "id": "e5_09",
+      "kind": "narrative",
+      "text": "Они переносят лампу на край смотровой площадки. Здесь видно, что плёнки лежат по номерам, а не по именам.\n\nМара находит на карте старое правило: свидетельство принимается без цены. Пикси прижимает бирку к его эмблеме.\n\nКассир не может зачеркнуть строку: «Для выхода — добровольное свидетельство, собственный голос, настоящий порог». Это правило они уже проверяли в нижнем реестре.\n\nЛея: Значит, не надо покупать утра. Нужно прекратить то, что их удерживает.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Они переносят лампу на край смотровой площадки. Здесь видно, что плёнки лежат по номерам, а не по именам.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-09-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мара находит на карте старое правило: свидетельство принимается без цены. Пикси прижимает бирку к его эмблеме.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-49-fd45c8805672.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кассир не может зачеркнуть строку: «Для выхода — добровольное свидетельство, собственный голос, настоящий порог». Это правило они уже проверяли в нижнем реестре.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-09-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Значит, не надо покупать утра. Нужно прекратить то, что их удерживает.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-09-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_10"
+    },
+    {
+      "id": "e5_10",
+      "kind": "narrative",
+      "text": "Лея достаёт запись, выбранную в фонотеке. Мара не открывает другие катушки. Одну можно предъявить как конкретное доказательство подмены.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея достаёт запись, выбранную в фонотеке. Мара не открывает другие катушки. Одну можно предъявить как конкретное доказательство подмены.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_10_nika",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e3-proof",
+              "value": "nika"
+            }
+          ],
+          "nextSceneId": "e5_10_nika"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e3-proof",
+              "value": "leya"
+            }
+          ],
+          "nextSceneId": "e5_10_leya"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e3-proof",
+              "value": "splice"
+            }
+          ],
+          "nextSceneId": "e5_10_splice"
+        }
+      ]
+    },
+    {
+      "id": "e5_10_nika",
+      "kind": "narrative",
+      "text": "Звучит только разрешённый отрезок Ники: её желание и пауза там, где цена должна быть подтверждена отдельно.\n\nНика: Я не выбирала исчезновение. Вот мои слова, а вот то, чего я не сказала.\n\nМара выключает дорожку.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Звучит только разрешённый отрезок Ники: её желание и пауза там, где цена должна быть подтверждена отдельно.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-nika-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Я не выбирала исчезновение. Вот мои слова, а вот то, чего я не сказала.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-nika-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мара выключает дорожку.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-nika-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_11"
+    },
+    {
+      "id": "e5_10_leya",
+      "kind": "narrative",
+      "text": "Другая Лея слушает только сохранённый первый голос и отметку о повторе. Её нынешний голос звучит уже рядом, без динамика.\n\nДругая Лея: Я звоню себе не для того, чтобы ещё раз отдать жизнь. Я хотела, чтобы кто-то услышал.\n\nКассир отмечает различие источников.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Другая Лея слушает только сохранённый первый голос и отметку о повторе. Её нынешний голос звучит уже рядом, без динамика.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-leya-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Другая Лея",
+          "text": "Я звоню себе не для того, чтобы ещё раз отдать жизнь. Я хотела, чтобы кто-то услышал.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-leya-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кассир отмечает различие источников.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-leya-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_11"
+    },
+    {
+      "id": "e5_10_splice",
+      "kind": "narrative",
+      "text": "Мара показывает место общей склейки согласий и голоса Ноэля. Не воспроизводит другие личные записи.\n\nНоэль: Там, где я замолчал, включили мой голос. Это не мой ответ.\n\nСистема отмечает ошибочную связку.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара показывает место общей склейки согласий и голоса Ноэля. Не воспроизводит другие личные записи.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-splice-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ноэль",
+          "text": "Там, где я замолчал, включили мой голос. Это не мой ответ.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-splice-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Система отмечает ошибочную связку.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-10-splice-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_11"
+    },
+    {
+      "id": "e5_11",
+      "kind": "narrative",
+      "text": "На панели появляются два действия: «Снять удержание» и «Восстановить содержимое». Лея читает каждое слово отдельно.\n\nНадорванная плёнка не станет целой оттого, что их выпустят. Но ни одна повреждённая запись не должна удерживать человека в клубе.\n\nДругая Лея: Если мой прошлый день потерян, я всё равно могу выйти?\n\nЛея: Да. Нельзя заставить тебя оставаться ради ремонта того, что они сломали.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На панели появляются два действия: «Снять удержание» и «Восстановить содержимое». Лея читает каждое слово отдельно.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-11-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Надорванная плёнка не станет целой оттого, что их выпустят. Но ни одна повреждённая запись не должна удерживать человека в клубе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-11-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Другая Лея",
+          "text": "Если мой прошлый день потерян, я всё равно могу выйти?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-11-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Да. Нельзя заставить тебя оставаться ради ремонта того, что они сломали.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-11-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_12"
+    },
+    {
+      "id": "e5_12",
+      "kind": "narrative",
+      "text": "Что сделать с найденными чужими удержанными рассветами?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Что сделать с найденными чужими удержанными рассветами?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-12-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e5_12-owner",
+          "text": "Запросить прекращение удержаний и оставить возврат каждому владельцу",
+          "nextSceneId": "e5_12_owner",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-dawns",
+              "value": "owner"
+            }
+          ]
+        },
+        {
+          "id": "e5_12-inventory",
+          "text": "Сохранить номера и отметки повреждения для дальнейшего возврата",
+          "nextSceneId": "e5_12_inventory",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-dawns",
+              "value": "inventory"
+            }
+          ]
+        },
+        {
+          "id": "e5_12-exit",
+          "text": "Сначала открыть свободный выход, не раскрывая чужих воспоминаний",
+          "nextSceneId": "e5_12_exit",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-dawns",
+              "value": "exit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5_12_owner",
+      "kind": "narrative",
+      "text": "Мара добавляет к реестру правило: выдача плёнки только по желанию её владельца. Ника ставит палец на свой номер, но не открывает соседние строки.\n\nКассир печатает подтверждение снятия удержания по зарегистрированным спорным записям. Владельцам не нужно брать новую цену.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара добавляет к реестру правило: выдача плёнки только по желанию её владельца. Ника ставит палец на свой номер, но не открывает соседние строки.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-12-owner-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кассир печатает подтверждение снятия удержания по зарегистрированным спорным записям. Владельцам не нужно брать новую цену.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-12-owner-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_13"
+    },
+    {
+      "id": "e5_12_inventory",
+      "kind": "narrative",
+      "text": "Лея записывает номера и состояние плёнок, не разворачивая их содержимое. Одно повреждение отмечает отдельно.\n\nПикси направляет гостей к считывателю собственных билетов. Сохранённый перечень позволит проверить, какой рассвет ещё не возвращён.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея записывает номера и состояние плёнок, не разворачивая их содержимое. Одно повреждение отмечает отдельно.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-12-inventory-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Пикси направляет гостей к считывателю собственных билетов. Сохранённый перечень позволит проверить, какой рассвет ещё не возвращён.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-70-5a0234305fea.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_13"
+    },
+    {
+      "id": "e5_12_exit",
+      "kind": "narrative",
+      "text": "Лея просит выключить воспроизведение всех чужих плёнок. Мара оставляет кассу на хранении с видимым списком номеров, без имён.\n\nНа карте открывается свободный проход для тех, кто хочет уйти сейчас. Никто не должен задержаться, пока готовится выдача.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Смотровая площадка",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея просит выключить воспроизведение всех чужих плёнок. Мара оставляет кассу на хранении с видимым списком номеров, без имён.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-12-exit-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На карте открывается свободный проход для тех, кто хочет уйти сейчас. Никто не должен задержаться, пока готовится выдача.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-12-exit-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_13"
+    },
+    {
+      "id": "e5_13",
+      "kind": "narrative",
+      "text": "Кассир тянется к белому билету Леи. На бумаге два имени и строка «Объединить». Он поднимает её над кассой.\n\nДругая Лея отступает на шаг. Ника подходит рядом и остаётся на расстоянии, чтобы она сама могла двинуться.\n\nКассир: Вам не понадобится память, которую вы не можете разделить.\n\nДругая Лея: Я не обязана делиться, чтобы существовать.\n\nОна сама укладывает свой отдельный номер на стойку. Первая Лея кладёт второй рядом. Не друг поверх друга.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Кассир тянется к белому билету Леи. На бумаге два имени и строка «Объединить». Он поднимает её над кассой.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-13-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Другая Лея отступает на шаг. Ника подходит рядом и остаётся на расстоянии, чтобы она сама могла двинуться.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-13-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Кассир",
+          "text": "Вам не понадобится память, которую вы не можете разделить.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-13-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Другая Лея",
+          "text": "Я не обязана делиться, чтобы существовать.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-13-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она сама укладывает свой отдельный номер на стойку. Первая Лея кладёт второй рядом. Не друг поверх друга.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-13-4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_14"
+    },
+    {
+      "id": "e5_14",
+      "kind": "narrative",
+      "text": "Как они подтвердят две независимые истории без нового договора?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Как они подтвердят две независимые истории без нового договора?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-13-4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e5_14-voice",
+          "text": "Попросить каждую Лею сказать собственный отказ отдельно",
+          "nextSceneId": "e5_14_voice",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-proof",
+              "value": "voice"
+            }
+          ]
+        },
+        {
+          "id": "e5_14-witness",
+          "text": "Оформить два отдельных свидетельства, не называя нового имени",
+          "nextSceneId": "e5_14_witness",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-proof",
+              "value": "witness"
+            }
+          ]
+        },
+        {
+          "id": "e5_14-ledger",
+          "text": "Сверить изначальные отдельные номера и зарегистрированные границы",
+          "nextSceneId": "e5_14_ledger",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-proof",
+              "value": "ledger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5_14_voice",
+      "kind": "narrative",
+      "text": "Лея: Я не согласна объединять записи.\n\nДругая Лея: И я не согласна.\n\nМара отключает звукозапись клубного микрофона; в реестре остаются два самостоятельных ответа.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Лея",
+          "text": "Я не согласна объединять записи.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-14-voice-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Другая Лея",
+          "text": "И я не согласна.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-14-voice-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мара отключает звукозапись клубного микрофона; в реестре остаются два самостоятельных ответа.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-14-voice-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_15"
+    },
+    {
+      "id": "e5_14_witness",
+      "kind": "narrative",
+      "text": "Пикси садится на печать старого свидетеля. Ника подтверждает, что перед ней два человека и никто не давал согласия за другого.\n\nОбе Леи подтверждают свои отдельные заявления; Ника не подписывает их вместо них.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Пикси садится на печать старого свидетеля. Ника подтверждает, что перед ней два человека и никто не давал согласия за другого.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-82-a50577e170d6.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Обе Леи подтверждают свои отдельные заявления; Ника не подписывает их вместо них.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-14-witness-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_15"
+    },
+    {
+      "id": "e5_14_ledger",
+      "kind": "narrative",
+      "text": "Мара выводит два номера и разные отметки входа. Лея проверяет свою, другая Лея — свою.\n\nОбе оставляют отказ от объединения рядом с собственными номерами. Им не нужно выбирать новое имя для открытия двери.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара выводит два номера и разные отметки входа. Лея проверяет свою, другая Лея — свою.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-14-ledger-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Обе оставляют отказ от объединения рядом с собственными номерами. Им не нужно выбирать новое имя для открытия двери.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-14-ledger-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_15"
+    },
+    {
+      "id": "e5_15",
+      "kind": "narrative",
+      "text": "Свет у кассы становится белым. В строке объединения появляется: «Два отказа приняты. Общая операция невозможна». Чернила не могут соединить их в одну подпись.\n\nНа панели загорается: «Настоящий выход подтверждён». Над дверью гаснет замок. В отдельной строке ещё пульсируют номера удержанных моментов.\n\nКассир: Тогда у вас не останется нашего рассвета.\n\nНика: Нам нужен свой.\n\nСтворка кассы раскрывается над сохранёнными плёнками. На панели два независимых ряда: свободный выход и незавершённые записи. На дверце блестит белая летучая мышь.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Свет у кассы становится белым. В строке объединения появляется: «Два отказа приняты. Общая операция невозможна». Чернила не могут соединить их в одну подпись.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-15-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На панели загорается: «Настоящий выход подтверждён». Над дверью гаснет замок. В отдельной строке ещё пульсируют номера удержанных моментов.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-15-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Кассир",
+          "text": "Тогда у вас не останется нашего рассвета.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-15-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Нам нужен свой.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-15-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Створка кассы раскрывается над сохранёнными плёнками. На панели два независимых ряда: свободный выход и незавершённые записи. На дверце блестит белая летучая мышь.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-15-4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_resolution_choice"
+    },
+    {
+      "id": "e5_resolution_choice",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника смотрит на свою плёнку. В тусклом окошке повторяется её шаг к выходу; свет за порогом останавливается на одном и том же мгновении. Ника уже может уйти, но внутри неё этот рассвет ещё не закончился.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-choice-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Можно разомкнуть всё — погаснут все привязки, часть повреждённых рассветов исчезнет навсегда. Можно переписать правила — оставить людям право самим завершать свои записи. Есть и третий путь: закончить один повреждённый рассвет сейчас, не уничтожая остаток архива.",
+          "speaker": "Мара",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-choice-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Выход открыт. До чего бы мы ни дошли, он таким останется.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-choice-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e5_resolution-destroy",
+          "text": "Разомкнуть механизм и уничтожить клуб",
+          "nextSceneId": "e5_destroy_action",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-resolution",
+              "value": "destroy"
+            },
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-resolution-intent",
+              "value": "destroy"
+            }
+          ]
+        },
+        {
+          "id": "e5_resolution-contract",
+          "text": "Оставить только новые честные правила",
+          "nextSceneId": "e5_contract_terms",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-resolution",
+              "value": "contract"
+            },
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-resolution-intent",
+              "value": "contract"
+            }
+          ]
+        },
+        {
+          "id": "e5_resolution-sacrifice",
+          "text": "Узнать цену освобождения последней привязки Ники",
+          "nextSceneId": "e5_sacrifice_offer",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-resolution-intent",
+              "value": "sacrifice"
+            }
+          ]
+        }
+      ],
+      "text": "Ника смотрит на свою плёнку. В тусклом окошке повторяется её шаг к выходу; свет за порогом останавливается на одном и том же мгновении. Ника уже может уйти, но внутри неё этот рассвет ещё не закончился.\n\nМара: Можно разомкнуть всё — погаснут все привязки, часть повреждённых рассветов исчезнет навсегда. Можно переписать правила — оставить людям право самим завершать свои записи. Есть и третий путь: закончить один повреждённый рассвет сейчас, не уничтожая остаток архива.\n\nНоэль: Выход открыт. До чего бы мы ни дошли, он таким останется."
+    },
+    {
+      "id": "e5_destroy_action",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея обводит пальцем на схеме цепочку продлений. Мара нажимает кнопку размыкания пустого канала. Ноэль отсоединяет собственный микрофон от старой стойки. В тишине слышно, как уменьшается гул кассы.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-destroy-action-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Кассир прикрывает ладонью журнал, будто можно удержать весь зал одной рукой. Другая Лея подвигает к нему обе записи. Чернила вокруг имён рассыпаются, две подписи остаются раздельными.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-95-25a9c0301924.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Никого не оставляем внутри.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-destroy-action-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_destroy_result",
+      "text": "Лея обводит пальцем на схеме цепочку продлений. Мара нажимает кнопку размыкания пустого канала. Ноэль отсоединяет собственный микрофон от старой стойки. В тишине слышно, как уменьшается гул кассы.\n\nКассир прикрывает ладонью журнал, будто можно удержать весь зал одной рукой. Другая Лея подвигает к нему обе записи. Чернила вокруг имён рассыпаются, две подписи остаются раздельными.\n\nЛея: Никого не оставляем внутри."
+    },
+    {
+      "id": "e5_destroy_result",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Пикси перелетает к выходу и обратно, указывая проход. Мара сверяет с картой последние комнаты: люди выходят сами. Лея видит, как одна за другой гаснут метки в реестре.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-destroy-result-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Часть повреждённых плёнок тускнеет и становится прозрачной. Сохранившееся по прежнему решению выносят из кассы закрытым. Вместе с механизмом исчезает возможность создать новый договор.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-destroy-result-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На плёнке Ники наконец сменяется рассвет. Несколько кадров сгорают, но шаг за порогом больше не повторяется. Ника выдыхает, будто отпустила тяжесть, которую несла всё это время.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-destroy-result-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_16",
+      "text": "Пикси перелетает к выходу и обратно, указывая проход. Мара сверяет с картой последние комнаты: люди выходят сами. Лея видит, как одна за другой гаснут метки в реестре.\n\nЧасть повреждённых плёнок тускнеет и становится прозрачной. Сохранившееся по прежнему решению выносят из кассы закрытым. Вместе с механизмом исчезает возможность создать новый договор.\n\nНа плёнке Ники наконец сменяется рассвет. Несколько кадров сгорают, но шаг за порогом больше не повторяется. Ника выдыхает, будто отпустила тяжесть, которую несла всё это время."
+    },
+    {
+      "id": "e5_contract_terms",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея переворачивает старый бланк чистой стороной. Пишет: вход только по согласию; выход открыт; никакой платы именем, голосом или временем. Отказ от записи не требует объяснений.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-contract-terms-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "И вернуть подпись можно в любой момент. Даже мою.",
+          "speaker": "Ноэль",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-contract-terms-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Мара кладёт рядом ручку, не подталкивая её к нему. «Я могу помогать людям искать их записи. Но я больше не работаю здесь по чужому договору».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-contract-terms-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Не ставьте меня вместо Кассира. Сделайте так, чтобы никто не мог занять его место.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-contract-terms-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_contract_break_old",
+      "text": "Лея переворачивает старый бланк чистой стороной. Пишет: вход только по согласию; выход открыт; никакой платы именем, голосом или временем. Отказ от записи не требует объяснений.\n\nНоэль: И вернуть подпись можно в любой момент. Даже мою.\n\nМара кладёт рядом ручку, не подталкивая её к нему. «Я могу помогать людям искать их записи. Но я больше не работаю здесь по чужому договору».\n\nЛея: Не ставьте меня вместо Кассира. Сделайте так, чтобы никто не мог занять его место."
+    },
+    {
+      "id": "e5_contract_break_old",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Кассир вынужден перечеркнуть старые продления. Гаснут все отметки, которые позволяли закрыть порог или заставить человека повторить ночь. Старые незавершённые плёнки остаются закрытыми для посторонних.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-contract-break-old-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника касается края своего номера. Она может выйти сейчас, а закончить рассвет позднее по собственному желанию. Мара обещает показать ей новую схему только если Ника сама попросит.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-contract-break-old-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Пикси пересекает открытую рамку дважды. Свет не меняется. На новом бланке нет срока, после которого дверь закрывается. Лея предлагает сначала выйти всем. Ника и другая Лея сами направляются к проверенному выходу.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-contract-break-old-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_16",
+      "text": "Кассир вынужден перечеркнуть старые продления. Гаснут все отметки, которые позволяли закрыть порог или заставить человека повторить ночь. Старые незавершённые плёнки остаются закрытыми для посторонних.\n\nНика касается края своего номера. Она может выйти сейчас, а закончить рассвет позднее по собственному желанию. Мара обещает показать ей новую схему только если Ника сама попросит.\n\nПикси пересекает открытую рамку дважды. Свет не меняется. На новом бланке нет срока, после которого дверь закрывается. Лея предлагает сначала выйти всем. Ника и другая Лея сами направляются к проверенному выходу."
+    },
+    {
+      "id": "e5_sacrifice_offer",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара подносит лампу к двум раздельным номерам. У Ники повреждён самый край удержанного рассвета; на экране её шаг всё ещё повторяется. Рядом сохраняется личная запись первой Леи из той ночи.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-offer-0-e3c4e47ef2ce.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "В ней Лея поднимает с пола вторую серебряную половинку звезды и сжимает обе. Именно тот звук толпы и холод металла на ладони она помнит до сих пор. Другая Лея не прикасается к записи — это не её номер.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-108-e17f245c99d0.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На панели видна цена полного восстановления одного номера: собственный неповреждённый фрагмент свидетеля будет утрачен навсегда. Мара читает строку дважды. Старые имена, голоса и тела здесь уже не могут стать платой.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-offer-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ты можешь выйти. Не отдавай мне свою память потому, что я стою рядом.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-offer-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я знаю. Если ты не хочешь этого, мы не будем. И если я не смогу, мы уйдём другим способом.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-offer-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника смотрит на открытую дверь, затем на Лею: «Я хочу вернуть своё утро. Но не хочу, чтобы ты отдавала его часть из долга. Если ты сама решишь, я соглашусь; если нет — мы всё равно уйдём вместе».",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-offer-5-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_sacrifice_confirm",
+      "text": "Мара подносит лампу к двум раздельным номерам. У Ники повреждён самый край удержанного рассвета; на экране её шаг всё ещё повторяется. Рядом сохраняется личная запись первой Леи из той ночи.\n\nВ ней Лея поднимает с пола вторую серебряную половинку звезды и сжимает обе. Именно тот звук толпы и холод металла на ладони она помнит до сих пор. Другая Лея не прикасается к записи — это не её номер.\n\nНа панели видна цена полного восстановления одного номера: собственный неповреждённый фрагмент свидетеля будет утрачен навсегда. Мара читает строку дважды. Старые имена, голоса и тела здесь уже не могут стать платой.\n\nНика: Ты можешь выйти. Не отдавай мне свою память потому, что я стою рядом.\n\nЛея: Я знаю. Если ты не хочешь этого, мы не будем. И если я не смогу, мы уйдём другим способом.\n\nНика смотрит на открытую дверь, затем на Лею: «Я хочу вернуть своё утро. Но не хочу, чтобы ты отдавала его часть из долга. Если ты сама решишь, я соглашусь; если нет — мы всё равно уйдём вместе»."
+    },
+    {
+      "id": "e5_sacrifice_confirm",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея смотрит на свой номер. Она сохранит имя Ники, их прошлую жизнь и обе половинки звезды. Но никогда больше не сможет вспомнить, как подняла вторую с пола и решила, что не даст подругу забыть.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-confirm-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Её рука лежит рядом с кнопкой, не на ней. Дверь по-прежнему открыта.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-confirm-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e5_sacrifice-confirm",
+          "text": "Осознанно отдать только этот фрагмент и восстановить рассвет Ники",
+          "nextSceneId": "e5_sacrifice_action",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-resolution",
+              "value": "sacrifice"
+            }
+          ]
+        },
+        {
+          "id": "e5_sacrifice-fallback-destroy",
+          "text": "Отказаться от цены и разрушить механизм",
+          "nextSceneId": "e5_destroy_action",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-resolution",
+              "value": "destroy"
+            }
+          ]
+        },
+        {
+          "id": "e5_sacrifice-fallback-contract",
+          "text": "Отказаться от цены и оставить добровольное восстановление",
+          "nextSceneId": "e5_contract_terms",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-resolution",
+              "value": "contract"
+            }
+          ]
+        }
+      ],
+      "text": "Лея смотрит на свой номер. Она сохранит имя Ники, их прошлую жизнь и обе половинки звезды. Но никогда больше не сможет вспомнить, как подняла вторую с пола и решила, что не даст подругу забыть.\n\nЕё рука лежит рядом с кнопкой, не на ней. Дверь по-прежнему открыта."
+    },
+    {
+      "id": "e5_sacrifice_action",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Верхняя касса",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея сама кладёт свой номер на считыватель. Мара не касается его. Лея нажимает только один раз. В стекле гаснет фрагмент, где её ладонь поднимает звезду с пола.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-action-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Линия Ники заканчивается: за дверью впервые меняется свет. Метка на её записи исчезает. Она закрывает глаза; повторившийся в ней шаг наконец остаётся в прошлом.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-sacrifice-action-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Остальные незавершённые номера не загораются. Лея велит сохранить их по прежнему решению, не запускать новых сделок. Из-за кассы видно, как Пикси показывает людям настоящий выход. Никто не должен оставаться здесь ради своего прошлого.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-117-0358793d3e5f.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_16",
+      "text": "Лея сама кладёт свой номер на считыватель. Мара не касается его. Лея нажимает только один раз. В стекле гаснет фрагмент, где её ладонь поднимает звезду с пола.\n\nЛиния Ники заканчивается: за дверью впервые меняется свет. Метка на её записи исчезает. Она закрывает глаза; повторившийся в ней шаг наконец остаётся в прошлом.\n\nОстальные незавершённые номера не загораются. Лея велит сохранить их по прежнему решению, не запускать новых сделок. Из-за кассы видно, как Пикси показывает людям настоящий выход. Никто не должен оставаться здесь ради своего прошлого."
+    },
+    {
+      "id": "e5_16",
+      "kind": "narrative",
+      "text": "Они спускаются к седьмой двери по отмеченному выходу. За металлическим порогом виден настоящий двор. Дождь перестал, вода течёт по водосточной трубе.\n\nПикси перелетает с одной стороны рамки на другую. Его подвеска мерцает, как на самой первой эмблеме.\n\nМара: Никакой второй цены.\n\nНика пересекает порог первой и оборачивается. В стекле вывески видно её лицо и серебряный полумесяц на шее. На запястье — возвращённый браслет с её половинкой звезды.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "NOCTURNE · Седьмая дверь",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Они спускаются к седьмой двери по отмеченному выходу. За металлическим порогом виден настоящий двор. Дождь перестал, вода течёт по водосточной трубе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-16-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Пикси перелетает с одной стороны рамки на другую. Его подвеска мерцает, как на самой первой эмблеме.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-16-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "Никакой второй цены.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-16-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника пересекает порог первой и оборачивается. В стекле вывески видно её лицо и серебряный полумесяц на шее. На запястье — возвращённый браслет с её половинкой звезды.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-16-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_17"
+    },
+    {
+      "id": "e5_17",
+      "kind": "narrative",
+      "text": "Лея кладёт ладонь на холодную кирпичную стену снаружи. Другая Лея выходит рядом, сама. В оконном стекле отражаются обе.\n\nНа телефоне 05:13. Первая капля наконец падает с трубы. Мара смеётся, Ноэль закрывает глаза и делает вдох без микрофона.\n\nНика достаёт телефон: старый чат появляется снова. Не все снимки вернулись; несколько мест остаются пустыми. Она не листает их дальше. Сжимает руку Леи.\n\nНика: Я помню тебя. Мне пока этого достаточно.\n\nЛея переворачивает старый билет. Он больше не запускает отсчёт. Настоящие часы идут.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея кладёт ладонь на холодную кирпичную стену снаружи. Другая Лея выходит рядом, сама. В оконном стекле отражаются обе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-17-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На телефоне 05:13. Первая капля наконец падает с трубы. Мара смеётся, Ноэль закрывает глаза и делает вдох без микрофона.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-17-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника достаёт телефон: старый чат появляется снова. Не все снимки вернулись; несколько мест остаются пустыми. Она не листает их дальше. Сжимает руку Леи.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-124-ccdfa149733d.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Я помню тебя. Мне пока этого достаточно.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-17-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея переворачивает старый билет. Он больше не запускает отсчёт. Настоящие часы идут.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-17-4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_resolution_dawn_gate"
+    },
+    {
+      "id": "e5_resolution_dawn_gate",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор · Рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Улица светлеет. Лея останавливается, чтобы посмотреть, что осталось от этой ночи.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-gate-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_resolution_dawn_destroy",
+      "transitions": [
+        {
+          "nextSceneId": "e5_resolution_dawn_destroy",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-resolution",
+              "value": "destroy"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "e5_resolution_dawn_contract",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-resolution",
+              "value": "contract"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "e5_resolution_dawn_sacrifice",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-resolution",
+              "value": "sacrifice"
+            }
+          ]
+        }
+      ],
+      "text": "Улица светлеет. Лея останавливается, чтобы посмотреть, что осталось от этой ночи."
+    },
+    {
+      "id": "e5_resolution_dawn_destroy",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор · Рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея оборачивается. Кирпичная стена гладкая; от открытой клубной рамки нет следа. На мокром асфальте лежит обычная тень фонаря.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-destroy-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника достаёт телефон и замечает пустые места в старом чате. Но шаг, который повторялся внутри неё, больше не возвращается. Они смотрят, как остальные гости расходятся по двору.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-destroy-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_18",
+      "text": "Лея оборачивается. Кирпичная стена гладкая; от открытой клубной рамки нет следа. На мокром асфальте лежит обычная тень фонаря.\n\nНика достаёт телефон и замечает пустые места в старом чате. Но шаг, который повторялся внутри неё, больше не возвращается. Они смотрят, как остальные гости расходятся по двору."
+    },
+    {
+      "id": "e5_resolution_dawn_contract",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор · Рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В стене ещё видна светлая рамка. Без цифр и без запертого замка. На её краю Мара оставила объявление: возвращаться необязательно.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-contract-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника смотрит на неё издалека и качает головой. «Сегодня нет. Может быть, когда захочу сама». Лея кивает. Впервые её отказ действительно ничего не стоит.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-contract-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_18",
+      "text": "В стене ещё видна светлая рамка. Без цифр и без запертого замка. На её краю Мара оставила объявление: возвращаться необязательно.\n\nНика смотрит на неё издалека и качает головой. «Сегодня нет. Может быть, когда захочу сама». Лея кивает. Впервые её отказ действительно ничего не стоит."
+    },
+    {
+      "id": "e5_resolution_dawn_sacrifice",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Двор · Рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника смотрит на оба серебряных браслета и спрашивает, помнит ли Лея, как подняла вторую половинку в клубе. Лея знает, что это случилось, но в памяти вместо звука толпы и холодного металла — тишина.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-sacrifice-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Я не просила тебя платить собой.",
+          "speaker": "Ника",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-sacrifice-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Это был мой выбор. Ты мне ничего не должна.",
+          "speaker": "Лея",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-sacrifice-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника обнимает подругу только когда та сама раскрывает руки. За их спинами дверь открыта, но остальные незавершённые записи ещё ждут своих владельцев.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-dawn-sacrifice-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_18",
+      "text": "Ника смотрит на оба серебряных браслета и спрашивает, помнит ли Лея, как подняла вторую половинку в клубе. Лея знает, что это случилось, но в памяти вместо звука толпы и холодного металла — тишина.\n\nНика: Я не просила тебя платить собой.\n\nЛея: Это был мой выбор. Ты мне ничего не должна.\n\nНика обнимает подругу только когда та сама раскрывает руки. За их спинами дверь открыта, но остальные незавершённые записи ещё ждут своих владельцев."
+    },
+    {
+      "id": "e5_18",
+      "kind": "narrative",
+      "text": "Другая Лея ещё раз смотрит на их отражения в оконном стекле. Она проверяет бирку 0 внутри старой куртки, которую несёт с собой; не хочет, чтобы номер стал именем. Ника предлагает тёплое место, кофе, зарядку и возможность позвонить кому нужно.\n\nДругая Лея: Я не знаю, какие части прежней жизни остались. Но я не хочу, чтобы меня называли ошибкой.\n\nЛея: Ты можешь пока называться так же. Или иначе, когда решишь сама.\n\nОни не требуют от неё выбрать новую жизнь на месте.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Другая Лея ещё раз смотрит на их отражения в оконном стекле. Она проверяет бирку 0 внутри старой куртки, которую несёт с собой; не хочет, чтобы номер стал именем. Ника предлагает тёплое место, кофе, зарядку и возможность позвонить кому нужно.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-18-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Другая Лея",
+          "text": "Я не знаю, какие части прежней жизни остались. Но я не хочу, чтобы меня называли ошибкой.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-18-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Ты можешь пока называться так же. Или иначе, когда решишь сама.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-18-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Они не требуют от неё выбрать новую жизнь на месте.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-18-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_19"
+    },
+    {
+      "id": "e5_19",
+      "kind": "narrative",
+      "text": "Как Лея поможет ей сделать первый самостоятельный шаг?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Как Лея поможет ей сделать первый самостоятельный шаг?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-18-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e5_19-room",
+          "text": "Предложить временно пожить у неё, только если другая Лея согласится",
+          "nextSceneId": "e5_19_room",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-double",
+              "value": "room"
+            }
+          ]
+        },
+        {
+          "id": "e5_19-nika",
+          "text": "Спросить Нику и другую Лею, хотят ли они вместе устроить безопасный ночлег",
+          "nextSceneId": "e5_19_nika",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-double",
+              "value": "nika"
+            }
+          ]
+        },
+        {
+          "id": "e5_19-choice",
+          "text": "Предложить помощь с документами и дать другой Лее самой выбрать, куда идти",
+          "nextSceneId": "e5_19_choice",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-double",
+              "value": "choice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5_19_room",
+      "kind": "narrative",
+      "text": "Лея: Можешь побыть у меня. Ты не обязана оставаться дольше, чем захочешь.\n\nДругая Лея после паузы кивает. Ника предлагает принести одежду. Они договариваются о временном месте, не об общей личности.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Лея",
+          "text": "Можешь побыть у меня. Ты не обязана оставаться дольше, чем захочешь.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-19-room-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Другая Лея после паузы кивает. Ника предлагает принести одежду. Они договариваются о временном месте, не об общей личности.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-19-room-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_20"
+    },
+    {
+      "id": "e5_19_nika",
+      "kind": "narrative",
+      "text": "Ника предлагает позвонить знакомой и уточнить, есть ли свободное место. Другая Лея хочет участвовать в разговоре.\n\nДругая Лея: Только не объясняйте за меня, кто я.\n\nОни вместе оставляют контакт и договариваются встретиться после кофе.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника предлагает позвонить знакомой и уточнить, есть ли свободное место. Другая Лея хочет участвовать в разговоре.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-19-nika-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Другая Лея",
+          "text": "Только не объясняйте за меня, кто я.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-19-nika-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Они вместе оставляют контакт и договариваются встретиться после кофе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-19-nika-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_20"
+    },
+    {
+      "id": "e5_19_choice",
+      "kind": "narrative",
+      "text": "Лея предлагает телефон и записывает адрес места, где помогут восстановить документы. Другая Лея берёт бумагу, но просит немного побыть одна.\n\nНика договаривается о встрече позже, если та захочет. Никто не ведёт её за руку.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея предлагает телефон и записывает адрес места, где помогут восстановить документы. Другая Лея берёт бумагу, но просит немного побыть одна.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-19-choice-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника договаривается о встрече позже, если та захочет. Никто не ведёт её за руку.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-19-choice-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_20"
+    },
+    {
+      "id": "e5_20",
+      "kind": "narrative",
+      "text": "В маленьком кафе часы идут. Другая Лея приходит, когда сама готова. Ника ставит на стол четыре чашки и ещё одну перед ней. Внешний мир не идеален, но он не требует нового билета.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "В маленьком кафе часы идут. Другая Лея приходит, когда сама готова. Ника ставит на стол четыре чашки и ещё одну перед ней. Внешний мир не идеален, но он не требует нового билета.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_20_friends",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e3-bond",
+              "value": "noel"
+            }
+          ],
+          "nextSceneId": "e5_20_noel"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e3-bond",
+              "value": "mara"
+            }
+          ],
+          "nextSceneId": "e5_20_mara"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e3-bond",
+              "value": "friends"
+            }
+          ],
+          "nextSceneId": "e5_20_friends"
+        }
+      ]
+    },
+    {
+      "id": "e5_20_noel",
+      "kind": "narrative",
+      "text": "Ноэль выбирает столик в стороне от динамика. Лея приносит ему чай. Он может молчать сколько захочет.\n\nНоэль: Наверное, когда-нибудь спою. Но не сейчас.\n\nЛея: Хорошо. Можем просто посидеть.\n\nОн улыбается.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ноэль выбирает столик в стороне от динамика. Лея приносит ему чай. Он может молчать сколько захочет.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-noel-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ноэль",
+          "text": "Наверное, когда-нибудь спою. Но не сейчас.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-noel-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Хорошо. Можем просто посидеть.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-noel-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он улыбается.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-noel-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_21"
+    },
+    {
+      "id": "e5_20_mara",
+      "kind": "narrative",
+      "text": "Мара снимает наушники, кладёт их рядом с чашкой и впервые говорит о своей будущей группе без смены в календаре.\n\nМара: Пойдёшь когда-нибудь послушать?\n\nЛея: Если пригласишь.\n\nОни смеются, будто за окном обычный день.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара снимает наушники, кладёт их рядом с чашкой и впервые говорит о своей будущей группе без смены в календаре.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-mara-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "Пойдёшь когда-нибудь послушать?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-mara-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Если пригласишь.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-mara-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Они смеются, будто за окном обычный день.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-mara-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_21"
+    },
+    {
+      "id": "e5_20_friends",
+      "kind": "narrative",
+      "text": "Ника напоминает про тот самый ночной автобус, который закончился кофе на конечной. Другая Лея добавляет то, что помнит, не пытаясь повторить всё слово в слово.\n\nНика: До моря ещё можно доехать.\n\nЛея: Когда сами решим.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника напоминает про тот самый ночной автобус, который закончился кофе на конечной. Другая Лея добавляет то, что помнит, не пытаясь повторить всё слово в слово.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-friends-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "До моря ещё можно доехать.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-friends-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Когда сами решим.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-20-friends-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_21"
+    },
+    {
+      "id": "e5_21",
+      "kind": "narrative",
+      "text": "Какой следующий шаг Лея хочет выбрать для себя?",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Какой следующий шаг Лея хочет выбрать для себя?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "choices": [
+        {
+          "id": "e5_21-noel",
+          "text": "Ноэль, хочешь завтра прогуляться?",
+          "nextSceneId": "e5_21_noel",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-ending",
+              "value": "noel"
+            }
+          ]
+        },
+        {
+          "id": "e5_21-mara",
+          "text": "Мара, позови меня на репетицию.",
+          "nextSceneId": "e5_21_mara",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-ending",
+              "value": "mara"
+            }
+          ]
+        },
+        {
+          "id": "e5_21-friends",
+          "text": "Сегодня хочу побыть с Никой и другой Леей.",
+          "nextSceneId": "e5_21_friends",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "pulse-e5-ending",
+              "value": "friends"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5_21_noel",
+      "kind": "narrative",
+      "text": "Лея: Хочешь завтра пройтись по городу? Не нужно ничего исполнять.\n\nНоэль: Хочу. Если тебе самой хочется.\n\nОна кивает. Это встреча, не новая сделка.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Лея",
+          "text": "Хочешь завтра пройтись по городу? Не нужно ничего исполнять.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-noel-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ноэль",
+          "text": "Хочу. Если тебе самой хочется.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-noel-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она кивает. Это встреча, не новая сделка.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-noel-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_22"
+    },
+    {
+      "id": "e5_21_mara",
+      "kind": "narrative",
+      "text": "Лея: Когда найдёшь место для репетиции, позови меня.\n\nМара: Позову. Но только если ты сама придёшь.\n\nЛея оставляет номер. Мара не берёт с неё обещаний.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "speaker": "Лея",
+          "text": "Когда найдёшь место для репетиции, позови меня.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-mara-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "Позову. Но только если ты сама придёшь.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-mara-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея оставляет номер. Мара не берёт с неё обещаний.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-mara-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_22"
+    },
+    {
+      "id": "e5_21_friends",
+      "kind": "narrative",
+      "text": "Ника предлагает день без клубов и поисков. Другая Лея выбирает присоединиться на часть дня, после решит, куда идти.\n\nЛея берёт куртку с вешалки. Она счастлива, что сегодня никого не нужно спасать ценой себя.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · кафе",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника предлагает день без клубов и поисков. Другая Лея выбирает присоединиться на часть дня, после решит, куда идти.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-friends-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея берёт куртку с вешалки. Она счастлива, что сегодня никого не нужно спасать ценой себя.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-21-friends-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_22"
+    },
+    {
+      "id": "e5_22",
+      "kind": "narrative",
+      "text": "К вечеру они узнают результат решения о плёнках. Свободный выход действует; старый механизм больше не может превратить хранение в удержание.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "К вечеру они узнают результат решения о плёнках. Свободный выход действует; старый механизм больше не может превратить хранение в удержание.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-22-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_22_exit",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-dawns",
+              "value": "owner"
+            }
+          ],
+          "nextSceneId": "e5_22_owner"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-dawns",
+              "value": "inventory"
+            }
+          ],
+          "nextSceneId": "e5_22_inventory"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-dawns",
+              "value": "exit"
+            }
+          ],
+          "nextSceneId": "e5_22_exit"
+        }
+      ]
+    },
+    {
+      "id": "e5_22_owner",
+      "kind": "narrative",
+      "text": "На оставленном гостям перечне появились отдельные отметки освобождения. Некоторые сами забрали сохранённые рассветы, другие отказались.\n\nНекоторые повреждённые отрезки так и не вернулись целиком. Возврат каждого остаётся личным решением.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На оставленном гостям перечне появились отдельные отметки освобождения. Некоторые сами забрали сохранённые рассветы, другие отказались.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-22-owner-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Некоторые повреждённые отрезки так и не вернулись целиком. Возврат каждого остаётся личным решением.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-22-owner-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_23"
+    },
+    {
+      "id": "e5_22_inventory",
+      "kind": "narrative",
+      "text": "Мара сохраняет список номеров и повреждений. Несколько гостей уже нашли свои номера, остальные смогут обратиться позже.\n\nОна не обещает, что утраченные моменты вернутся. Для выхода больше не нужно держать плёнку в руках.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара сохраняет список номеров и повреждений. Несколько гостей уже нашли свои номера, остальные смогут обратиться позже.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-22-inventory-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Она не обещает, что утраченные моменты вернутся. Для выхода больше не нужно держать плёнку в руках.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-22-inventory-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_23"
+    },
+    {
+      "id": "e5_22_exit",
+      "kind": "narrative",
+      "text": "Указатель свободного выхода остался снаружи. Лея не знает, сколько содержимого владельцы захотят вернуть, но люди, которых встретили, ушли без выдачи.\n\nСтарый реестр больше не принимает навязанные сделки; сохранившиеся записи доступны только по прежним номерам владельцев.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Указатель свободного выхода остался снаружи. Лея не знает, сколько содержимого владельцы захотят вернуть, но люди, которых встретили, ушли без выдачи.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-22-exit-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Старый реестр больше не принимает навязанные сделки; сохранившиеся записи доступны только по прежним номерам владельцев.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-22-exit-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_23"
+    },
+    {
+      "id": "e5_23",
+      "kind": "narrative",
+      "text": "У витрины магазина «Луна» Лея видит на билете старый знак белой летучей мыши, теперь без надписи о цене. Пикси садится на её плечо.\n\nОн пищит, затем перелетает на вывеску. Подвеска-полумесяц остаётся у него. Лея не пытается поймать его или назначить владельца.\n\nЛея: Спасибо, что показывал путь.\n\nОн разворачивается, словно ещё хочет проверить, никто ли не остался за дверью. Может быть, этот знак нужен и другим. Но он не договор.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "У витрины магазина «Луна» Лея видит на билете старый знак белой летучей мыши, теперь без надписи о цене. Пикси садится на её плечо.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-176-403f66adcced.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он пищит, затем перелетает на вывеску. Подвеска-полумесяц остаётся у него. Лея не пытается поймать его или назначить владельца.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-23-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Спасибо, что показывал путь.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-23-2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Он разворачивается, словно ещё хочет проверить, никто ли не остался за дверью. Может быть, этот знак нужен и другим. Но он не договор.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-179-28bce7d5f5cc.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_resolution_epilogue_gate"
+    },
+    {
+      "id": "e5_resolution_epilogue_gate",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · Следующий день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На следующий день Лея возвращается мыслью к тому, что они оставили за порогом.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-epilogue-gate-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_resolution_end_destroy",
+      "transitions": [
+        {
+          "nextSceneId": "e5_resolution_end_destroy",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-resolution",
+              "value": "destroy"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "e5_resolution_end_contract",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-resolution",
+              "value": "contract"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "e5_resolution_end_sacrifice",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-resolution",
+              "value": "sacrifice"
+            }
+          ]
+        }
+      ],
+      "text": "На следующий день Лея возвращается мыслью к тому, что они оставили за порогом."
+    },
+    {
+      "id": "e5_resolution_end_destroy",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · Следующий день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На месте ночного входа теперь только глухая стена. Мара присылает перечень найденных номеров из вынесенного архива; некоторых строк больше нет, во всех сохранившихся стоят отметки свободного выхода.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-end-destroy-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея не ищет новую дверь. Она знает: клуб завершился вместе с его властью над чужими рассветами.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-end-destroy-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_24",
+      "text": "На месте ночного входа теперь только глухая стена. Мара присылает перечень найденных номеров из вынесенного архива; некоторых строк больше нет, во всех сохранившихся стоят отметки свободного выхода.\n\nЛея не ищет новую дверь. Она знает: клуб завершился вместе с его властью над чужими рассветами."
+    },
+    {
+      "id": "e5_resolution_end_contract",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · Следующий день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара присылает снимок новой открытой двери: на табличке нет ни цены, ни обязательной подписи. Ноэль говорит, что не будет возвращаться, пока сам не захочет.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-end-contract-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея не считает новые правила вечной гарантией. Она оставляет у себя копию условий и номер для обращения, если кто-нибудь заметит нарушение. Место остаётся, власть над чужой жизнью — нет.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-resolution-end-contract-1-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_24",
+      "text": "Мара присылает снимок новой открытой двери: на табличке нет ни цены, ни обязательной подписи. Ноэль говорит, что не будет возвращаться, пока сам не захочет.\n\nЛея не считает новые правила вечной гарантией. Она оставляет у себя копию условий и номер для обращения, если кто-нибудь заметит нарушение. Место остаётся, власть над чужой жизнью — нет."
+    },
+    {
+      "id": "e5_resolution_end_sacrifice",
+      "kind": "narrative",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · Следующий день",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника рассказывает, что её рассвет теперь не прерывается. Другие незавершённые номера остаются на отдельном перечне. Ника кладёт свою серебряную половинку звезды рядом с половинкой Леи.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-185-efd1fb0f0b9f.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Лея смотрит на браслеты. Она не помнит то одно мгновение в клубе. Она всё ещё помнит Нику, и сейчас сама выбирает этот новый день. Потеря осталась её потерей, а не обязанностью подруги.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-185-efd1fb0f0b9f.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_24",
+      "text": "Ника рассказывает, что её рассвет теперь не прерывается. Другие незавершённые номера остаются на отдельном перечне. Ника кладёт свою серебряную половинку звезды рядом с половинкой Леи.\n\nЛея смотрит на браслеты. Она не помнит то одно мгновение в клубе. Она всё ещё помнит Нику, и сейчас сама выбирает этот новый день. Потеря осталась её потерей, а не обязанностью подруги."
+    },
+    {
+      "id": "e5_24",
+      "kind": "narrative",
+      "text": "Лея смотрит, как часы спокойно переходят на следующую минуту. Перед ней открывается не обещание, а собственное завтра.",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · вечер",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Лея смотрит, как часы спокойно переходят на следующую минуту. Перед ней открывается не обещание, а собственное завтра.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-24-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ],
+      "nextSceneId": "e5_24_friends",
+      "transitions": [
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-ending",
+              "value": "noel"
+            }
+          ],
+          "nextSceneId": "e5_24_noel"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-ending",
+              "value": "mara"
+            }
+          ],
+          "nextSceneId": "e5_24_mara"
+        },
+        {
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "pulse-e5-ending",
+              "value": "friends"
+            }
+          ],
+          "nextSceneId": "e5_24_friends"
+        }
+      ]
+    },
+    {
+      "id": "e5_24_noel",
+      "kind": "terminal",
+      "text": "На мосту Ноэль ждёт без микрофона. Лея приходит с двумя стаканами кофе. Ника присылает фотографию живого утреннего города.\n\nНоэль: Какой сейчас час?\n\nЛея: Неважно. Мы можем просто идти.\n\nОни идут вдоль воды. Пикси мелькает в отражении вывески; впервые это просто маленький белый силуэт, а не билет.\n\nКОНЕЦ СЕЗОНА 1 · «ПУЛЬС ПОЛУНОЧИ»",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · следующий рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "На мосту Ноэль ждёт без микрофона. Лея приходит с двумя стаканами кофе. Ника присылает фотографию живого утреннего города.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-noel-ending-0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ноэль",
+          "text": "Какой сейчас час?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-noel-ending-0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Неважно. Мы можем просто идти.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-noel-ending-0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Они идут вдоль воды. Пикси мелькает в отражении вывески; впервые это просто маленький белый силуэт, а не билет.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-191-b073f2107d5c.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "КОНЕЦ СЕЗОНА 1 · «ПУЛЬС ПОЛУНОЧИ»",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-postrelease-191-b073f2107d5c.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e5_24_mara",
+      "kind": "terminal",
+      "text": "Мара открывает дверь небольшой репетиционной в городе. На столе пустой лист названий песен. Лея приносит кофе.\n\nМара: Сегодня никто не назначил смену.\n\nЛея: Тогда начни с того, что сама хочешь услышать.\n\nИз окна виден рассвет. Мара не включает музыку, пока сама не готова.\n\nКОНЕЦ СЕЗОНА 1 · «ПУЛЬС ПОЛУНОЧИ»",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · следующий рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Мара открывает дверь небольшой репетиционной в городе. На столе пустой лист названий песен. Лея приносит кофе.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-mara-ending-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Мара",
+          "text": "Сегодня никто не назначил смену.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-mara-ending-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Тогда начни с того, что сама хочешь услышать.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-mara-ending-0-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Из окна виден рассвет. Мара не включает музыку, пока сама не готова.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-mara-ending-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "КОНЕЦ СЕЗОНА 1 · «ПУЛЬС ПОЛУНОЧИ»",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-mara-ending-3-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e5_24_friends",
+      "kind": "terminal",
+      "text": "Ника, Лея и другая Лея садятся у окна автобуса. В этот раз они проверили маршрут — к морю.\n\nНика смеётся. На запястье у неё серебряный браслет с её половинкой звезды, на шее — привычный полумесяц. Другая Лея выбирает место у окна, а первую фотографию нового дня просит оставить у себя.\n\nЛея: Ну что, едем?\n\nНика: Едем.\n\nНа телефоне часы идут. За право выйти больше не нужно платить.\n\nКОНЕЦ СЕЗОНА 1 · «ПУЛЬС ПОЛУНОЧИ»",
+      "presentation": {
+        "mode": "cinematic",
+        "location": "Город · следующий рассвет",
+        "camera": "wide",
+        "motion": "none",
+        "ambient": "none",
+        "transition": "crossfade"
+      },
+      "beats": [
+        {
+          "text": "Ника, Лея и другая Лея садятся у окна автобуса. В этот раз они проверили маршрут — к морю.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-friends-ending-0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "Ника смеётся. На запястье у неё серебряный браслет с её половинкой звезды, на шее — привычный полумесяц. Другая Лея выбирает место у окна, а первую фотографию нового дня просит оставить у себя.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-friends-ending-0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Лея",
+          "text": "Ну что, едем?",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-friends-ending-0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "speaker": "Ника",
+          "text": "Едем.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-friends-ending-0-v2-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "На телефоне часы идут. За право выйти больше не нужно платить.",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-friends-ending-4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        },
+        {
+          "text": "КОНЕЦ СЕЗОНА 1 · «ПУЛЬС ПОЛУНОЧИ»",
+          "presentation": {
+            "cg": "assets/midnight-pulse/ep5/approved/PULSE-E5-friends-ending-4-approved.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "cut"
+          }
+        }
+      ]
+    }
+  ]
+}

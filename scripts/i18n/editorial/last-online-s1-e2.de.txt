@@ -1,0 +1,301 @@
+[ep2_morning]
+Der Wecker klingelt zum zweiten Mal. Auf dem Handy dasselbe Zimmer, Soas Lächeln und Junhos Hand an ihrem Handgelenk.
+Hinter der Wand ist es still. Der Morgen hat nichts ungeschehen gemacht.
+[ep2_morning_called]
+Null Sekunden in der nächtlichen Anrufliste: SOA hielt sie vor dem ersten Klingeln auf. Lera öffnet wieder Junhos Kontakt.
+Heute werde ich wenigstens seine Antwort zu Ende anhören.
+[ep2_morning_saved]
+Das Foto ist gespeichert. Hinter Soa liegen Noten auf dem Klavier. Es ist, als klänge die Melodie von gestern Abend aus diesem Foto heraus.
+Lera vergrößert den silbernen Stern und lässt den Ausschnitt geöffnet.
+[ep2_morning_replied]
+Unter dem gestrigen „Du warst hier?“ stehen immer noch zwei Antworten: „Ja“ und „Und er weiß, warum“. Ihre letzte Frage wurde nie gesendet.
+Du hattest einen Namen. Ich will deine Stimme hören.
+[ep2_hall]
+Junho kommt mit Schlüsseln und einem Pappbecher heraus. Er bemerkt das Handy, bevor er Lera in die Augen sieht.
+Hast du geschlafen?
+[ep2_hall_trust]
+Nicht besonders gut. Ich erinnere mich an deine Warnung wegen der Nachrichten. Mina hat mich zu einem Studierenden-Livestream eingeladen.
+So willst du los? Schreib mir, wenn ihr fertig seid. Kein Bericht, ich will nur wissen, dass du gut angekommen bist.
+Er reicht ihr den warmen Becher. Diesmal tut Lera nicht so, als hätte sie seine Fürsorge nicht bemerkt.
+[ep2_hall_evaded]
+Lera steckt das Handy weg. Junho bemerkt die Bewegung. „Heute ist der Studierenden-Livestream. Ich werde erwartet“, sagt sie.
+Gut. Falls VANTA dabei ist, bleib bei Mina.
+Du hast nicht einmal gefragt, wo er stattfindet.
+Wenn ich gefragt hätte, hättest du es mir gesagt?
+[ep2_soa_history]
+Die Aufzugstüren lassen sich Zeit. Lera bleiben ein paar Sekunden, in denen sie das Gespräch noch einmal aufnehmen kann.
+Der Name SOA steht zwischen ihnen, obwohl keiner ihn ausspricht.
+[ep2_soa_told]
+Gestern wollte ich dir die Nachrichten zeigen, bin aber nicht bis zu deiner Tür gekommen. Hier ist ein Screenshot: „Wohnst du ihm gegenüber?“
+Wenn noch etwas kommt, speichere die Uhrzeit. Und schick es mir.
+„Erklärst du es mir?“, fragt Lera. „Ich versuche anzufangen, bevor du aufhörst zu fragen“, antwortet er.
+[ep2_soa_hidden]
+Das Handy vibriert. Nur Minas Zeitplan. Lera zuckt zusammen. Junho bemerkt es. „Wer ist das?“
+Mina. Sie wartet im Café.
+Das stimmt. Den Rest behält Lera für sich. Junho hält die Aufzugstür auf; sein Schweigen fühlt sich wie eine Frage an.
+[ep2_soa_replied]
+Wenn du jemanden fragst: „Wer bist du?“, und die Person liest es, sagt aber nichts …
+Dann weiß sie, dass du bereits zuhörst.
+Lera zeigt ihm das Display nicht. „Ich habe schon geantwortet.“ – „Dann ruf vor der nächsten Antwort einen echten Menschen an. Wenigstens Mina.“
+[ep2_mina]
+Mina legt ein Namensschild hin: „Studierenden-Livestream – freiwillige Helferin“. „Wir brauchen jemanden am Diensttelefon.“
+Kommt darauf an, auf wen wir warten.
+Lee Taeyun. Fünfundzwanzig, aktives Mitglied von ECLIPSE. Der, den alle kennen.
+Lera erkennt das makellose Lächeln auf dem Plakat.
+Wir drehen bei VANTA. ECLIPSE treten wieder auf, aber über Soa schweigen sie. Heute arbeiten wir. Bleib bei mir, okay?
+[ep2_event]
+In der Halle riecht es nach Kunststoff und Lack. Noch vier Minuten bis zum Livestream.
+Taeyun richtet das Mikrofon eines Helfers und lächelt in die Kamera, als würde er alle beim Namen kennen.
+Wenn ich meinen Text vergesse, huste laut. Nennen wir es Regie.
+Han reicht Lera einen Ablaufplan mit Taeyuns Nummer: „Ruf ihn von deinem Handy aus an. Die Funkgeräte sind belegt. Wir prüfen, ob er den Anruf in der Garderobe hört.“
+Lera öffnet die SIM-Einstellungen – die neue Nummer der Universität. Ganz gewöhnlich.
+[ep2_call]
+Kaum ertönt der erste Rufton, holt Taeyun sein Handy heraus. Das Lächeln bleibt noch da, vertraut und einstudiert.
+Dann hält sein Daumen inne.
+Taeyun sieht auf die Ziffern. Auf Lera. Wieder auf die Ziffern.
+Woher hast du diese Nummer?
+[ep2_recognized]
+Es klingelt immer noch. Taeyun lehnt den Anruf nicht ab.
+So schaut man nicht auf einen fremden Anruf. So schaut man auf eine Tür, die von innen verschlossen wurde.
+Bitte. Antworte mir jetzt.
+?Die Wahrheit über die neue SIM-Karte sagen
+?Verlangen, dass er erklärt, wem die Nummer gehört
+?Behaupten, es sei ein vorübergehendes Diensttelefon
+[ep2_phone_truth]
+Die Universität hat mir die SIM-Karte gegeben. Ich bin vorgestern angekommen. Vor mir hatte ein anderes Mädchen die Nummer.
+Welches Mädchen?
+Soa.
+Taeyun lehnt den Anruf endlich ab. Seine Hand bleibt am Display.
+Danke, dass du mich nicht raten lässt. Gehen wir irgendwohin, wo es ruhiger ist.
+[ep2_phone_demand]
+Du hast die Nummer als Erster erkannt. Sag mir zuerst, wessen Stimme du erwartet hast.
+Hinter der Stellwand wird eine Kamera eingeschaltet. Taeyun dreht sich mit einem fertigen Lächeln zu ihr um.
+Eine Minute, ich bin gleich wieder da.
+Als er wieder Lera ansieht, ist das Lächeln verschwunden.
+Soa. Aber ich habe sie nicht erwartet. Seit drei Jahren fürchte ich mich davor, sie eines Tages doch noch zu hören.
+[ep2_phone_lie]
+Ein Diensttelefon. Ich habe es nur für heute bekommen.
+Warum steckt dann dein Studierendenausweis in der Hülle?
+Lera presst die Handfläche gegen die transparente Hülle. Zu spät.
+Du musst mir nicht vertrauen. Aber die Nummer ist kein Zufall. Sie gehörte Soa.
+Taeyun tritt zur Seite und lässt den Durchgang frei. Lera folgt ihm aus eigenem Antrieb.
+[ep2_last_call]
+Nach dem kurzen Livestream kommt Taeyun zu Lera zurück und führt sie in einen Probenraum. Die Spiegel sind verhängt; er legt sein Handy mit dem Display nach unten ab.
+Hast du den Kontaktnamen gesehen?
+Nein. Ich kenne die Nummer auswendig. Nach ihrem Verschwinden habe ich so oft angerufen, dass meine Finger es von selbst taten.
+In jener Nacht habe ich sie um 02:17 Uhr angerufen. Sie ging ran – Stille. Dann Musik, ein paar Töne. Und die Verbindung brach ab.
+Sie hat nichts gesagt?
+Ich hörte sie atmen. Ich denke die ganze Zeit: Vielleicht hätte ich einfach schweigen und länger zuhören sollen.
+[ep2_photo_choice]
+Lera öffnet den Anhang von gestern. Auf dem kleinen Display hält Junho Soas Handgelenk immer noch fest.
+Taeyun bemerkt das silberne Glitzern, greift aber nicht nach dem Handy.
+Hast du noch etwas?
+?Das ganze Foto zeigen
+?Nur den Anhänger auf dem Bild zeigen
+?Das Handy wegstecken: „Noch nicht“
+[ep2_photo_full]
+Sie dreht das Display zu ihm. Taeyun sieht zuerst Soa an, dann die fremde Hand an ihrem Handgelenk.
+Das war vor ihrem Verschwinden. Ich erinnere mich an diese Vorhänge.
+Du warst bei ihr zu Hause? Jetzt wohne ich dort.
+Ich war in diesem Zimmer. Das heißt nicht, dass ich das Foto gemacht habe. Und auch nicht, dass es Junho erklärt.
+Du hast sehr schnell entschieden, was ich fragen werde.
+Seit drei Jahren übe ich Antworten. Trotzdem passt keine.
+[ep2_photo_pendant]
+Lera vergrößert den Stern. Die Ränder des Fotos verschwinden hinter dem Displayrahmen.
+Den Anhänger habe ich gestern im Flur gefunden. Junho hat ihn genommen.
+An einem Zacken ist ein Kratzer. Sie nannte ihn den Norden, selbst wenn sie den Stern verkehrt herum hielt.
+Einen Moment lang klingt es wie eine gewöhnliche Erinnerung. Dann senkt Taeyun den Blick.
+Also hat er ihn die ganze Zeit aufbewahrt.
+Oder ihn erst gestern bekommen. Das wissen wir nicht.
+[ep2_photo_refuse]
+Noch nicht. Ich weiß nicht, was du mit dem machen wirst, was du siehst.
+Fair genug.
+Er nimmt seine Jacke vom Stuhl, bietet Lera den Platz an und bleibt selbst an der Tür.
+Dann zeige ich dir, was ich habe. Du musst mir dafür nichts geben.
+Zwischen ihnen bleibt ein Stuhl frei. Aus irgendeinem Grund tut Lera dieser Abstand gut.
+[ep2_soa_incoming]
+~SOA: Du hast heute kaum etwas gegessen. Vergiss nicht, auf dich aufzupassen. SOA: Er erinnert sich gut an die Uhrzeit. Frag ihn, warum er dort war.
+Du hast heute kaum etwas gegessen. Vergiss nicht, auf dich aufzupassen.
+Er erinnert sich gut an die Uhrzeit. Frag ihn, warum er dort war.
+!Lera weiß nicht, ob es Fürsorge ist oder ob man ihr zeigen will, dass sie beobachtet wird.
+[ep2_soa_outgoing]
+~Lera: Kannst du mich gerade sehen? SOA: Ich will, dass du nach Hause gehst. Lera: Dann hilf mir zu verstehen, wem ich vertrauen kann. SOA ist wieder offline.
+Kannst du mich gerade sehen?
+Ich will, dass du nach Hause gehst.
+Dann hilf mir zu verstehen, wem ich vertrauen kann.
+SOA ist wieder offline.
+!Taeyun stellt schweigend ein Glas Wasser neben sie. Lera dreht das Handy um.
+[ep2_archive_choice]
+Warum warst du in jener Nacht bei Soa?
+Taeyun hält den Atem an. Nun sieht er nicht auf das Handy, sondern direkt zu ihr.
+Ich war im Gebäude. Es gibt eine Kopie der Fluraufnahme aus dem Fall. Han bewahrt sie bei den ECLIPSE-Unterlagen auf. Wir fragen, ob wir sie sehen dürfen.
+Lera will die Aufnahme sehen. Aber sie kann selbst entscheiden, mit wem sie den nächsten Schritt macht.
+?Mit Taeyun zum Archiv gehen
+?Mina holen und mit ihr gehen
+?Zuerst SOA nach dem Archiv fragen
+[ep2_archive_taeyun]
+Gehen wir zusammen. Und wenn du jemanden erkennst, sag es mir, bevor ich fragen muss.
+Taeyun nickt und ruft die Koordinatorin an. Er geht dabei nicht auf Abstand.
+Han, es geht um Soa. Ich erlaube, den Ausschnitt zu zeigen, auf dem ich zu sehen bin. Nur ansehen, in Ihrer Anwesenheit.
+Lera geht neben ihm den Flur entlang. Zum ersten Mal versucht er nicht, einen halben Schritt voraus zu sein.
+[ep2_archive_mina]
+Ich brauche Mina. Du kannst Han fragen, aber ansehen werde ich es mit ihr.
+Natürlich.
+Mina kommt ohne ihren üblichen Witz. Lera erzählt ihr kurz von Soas Nummer.
+Ich bin als Hans Assistentin für den Archivabspann des Livestreams eingetragen. Das ist kein Zutritt zu gesperrten Aufnahmen. Wir fragen gesondert nach.
+Danke, dass du nicht gesagt hast, ich bilde mir das ein.
+Angst haben kann ich später. Jetzt gehen wir zusammen.
+[ep2_archive_soa]
+~Lera: Taeyun schlägt das Archiv vor. Wonach soll ich suchen? SOA: Nicht nach einem Gesicht. Schau ins Glas. Lera: Welches Glas? Nachricht gelesen. Keine Antwort.
+Taeyun schlägt das Archiv vor. Wonach soll ich suchen?
+Nicht nach einem Gesicht. Schau ins Glas.
+Welches Glas?
+Nachricht gelesen. Keine Antwort.
+!Lera steckt das Handy weg und bittet Taeyun, Han zu kontaktieren. Die Nachricht gibt ihr keine Erlaubnis, das Archiv zu betreten.
+[ep2_archive_permission]
+Han erwartet sie am Archivschalter. Taeyun hat seine Zustimmung zur Sichtung bestätigt; Mina ist mit der Liste für den Archivabspann zurückgekehrt.
+Ich war auch damals die Koordinatorin von ECLIPSE. Das ist eine Kopie des Ausschnitts, den wir der Polizei übergeben haben, kein allgemeiner Zugriff auf die Kameras.
+Han prüft die Genehmigung des Archivverantwortlichen für die gemeinsame Sichtung und gibt das Dienstpasswort selbst ein.
+Nicht vom Bildschirm abfilmen. Sie dürfen Uhrzeit und Raumnummer notieren. Andere Gesichter sind hier unkenntlich gemacht.
+Sie öffnet eine Datei vom Tag des Verschwindens. Taeyun bleibt an der Tür, Mina neben Lera.
+[ep2_archive_0226]
+02:26. Soa geht durch den Dienstflur Richtung Tür B17.
+Neben ihr ein Mann in einer ECLIPSE-Jacke. Der Kamerawinkel und ein hochgeschlagener Kragen verdecken das Gesicht.
+Sie dreht sich zu ihm um. Die Aufnahme überspringt ein Bild.
+Man sieht nicht, ob er sie festhält oder nur nah neben ihr geht. Ohne Ton kann nicht einmal ihre Bewegung als Zustimmung gedeutet werden.
+Mina zeigt auf eine Glasscheibe an der Tür. Darin ist noch ein Spiegelbild zu sehen.
+[ep2_archive_reflection]
+Im Spiegelbild: Taeyun. Er rennt auf sie zu; eine helle Manschette huscht über das Glas.
+Du hast gesagt, du warst im Gebäude. Du warst nur ein paar Schritte entfernt.
+Ich habe sie zu spät gesehen.
+Zu spät wofür?
+Taeyun antwortet nicht. Han hält die Aufnahme an: Der nächste Ausschnitt fehlt in dieser Kopie.
+[ep2_archive_deep]
+Lera erinnert sich an den verschwundenen Kommentar: Man solle den suchen, dem Soas Verschwinden nützte.
+Und die Jacke konnte auch jemand anderes als Junho tragen. Ich habe gelesen, dass das ganze Team sie bekam.
+Stylisten, Tänzer, Manager. Ja. Aber auf dieser Kopie können wir niemanden identifizieren.
+Früher sammelte Lera mögliche Versionen. Jetzt notiert sie nur, was tatsächlich zu sehen ist: 02:26, B17, drei Personen im Flur.
+[ep2_archive_caution]
+Das beweist nicht, dass Junho dieser Mann war. Und es entlastet mich nicht.
+Ich weiß. Die Person im Spiegelbild kann hinrennen, um zu retten, oder um jemanden aufzuhalten.
+Han schließt die Datei. Mina prüft die notierten Ziffern erneut: 02:26. Neun Minuten nach dem Anruf.
+Lera unterstreicht die Differenz. Zwischen den beiden Uhrzeiten gibt es noch keine Geschichte – nur eine Lücke.
+[ep2_rooftop]
+Der Livestream ist lange vorbei. Mina bleibt bei Han, um die Namensschilder zurückzugeben; Lera geht aufs Dach. Taeyun bleibt in der Tür stehen.
+Darf ich?
+Sie nickt. Er stellt sich neben sie und lässt eine Handbreit Abstand.
+Wenn Tausende Menschen dich ansehen, ist es leicht, so zu tun, als würde dich keiner wirklich sehen.
+Und jetzt?
+Jetzt weiß ich nicht, wohin mit meinen Händen.
+Der Wind weht ihr eine Haarsträhne auf die Lippen. Taeyun hebt die Hand, hält inne und wartet, bis sie sich selbst die Haare aus dem Gesicht streicht.
+[ep2_rooftop_choice]
+Ich konnte sie nicht aufhalten. Mehr kann ich dir jetzt nicht sagen.
+Die Nähe macht seine Stimme leiser. Seine Antwort macht sie nicht vollständiger.
+Lera spürt die Wärme seiner Schulter in der kalten Luft. Das macht ihre Entscheidung nicht leichter.
+?Ihm vertrauen – vorerst
+?Sagen, dass sein Schweigen verdächtig ist
+?Junho in seiner Anwesenheit anrufen
+[ep2_rooftop_believe]
+Ich glaube dir, dass du Angst hast. Den Rest werde ich selbst herausfinden.
+Taeyun lacht kurz – ganz anders als auf der Bühne.
+Das beste Angebot des ganzen Tages.
+Sie legt ihre Hand neben seine auf das Geländer. Er dreht die Handfläche nach oben, ohne sie zu berühren.
+Das Handy vibriert. Junho. Lera nimmt ab, ohne das Display zu verbergen.
+[ep2_rooftop_suspect]
+Du kannst gerade so viel Wahrheit erzählen, dass man Mitleid mit dir haben will.
+Taeyun senkt den Blick. Für eine Sekunde kehrt das Lächeln zurück, dann lässt er es selbst wieder verschwinden.
+Ja. Das haben sie mir besser beigebracht als das Singen.
+Dann versuch heute, es dir wieder abzugewöhnen.
+Junhos Anruf schneidet durch das Schweigen. Lera nimmt vor Taeyun ab.
+[ep2_rooftop_junho]
+Ich will seine Version hören. Solange du dabei bist.
+Taeyun sieht auf den Kontaktnamen und tritt vom Geländer zurück.
+Bitte ihn, dir die Worte nicht in den Mund zu legen.
+Das gilt auch für dich.
+Junho nimmt beim zweiten Klingeln ab. Im Hintergrund klimpern kurz Schlüssel.
+[ep2_junho_close]
+Lera? Geht es dir gut?
+Ich bin bei VANTA. Mit Taeyun. Ich habe die Aufnahme gesehen: Soa vor B17 um 02:26.
+Junho atmet aus. Lera hört eine Autotür zuknallen.
+Danke, dass du es mir selbst gesagt hast. Ich komme. Schick mir den Personaleingang.
+Komm nicht, um Entscheidungen für mich zu treffen. Ich brauche Antworten.
+Ich weiß. Ich habe dich schon viel zu lange warten lassen.
+Lera schickt ihren Standort. Taeyun steht nah bei ihr, aber jetzt scheint der Abstand zwischen ihnen von einem anderen Menschen eingenommen zu sein.
+[ep2_junho_distant]
+Du bist also doch bei VANTA.
+Mit Taeyun. Wir haben die Aufnahme von Soa vor B17 gesehen. Um 02:26.
+Geh da nicht hinein.
+Wenn du mir wieder nur etwas verbietest, lege ich auf.
+Eine Pause. Dann klickt im Lautsprecher ein Sicherheitsgurt.
+Zu B17 kommt man über den Personalaufzug. Schick mir den Eingang. Ich erkläre es dir persönlich.
+Lera schickt ihren Standort. Ihr Vertrauen ist dadurch nicht größer geworden, aber zum ersten Mal kommt er wenigstens zu ihrer Frage.
+[ep2_soa_door]
+~SOA: Öffne die Tür nicht, wenn Taeyun dabei ist. Lera: Welche Tür? Was ist in B17 passiert? SOA: Vergewissere dich zuerst, dass du wieder hinauskommst. SOA war vor langer Zeit online.
+Öffne die Tür nicht, wenn Taeyun dabei ist.
+Welche Tür? Was ist in B17 passiert?
+Vergewissere dich zuerst, dass du wieder hinauskommst.
+SOA war vor langer Zeit online.
+!Lera prägt sich den Rückweg ein. Keiner von beiden hat bisher erklärt, wovor er genau Angst hat.
+[ep2_card_intro]
+An der Diensttreppe zieht Taeyun eine alte schwarze Karte aus seiner Brieftasche.
+B-17 / NIGHT ACCESS. In die Kante sind vier Ziffern geprägt: 0217.
+Der Nachtpass von ECLIPSE. B17 war ein Proben- und Personalraum. Von dort kommt man zum Ladekorridor.
+0217. Wie die Anrufzeit.
+Der Code stand schon vorher auf der Karte. Ich weiß nicht, ob die Uhrzeit Zufall war oder ob sie sie gewählt hat.
+Er hält die Karte an der Kante. Nah genug, dass Lera sie selbst nehmen kann.
+[ep2_card_choice]
+Die Karte blieb auf der Liste der gültigen Dienstpässe. Han hat ihnen erlaubt, bis zum Kontrollposten B17 hinunterzugehen; ohne sie öffnen sie die Tür selbst nicht.
+Han bestätigt über Funk: „Wartet unten am Aufzug. Ich komme mit dem diensthabenden Mitarbeiter.“ Mina hört es neben ihnen.
+Ich bleibe oben bei Han. Falls ihr nicht zurückkommt, weiß ich, wo ich euch suchen muss.
+Taeyun bietet Lera die Karte erneut an. Jetzt ist sie mehr als nur ein Beweisstück.
+?Die B17-Karte nehmen
+?Sie nicht nehmen, aber Code und Nummer notieren
+?Junho ein Foto der Karte schicken
+[ep2_card_take]
+Lera nimmt die Karte. Taeyuns Finger lassen sie sofort los.
+Bis zum Posten gehen wir zusammen. Mit der Tür warten wir auf Han.
+Gut.
+Lera schließt die Hand um die Karte. Das Metall hat noch seine Wärme – ärgerlich lebendig für einen Gegenstand aus einem alten Fall.
+[ep2_card_refuse]
+Nein. Behalte sie erst einmal. Ich notiere beide Seiten.
+Taeyun dreht die Karte um, ohne sie loszulassen. Lera schreibt: B-17, NIGHT ACCESS, 0217.
+Nur weil ich neben dir hergehe, heißt das nicht, dass ich einverstanden bin, die Tür zu öffnen.
+Verstanden. Ich behalte die Karte. Am Posten warten wir auf Han.
+Er steckt den Pass in eine Außentasche. Lera sieht genau, in welche.
+[ep2_card_send]
+Lera nimmt die Karte für ein Foto. Taeyun hält die Kante fest, während sie beide Seiten fotografiert.
+Sie schickt Junho das Foto: „Wir gehen zum Posten B17 hinunter. An der Tür warten wir auf Han. Verlier uns nicht aus den Augen.“
+Die Antwort kommt fast sofort: „Er soll dir die Karte nach dem Lesegerät zurückgeben. Ich bin am Gebäude.“
+Lera gibt den Pass an Taeyun zurück, damit sie hindurchkommen. Sie gibt ihn nicht an Junho – vorerst gibt es ihn nur auf dem Display.
+Ist er schon hier?
+Gleich.
+[ep2_lift_checkpoint]
+Am Personalaufzug gibt es keine Musik. Nur ein Lüfter hinter einem Gitter und ein weißer Lichtstreifen auf dem Boden.
+Han bittet über Funk, unten am Posten zu warten. Taeyun drückt den Rufknopf; die leere Kabine öffnet sich.
+Um Ebene B auszuwählen, muss man die Karte an das Lesegerät im Aufzug halten.
+Lera steigt zuerst ein und bleibt beim Türöffnungsknopf. Taeyun stellt sich ihr nicht in den Weg.
+[ep2_lift_yours]
+Das Lesegerät befindet sich am hinteren Handlauf. Lera reicht Taeyun die Karte – nur um Ebene B freizuschalten.
+Gib sie sofort zurück.
+Er hält sie an das Bedienfeld. Der grüne Punkt leuchtet auf, bevor er antwortet.
+Natürlich.
+Die Karte bleibt zwischen seinen Fingern. Im Flur nähert sich jemand mit schnellen Schritten.
+[ep2_lift_his]
+Taeyun holt die Karte aus seiner Außentasche. Lera prüft die Aufschrift: dieselbe B-17.
+Das Lesegerät leuchtet grün. Taeyun nimmt die Karte vom Feld, steckt sie aber nicht weg.
+Bis zum unteren Posten. Dann warten wir.
+Er nickt. Im Flur ertönt ein schneller Schritt.
+[ep2_blocked]
+Die Türen beginnen sich zu schließen. Ein schwarzer Ärmel fährt in den Spalt.
+Der Sensor reagiert. Das Metall bebt und fährt zurück.
+Zuerst sieht Lera die Hand am Türflügel. Dann die vertraute Narbe an der Augenbraue.
+Junho. Er sieht sie an, dann Taeyun und die Karte zwischen dessen Fingern.
+[ep2_confrontation]
+Gib sie ihr.
+Lera kommt noch nicht dazu, zu fragen, warum er die Tür nicht loslässt.
+Taeyun hebt den Kopf. Das öffentliche Lächeln verschwindet endgültig.
+Du bist drei Jahre zu spät.
+[ep2_end]
+Zwischen ihnen liegen eine Karte, vier Ziffern und neun Minuten, über die niemand spricht.
+Junho hält die Tür fest. Taeyun öffnet seine Finger nicht. Lera steht nah genug, um die Angst in beiden Gesichtern zu sehen.
+ENDE DER EPISODE 2 · „Der, den alle kennen“

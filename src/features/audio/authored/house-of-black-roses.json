@@ -1,0 +1,2054 @@
+{
+  "storyId": "house-of-black-roses",
+  "scenes": {
+    "gothic_ep1_arrival": {
+      "ambient": "rain",
+      "ambientBeats": {
+        "0": "rain-indoor",
+        "1": "rain-indoor"
+      }
+    },
+    "gothic_ep1_letter": {
+      "ambient": "rain"
+    },
+    "gothic_ep1_foyer": {
+      "ambient": "rain",
+      "beats": {
+        "1": "door"
+      }
+    },
+    "gothic_ep1_adrian_intro": {
+      "ambient": "rain-indoor"
+    },
+    "gothic_ep1_hall": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_rules_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_question_rules": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_defy_rules": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_accept_rules": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_landing": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "4": "creak"
+      }
+    },
+    "gothic_ep1_room": {
+      "ambient": "fireplace",
+      "ambientBeats": {
+        "4": "rain-indoor"
+      }
+    },
+    "gothic_ep1_roses": {
+      "ambient": "fireplace"
+    },
+    "gothic_ep1_waiting": {
+      "ambient": "fireplace",
+      "beats": {
+        "6": "chime"
+      }
+    },
+    "gothic_ep1_voice": {
+      "ambient": "fireplace",
+      "beats": {
+        "0": "chime",
+        "4": "chime-double",
+        "7": "chime"
+      }
+    },
+    "gothic_ep1_door_choice": {
+      "ambient": "fireplace"
+    },
+    "gothic_ep1_opened_door": {
+      "ambient": "hall",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "gothic_ep1_ignored_door": {
+      "ambient": "fireplace",
+      "ambientBeats": {
+        "2": "rain-indoor",
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "beats": {
+        "3": "glass-thud",
+        "6": "door"
+      }
+    },
+    "gothic_ep1_corridor": {
+      "ambient": "hall",
+      "beats": {
+        "3": "creak"
+      }
+    },
+    "gothic_ep1_stair_trail": {
+      "ambient": "hall",
+      "beats": {
+        "4": "tick"
+      }
+    },
+    "gothic_ep1_hall_trail": {
+      "ambient": "hall",
+      "beats": {
+        "4": "creak"
+      }
+    },
+    "gothic_ep1_petals_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_enter_gallery": {
+      "ambient": "hall",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "gothic_ep1_call_adrian_scene": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_portrait": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_portrait_face": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_nameplate": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_recognition": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_adrian_portrait": {
+      "ambient": "hall"
+    },
+    "gothic_ep1_end": {
+      "ambient": "hall",
+      "beats": {
+        "0": "creak"
+      }
+    },
+    "gothic_ep2_after_portrait": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_after_called_adrian": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_after_entered_alone": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_adrian_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_adrian_truth": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_adrian_accuse": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_adrian_woman": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_first_evelyn_name": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_adrian_warning": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_midnight_open_memory": {
+      "ambient": null
+    },
+    "gothic_ep2_midnight_closed_memory": {
+      "ambient": null
+    },
+    "gothic_ep2_morning": {
+      "ambient": "hall",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "gothic_ep2_isabel_arrival": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_archive_room": {
+      "ambient": "room",
+      "beats": {
+        "1": "footstep"
+      }
+    },
+    "gothic_ep2_photos_reveal": {
+      "ambient": "room"
+    },
+    "gothic_ep2_isabel_choice": {
+      "ambient": "room"
+    },
+    "gothic_ep2_isabel_confide": {
+      "ambient": "room"
+    },
+    "gothic_ep2_isabel_photos": {
+      "ambient": "room"
+    },
+    "gothic_ep2_isabel_probe": {
+      "ambient": "room"
+    },
+    "gothic_ep2_isabel_hint": {
+      "ambient": "room"
+    },
+    "gothic_ep2_west_door": {
+      "ambient": "hall",
+      "beats": {
+        "3": "click"
+      }
+    },
+    "gothic_ep2_enter_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_west_alone": {
+      "ambient": "hall",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "gothic_ep2_west_isabel": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_west_note": {
+      "ambient": "hall",
+      "beats": {
+        "2": "click"
+      }
+    },
+    "gothic_ep2_west_corridor": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_first_evelyn_room": {
+      "ambient": "room"
+    },
+    "gothic_ep2_letters": {
+      "ambient": "room"
+    },
+    "gothic_ep2_diary": {
+      "ambient": "room"
+    },
+    "gothic_ep2_diary_choice": {
+      "ambient": "room",
+      "beats": {
+        "0": "tick"
+      }
+    },
+    "gothic_ep2_diary_beginning": {
+      "ambient": "room"
+    },
+    "gothic_ep2_diary_final_days": {
+      "ambient": "room"
+    },
+    "gothic_ep2_diary_adrian_entries": {
+      "ambient": "room"
+    },
+    "gothic_ep2_diary_core": {
+      "ambient": "room"
+    },
+    "gothic_ep2_torn_page": {
+      "ambient": "room",
+      "beats": {
+        "2": "creak"
+      }
+    },
+    "gothic_ep2_chapel_path": {
+      "ambient": "wind",
+      "ambientBeats": {
+        "2": "hall",
+        "3": "hall",
+        "4": "hall"
+      },
+      "beats": {
+        "0": "footstep"
+      }
+    },
+    "gothic_ep2_lucian_meet": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_lucian_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_lucian_identity": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_lucian_followed": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_lucian_adrian": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_lucian_reveal": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_return": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_confront_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_hide_from_adrian": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_show_adrian": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_adrian_close": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_mirror": {
+      "ambient": "room",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "gothic_ep2_end": {
+      "ambient": "room"
+    },
+    "gothic_ep2_isabel_support": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_isabel_reserve": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_isabel_departure": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_lucian_offer": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_lucian_distance": {
+      "ambient": "hall"
+    },
+    "gothic_ep2_return_warned": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_reflection": {
+      "ambient": "room",
+      "beats": {
+        "3": "footstep"
+      }
+    },
+    "gothic_ep3_door_choice": {
+      "ambient": "room"
+    },
+    "gothic_ep3_door_show": {
+      "ambient": "room",
+      "beats": {
+        "0": null
+      }
+    },
+    "gothic_ep3_door_key": {
+      "ambient": "room"
+    },
+    "gothic_ep3_door_space": {
+      "ambient": "room",
+      "beats": {
+        "2": "footstep"
+      }
+    },
+    "gothic_ep3_dawn": {
+      "ambient": "room",
+      "ambientBeats": {
+        "3": "wind"
+      }
+    },
+    "gothic_ep3_rose": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_rose_choice": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_rose_call": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_rose_study": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_rose_record": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_touch": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_ball": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_promise": {
+      "ambient": "hall",
+      "beats": {
+        "5": "door"
+      }
+    },
+    "gothic_ep3_memory_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_memory_evelyn": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_memory_adrian": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_memory_order": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_return_garden": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_return_call": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_return_record": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_return_alone": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_adrian_truth": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_adrian_choice": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_adrian_demand": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_adrian_help": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_adrian_hide": {
+      "ambient": "wind"
+    },
+    "gothic_ep3_archive": {
+      "ambient": "room"
+    },
+    "gothic_ep3_order_choice": {
+      "ambient": "room"
+    },
+    "gothic_ep3_order_trust": {
+      "ambient": "room"
+    },
+    "gothic_ep3_order_keep": {
+      "ambient": "room"
+    },
+    "gothic_ep3_order_docs": {
+      "ambient": "room"
+    },
+    "gothic_ep3_order_rule": {
+      "ambient": "room"
+    },
+    "gothic_ep3_chapel": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_lucian_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_lucian_help": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_lucian_trade": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_lucian_adrian": {
+      "ambient": "hall"
+    },
+    "gothic_ep3_evening": {
+      "ambient": "room"
+    },
+    "gothic_ep3_apparition": {
+      "ambient": "room"
+    },
+    "gothic_ep3_end": {
+      "ambient": "room"
+    },
+    "gothic_ep4_anniversary": {
+      "ambient": "room"
+    },
+    "gothic_ep4_power": {
+      "ambient": "room",
+      "ambientBeats": {
+        "2": "hall",
+        "3": "hall"
+      },
+      "beats": {
+        "2": "door"
+      }
+    },
+    "gothic_ep4_hall": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_company_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_with_adrian": {
+      "ambient": "hall",
+      "beats": {
+        "4": "door"
+      }
+    },
+    "gothic_ep4_with_lucian": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_with_self": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_ball_floor": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_ball_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_ball_letter": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_ball_order": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_ball_adrian": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_order_truth": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_evidence_choice": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_proof_release": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_proof_crow": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_proof_both": {
+      "ambient": "hall"
+    },
+    "gothic_ep4_crow_seen": {
+      "ambient": "wind"
+    },
+    "gothic_ep4_west_1901": {
+      "ambient": "room"
+    },
+    "gothic_ep4_stop_1901": {
+      "ambient": "room"
+    },
+    "gothic_ep4_truth_choice": {
+      "ambient": "room"
+    },
+    "gothic_ep4_truth_adrian": {
+      "ambient": "room"
+    },
+    "gothic_ep4_truth_lucian": {
+      "ambient": "room"
+    },
+    "gothic_ep4_truth_self": {
+      "ambient": "room"
+    },
+    "gothic_ep4_break": {
+      "ambient": null
+    },
+    "gothic_ep4_end": {
+      "ambient": "room"
+    },
+    "gothic_ep5_voice": {
+      "ambient": "room"
+    },
+    "gothic_ep5_ground_choice": {
+      "ambient": "room"
+    },
+    "gothic_ep5_ground_write": {
+      "ambient": "room"
+    },
+    "gothic_ep5_ground_isabel": {
+      "ambient": "room"
+    },
+    "gothic_ep5_ground_face": {
+      "ambient": "room"
+    },
+    "gothic_ep5_inheritance": {
+      "ambient": "room"
+    },
+    "gothic_ep5_adrian_bind": {
+      "ambient": "room"
+    },
+    "gothic_ep5_crow_truth": {
+      "ambient": "hall"
+    },
+    "gothic_ep5_proof_choice": {
+      "ambient": "room"
+    },
+    "gothic_ep5_proof_release": {
+      "ambient": "room"
+    },
+    "gothic_ep5_proof_crow": {
+      "ambient": "hall"
+    },
+    "gothic_ep5_proof_self": {
+      "ambient": "room"
+    },
+    "gothic_ep5_reunion": {
+      "ambient": "hall"
+    },
+    "gothic_ep5_bond_adrian": {
+      "ambient": "hall"
+    },
+    "gothic_ep5_bond_lucian": {
+      "ambient": "wind"
+    },
+    "gothic_ep5_bond_self": {
+      "ambient": "rain-indoor"
+    },
+    "gothic_ep5_chamber": {
+      "ambient": "room",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "gothic_ep5_last_conversation": {
+      "ambient": "room"
+    },
+    "gothic_ep5_final_choice": {
+      "ambient": "room"
+    },
+    "gothic_ep5_self_release": {
+      "ambient": "room"
+    },
+    "gothic_ep5_self_epilogue": {
+      "ambient": "wind"
+    },
+    "gothic_ep5_end_self": {
+      "ambient": "wind"
+    },
+    "gothic_ep5_adrian_release": {
+      "ambient": "room"
+    },
+    "gothic_ep5_adrian_epilogue": {
+      "ambient": "wind",
+      "beats": {
+        "1": "footstep"
+      }
+    },
+    "gothic_ep5_end_adrian": {
+      "ambient": "wind"
+    },
+    "gothic_ep5_lucian_release": {
+      "ambient": "room"
+    },
+    "gothic_ep5_lucian_epilogue": {
+      "ambient": "hall"
+    },
+    "gothic_ep5_end_lucian": {
+      "ambient": null,
+      "ambientBeats": {
+        "1": null,
+        "0": "tram"
+      }
+    },
+    "gothic_ep5_house_release": {
+      "ambient": "room"
+    },
+    "gothic_ep5_house_epilogue": {
+      "ambient": "hall"
+    },
+    "gothic_ep5_end_house": {
+      "ambient": "hall"
+    },
+    "br2e1_dispatch": {
+      "ambient": null
+    },
+    "br2e1_intro_adrian": {
+      "ambient": "room",
+      "beats": {
+        "0": "clatter"
+      }
+    },
+    "br2e1_letter_adrian": {
+      "ambient": "room"
+    },
+    "br2e1_intro_lucian": {
+      "ambient": null,
+      "ambientBeats": {
+        "2": "tram"
+      }
+    },
+    "br2e1_letter_lucian": {
+      "ambient": null
+    },
+    "br2e1_intro_self": {
+      "ambient": "room"
+    },
+    "br2e1_intro_house": {
+      "ambient": "hall"
+    },
+    "br2e1_intro_neutral": {
+      "ambient": "room"
+    },
+    "br2e1_letter_choice": {
+      "ambient": "room"
+    },
+    "br2e1_letter_share_gate": {
+      "ambient": "room"
+    },
+    "br2e1_letter_shared_adrian": {
+      "ambient": "room"
+    },
+    "br2e1_letter_shared_lucian": {
+      "ambient": null
+    },
+    "br2e1_letter_shared_house": {
+      "ambient": "hall"
+    },
+    "br2e1_letter_shared_other": {
+      "ambient": "room"
+    },
+    "br2e1_letter_verify": {
+      "ambient": "room"
+    },
+    "br2e1_letter_hide_result": {
+      "ambient": "room"
+    },
+    "br2e1_archive_arrive": {
+      "ambient": "room"
+    },
+    "br2e1_archive_dates": {
+      "ambient": "room"
+    },
+    "br2e1_archive_warning": {
+      "ambient": "room",
+      "beats": {
+        "1": "thud"
+      }
+    },
+    "br2e1_companion_choice": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_adrian_talk": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_adrian_choice": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_adrian_kiss": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_adrian_hand": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_adrian_distance": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_adrian_friendly": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_lucian_talk": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_lucian_choice": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_lucian_kiss": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_lucian_notes": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_lucian_distance": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_lucian_friendly": {
+      "ambient": "rain-indoor"
+    },
+    "br2e1_isabelle_talk": {
+      "ambient": "room"
+    },
+    "br2e1_self_talk": {
+      "ambient": "room"
+    },
+    "br2e1_meet_again": {
+      "ambient": "city"
+    },
+    "br2e1_ledger_enter": {
+      "ambient": "hall",
+      "beats": {
+        "0": "click"
+      }
+    },
+    "br2e1_ledger_company": {
+      "ambient": "hall"
+    },
+    "br2e1_ledger_with_adrian": {
+      "ambient": "hall"
+    },
+    "br2e1_ledger_with_lucian": {
+      "ambient": "hall"
+    },
+    "br2e1_ledger_with_isabelle": {
+      "ambient": "hall"
+    },
+    "br2e1_ledger_clue": {
+      "ambient": "hall"
+    },
+    "br2e1_ledger_choice": {
+      "ambient": "hall"
+    },
+    "br2e1_ledger_photo_result": {
+      "ambient": "hall",
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e1_ledger_key_result": {
+      "ambient": "hall"
+    },
+    "br2e1_ledger_read_result": {
+      "ambient": "hall"
+    },
+    "br2e1_leave_ledger": {
+      "ambient": "rain",
+      "ambientBeats": {
+        "0": "rain-indoor"
+      }
+    },
+    "br2e1_last_choice_gate": {
+      "ambient": "city"
+    },
+    "br2e1_night_adrian_choice": {
+      "ambient": "cafe"
+    },
+    "br2e1_night_adrian_stay_result": {
+      "ambient": "cafe"
+    },
+    "br2e1_night_lucian_choice": {
+      "ambient": "cafe"
+    },
+    "br2e1_night_lucian_stay_result": {
+      "ambient": "cafe"
+    },
+    "br2e1_night_self": {
+      "ambient": "cafe"
+    },
+    "br2e1_night_house": {
+      "ambient": "rain"
+    },
+    "br2e1_message_first": {
+      "ambient": "room",
+      "beats": {
+        "0": "phone",
+        "1": "phone"
+      }
+    },
+    "br2e1_end": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "2": "phone"
+      }
+    },
+    "br2e2_morning": {
+      "ambient": "room"
+    },
+    "br2e2_evidence_gate": {
+      "ambient": "room"
+    },
+    "br2e2_evidence_photo": {
+      "ambient": "room"
+    },
+    "br2e2_evidence_key": {
+      "ambient": "room"
+    },
+    "br2e2_evidence_read": {
+      "ambient": "room"
+    },
+    "br2e2_evidence_unknown": {
+      "ambient": "room"
+    },
+    "br2e2_invitation": {
+      "ambient": "room"
+    },
+    "br2e2_plan": {
+      "ambient": "room"
+    },
+    "br2e2_plan_copy_result": {
+      "ambient": "room"
+    },
+    "br2e2_plan_exit_result": {
+      "ambient": "room"
+    },
+    "br2e2_ball_arrive": {
+      "ambient": "hall"
+    },
+    "br2e2_route_gate": {
+      "ambient": "hall"
+    },
+    "br2e2_adrian": {
+      "ambient": "hall"
+    },
+    "br2e2_adrian_dance_result": {
+      "ambient": "hall"
+    },
+    "br2e2_adrian_kiss_result": {
+      "ambient": "hall"
+    },
+    "br2e2_adrian_continue_result": {
+      "ambient": "hall"
+    },
+    "br2e2_adrian_space_result": {
+      "ambient": "rain"
+    },
+    "br2e2_lucian": {
+      "ambient": "hall"
+    },
+    "br2e2_lucian_close_result": {
+      "ambient": "rain"
+    },
+    "br2e2_lucian_kiss_result": {
+      "ambient": "rain"
+    },
+    "br2e2_lucian_continue_result": {
+      "ambient": "rain"
+    },
+    "br2e2_lucian_truth_result": {
+      "ambient": "rain"
+    },
+    "br2e2_solo": {
+      "ambient": "hall"
+    },
+    "br2e2_solo_follow_result": {
+      "ambient": "hall"
+    },
+    "br2e2_solo_list_result": {
+      "ambient": "hall"
+    },
+    "br2e2_house": {
+      "ambient": "hall"
+    },
+    "br2e2_house_bound_result": {
+      "ambient": "hall"
+    },
+    "br2e2_house_command_result": {
+      "ambient": "hall"
+    },
+    "br2e2_balcony_meet": {
+      "ambient": "rain"
+    },
+    "br2e2_passage_gate": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": "tick"
+      }
+    },
+    "br2e2_passage_copy": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "br2e2_passage_exit": {
+      "ambient": "rain-indoor"
+    },
+    "br2e2_vault": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": "tick"
+      }
+    },
+    "br2e2_vow_choice": {
+      "ambient": "rain-indoor"
+    },
+    "br2e2_record_result": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e2_refuse_result": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "1": "click"
+      }
+    },
+    "br2e2_break_result": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": "click"
+      }
+    },
+    "br2e2_deadline": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": "phone",
+        "1": null
+      }
+    },
+    "br2e2_escape_gate": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "0": "door-footsteps"
+      }
+    },
+    "br2e2_escape_copy": {
+      "ambient": "rain-indoor"
+    },
+    "br2e2_escape_exit": {
+      "ambient": "rain",
+      "beats": {
+        "0": "door"
+      }
+    },
+    "br2e2_cliff": {
+      "ambient": "rain",
+      "beats": {
+        "2": "phone"
+      }
+    },
+    "br2e2_end": {
+      "ambient": "room"
+    },
+    "br2e3_morning": {
+      "ambient": null
+    },
+    "br2e3_prep_gate": {
+      "ambient": null
+    },
+    "br2e3_prep_copy": {
+      "ambient": null
+    },
+    "br2e3_prep_exit": {
+      "ambient": null
+    },
+    "br2e3_prep_verify": {
+      "ambient": null
+    },
+    "br2e3_answer_gate": {
+      "ambient": null
+    },
+    "br2e3_answer_record": {
+      "ambient": null
+    },
+    "br2e3_answer_refuse": {
+      "ambient": null
+    },
+    "br2e3_answer_break": {
+      "ambient": null
+    },
+    "br2e3_answer_unknown": {
+      "ambient": null
+    },
+    "br2e3_theory": {
+      "ambient": null
+    },
+    "br2e3_approach": {
+      "ambient": null
+    },
+    "br2e3_witness": {
+      "ambient": null
+    },
+    "br2e3_mark": {
+      "ambient": null
+    },
+    "br2e3_gate": {
+      "ambient": null,
+      "ambientBeats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e3_route_gate": {
+      "ambient": null
+    },
+    "br2e3_adrian": {
+      "ambient": null
+    },
+    "br2e3_adrian_memory": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_adrian_kiss_callback": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_adrian_space_callback": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_adrian_choice": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_adrian_near_result": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_adrian_truth_result": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_adrian_confession": {
+      "ambient": null
+    },
+    "br2e3_lucian": {
+      "ambient": null
+    },
+    "br2e3_lucian_memory": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_lucian_kiss_callback": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_lucian_space_callback": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_lucian_choice": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_lucian_near_result": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_lucian_truth_result": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_lucian_confession": {
+      "ambient": null
+    },
+    "br2e3_independent": {
+      "ambient": null
+    },
+    "br2e3_solo_gate": {
+      "ambient": null
+    },
+    "br2e3_solo_follow": {
+      "ambient": null
+    },
+    "br2e3_solo_list": {
+      "ambient": null
+    },
+    "br2e3_solo_neutral": {
+      "ambient": null
+    },
+    "br2e3_solo_choice": {
+      "ambient": null
+    },
+    "br2e3_solo_log_result": {
+      "ambient": null
+    },
+    "br2e3_solo_friends_result": {
+      "ambient": null
+    },
+    "br2e3_house": {
+      "ambient": null
+    },
+    "br2e3_house_gate": {
+      "ambient": null
+    },
+    "br2e3_house_bound": {
+      "ambient": null
+    },
+    "br2e3_house_test": {
+      "ambient": null
+    },
+    "br2e3_house_neutral": {
+      "ambient": null
+    },
+    "br2e3_house_choice": {
+      "ambient": null
+    },
+    "br2e3_house_boundary_result": {
+      "ambient": null,
+      "beats": {
+        "0": "door"
+      }
+    },
+    "br2e3_house_probe_result": {
+      "ambient": null,
+      "beats": {
+        "0": "click"
+      }
+    },
+    "br2e3_gallery_meet": {
+      "ambient": null
+    },
+    "br2e3_mirror": {
+      "ambient": null
+    },
+    "br2e3_witness_gate": {
+      "ambient": null
+    },
+    "br2e3_witness_check": {
+      "ambient": null
+    },
+    "br2e3_mark_check": {
+      "ambient": null
+    },
+    "br2e3_folio": {
+      "ambient": null
+    },
+    "br2e3_companion_gate": {
+      "ambient": null
+    },
+    "br2e3_adrian_response": {
+      "ambient": null
+    },
+    "br2e3_lucian_response": {
+      "ambient": null
+    },
+    "br2e3_independent_response": {
+      "ambient": null
+    },
+    "br2e3_house_response": {
+      "ambient": null
+    },
+    "br2e3_price_choice": {
+      "ambient": null
+    },
+    "br2e3_price_copy_result": {
+      "ambient": null
+    },
+    "br2e3_price_remove_result": {
+      "ambient": null
+    },
+    "br2e3_price_leave_result": {
+      "ambient": null
+    },
+    "br2e3_exit_gate": {
+      "ambient": null,
+      "beats": {
+        "0": "footstep"
+      }
+    },
+    "br2e3_exit_witness": {
+      "ambient": null
+    },
+    "br2e3_exit_mark": {
+      "ambient": null
+    },
+    "br2e3_exit_companion_gate": {
+      "ambient": null
+    },
+    "br2e3_exit_adrian": {
+      "ambient": null
+    },
+    "br2e3_exit_lucian": {
+      "ambient": null
+    },
+    "br2e3_ending": {
+      "ambient": null,
+      "beats": {
+        "0": "phone"
+      }
+    },
+    "br2e3_end": {
+      "ambient": null,
+      "beats": {
+        "1": "chime"
+      }
+    },
+    "br2e2_adrian_room": {
+      "ambient": "room"
+    },
+    "br2e2_adrian_room_yes": {
+      "ambient": "room",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "br2e2_adrian_wake": {
+      "ambient": "room"
+    },
+    "br2e2_adrian_room_decline": {
+      "ambient": "room"
+    },
+    "br2e2_lucian_room": {
+      "ambient": "rain-indoor"
+    },
+    "br2e2_lucian_room_yes": {
+      "ambient": "rain-indoor",
+      "beats": {
+        "2": "door"
+      }
+    },
+    "br2e2_lucian_morning": {
+      "ambient": "room"
+    },
+    "br2e2_lucian_room_decline": {
+      "ambient": "rain-indoor"
+    },
+    "br2e2_morning_alone": {
+      "ambient": "room"
+    },
+    "br2e3_adrian_morning_callback": {
+      "ambient": "rain-indoor"
+    },
+    "br2e3_lucian_morning_callback": {
+      "ambient": "rain-indoor"
+    },
+    "br2e4_start": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_yard": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_outside": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_evidence_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_evidence_copy": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_evidence_remove": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_evidence_leave": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_witness_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_witness_log": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_witness_mark": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_clock_room": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_clue_choice": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_clock_clue": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_order_clue": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_invitation": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_choice": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_adrian_history": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_adrian_same": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_prior": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_other": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_new": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_conflict": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e4_adrian_boundary": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_accept": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_adrian_private": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_adrian_stay": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_morning": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_adrian_rest": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_adrian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_history": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_lucian_same": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_prior": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_other": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_new": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_conflict": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e4_lucian_boundary": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_lucian_accept": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_lucian_private": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_lucian_stay": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_morning": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e4_lucian_rest": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_lucian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e4_independent": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_morning": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e4_proof_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_proof_clock": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_proof_order": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e4_proof": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e4_end": {
+      "ambient": null,
+      "beats": {
+        "0": "phone",
+        "1": null,
+        "2": null,
+        "3": null
+      }
+    },
+    "br2e5_start": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_verify": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_evidence_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_evidence_copy": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_evidence_remove": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_evidence_leave": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_proof_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_proof_clock": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_proof_order": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_support_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_support_adrian_romantic": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_support_adrian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_support_lucian_romantic": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_support_lucian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_support_independent": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_plan": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_witness_choice": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_inside": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_outside": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_enter": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": "chime"
+      }
+    },
+    "br2e5_echo": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_clock": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_second": {
+      "ambient": null,
+      "beats": {
+        "0": "chime",
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_witness_moment_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_witness_close": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_witness_remote": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_options": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_release_all": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_release_after": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_seal": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_seal_after": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_free_current": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_current_after": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_public_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_public_copies": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_public_form": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_public_limited": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_relationship_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_epilogue_adrian_romance": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_epilogue_lucian_romance": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_epilogue_adrian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_epilogue_lucian_friend": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_adrian": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_lucian": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_pause": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_epilogue_independent": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_final_gate": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_end_release": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_seal": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end_current": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_end": {
+      "ambient": null,
+      "beats": {
+        "0": "chime",
+        "1": null
+      }
+    },
+    "br2e5_power_offer": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null,
+        "2": null
+      }
+    },
+    "br2e5_power_claim": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_return": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_first": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_cost": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    },
+    "br2e5_power_witness": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_adrian": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_lucian": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_power_independent": {
+      "ambient": null,
+      "beats": {
+        "0": null
+      }
+    },
+    "br2e5_end_power": {
+      "ambient": null,
+      "beats": {
+        "0": null,
+        "1": null
+      }
+    }
+  }
+}
