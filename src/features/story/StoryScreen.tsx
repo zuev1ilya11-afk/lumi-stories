@@ -69,6 +69,13 @@ function followReaderHeader(header: HTMLElement | null) {
   };
 }
 
+// Only the three authored restore-context guards of White Noise S2E2. Not general terminal logic.
+function isContextHold(episode: Episode, scene: Scene) {
+  return scene.kind === 'narrative' && (
+    episode.id === 'white-noise-s2-e2' && ['wn_s2e2_context_hold','wn_s2e2_context_hold_friday','wn_s2e2_context_hold_contact'].includes(scene.id)
+  );
+}
+
 export function StoryScreen(props: Props) {
   const audio=useReaderAudio();
   const scene = getScene(props.episode, props.sceneId);
@@ -76,11 +83,13 @@ export function StoryScreen(props: Props) {
   const variant=useMemo(()=>episodeTextVariant(props.episode,language),[props.episode,language]);
   const viewScene=getScene(variant.episode,scene.id);
   const [autoReading, setAutoReading] = useState(false);
+  const contextHold = isContextHold(props.episode,scene);
+  useEffect(() => { if (contextHold) setAutoReading(false); }, [contextHold]);
   const chatHistory = useRef<ChatTimelineEvent[]>([]);
   const previous = useRef<string | undefined>(undefined);
   const previousArt = previous.current;
 
-  return <ScenePlayer audio={audio} key={`${props.episode.id}:${scene.id}:${variant.language}`} {...props} scene={scene} viewScene={viewScene} viewEpisode={variant.episode} variantStatus={variant.status} previous={previousArt} onArt={src => { previous.current = src; }} chatHistory={chatHistory.current} onHistory={messages => { chatHistory.current = messages; }} autoReading={autoReading} onToggleAuto={() => setAutoReading(value => !value)} />;
+  return <ScenePlayer audio={audio} key={`${props.episode.id}:${scene.id}:${variant.language}`} {...props} scene={scene} viewScene={viewScene} viewEpisode={variant.episode} variantStatus={variant.status} previous={previousArt} onArt={src => { previous.current = src; }} chatHistory={chatHistory.current} onHistory={messages => { chatHistory.current = messages; }} autoReading={autoReading && !contextHold} onToggleAuto={() => { if (!contextHold) setAutoReading(value => !value); }} />;
 }
 
 // These three decisions occupy their own node. Restore the preceding still
@@ -107,6 +116,7 @@ function decisionStill(episode: Episode, scene: Scene, state: StoryState) {
 function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, scene, viewScene, viewEpisode, variantStatus, state, onChoose, onAdvance, onMenu, onOpenLibrary, season2InitData, onOpenSeason2, nextEpisode, onNextEpisode, disabled = false, analytics = false, replay = false, replayChoiceId, replayLimited = false, season1Owned = false, season1PriceStars = 149, seasonSaleAvailable=true, onRefreshOwnership, previous, onArt, chatHistory, onHistory, autoReading, onToggleAuto, audio }: Props & { audio:AudioMixer; autoReading: boolean; onToggleAuto(): void; scene: Scene; viewScene: Scene; viewEpisode: Episode; variantStatus: "original"|"reviewed"|"preview"|"fallback"; previous?: string; onArt(src?: string): void; chatHistory: ChatTimelineEvent[]; onHistory(messages: ChatTimelineEvent[]): void }) {
   const systemReduced = useReducedMotion();
   const readingControls = getStoryCatalogEntry(storyId).available;
+  const contextHold = isContextHold(episode,scene);
   const reduced = systemReduced || (readingControls && !readInterfacePreference('motion'));
   const playback = useBeatPlayback(getSceneBeats(viewScene), reduced);
   const p = getScenePresentation(viewScene, playback.beat);
@@ -147,6 +157,7 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
   function tap() {
     if (lock.current || disabled) return;
     if (playback.tap() && choices.length === 0) {
+      if (contextHold) return; // A guard cannot advance, complete, or exit by tapping image/text.
       if (scene.kind === 'terminal') setOffer(true);
       else void run(onAdvance);
     }
@@ -161,7 +172,7 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
   }, []);
   const autoAdvancedBeat = useRef(-1);
   useEffect(() => {
-    if (!readingControls || !autoReading || !visible || disabled || pending || error || offer || scene.kind === 'message' || scene.kind === 'terminal' || !playback.complete || (playback.final && choices.length > 0) || autoAdvancedBeat.current === playback.index) return;
+    if (contextHold || !readingControls || !autoReading || !visible || disabled || pending || error || offer || scene.kind === 'message' || scene.kind === 'terminal' || !playback.complete || (playback.final && choices.length > 0) || autoAdvancedBeat.current === playback.index) return;
     // Read the whole revealed line before advancing. Never choose, purchase or rewind.
     const delay = Math.max(1800, Math.min(5600, 1000 + playback.beat.text.length * 22));
     const timer = window.setTimeout(() => {
@@ -170,7 +181,7 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
       tapRef.current();
     }, delay);
     return () => window.clearTimeout(timer);
-  }, [readingControls, autoReading, visible, disabled, pending, error, offer, scene.kind, playback.complete, playback.final, playback.index, playback.beat.text, choices.length]);
+  }, [contextHold, readingControls, autoReading, visible, disabled, pending, error, offer, scene.kind, playback.complete, playback.final, playback.index, playback.beat.text, choices.length]);
   const entitlement = season1Owned || purchased;
   const episodeNumber = getEpisodeNumber(episode.id);
   const catalogNext=seasonId==='season-1'?getStoryCatalogEntry(storyId).episodes.find(entry=>Number(entry.number)===episodeNumber+1):undefined;
@@ -242,13 +253,14 @@ function ScenePlayer({ storyId = 'last-online', seasonId = 'season-1', episode, 
   return <main className={`lumi-story lumi-story--${p.mode}`} data-testid="story-stage" data-story-id={storyId} data-scene-id={scene.id} data-beat-index={playback.index} data-beat-count={getSceneBeats(scene).length}
     data-decision-still={still ? true : undefined} data-calm={reduced} data-translation={variantStatus} data-replay={replay} data-presentation={p.mode} data-motion={p.motion} data-camera={p.camera} data-transition={p.transition}>
     <CinematicStage scene={scene} beat={playback.beat} beatIndex={playback.index} presentation={correctVisualWeather(p,audioCue.ambient)} previous={previous} holdMotion={readyChoices.length>0} episodeId={episode.id} calm={reduced} />
-    <header ref={followReaderHeader} className="lumi-story__topbar"><div><small>{replay ? tr("Перечитывание") : 'LUMI'} · {p.location ?? tr("История")}</small><strong>{tr(viewEpisode.title)}</strong></div><div className="lumi-story__actions"><SoundControl mixer={audio}/>{readingControls && scene.kind !== 'terminal' ? <button className="lumi-auto-reading" type="button" aria-label={tr("Автопродолжение")} aria-pressed={autoReading} onClick={onToggleAuto}>{tr("Авто")}</button> : null}<button className="lumi-icon-button" type="button" onClick={onMenu} aria-label={replay ? tr("Выйти из перечитывания") : tr("Меню")} title={replay ? tr("Выйти из перечитывания") : tr("К эпизодам")}>‹</button></div></header>
+    <header ref={followReaderHeader} className="lumi-story__topbar"><div><small>{replay ? tr("Перечитывание") : 'LUMI'} · {p.location ?? tr("История")}</small><strong>{tr(viewEpisode.title)}</strong></div><div className="lumi-story__actions"><SoundControl mixer={audio}/>{readingControls && !contextHold && scene.kind !== 'terminal' ? <button className="lumi-auto-reading" type="button" aria-label={tr("Автопродолжение")} aria-pressed={autoReading} onClick={onToggleAuto}>{tr("Авто")}</button> : null}<button className="lumi-icon-button" type="button" onClick={onMenu} aria-label={replay ? tr("Выйти из перечитывания") : tr("Меню")} title={replay ? tr("Выйти из перечитывания") : tr("К эпизодам")}>‹</button></div></header>
     <button className="lumi-stage-tap" type="button" aria-label={tr("Продолжить сцену")} disabled={pending || disabled || readyChoices.length > 0} onClick={event => { if (event.detail < 2) tap(); }} tabIndex={-1} />
     <div className="lumi-story__content" key={readyChoices.length ? scene.id + ":" + playback.index : "reading"} ref={readyChoices.length ? followOverflow : undefined} tabIndex={readyChoices.length ? 0 : undefined}>
       {variantStatus==="preview" && <div className="lumi-translation-preview">{tr("Черновой перевод · предпросмотр")}</div>}
       {evidenceCue ? <div className="lumi-evidence-cue" key={`${scene.id}:${playback.index}`} aria-hidden="true"><strong>{evidenceCue.time}</strong><span>{tr(evidenceCue.label)}</span></div> : null}
       <DialogueBox beat={playback.beat} visibleText={playback.visibleText} complete={playback.complete} index={playback.index} total={getSceneBeats(scene).length}
-        canTap={readyChoices.length === 0} disabled={pending || disabled} onTap={tap}>
+        canTap={readyChoices.length === 0} disabled={pending || disabled} onTap={tap}
+        completedExit={contextHold && playback.final && playback.complete ? { label: tr("К эпизодам"), disabled: !onMenu, onExit: () => { if (onMenu) void run(onMenu); } } : undefined}>
         <ChoiceList choices={readyChoices} disabled={pending || disabled} selected={selected} canonicalChoiceId={replay?replayChoiceId??null:undefined} onChoose={id => run(() => onChoose(id), id)} />
       </DialogueBox>
       {error && !disabled ? <p role="alert">{tr("Не удалось продолжить. Попробуйте ещё раз.")}</p> : null}

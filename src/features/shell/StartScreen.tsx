@@ -1,3 +1,4 @@
+import {WHITE_NOISE_S2_E2_ENABLED} from '../../api/whiteNoiseSeason2Episode2';
 import {WHITE_NOISE_S2_ENABLED} from '../../api/whiteNoiseSeason2';
 import {SoundSettings} from '../audio/SoundControl';
 import {useReaderAudio} from '../audio/useReaderAudio';
@@ -109,7 +110,7 @@ function countLabel(count: number, forms: [string, string, string]): string {
 }
 
 function season2Published(story:(typeof STORY_CATALOG)[number],lastOnlineS2E3Available:boolean,lastOnlineS2E4Available:boolean,lastOnlineS2E5Available:boolean):number {
- if(story.id==='white-noise')return WHITE_NOISE_S2_ENABLED?1:0;
+ if(story.id==='white-noise')return WHITE_NOISE_S2_E2_ENABLED?2:WHITE_NOISE_S2_ENABLED?1:0;
  const count=story.additionalPublishedEpisodes??0;
  return story.id==='last-online'?Math.min(count,!lastOnlineS2E3Available?2:!lastOnlineS2E4Available?3:!lastOnlineS2E5Available?4:5):count;
 }

@@ -1,0 +1,2410 @@
+{
+  "id": "white-noise-s2-e2",
+  "title": "С обратной стороны",
+  "startSceneId": "wn_s2e2_start",
+  "requiredSceneIds": [
+    "wn_s2e2_start",
+    "wn_s2e2_arrival",
+    "wn_s2e2_source",
+    "wn_s2e2_admission",
+    "wn_s2e2_witness_gate",
+    "wn_s2e2_q4",
+    "wn_s2e2_exit_lab",
+    "wn_s2e2_park",
+    "wn_s2e2_park_reply",
+    "wn_s2e2_park-gelya",
+    "wn_s2e2_q5",
+    "wn_s2e2_park-exit",
+    "wn_s2e2_friday-gate",
+    "wn_s2e2_call-gate",
+    "wn_s2e2_call-answer",
+    "wn_s2e2_end"
+  ],
+  "scenes": [
+    {
+      "id": "wn_s2e2_start",
+      "kind": "narrative",
+      "text": "Утром я договорилась с Сашей о встрече в лаборатории. Лера оставила нам стол у окна и вернулась к заказам. Я сняла пальто и оглянулась на пустой стул напротив.",
+      "beats": [
+        {
+          "text": "Утром я договорилась с Сашей о встрече в лаборатории. Лера оставила нам стол у окна и вернулась к заказам. Я сняла пальто и оглянулась на пустой стул напротив.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/lab-entrance.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/lab-entrance.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_arrival"
+    },
+    {
+      "id": "wn_s2e2_arrival",
+      "kind": "narrative",
+      "text": "Саша оказалась немного старше меня. Сняла шапку и села на другой стул. Я села напротив.\n\nОна положила телефон экраном вниз и спросила, можно ли делать заметки.\n\nЯ кивнула: только о фотографии. Не для публикации.",
+      "beats": [
+        {
+          "text": "Саша оказалась немного старше меня. Сняла шапку и села на другой стул. Я села напротив.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-arrives.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Она положила телефон экраном вниз и спросила, можно ли делать заметки.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-notebook.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я кивнула: только о фотографии. Не для публикации.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-permission.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/sasha-arrives.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_source"
+    },
+    {
+      "id": "wn_s2e2_source",
+      "kind": "narrative",
+      "text": "Саша: Андрей сказал, что подборка была ваша и что вы общались с ребятами. Похоже, наш редактор смешал эти вещи.\n\nНика: Он разрешал печатать мой кадр?\n\nСаша: Он переслал папку.",
+      "beats": [
+        {
+          "text": "Андрей сказал, что подборка была ваша и что вы общались с ребятами. Похоже, наш редактор смешал эти вещи.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-explains.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        },
+        {
+          "text": "Он разрешал печатать мой кадр?",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-rights.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Он переслал папку.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-folder.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/sasha-explains.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_source_unknown",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_source_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_source_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_source_c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c6",
+              "value": "C"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_source_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c6",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_source_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c6",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_source_c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c6",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_source_a",
+      "kind": "narrative",
+      "text": "Саша: Говорит, остановку сохранил, когда смотрел подборку.",
+      "beats": [
+        {
+          "text": "Говорит, остановку сохранил, когда смотрел подборку.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-pick-a.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/sasha-pick-a.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_admission"
+    },
+    {
+      "id": "wn_s2e2_source_b",
+      "kind": "narrative",
+      "text": "Саша: Говорит, остановку когда-то сохранил из публичного профиля, ещё когда обсуждали подборку.",
+      "beats": [
+        {
+          "text": "Говорит, остановку когда-то сохранил из публичного профиля, ещё когда обсуждали подборку.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-pick-b.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/sasha-pick-b.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_admission"
+    },
+    {
+      "id": "wn_s2e2_source_c",
+      "kind": "narrative",
+      "text": "Саша: Говорит, остановку сохранил из публичного профиля, когда обсуждали подборку. Я не могу проверить, когда именно он скачал файл.",
+      "beats": [
+        {
+          "text": "Говорит, остановку сохранил из публичного профиля, когда обсуждали подборку. Я не могу проверить, когда именно он скачал файл.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-pick-c.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/sasha-pick-c.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_admission"
+    },
+    {
+      "id": "wn_s2e2_source_unknown",
+      "kind": "narrative",
+      "text": "Саша: Я пока не могу уточнить, как он получил именно этот файл. Саму папку нам передал Андрей.",
+      "beats": [
+        {
+          "text": "Я пока не могу уточнить, как он получил именно этот файл. Саму папку нам передал Андрей.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-pick-unknown.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/sasha-pick-unknown.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_admission"
+    },
+    {
+      "id": "wn_s2e2_admission",
+      "kind": "narrative",
+      "text": "Саша: Мы не спросили, на что было разрешение. Это наша ошибка. Я не могу сейчас обещать, как редактор исправит весь материал, но фотографию уже убрали.\n\nВчера вместо моей остановки я увидела закрытые ворота. Теперь нужно было понять, что осталось на странице кроме неправильной подписи.",
+      "beats": [
+        {
+          "text": "Мы не спросили, на что было разрешение. Это наша ошибка. Я не могу сейчас обещать, как редактор исправит весь материал, но фотографию уже убрали.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-error.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        },
+        {
+          "text": "Вчера вместо моей остановки я увидела закрытые ворота. Теперь нужно было понять, что осталось на странице кроме неправильной подписи.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-cover-check.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade",
+            "location": "Квартира Ники · вчера вечером"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/sasha-error.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_context_hold",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_photo_remove",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_photo1",
+              "value": "remove"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_photo_credit",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_photo1",
+              "value": "credit"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_photo_record",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_photo1",
+              "value": "record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_photo_remove",
+      "kind": "narrative",
+      "text": "Мне прислали подтверждение снятия обложки. Я попросила сохранить авторство в записи об исправлении без повторной публикации снимка.",
+      "beats": [
+        {
+          "text": "Мне прислали подтверждение снятия обложки. Я попросила сохранить авторство в записи об исправлении без повторной публикации снимка.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/remove-proof.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/remove-proof.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_witness_gate"
+    },
+    {
+      "id": "wn_s2e2_photo_credit",
+      "kind": "narrative",
+      "text": "Саша принесла бланк согласования отдельного использования кадра.\n\nЯ оставила ручку на столе. Сначала нужно исправить связь с травмой, потом решать, согласна ли я на фотографию. Я ничего не подписала.",
+      "beats": [
+        {
+          "text": "Саша принесла бланк согласования отдельного использования кадра.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/credit-form.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я оставила ручку на столе. Сначала нужно исправить связь с травмой, потом решать, согласна ли я на фотографию. Я ничего не подписала.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/credit-not-signed.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/credit-form.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_witness_gate"
+    },
+    {
+      "id": "wn_s2e2_photo_record",
+      "kind": "narrative",
+      "text": "У меня осталась копия прежней страницы. Положила её рядом с письмом, открыла исходник, показала только нужный файл.\n\nСаша сверила снимок с копией страницы. Другие файлы я не открывала.",
+      "beats": [
+        {
+          "text": "У меня осталась копия прежней страницы. Положила её рядом с письмом, открыла исходник, показала только нужный файл.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/record-file.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Саша сверила снимок с копией страницы. Другие файлы я не открывала.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/record-compare.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/record-file.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_witness_gate"
+    },
+    {
+      "id": "wn_s2e2_witness_gate",
+      "kind": "narrative",
+      "text": "Ника: Кто сказал, что я могу рассказать о падении?\n\nСаша: Я знаю лишь, что Андрей передал список людей, с которыми говорила Ирина. Его слова пересказали слишком уверенно. Я могу спросить отдельно, но не буду называть вас свидетелем, если вы им не были.",
+      "beats": [
+        {
+          "text": "Кто сказал, что я могу рассказать о падении?",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-witness-question.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Я знаю лишь, что Андрей передал список людей, с которыми говорила Ирина. Его слова пересказали слишком уверенно. Я могу спросить отдельно, но не буду называть вас свидетелем, если вы им не были.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/sasha-uncertain.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/nika-witness-question.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_witness_unknown",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_witness_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_witness_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_witness_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_witness_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c8",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_witness_a",
+      "kind": "narrative",
+      "text": "У меня перед глазами на секунду возникла лампа над ступеньками. Я помнила, что видела Гелю и Марка, и не видела, чтобы он толкал её. Этого было достаточно для точного рассказа, но никак не для большого заголовка.",
+      "beats": [
+        {
+          "text": "У меня перед глазами на секунду возникла лампа над ступеньками. Я помнила, что видела Гелю и Марка, и не видела, чтобы он толкал её. Этого было достаточно для точного рассказа, но никак не для большого заголовка.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-present.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/nika-present.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_q4"
+    },
+    {
+      "id": "wn_s2e2_witness_b",
+      "kind": "narrative",
+      "text": "Я помнила звонок Оли. На крыльце меня той ночью не было.",
+      "beats": [
+        {
+          "text": "Я помнила звонок Оли. На крыльце меня той ночью не было.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-absent.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/nika-absent.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_witness_b_other",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_witness_b_danya",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c10",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_witness_b_danya",
+      "kind": "narrative",
+      "text": "Даня прислал сообщение и описал, как Марк ушёл. Это был его пересказ, не мои наблюдения.",
+      "beats": [
+        {
+          "text": "Даня прислал сообщение и описал, как Марк ушёл. Это был его пересказ, не мои наблюдения.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-danya.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/nika-danya.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_q4"
+    },
+    {
+      "id": "wn_s2e2_witness_b_other",
+      "kind": "narrative",
+      "text": "Марк сам потом рассказал мне, что ушёл до приезда помощи. Но по чужому рассказу я не могла проверить, что происходило каждую секунду.",
+      "beats": [
+        {
+          "text": "Марк сам потом рассказал мне, что ушёл до приезда помощи. Но по чужому рассказу я не могла проверить, что происходило каждую секунду.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-reported.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/nika-reported.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_q4"
+    },
+    {
+      "id": "wn_s2e2_witness_unknown",
+      "kind": "narrative",
+      "text": "Я не хотела превращать чужие слова в собственное свидетельство. Мне нужно было отделять проверенные факты от догадок.",
+      "beats": [
+        {
+          "text": "Я не хотела превращать чужие слова в собственное свидетельство. Мне нужно было отделять проверенные факты от догадок.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/nika-witness-unknown.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/nika-witness-unknown.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_q4"
+    },
+    {
+      "id": "wn_s2e2_q4",
+      "kind": "narrative",
+      "text": "Что отвечать на просьбу Саши?",
+      "beats": [
+        {
+          "text": "Что отвечать на просьбу Саши?",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/q4-neutral.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/q4-neutral.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "wn_s2e2_q4_written",
+          "text": "Дать письменное уточнение только о себе.",
+          "nextSceneId": "wn_s2e2_written",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_s2_record2",
+              "value": "written"
+            }
+          ]
+        },
+        {
+          "id": "wn_s2e2_q4_off",
+          "text": "Согласиться на короткий разговор без записи и публикации.",
+          "nextSceneId": "wn_s2e2_off",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_s2_record2",
+              "value": "off"
+            }
+          ]
+        },
+        {
+          "id": "wn_s2e2_q4_decline",
+          "text": "Не давать комментария об инциденте.",
+          "nextSceneId": "wn_s2e2_decline",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_s2_record2",
+              "value": "decline"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_written",
+      "kind": "narrative",
+      "text": "Я написала три коротких предложения: где была фотография, в каком качестве я могу говорить о вечере, чего лично не знаю. Попросила согласовать цитату перед её использованием.\n\nСаша: Хорошо. Я не буду соединять вашу фразу с ответом другого человека.\n\nНика: И мои слова не должны стать рассказом Ангелины.\n\nУ меня осталась копия собственного текста. Я не разрешала печатать даже его без согласования.",
+      "beats": [
+        {
+          "text": "Я написала три коротких предложения: где была фотография, в каком качестве я могу говорить о вечере, чего лично не знаю. Попросила согласовать цитату перед её использованием.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/written-nika.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Хорошо. Я не буду соединять вашу фразу с ответом другого человека.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/written-sasha.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        },
+        {
+          "text": "И мои слова не должны стать рассказом Ангелины.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/written-boundary.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "У меня осталась копия собственного текста. Я не разрешала печатать даже его без согласования.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/written-copy.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/written-nika.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_exit_lab"
+    },
+    {
+      "id": "wn_s2e2_off",
+      "kind": "narrative",
+      "text": "Саша убрала телефон и отложила ручку. Я объяснила, почему снимок оказался рядом с историей, которую я не снимала.\n\nКогда разговор подошёл к Геле, я остановилась.\n\nНика: Я не могу решать за неё.\n\nСаша: Договорились. Это пока фон для работы, не готовая цитата.",
+      "beats": [
+        {
+          "text": "Саша убрала телефон и отложила ручку. Я объяснила, почему снимок оказался рядом с историей, которую я не снимала.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/off-phone.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Когда разговор подошёл к Геле, я остановилась.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/off-stop.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не могу решать за неё.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/off-boundary.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Договорились. Это пока фон для работы, не готовая цитата.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/off-agreement.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/off-phone.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_exit_lab"
+    },
+    {
+      "id": "wn_s2e2_decline",
+      "kind": "narrative",
+      "text": "Ника: Я пришла про фотографию. Я уже дала уточнение Ирине. Другого разговора сейчас не будет.\n\nСаша тихо защёлкнула ручку.\n\nСаша: Поняла. Я отмечу только, что вы отказались обсуждать эту часть. Не буду придумывать причину.",
+      "beats": [
+        {
+          "text": "Я пришла про фотографию. Я уже дала уточнение Ирине. Другого разговора сейчас не будет.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/decline-nika.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Саша тихо защёлкнула ручку.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/decline-pen.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Поняла. Я отмечу только, что вы отказались обсуждать эту часть. Не буду придумывать причину.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/decline-reply.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Саша"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/decline-nika.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_exit_lab"
+    },
+    {
+      "id": "wn_s2e2_exit_lab",
+      "kind": "narrative",
+      "text": "Я убрала свои вещи в сумку, надела пальто и вышла. Вопрос о фото ещё не был решён окончательно.",
+      "beats": [
+        {
+          "text": "Я убрала свои вещи в сумку, надела пальто и вышла. Вопрос о фото ещё не был решён окончательно.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/lab-exit.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/lab-exit.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park"
+    },
+    {
+      "id": "wn_s2e2_park",
+      "kind": "narrative",
+      "text": "После разговора в лаборатории Ангелина сама выбрала место встречи. Мы шли медленно. Она держала сумку той рукой, которую ей было удобно использовать.\n\nНа обледенелом краю дорожки она остановилась и предложила пройти по другой стороне.\n\nАнгелина: Ника, если ты хочешь сказать, что тебя ошибочно записали в свидетели, скажи. Только меня туда больше не притягивай.",
+      "beats": [
+        {
+          "text": "После разговора в лаборатории Ангелина сама выбрала место встречи. Мы шли медленно. Она держала сумку той рукой, которую ей было удобно использовать.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-arrive.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На обледенелом краю дорожки она остановилась и предложила пройти по другой стороне.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-ice.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ника, если ты хочешь сказать, что тебя ошибочно записали в свидетели, скажи. Только меня туда больше не притягивай.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-border.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-arrive.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park_unknown",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_park_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_park_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c8",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_park_a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c8",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_park_b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c8",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_park_a",
+      "kind": "narrative",
+      "text": "Ника: Я была там. Но теперь им нужно гораздо больше, чем могу сказать я.",
+      "beats": [
+        {
+          "text": "Я была там. Но теперь им нужно гораздо больше, чем могу сказать я.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-witness.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-witness.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park_reply"
+    },
+    {
+      "id": "wn_s2e2_park_b",
+      "kind": "narrative",
+      "text": "Ника: Меня там не было, Гель. Не понимаю, почему они подумали иначе.",
+      "beats": [
+        {
+          "text": "Меня там не было, Гель. Не понимаю, почему они подумали иначе.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-not-there.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-not-there.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park_reply"
+    },
+    {
+      "id": "wn_s2e2_park_unknown",
+      "kind": "narrative",
+      "text": "Ника: Я скажу только то, что действительно могу подтвердить.",
+      "beats": [
+        {
+          "text": "Я скажу только то, что действительно могу подтвердить.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-unknown.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-unknown.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park_reply"
+    },
+    {
+      "id": "wn_s2e2_park_reply",
+      "kind": "narrative",
+      "text": "Я села на скамейку, когда Геля сама предложила остановиться.",
+      "beats": [
+        {
+          "text": "Я села на скамейку, когда Геля сама предложила остановиться.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-listen.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-listen.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park-past-unknown",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_park-past-b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_park-past-accurate",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_park-past-accurate",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c11",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_park-past-b",
+      "kind": "narrative",
+      "text": "Я вспомнила первый ответ Ирине, в котором написала про то, чего не могла утверждать. Я уже исправила его. Но Геля помнила не только сам текст. Она помнила, зачем я его написала.",
+      "beats": [
+        {
+          "text": "Я вспомнила первый ответ Ирине, в котором написала про то, чего не могла утверждать. Я уже исправила его. Но Геля помнила не только сам текст. Она помнила, зачем я его написала.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-old-error.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-old-error.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park-gelya"
+    },
+    {
+      "id": "wn_s2e2_park-past-accurate",
+      "kind": "narrative",
+      "text": "Я вспомнила, как старалась уточнить свои слова после больницы. Геля ни разу не попросила меня сочинить другую версию для неё.",
+      "beats": [
+        {
+          "text": "Я вспомнила, как старалась уточнить свои слова после больницы. Геля ни разу не попросила меня сочинить другую версию для неё.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-old-accuracy.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-old-accuracy.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park-gelya"
+    },
+    {
+      "id": "wn_s2e2_park-past-unknown",
+      "kind": "narrative",
+      "text": "Мне хотелось, чтобы на этот раз я не пыталась угадывать за неё.",
+      "beats": [
+        {
+          "text": "Мне хотелось, чтобы на этот раз я не пыталась угадывать за неё.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-old-unknown.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-old-unknown.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park-gelya"
+    },
+    {
+      "id": "wn_s2e2_park-gelya",
+      "kind": "narrative",
+      "text": "Ангелина: Мне надоело. Хочу, чтобы хоть один человек спросил, чего хочу я.",
+      "beats": [
+        {
+          "text": "Мне надоело. Хочу, чтобы хоть один человек спросил, чего хочу я.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-need.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-need.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_q5"
+    },
+    {
+      "id": "wn_s2e2_q5",
+      "kind": "narrative",
+      "text": "Что предложить Геле?",
+      "beats": [
+        {
+          "text": "Что предложить Геле?",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/q5-neutral.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/q5-neutral.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "choices": [
+        {
+          "id": "wn_s2e2_q5_review",
+          "text": "Предложить вместе проверить, нет ли её имени и личных подробностей в статье.",
+          "nextSceneId": "wn_s2e2_review",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_s2_friend2",
+              "value": "review"
+            }
+          ]
+        },
+        {
+          "id": "wn_s2e2_q5_space",
+          "text": "Не приносить статью. Спросить, хочет ли она делать что-то обычное вдвоём.",
+          "nextSceneId": "wn_s2e2_space",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_s2_friend2",
+              "value": "space"
+            }
+          ]
+        },
+        {
+          "id": "wn_s2e2_q5_honest",
+          "text": "Признаться, что мне трудно отделить ссору с Марком от статьи.",
+          "nextSceneId": "wn_s2e2_honest",
+          "effects": [
+            {
+              "kind": "setFlag",
+              "flag": "wn_s2_friend2",
+              "value": "honest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_review",
+      "kind": "narrative",
+      "text": "Ангелина: Покажи, что там про меня. Только не все эти переписки.\n\nЯ открыла статью. Она прочитала абзац сама. Сказала, что больничную часть обсуждать не хочет.\n\nМы написали в редакцию: если понадобится её комментарий, связываться только с ней и спрашивать отдельно.\n\nЯ не обещала, что редакция напишет хорошо. Пообещала не отправлять ничего от её имени.",
+      "beats": [
+        {
+          "text": "Покажи, что там про меня. Только не все эти переписки.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/review-gelya.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я открыла статью. Она прочитала абзац сама. Сказала, что больничную часть обсуждать не хочет.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/review-read.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мы написали в редакцию: если понадобится её комментарий, связываться только с ней и спрашивать отдельно.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/review-letter.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я не обещала, что редакция напишет хорошо. Пообещала не отправлять ничего от её имени.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/review-promise.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/review-gelya.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park-exit"
+    },
+    {
+      "id": "wn_s2e2_space",
+      "kind": "narrative",
+      "text": "Ника: Ну эй. Давай о кино?\n\nГеля назвала фильм, который уже посмотрела дважды. Я пожаловалась, что она испортила мне концовку.\n\nМы спорили про актёра до того, как на улице стало темнеть.",
+      "beats": [
+        {
+          "text": "Ну эй. Давай о кино?",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/space-nika.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Геля назвала фильм, который уже посмотрела дважды. Я пожаловалась, что она испортила мне концовку.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/space-gelya.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Мы спорили про актёра до того, как на улице стало темнеть.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/space-twilight.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/space-nika.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park-exit"
+    },
+    {
+      "id": "wn_s2e2_honest",
+      "kind": "narrative",
+      "text": "Ника: Я всё время хочу, чтобы ты сказала мне, что делать с Марком. А потом злюсь, если ответ не нравится.\n\nГеля долго молчала.\n\nАнгелина: Это не моя работа. Могу быть рядом. Но решения я за тебя не приму.\n\nЯ кивнула.",
+      "beats": [
+        {
+          "text": "Я всё время хочу, чтобы ты сказала мне, что делать с Марком. А потом злюсь, если ответ не нравится.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/honest-nika.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ника"
+        },
+        {
+          "text": "Геля долго молчала.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/honest-pause.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Это не моя работа. Могу быть рядом. Но решения я за тебя не приму.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/honest-boundary.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Ангелина"
+        },
+        {
+          "text": "Я кивнула.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/honest-nod.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/honest-nika.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · день",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_park-exit"
+    },
+    {
+      "id": "wn_s2e2_park-exit",
+      "kind": "narrative",
+      "text": "Мы разошлись, когда Геля сказала, что устала. Я не стала продолжать разговор у дороги.",
+      "beats": [
+        {
+          "text": "Мы разошлись, когда Геля сказала, что устала. Я не стала продолжать разговор у дороги.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/park-leave.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/park-leave.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный сквер · сумерки",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_friday-gate"
+    },
+    {
+      "id": "wn_s2e2_friday-gate",
+      "kind": "narrative",
+      "text": "Пришла пятница. Я посмотрела на время.",
+      "beats": [
+        {
+          "text": "Пришла пятница. Я посмотрела на время.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/friday-calendar.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/friday-calendar.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Пятница · начало дня",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_context_hold_friday",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_friday-keep",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_plan1",
+              "value": "keep"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_friday-delay",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_plan1",
+              "value": "delay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_friday-keep",
+      "kind": "narrative",
+      "text": "Я решила действовать по плану, который выбрала в тот вечер.",
+      "beats": [
+        {
+          "text": "Я решила действовать по плану, который выбрала в тот вечер.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/friday-keep.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/friday-keep.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Пятница · начало дня",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_context_hold_friday",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_keep-a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c22",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_keep-b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c22",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_keep-c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c22",
+              "value": "C"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_keep-a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c22",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_keep-b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c22",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_keep-c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c22",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_friday-delay",
+      "kind": "narrative",
+      "text": "Я заранее решила ничего не обещать, пока не разберусь со снимком.",
+      "beats": [
+        {
+          "text": "Я заранее решила ничего не обещать, пока не разберусь со снимком.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/friday-delay.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/friday-delay.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Пятница · начало дня",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_context_hold_friday",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_delay-a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c22",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_delay-b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c22",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_delay-c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c22",
+              "value": "C"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_delay-a",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c22",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_delay-b",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c22",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_delay-c",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_context_c22",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_keep-a",
+      "kind": "narrative",
+      "text": "Я дошла до районного центра культуры с папкой. За столом сидела женщина, которая рассматривала не моё лицо, а подписи.\n\nОрганизатор: Попробуйте написать, почему эти кадры рядом.\n\nИтог отбора будет позже. Я записала замечание.",
+      "beats": [
+        {
+          "text": "Я дошла до районного центра культуры с папкой. За столом сидела женщина, которая рассматривала не моё лицо, а подписи.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/art-arrive.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Попробуйте написать, почему эти кадры рядом.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/art-portfolio.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Организатор"
+        },
+        {
+          "text": "Итог отбора будет позже. Я записала замечание.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/art-notes.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/art-arrive.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Районный центр культуры · пятница",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-gate"
+    },
+    {
+      "id": "wn_s2e2_keep-b",
+      "kind": "narrative",
+      "text": "В лаборатории было шумно. Три часа я раскладывала заказы по номерам.\n\nНа последнем конверте я проверила номер ещё раз, прежде чем отдать стопку Лере.\n\nЛера перевела обещанные 1 050 рублей после смены. Я сохранила чек.\n\nЯ сама заработала эти деньги. Они не были обещанием за кого-то ещё.",
+      "beats": [
+        {
+          "text": "В лаборатории было шумно. Три часа я раскладывала заказы по номерам.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/work-arrive.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "На последнем конверте я проверила номер ещё раз, прежде чем отдать стопку Лере.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/work-sorting.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Лера перевела обещанные 1 050 рублей после смены. Я сохранила чек.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/work-pay.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я сама заработала эти деньги. Они не были обещанием за кого-то ещё.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/work-own-time.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/work-arrive.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · пятница",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-gate"
+    },
+    {
+      "id": "wn_s2e2_keep-c",
+      "kind": "narrative",
+      "text": "Я вышла со старой камерой без задания.\n\nСняла свет в подъезде только для себя. Гелю видела накануне, когда она сама предложила выйти.",
+      "beats": [
+        {
+          "text": "Я вышла со старой камерой без задания.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/self-camera.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Сняла свет в подъезде только для себя. Гелю видела накануне, когда она сама предложила выйти.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/self-light.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/self-camera.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Город · пятница",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-gate"
+    },
+    {
+      "id": "wn_s2e2_delay-a",
+      "kind": "narrative",
+      "text": "Освободившееся время ушло на переписку с редакцией. Место на ближайшем разборе заняли. Я осталась в листе ожидания.\n\nЯ закрыла письмо. Перенести встречу оказалось можно, вернуть её по одному щелчку — нет.",
+      "beats": [
+        {
+          "text": "Освободившееся время ушло на переписку с редакцией. Место на ближайшем разборе заняли. Я осталась в листе ожидания.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/wait-list.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Я закрыла письмо. Перенести встречу оказалось можно, вернуть её по одному щелчку — нет.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/wait-accept.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/wait-list.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Квартира Ники · пятница",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-gate"
+    },
+    {
+      "id": "wn_s2e2_delay-b",
+      "kind": "narrative",
+      "text": "Лера (сообщение): Спасибо, что предупредила. На следующей неделе пока не знаю.\n\nЯ не получала денег за неотработанную смену.",
+      "beats": [
+        {
+          "text": "Спасибо, что предупредила. На следующей неделе пока не знаю.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/work-message.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Лера (сообщение)"
+        },
+        {
+          "text": "Я не получала денег за неотработанную смену.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/work-no-money.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/work-message.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Квартира Ники · пятница",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-gate"
+    },
+    {
+      "id": "wn_s2e2_delay-c",
+      "kind": "narrative",
+      "text": "Пятницу провела без камеры. Купила хлеб, вымыла чашки.\n\nИ ничего не упустила только потому, что не создала новую фотографию.",
+      "beats": [
+        {
+          "text": "Пятницу провела без камеры. Купила хлеб, вымыла чашки.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/self-bread.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "И ничего не упустила только потому, что не создала новую фотографию.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/self-rest.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/self-bread.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Квартира Ники · пятница",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-gate"
+    },
+    {
+      "id": "wn_s2e2_call-gate",
+      "kind": "narrative",
+      "text": "К вечеру я вышла на улицу и остановилась возле скамейки у сквера.",
+      "beats": [
+        {
+          "text": "К вечеру я вышла на улицу и остановилась возле скамейки у сквера.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/evening-walk.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/evening-walk.webp",
+        "camera": "wide",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_context_hold_contact",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_call-text",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_contact1",
+              "value": "text"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_call-public",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_contact1",
+              "value": "public"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_call-later",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_s2_contact1",
+              "value": "later"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_call-text",
+      "kind": "narrative",
+      "text": "Марк (сообщение): Мне Вадим написал. Есть оценка. Мы про тебя говорили.\n\nЯ открыла прошлый чат с тремя голосовыми. В третьем он просил меня сказать редакции, что он не виноват. Теперь речь шла о другой просьбе.",
+      "beats": [
+        {
+          "text": "Мне Вадим написал. Есть оценка. Мы про тебя говорили.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/mark-text.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (сообщение)"
+        },
+        {
+          "text": "Я открыла прошлый чат с тремя голосовыми. В третьем он просил меня сказать редакции, что он не виноват. Теперь речь шла о другой просьбе.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/mark-text-history.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/mark-text.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-answer"
+    },
+    {
+      "id": "wn_s2e2_call-public",
+      "kind": "narrative",
+      "text": "Марк (сообщение): Мне Вадим написал. Есть оценка. Мы про тебя говорили.\n\nЯ помнила разговор в кафе. Никакой записи его слов у меня не было.",
+      "beats": [
+        {
+          "text": "Мне Вадим написал. Есть оценка. Мы про тебя говорили.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/mark-public-alert.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (сообщение)"
+        },
+        {
+          "text": "Я помнила разговор в кафе. Никакой записи его слов у меня не было.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/mark-public-recall.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/mark-public-alert.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-answer"
+    },
+    {
+      "id": "wn_s2e2_call-later",
+      "kind": "narrative",
+      "text": "Марк (сообщение): Мне Вадим написал. Есть оценка. Мы про тебя говорили.\n\nЯ впервые узнала, что он обсуждал эту историю с Вадимом сегодня.",
+      "beats": [
+        {
+          "text": "Мне Вадим написал. Есть оценка. Мы про тебя говорили.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/mark-later-alert.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Марк (сообщение)"
+        },
+        {
+          "text": "Я впервые узнала, что он обсуждал эту историю с Вадимом сегодня.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/mark-later-reaction.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/mark-later-alert.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_call-answer"
+    },
+    {
+      "id": "wn_s2e2_call-answer",
+      "kind": "narrative",
+      "text": "Я ответила: «Что значит — про меня?»\n\nЧерез минуту на почту пришло сообщение от Вадима.\n\nВадим (письмо): Ника, Марк упомянул ваши финансовые договорённости. Я не хочу смешивать их с моими. Подтвердите, пожалуйста, что вы не выступаете плательщиком за аппаратуру.\n\nЯ опустилась на край скамейки.",
+      "beats": [
+        {
+          "text": "Я ответила: «Что значит — про меня?»",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/reply-mark.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Через минуту на почту пришло сообщение от Вадима.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/vadim-mail.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        },
+        {
+          "text": "Ника, Марк упомянул ваши финансовые договорённости. Я не хочу смешивать их с моими. Подтвердите, пожалуйста, что вы не выступаете плательщиком за аппаратуру.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/vadim-words.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          },
+          "speaker": "Вадим (письмо)"
+        },
+        {
+          "text": "Я опустилась на край скамейки.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/bench-sit.webp",
+            "camera": "wide",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/reply-mark.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_debt-unknown",
+      "transitions": [
+        {
+          "nextSceneId": "wn_s2e2_debt-owed",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_debt-none",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "nextSceneId": "wn_s2e2_debt-none",
+          "conditions": [
+            {
+              "kind": "flagEquals",
+              "flag": "wn_c12",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wn_s2e2_debt-owed",
+      "kind": "narrative",
+      "text": "Тысяча восемьсот. Я и не думала, что мне снова придётся объяснять, куда делись мои деньги.",
+      "beats": [
+        {
+          "text": "Тысяча восемьсот. Я и не думала, что мне снова придётся объяснять, куда делись мои деньги.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/debt-1800.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/debt-1800.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_end"
+    },
+    {
+      "id": "wn_s2e2_debt-none",
+      "kind": "narrative",
+      "text": "Я не давала Марку денег. Почему моё имя вообще появилось рядом с ремонтом?",
+      "beats": [
+        {
+          "text": "Я не давала Марку денег. Почему моё имя вообще появилось рядом с ремонтом?",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/debt-none.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/debt-none.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_end"
+    },
+    {
+      "id": "wn_s2e2_debt-unknown",
+      "kind": "narrative",
+      "text": "В любом случае ремонт не был моей договорённостью. Почему моё имя вообще появилось рядом со счётом?",
+      "beats": [
+        {
+          "text": "В любом случае ремонт не был моей договорённостью. Почему моё имя вообще появилось рядом со счётом?",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/debt-unknown.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/debt-unknown.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      },
+      "nextSceneId": "wn_s2e2_end"
+    },
+    {
+      "id": "wn_s2e2_end",
+      "kind": "terminal",
+      "text": "Я посмотрела на письмо ещё раз. Ответить нужно было самой.\n\nКОНЕЦ ЭПИЗОДА 2 · «С ОБРАТНОЙ СТОРОНЫ»",
+      "beats": [
+        {
+          "text": "Я посмотрела на письмо ещё раз. Ответить нужно было самой.\n\nКОНЕЦ ЭПИЗОДА 2 · «С ОБРАТНОЙ СТОРОНЫ»",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/last-bench.webp",
+            "camera": "medium",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/last-bench.webp",
+        "camera": "medium",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      }
+    },
+    {
+      "id": "wn_s2e2_context_hold",
+      "kind": "narrative",
+      "text": "Выбранное решение первого эпизода не подтверждено. Продолжение доступно после восстановления сохранённого маршрута.",
+      "beats": [
+        {
+          "text": "Выбранное решение первого эпизода не подтверждено. Продолжение доступно после восстановления сохранённого маршрута.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/context-hold.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/context-hold.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Фотолаборатория · следующий день",
+        "ambient": "none"
+      }
+    },
+    {
+      "id": "wn_s2e2_context_hold_friday",
+      "kind": "narrative",
+      "text": "Сохранённый план первого эпизода не подтверждён. Продолжение доступно после восстановления сохранённого маршрута.",
+      "beats": [
+        {
+          "text": "Сохранённый план первого эпизода не подтверждён. Продолжение доступно после восстановления сохранённого маршрута.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/context-hold-friday.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/context-hold-friday.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Пятница · начало дня",
+        "ambient": "none"
+      }
+    },
+    {
+      "id": "wn_s2e2_context_hold_contact",
+      "kind": "narrative",
+      "text": "Сохранённый способ контакта первого эпизода не подтверждён. Продолжение доступно после восстановления сохранённого маршрута.",
+      "beats": [
+        {
+          "text": "Сохранённый способ контакта первого эпизода не подтверждён. Продолжение доступно после восстановления сохранённого маршрута.",
+          "presentation": {
+            "cg": "assets/white-noise/season-2/ep2/context-hold-contact.webp",
+            "camera": "close",
+            "motion": "none",
+            "transition": "crossfade"
+          }
+        }
+      ],
+      "presentation": {
+        "cg": "assets/white-noise/season-2/ep2/context-hold-contact.webp",
+        "camera": "close",
+        "motion": "none",
+        "transition": "crossfade",
+        "mode": "cinematic",
+        "location": "Улица у сквера · пятница, вечер",
+        "ambient": "none"
+      }
+    }
+  ]
+}

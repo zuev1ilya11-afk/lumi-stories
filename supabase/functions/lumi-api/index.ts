@@ -24,6 +24,7 @@ import { createReferralStore, handleReferralOffer } from './routes/referral.ts';
 import { createChapterDispatchStore, handleChapterDispatch, sendChapterTelegramMessage, verifyReleasedChapter } from './routes/chapter-dispatch.ts';
 import { createChapterSubscriptionStore, handleChapterSubscription } from './routes/chapter-subscriptions.ts';
 import {createWnSeason2Store,handleWnSeason2} from './routes/white-noise-season2-premiere.ts';
+import {createWnS2E2Store,handleWnS2E2,wnS2E2SchemaReady} from './routes/white-noise-season2-episode2.ts';
 import { createSeason2Store, handleSeason2 } from './routes/season2.ts';
 import { createRosesSeason2Store, handleRosesSeason2 } from './routes/roses-season2-draft.ts';
 import { createRosesContinuationStore,handleRosesContinuation,verifiedRosesPremiere,createRosesS2Preapproval } from './routes/roses-season2-continuation.ts';
@@ -344,6 +345,14 @@ Deno.serve(async (request: Request) => {
   }
   if(url.pathname.endsWith('/roses-season2-premiere')) {
     return handleRosesSeason2(request,{enabled:ROSES_S2_PREMIERE_RELEASED && (Deno.env.get('LUMI_ROSES_S2_PREMIERE_ENABLED') ?? 'true')==='true',botToken,nowSeconds,repository,store:createRosesSeason2Store(credentials.supabaseUrl,credentials.secretKey)});
+  }
+  if(url.pathname.endsWith('/white-noise-season2-episode2')){
+    const accessPolicy=Deno.env.get('LUMI_WN_S2_PREMIERE_ACCESS')??'preview';
+    // Same eligibility as the premiere; this chapter additionally needs a completed E1, its own schema and can be disabled independently.
+    const enabled=whiteNoiseE7Enabled&&(Deno.env.get('LUMI_WN_S2_PREMIERE_ENABLED')??'true')==='true'&&accessPolicy==='preview'&&(Deno.env.get('LUMI_WN_S2_E2_ENABLED')??'true')==='true'&&await wnS2E2SchemaReady(credentials.supabaseUrl,credentials.secretKey);
+    return handleWnS2E2(request,{enabled,botToken,nowSeconds,repository,readPrevious:createWnSeason2Store(credentials.supabaseUrl,credentials.secretKey).get,store:createWnS2E2Store(credentials.supabaseUrl,credentials.secretKey),
+      canAccessS1:async player=>(await seasonEntitlement(player,'white-noise','season-1',{store:paymentStore,seasonFree:false,hasReferralReward:referrals.hasReward})).owned,
+      canAccessPremiere:async player=>accessPolicy==='preview'});
   }
   if(url.pathname.endsWith('/white-noise-season2-premiere')){
     const accessPolicy=Deno.env.get('LUMI_WN_S2_PREMIERE_ACCESS')??'preview';

@@ -11215,3 +11215,216 @@ button:focus-visible { outline: 2px solid #edcff7; outline-offset: 3px; }
   transform:translateY(-112px) !important;
  }
 }
+
+/* Only the opening of WN S2E2. Keep the table, hand, pen and speaker's
+   chin visible at compact aspect ratios. No change to other chapters. */
+@media (orientation:portrait) and (min-width:320px) and (max-width:430px) and (min-aspect-ratio:1/2) {
+ .lumi-story[data-story-id="white-noise"][data-scene-id^="wn_s2e2_"] {
+  &[data-scene-id="wn_s2e2_source"]:is([data-beat-index="0"],[data-beat-index="2"]) {
+   --wn52-copy:140px;
+   --wn52-lower:calc(29dvh - var(--wn52-copy));
+   &[data-beat-index="2"] { --wn52-copy:126px; }
+   & .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:var(--wn52-copy)!important;max-height:var(--wn52-copy)!important;}
+  }
+  & .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous) {
+   &[src$="/sasha-arrives.webp"] { --wn52-detail:104vw; }
+   &[src$="/sasha-explains.webp"] { --wn52-detail:113.3vw; }
+   &[src$="/sasha-notebook.webp"] { --wn52-detail:112vw; }
+   &[src$="/sasha-folder.webp"] { --wn52-detail:118vw; }
+   &[src$="/sasha-pick-b.webp"] { --wn52-detail:106vw; }
+   &[src$="/sasha-error.webp"] { --wn52-detail:131vw; }
+   &:is([src$="/sasha-notebook.webp"],[src$="/sasha-arrives.webp"],[src$="/sasha-explains.webp"],[src$="/sasha-folder.webp"],[src$="/sasha-pick-b.webp"],[src$="/sasha-error.webp"]) {
+     transform:translateY(clamp(-105px,calc(100dvh - var(--wn52-detail) - var(--lumi-safe-top) - var(--reader-bottom,30px) - 30dvh - 6px + var(--wn52-lower,0px)),0px))!important;
+   }
+  }
+ }
+}
+.lumi-story[data-story-id="white-noise"]:is([data-scene-id="wn_s2e2_start"],[data-scene-id="wn_s2e2_arrival"],[data-scene-id^="wn_s2e2_source"],[data-scene-id="wn_s2e2_admission"]) .lumi-translation-preview {
+ position:absolute;bottom:1px;left:8px;right:8px;pointer-events:none;padding:1px 5px;
+}
+/* Only WN2.2 photo responses, prior witness facts and first question. */
+.lumi-story[data-story-id="white-noise"]:is([data-scene-id^="wn_s2e2_photo_"],[data-scene-id^="wn_s2e2_witness_"],[data-scene-id="wn_s2e2_q4"]) {
+ & .lumi-translation-preview {position:fixed;bottom:2px;left:8px;right:8px;z-index:15;pointer-events:none;padding:1px 5px;}
+ & .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous) {
+   &[src$="/record-compare.webp"] {--wn54-tip:101vw;}
+   &[src$="/credit-form.webp"], &[src$="/record-file.webp"] {--wn54-tip:109vw;}
+   &[src$="/sasha-uncertain.webp"] {--wn54-tip:109vw;--wn54-allow:25px;}
+   &[src$="/credit-not-signed.webp"] {--wn54-tip:104vw;}
+   &[src$="/nika-danya.webp"] {--wn54-tip:110vw;--wn54-allow:-24px;}
+   &[src$="/nika-witness-unknown.webp"] {--wn54-tip:108vw;}
+   &:is([src$="/record-compare.webp"],[src$="/credit-form.webp"],[src$="/credit-not-signed.webp"],[src$="/sasha-uncertain.webp"],[src$="/record-file.webp"],[src$="/nika-danya.webp"],[src$="/nika-witness-unknown.webp"]) {
+     transform:translateY(clamp(-112px,calc(70dvh - var(--wn54-tip) - var(--lumi-safe-top) - var(--reader-bottom,30px) - 8px - var(--wn54-allow,0px)),0px))!important;
+   }
+ }
+ @media (max-width:350px) and (max-height:635px) {
+  &:is([data-scene-id="wn_s2e2_witness_gate"][data-beat-index="1"],[data-scene-id="wn_s2e2_witness_a"]) .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:180px!important;max-height:180px!important;height:180px!important;}
+  &[data-scene-id="wn_s2e2_witness_b_danya"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:140px!important;max-height:140px!important;height:140px!important;}
+ }
+}
+/* Q4 alternative responses and convergence in a local preview only. */
+.lumi-story[data-story-id="white-noise"]:is([data-scene-id="wn_s2e2_written"],[data-scene-id="wn_s2e2_off"],[data-scene-id="wn_s2e2_decline"],[data-scene-id="wn_s2e2_exit_lab"]) {
+ & .lumi-translation-preview {position:fixed;bottom:2px;left:8px;right:8px;z-index:15;pointer-events:none;padding:1px 5px;}
+ & .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous) {
+   &[src$="/off-stop.webp"] {--wn56-tip:132vw;}
+   &[src$="/off-phone.webp"], &[src$="/off-agreement.webp"] {--wn56-tip:118vw;}
+   &[src$="/decline-pen.webp"] {--wn56-tip:107vw;}
+   &[src$="/written-nika.webp"], &[src$="/written-copy.webp"] {--wn56-tip:110vw;}
+   &:is([src$="/off-phone.webp"],[src$="/off-stop.webp"],[src$="/off-agreement.webp"],[src$="/decline-pen.webp"],[src$="/written-nika.webp"],[src$="/written-copy.webp"]) {
+     transform:translateY(clamp(-115px,calc(70dvh - var(--wn56-tip) - var(--lumi-safe-top) - var(--reader-bottom,30px) - 6px),0px))!important;
+   }
+ }
+}
+@media (orientation:portrait) and (max-width:430px) and (min-aspect-ratio:1/2) {
+ .lumi-story[data-story-id="white-noise"] {
+  &[data-scene-id="wn_s2e2_off"][data-beat-index="1"] {
+   & .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:119px!important;max-height:119px!important;}
+  }
+  &[data-scene-id="wn_s2e2_decline"][data-beat-index="1"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:120px!important;max-height:120px!important;}
+  @media (max-width:350px) and (max-height:650px) {
+    &[data-scene-id="wn_s2e2_written"][data-beat-index="0"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:182px!important;height:182px!important;max-height:182px!important;}
+  }
+ }
+}
+@media (orientation:portrait) and (max-width:430px) and (min-aspect-ratio:1/2) {
+ .lumi-story[data-story-id="white-noise"] {
+  &[data-scene-id="wn_s2e2_exit_lab"] {
+   & .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous)[src$="/lab-exit.webp"] {transform:translateY(clamp(-75px,calc(100dvh - 114vw - var(--lumi-safe-top) - 145px),0px))!important;}
+   & .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:135px!important;max-height:135px!important;}
+  }
+  &[data-scene-id="wn_s2e2_written"][data-beat-index="2"] .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous)[src$="/written-boundary.webp"] {transform:translateY(clamp(-28px,calc(70dvh - 101vw - var(--lumi-safe-top) - 49px),0px))!important;}
+ }
+}
+/* The right fist is at ~95% of the short *layer*. Do not fade the hand
+   with the foot of the photo. The foreground card still sits below it. */
+@media (orientation:portrait) and (max-width:430px) and (min-aspect-ratio:1/2) {
+ .lumi-story[data-story-id="white-noise"][data-scene-id="wn_s2e2_off"][data-beat-index="1"]
+ .lumi-camera > .lumi-story__backdrop[src$="/off-stop.webp"]:not(.lumi-art-previous) {
+    --art-fade:linear-gradient(transparent, #000 12%, #000 95.5%, transparent);
+ }
+}
+/* Only the six images from the opening of the park sequence. */
+.lumi-story[data-story-id="white-noise"]:is([data-scene-id="wn_s2e2_park"],[data-scene-id="wn_s2e2_park_a"],[data-scene-id="wn_s2e2_park_b"],[data-scene-id="wn_s2e2_park_unknown"]) {
+  & .lumi-translation-preview {position:fixed;bottom:2px;left:8px;right:8px;z-index:15;pointer-events:none;padding:1px 5px;}
+  & .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous) {
+    &[src$="/park-arrive.webp"] {--wn58-safe:113vw;}
+    &[src$="/park-ice.webp"] {--wn58-safe:113vw;}
+    &[src$="/park-border.webp"] {--wn58-safe:111vw;}
+    &:is([src$="/park-arrive.webp"],[src$="/park-ice.webp"],[src$="/park-border.webp"]) {transform:translateY(clamp(-95px,calc(70dvh - var(--wn58-safe) - var(--lumi-safe-top) - var(--reader-bottom,30px)),0px))!important;}
+  }
+}
+/* Local reader only: park bench, three responses and common exit. */
+.lumi-story[data-story-id="white-noise"]:is([data-scene-id="wn_s2e2_park_reply"],[data-scene-id^="wn_s2e2_park-past-"],[data-scene-id="wn_s2e2_park-gelya"],[data-scene-id="wn_s2e2_q5"],[data-scene-id="wn_s2e2_review"],[data-scene-id="wn_s2e2_space"],[data-scene-id="wn_s2e2_honest"],[data-scene-id="wn_s2e2_park-exit"]) {
+  & .lumi-translation-preview {position:fixed;bottom:2px;left:8px;right:8px;z-index:15;pointer-events:none;padding:1px 5px;}
+}
+/* Avoid masking the sling, keyboard or hem with the lower dialogue on short devices. */
+.lumi-story[data-story-id="white-noise"] {
+  @media (max-width:430px) and (min-aspect-ratio:1/2) and (orientation:portrait) {
+    &[data-scene-id="wn_s2e2_park-past-b"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:199px!important;max-height:199px!important;}
+    &[data-scene-id="wn_s2e2_park-exit"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue,
+    &[data-scene-id="wn_s2e2_review"]:is([data-beat-index="0"],[data-beat-index="1"],[data-beat-index="2"]) .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue,
+    &[data-scene-id="wn_s2e2_space"]:is([data-beat-index="1"],[data-beat-index="2"]) .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:144px!important;max-height:144px!important;}
+    &[data-scene-id="wn_s2e2_honest"][data-beat-index="1"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:122px!important;max-height:122px!important;}
+    &[data-scene-id="wn_s2e2_honest"][data-beat-index="3"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:122px!important;max-height:122px!important;}
+    & .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous){
+       &[src$="/park-leave.webp"] {transform:translateY(-21px)!important;}
+       &[src$="/space-gelya.webp"] {transform:translateY(-63px)!important;}
+       &[src$="/honest-pause.webp"] {transform:translateY(-38px)!important;}
+       &[src$="/review-read.webp"] {transform:translateY(-12px)!important;}
+    }
+  }
+}
+@media (orientation:portrait) and (max-width:430px) and (min-aspect-ratio:1/2) {
+ .lumi-story[data-story-id="white-noise"] .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous) {
+   &[src$="/review-gelya.webp"] {transform:translateY(-13px)!important;}
+   &[src$="/review-letter.webp"] {transform:translateY(-11px)!important;}
+   &[src$="/park-listen.webp"],&[src$="/space-twilight.webp"] {transform:translateY(-11px)!important;}
+ }
+}
+/* Only Friday illustrations in the WN pilot. Preserve the upper focus area above the dialogue. */
+.lumi-story[data-story-id="white-noise"]:is([data-scene-id^="wn_s2e2_friday-"],[data-scene-id^="wn_s2e2_keep-"],[data-scene-id^="wn_s2e2_delay-"]) {
+  & .lumi-translation-preview {position:fixed;bottom:2px;left:8px;right:8px;z-index:15;pointer-events:none;padding:1px 5px;}
+  @media (max-width:430px) and (min-aspect-ratio:1/2) and (orientation:portrait) {
+    &:is([data-scene-id="wn_s2e2_keep-b"],[data-scene-id="wn_s2e2_delay-b"],[data-scene-id="wn_s2e2_friday-keep"],[data-scene-id="wn_s2e2_keep-a"]:is([data-beat-index="1"],[data-beat-index="2"])) .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:148px!important;max-height:148px!important;}
+    &[data-scene-id="wn_s2e2_delay-b"][data-beat-index="1"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:122px!important;max-height:122px!important;}
+    & .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous) {
+       &[src$="/friday-calendar.webp"] {transform:translateY(-13px)!important;}
+       &[src$="/friday-keep.webp"] {transform:translateY(-39px)!important;}
+       &[src$="/friday-delay.webp"] {transform:translateY(-19px)!important;}
+       &[src$="/art-arrive.webp"] {transform:translateY(-33px)!important;}
+       &[src$="/art-portfolio.webp"] {transform:translateY(-47px)!important;}
+       &[src$="/work-sorting.webp"] {transform:translateY(-38px)!important;}
+       &[src$="/work-pay.webp"] {transform:translateY(-45px)!important;}
+       &[src$="/work-own-time.webp"] {transform:translateY(-29px)!important;}
+       &[src$="/wait-accept.webp"] {transform:translateY(-10px)!important;}
+       &[src$="/work-message.webp"] {transform:translateY(-68px)!important;}
+       &[src$="/work-no-money.webp"] {transform:translateY(-33px)!important;}
+       &[src$="/self-bread.webp"] {transform:translateY(-24px)!important;}
+    }
+  }
+}
+/* WN S2E2 evening section only. Keep the faces, working fingers, and
+   phone screens clear of both overlays, without affecting prior episodes. */
+.lumi-story[data-story-id="white-noise"]:is([data-scene-id^="wn_s2e2_call-"],[data-scene-id^="wn_s2e2_debt-"],[data-scene-id="wn_s2e2_end"],[data-scene-id^="wn_s2e2_context_hold"]) {
+  & .lumi-translation-preview {position:fixed;bottom:2px;left:8px;right:8px;z-index:15;pointer-events:none;padding:1px 5px;}
+  @media (orientation:portrait) and (max-width:430px) and (min-aspect-ratio:1/2) {
+    &[data-scene-id="wn_s2e2_call-answer"]:is([data-beat-index="0"],[data-beat-index="1"],[data-beat-index="3"]),
+    &[data-scene-id="wn_s2e2_call-gate"],
+    &[data-scene-id="wn_s2e2_end"],
+    &[data-scene-id^="wn_s2e2_debt-"] {
+      & .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue {min-height:0!important;height:130px!important;max-height:130px!important;}
+    }
+    & .lumi-stage-layers .lumi-camera > .lumi-story__backdrop:not(.lumi-art-previous) {
+      &[src$="/evening-walk.webp"] {transform:translateY(-35px)!important;}
+      &[src$="/bench-sit.webp"] {transform:translateY(clamp(-95px,calc(10dvh - 150px),-63px))!important;--art-fade:linear-gradient(transparent,#000 6%,#000 95%,transparent);}
+      &[src$="/last-bench.webp"] {transform:translateY(clamp(-103px,calc(20dvh - 220px),-49px))!important;--art-fade:linear-gradient(transparent,#000 6%,#000 95%,transparent);}
+      &[src$="/mark-text-history.webp"] {transform:translateY(-53px)!important;}
+      &[src$="/mark-public-alert.webp"] {transform:translateY(clamp(-84px,calc(18dvh - 211px),-59px))!important;--art-fade:linear-gradient(transparent,#000 6%,#000 95%,transparent);}
+      &[src$="/reply-mark.webp"] {transform:translateY(-23px)!important;}
+      &[src$="/vadim-mail.webp"] {transform:translateY(-16px)!important;}
+      &[src$="/debt-1800.webp"] {transform:translateY(-11px)!important;}
+      &[src$="/debt-none.webp"] {--art-fade:linear-gradient(transparent,#000 6%,#000 90%,transparent);}
+    }
+  }
+}
+
+/* One long German branch needs another line of reading space. */
+@media (orientation:portrait) and (max-width:350px) and (max-height:650px) {
+ .lumi-story[data-story-id="white-noise"][data-scene-id="wn_s2e2_debt-unknown"][data-beat-index="0"] .lumi-story__content:not(:has(.lumi-choices)) .lumi-dialogue[data-kind="narrative"] {min-height:0!important;height:145px!important;max-height:145px!important;}
+}
+/* Only the WN S2E2 end-of-chapter preview. Never alter the reading illustration, replay, or payment prompts. */
+.lumi-paywall[data-story-id="white-noise"][data-chapter-ending="true"] > img[src$="/white-noise/season-2/ep2/last-bench.webp"] {
+  object-position: 50% 27%;
+}
+@media (max-height:650px) {
+  .lumi-paywall[data-story-id="white-noise"][data-chapter-ending="true"] > img[src$="/white-noise/season-2/ep2/last-bench.webp"] {
+    height:clamp(104px,22dvh,140px);
+    min-height:104px;
+    max-height:140px;
+  }
+}
+/* W74 compact portrait: retain the characters' whole silhouettes (the lower
+   source paving is expendable). Native ratio, one foreground CG, soft dark
+   feather only at the peripheral edges. Exact two scene+beat+src matches. */
+@layer reader-bleed {
+ @media (orientation:portrait) and (max-width:350px) and (max-height:650px) {
+  .lumi-story[data-story-id="white-noise"][data-beat-index="0"]:is(
+    [data-scene-id="wn_s2e2_park"],[data-scene-id="wn_s2e2_park_reply"])
+   .lumi-stage-layers[data-depth-stage="false"] .lumi-camera > .lumi-story__backdrop:is(
+    [src$="/white-noise/season-2/ep2/park-arrive.webp"],
+    [src$="/white-noise/season-2/ep2/park-listen.webp"]):not(.lumi-art-previous) {
+    /* The boots end at ~75% of each master. Preserve an 11px ground margin
+       before the existing 29dvh card and leave space above the faces. */
+    --wn74-fit: min(85vw, calc((70dvh - var(--reader-bottom,30px) - 12px) * .75));
+    inset: 12px auto auto 50% !important;
+    width:var(--wn74-fit)!important;
+    height:auto!important; min-height:0!important; max-height:none!important;
+    margin:0!important; max-width:none!important;
+    object-fit:contain!important; object-position:50% 0%!important;
+    transform: translateX(-50%)!important;
+    --art-fade:linear-gradient(transparent,#000 5%,#000 82%,transparent);
+    mask-image:var(--art-fade),linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)!important;
+    mask-composite:intersect!important;
+    -webkit-mask-composite:source-in!important;
+  }
+ }
+}

@@ -105,6 +105,47 @@ export function enumeratePaths(
   return results;
 }
 
+// This continuation is opened with a frozen E1 snapshot. A missing decision
+// must stop on its specific recovery screen, never grant a completed chapter.
+function validateWhiteNoiseContinuation(episode: Episode): ValidationIssue[] {
+  const fail=(message:string):ValidationIssue[]=>[{code:'NON_TERMINATING_PATH',message}];
+  const walk=(flags:StoryState['flags'])=>enumeratePaths(episode,{...ZERO_STATE,flags});
+  const guards:[StoryState['flags'],string,number][]=[
+    [{},'wn_s2e2_context_hold',1],
+    [{wn_s2_photo1:'credit'},'wn_s2e2_context_hold_friday',9],
+    [{wn_s2_photo1:'record',wn_s2_plan1:'delay'},'wn_s2e2_context_hold_friday',9],
+    [{wn_s2_photo1:'record',wn_s2_plan1:'delay',wn_c22:'C'},'wn_s2e2_context_hold_contact',9],
+  ];
+  for (const [flags,id,count] of guards) {
+    const paths=walk(flags);
+    const guard=episode.scenes.find(s=>s.id===id);
+    if(!guard||guard.kind!=='narrative'||references(guard).length!==0||paths.length!==count||
+       paths.some(p=>p.terminal||p.reason!=='dead_end'||p.sceneIds.at(-1)!==id)) {
+      return fail('Missing E1 decision must stop at '+id+' without completing E2');
+    }
+  }
+  const variants:StoryState['flags'][]=[
+    {wn_c6:'A',wn_c8:'A',wn_c10:'A',wn_c11:'A',wn_c12:'A'},
+    {wn_c6:'B',wn_c8:'B',wn_c10:'B',wn_c11:'B',wn_c12:'B'},
+    {wn_c6:'C',wn_c8:'C',wn_c10:'C',wn_c11:'C',wn_c12:'C'},
+    {wn_s2_context_c6:'B',wn_s2_context_c8:'A'},
+    {},
+  ];
+  const expected=['written','off','decline'].flatMap(a=>['review','space','honest'].map(b=>a+'|'+b));
+  for (const photo of ['remove','credit','record']) for (const plan of ['keep','delay'])
+  for (const contact of ['text','public','later']) for (const c22 of ['A','B','C'])
+  for (const c22Key of ['wn_c22','wn_s2_context_c22']) for(const variant of variants) {
+    const flags:StoryState['flags']={...variant,[c22Key]:c22,wn_s2_photo1:photo,wn_s2_plan1:plan,wn_s2_contact1:contact};
+    const paths=walk(flags);
+    const invalid=paths.find(p=>!p.terminal || p.sceneIds.at(-1)!=='wn_s2e2_end');
+    const pairs=new Set(paths.map(p=>p.state.flags.wn_s2_record2+'|'+p.state.flags.wn_s2_friend2));
+    if(invalid||paths.length!==expected.length||expected.some(x=>!pairs.has(x))){
+      return fail('Confirmed E1 context must lead to all nine E2 outcomes: '+JSON.stringify(flags)+' '+(invalid?.sceneIds.join(' -> ')??''));
+    }
+  }
+  return [];
+}
+
 export function validateEpisode(episode: Episode): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
   const byId = new Map(episode.scenes.map((scene) => [scene.id, scene]));
@@ -140,6 +181,7 @@ export function validateEpisode(episode: Episode): ValidationIssue[] {
   }
 
   if (byId.has(episode.startSceneId)) {
+    if (episode.id === 'white-noise-s2-e2') return issues.concat(validateWhiteNoiseContinuation(episode));
     const paths = enumeratePaths(episode, ZERO_STATE);
     const failed = paths.find((path) => !path.terminal);
     if (failed) {
