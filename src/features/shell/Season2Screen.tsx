@@ -1,3 +1,4 @@
+import {useResumeAfterVerification} from './libraryState';
 import { EpisodeRow, SeasonHeader } from './SeasonLayout';
 import {useEffect,useRef,useState} from 'react';
 import {season2Request,type S2Action,type S2Snapshot} from '../../api/season2';
@@ -39,7 +40,7 @@ const access=(v:LastOnlineS2ContinuationSnapshot|null|undefined)=>v?.status==='r
 const paidOffer=(v:LastOnlineS2ContinuationSnapshot|null,quote:ScopedPrice|null)=>v?.status==='blocked'&&v.reason==='SEASON_REQUIRED'&&quote?.season1Owned===false&&quote.seasonSaleAvailable===true&&quote.continuationAvailable!==false&&Number.isSafeInteger(quote.priceStars)&&quote.priceStars>0;
 const runtime=(episode:Episode):StoryRuntime=>({id:STORY,seasonId:SEASON,firstEpisode:episode,episodes:[episode],free:true});
 /** Separate signed progress, immutable E1 finale, server-only continuation entitlement. */
-export function Season2Screen({initData,onBack,onOpenLibrary,onInitialReady,episode3Available=false,episode4Available=false,episode5Available=false}:{initData:string;episode3Available?:boolean;episode4Available?:boolean;episode5Available?:boolean;onBack():void;onOpenLibrary():void;onInitialReady?():void}){
+export function Season2Screen({resumeChapter,initData,onBack,onOpenLibrary,onInitialReady,episode3Available=false,episode4Available=false,episode5Available=false}:{resumeChapter?:number;initData:string;episode3Available?:boolean;episode4Available?:boolean;episode5Available?:boolean;onBack():void;onOpenLibrary():void;onInitialReady?():void}){
  const lang=useLanguage(),title=episodeTextVariant(premiere,lang).episode.title,continuationText=episodeTextVariant(continuation,lang).episode,thirdText=episodeTextVariant(thirdEpisode,lang).episode,fourthText=episodeTextVariant(fourthEpisode,lang).episode,fifthText=episodeTextVariant(fifthEpisode,lang).episode;
  const [first,setFirst]=useState<S2Snapshot|null>(null),[second,setSecond]=useState<LastOnlineS2ContinuationSnapshot|null>(null),[quote,setQuote]=useState<ScopedPrice|null>(null);
  const [firstError,setFirstError]=useState(false),[secondError,setSecondError]=useState(false),[firstUncertain,setFirstUncertain]=useState(false),[secondUncertain,setSecondUncertain]=useState(false);
@@ -219,6 +220,13 @@ export function Season2Screen({initData,onBack,onOpenLibrary,onInitialReady,epis
  }
  function launchFirst(){if(first?.status==='eligible')void performFirst({kind:'start'},true).catch(()=>undefined);else if(first?.status==='ready'&&!firstUncertain)enter('premiere',first);}
  async function launchSecond(){if(!firstCompleted||secondUncertain)return;if(second?.status==='eligible')await performSecond({kind:'start'},true);else if(second?.status==='ready')enter('continuation',second);else if(purchasable)setMode('paywall');}
+ useResumeAfterVerification(resumeChapter,[first,second,third,fourth,fifth],n=>{
+   if(n===1)launchFirst();
+   if(n===2&&secondAccessible)void launchSecond().catch(()=>undefined);
+   if(n===3&&thirdAccessible)void launchThird().catch(()=>undefined);
+   if(n===4&&fourthAccessible)void launchFourth().catch(()=>undefined);
+   if(n===5&&fifthAccessible)void launchFifth().catch(()=>undefined);
+ },firstError||secondError||thirdError||fourthError||fifthError||busy||!!mode);
  function exit(){setMode(null);}
  const saveError=(retry:()=>void)=><aside className="lumi-save-error" role="alert">{tr('Не удалось сохранить.')}<button type="button" onClick={retry}>{tr('Повторить')}</button></aside>;
  if(mode==='replay-premiere'&&finished)return <RereadScreen story={runtime(premiere)} canonical={progressFromDto(finished.current,premiere)} origin={progressFromDto(finished.origin,premiere)} onExit={exit}/>;
@@ -260,7 +268,9 @@ export function Season2Screen({initData,onBack,onOpenLibrary,onInitialReady,epis
  const thirdLabel=thirdCompleted?tr('Завершён'):thirdState==='current'?tr('Текущий эпизод'):thirdAccessible?tr('Доступно'):!secondCompleted?tr('После Эпизода {0}',2):thirdError?tr('Не удалось загрузить историю.'):tr('Проверить доступ');
  const secondLabel=secondCompleted?tr('Завершён'):secondState==='current'?tr('Текущий эпизод'):secondAccessible?tr('Доступно'):purchasable?tr('Купить за {0} ⭐',quote!.priceStars):!firstCompleted?tr('После Эпизода {0}',1):tr('Покупка скоро');
  const firstAvailable=first?.status==='ready'||first?.status==='eligible',secondAvailable=secondAccessible||purchasable;
- return <main className="lumi-season lumi-season2" data-story-id={STORY} data-season-id={SEASON}><SeasonHeader onBack={onBack}><span>{tr('Сезон 2')}</span></SeasonHeader>
+ return <main className="lumi-season lumi-season2" data-story-id={STORY} data-season-id={SEASON}><SeasonHeader onBack={onBack}>
+   <button type="button" className="lib-close" aria-label={tr("Библиотека")} onClick={onOpenLibrary}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M6 6 18 18M6 18 18 6"/></svg></button>
+  </SeasonHeader>
  <section className="lumi-season__hero"><nav className="lumi-season-tabs" aria-label={tr('Выбор сезона')}><button type="button" aria-pressed="false" onClick={onBack}>{tr('Сезон 1')}</button><button type="button" aria-pressed="true" disabled>{tr('Сезон 2')}</button></nav>
  <div className="lumi-season__feature"><img className="lumi-season__cover" alt="" src={publicAsset('assets/last-online/season-2/ep1/screening.webp')}/><div className="lumi-season__identity"><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h1>{tr('Последний онлайн')}</h1><p className="lumi-season__genre">{fifthAccessible?fifthText.title:fourthAccessible?fourthText.title:thirdAccessible?thirdText.title:firstCompleted?continuationText.title:title}</p><p className="lumi-season__meta">{tr('Эпизод 1 — бесплатно')}</p></div></div><p className="lumi-season__description">{tr('История продолжается с проверенного финала первого сезона. Его прогресс и покупки не меняются.')}</p>
  {!first&&!firstError&&<p role="status">{tr('Загружаем историю…')}</p>}{first?.status==='blocked'&&<p role="status">{tr('Сначала нужен подтверждённый завершённый финал первого сезона.')}</p>}

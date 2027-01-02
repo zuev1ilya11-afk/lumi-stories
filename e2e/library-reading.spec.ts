@@ -1,0 +1,47 @@
+import { test,expect } from '@playwright/test';
+import {createMockApiStore,installMockLumiApi,installTelegram,signTelegramInitData} from './fixtures/telegram';
+const headers={'Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'*','Access-Control-Allow-Methods':'GET, POST, PUT, OPTIONS'};
+for(const width of [320,390])test('one card, saved filter, account bookmarks and direct reader at '+width,async({page},info)=>{
+ await page.setViewportSize({width,height:width===320?568:844});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await installTelegram(page,await signTelegramInitData());
+ const store=createMockApiStore(false);await installMockLumiApi(page,store);
+ let playerId='library-test-A', started=false;
+ const row={storyId:'midnight-pulse',seasonId:'season-1',episodeId:'midnight-pulse-s1-e1',sceneId:'thrift',junhoScore:0,taeyunScore:0,truthScore:0,riskScore:0,flags:{},updatedAt:'2026-12-23T10:00:00Z'};
+ await page.route('http://lumi.test/bootstrap',async r=>{
+    if(r.request().method()==='OPTIONS')return r.fallback();
+    await r.fulfill({headers,json:{playerId,telegramUserId:42,season1Owned:false,season1PriceStars:149,progress:null,storyProgress:started?[row]:[]}});
+ });
+ await page.route('http://lumi.test/progress?**',async r=>{
+    if(r.request().method()!=='GET')return r.fallback();
+    const id=new URL(r.request().url()).searchParams.get('storyId');
+    await r.fulfill({headers,json:{progress:started&&id===row.storyId?row:null}});
+ });
+ const button=(name:string)=>page.getByRole('button',{name,exact:true});
+ await page.goto('/');await button('Истории').click();await expect(page.locator('[data-shelf-id]')).toHaveCount(5);
+ await expect(page.getByText('С чего начать')).toBeVisible();
+ await page.evaluate(async()=>{await document.fonts.ready;await Promise.all(Array.from(document.querySelectorAll<HTMLImageElement>('.lib img')).map(i=>i.decode()))});
+ await page.screenshot({path:info.outputPath('fresh.png')});
+ await button('Закладка: Дом чёрных роз').click();await button('Закладки').click();
+ await expect(page.locator('[data-shelf-id]')).toHaveCount(1);
+ await button('Поиск').click();await page.getByRole('searchbox').fill('черНЫХ');
+ await expect(page.locator('[data-shelf-id]')).toHaveAttribute('data-shelf-id','house-of-black-roses');
+ await button('Драма').click();await button('Сбросить фильтры').click();
+ await button('Мистика').click();await button('Открыть историю «Дом чёрных роз»').click();await button('Назад').click();
+ await expect(button('Мистика')).toHaveAttribute('aria-pressed','true');await expect(page.locator('[data-shelf-id]')).toHaveCount(1);
+ started=true;await page.reload();await button('Истории').click();
+ await expect(button('Мистика')).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('[data-shelf-id]')).toHaveCount(1);
+ await button('Все').click();
+ await expect(button('Закладка: Дом чёрных роз')).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('.lib-lead')).toHaveAttribute('data-shelf-id',row.storyId);
+ await button('Открыть историю «Пульс полуночи»').click();
+ await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',row.storyId);
+ await button('Назад').click();await button('Продолжить').click();
+ await expect(page.locator('[data-scene-id]')).toHaveAttribute('data-scene-id',row.sceneId);
+ await button('Меню').click();await button('Назад').click();await button('Фэнтези').click();
+ playerId='library-test-B';await page.reload();await button('Истории').click();
+ await expect(button('Все')).toHaveAttribute('aria-pressed','true');
+ await expect(button('Закладка: Дом чёрных роз')).toHaveAttribute('aria-pressed','false');
+ expect(store.saves).toHaveLength(0);
+});

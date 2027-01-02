@@ -31,16 +31,18 @@ for (const width of [320,390]) test(`book stays open through a slow story reques
  expect(store.saves).toHaveLength(0);
 });
 
-for(const [title,endpoint,storyId] of [['Последний онлайн','season2-premiere','last-online'],['Дом чёрных роз','roses-season2-premiere','house-of-black-roses']])test(`second volume holds until signed eligibility: ${title}`,async({page})=>{
+for(const [title,endpoint,storyId] of [['Последний онлайн','season2-premiere','last-online'],['Дом чёрных роз','roses-season2-premiere','house-of-black-roses']])test(`second season stays locked pending signed eligibility: ${title}`,async({page})=>{
  await installTelegram(page,await signTelegramInitData());const store=createMockApiStore(false);await installMockLumiApi(page,store);
  let release!:()=>void;const pending=new Promise<void>(resolve=>{release=resolve});
  await page.route(`http://lumi.test/${endpoint}`,async route=>{if(route.request().method()==='OPTIONS')return route.fallback();await pending;return route.fallback();});
  await page.goto('/');await page.getByRole('button',{name:'Истории',exact:true}).click();
  const request=page.waitForRequest(r=>r.url().endsWith('/'+endpoint)&&r.method()==='GET');
- await page.getByRole('button',{name:`${title} · Сезон 2`}).click();await request;
- await page.waitForTimeout(900);await expect(page.locator('.lumi-book-opening')).toBeVisible();
- release();await expect(page.locator('[data-season-id=season-2]')).toHaveAttribute('data-story-id',storyId);
- await expect(page.locator('.lumi-book-opening')).toHaveCount(0);await expect(page.locator('.lumi-season__play')).toHaveCount(0);expect(store.saves).toHaveLength(0);
+ await page.getByRole('button',{name:`Открыть историю «${title}»`}).click();await request;
+ const second=page.getByRole('button',{name:'Сезон 2',exact:true});
+ await expect(second).toHaveAttribute('aria-busy','true');await expect(second).toBeDisabled();
+ release();await expect(second).toHaveAttribute('aria-busy','false');await expect(second).toBeDisabled();
+ await expect(page.locator('.lumi-season')).toHaveAttribute('data-story-id',storyId);
+ await expect(page.locator('.lumi-book-opening')).toHaveCount(0);await expect(page.locator('[data-season-id=season-2]')).toHaveCount(0);expect(store.saves).toHaveLength(0);
 });
 
 test('reduced motion presents a static book while loading and errors remain actionable',async({page})=>{

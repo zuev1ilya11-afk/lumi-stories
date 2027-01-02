@@ -1,3 +1,4 @@
+import { Library } from './Library';
 import {WHITE_NOISE_S2_E2_ENABLED} from '../../api/whiteNoiseSeason2Episode2';
 import {WHITE_NOISE_S2_ENABLED} from '../../api/whiteNoiseSeason2';
 import {SoundSettings} from '../audio/SoundControl';
@@ -5,7 +6,7 @@ import {useReaderAudio} from '../audio/useReaderAudio';
 import { HomeWaterSurface } from './homeArt/HomeWaterSurface';
 import { PaperCurl } from './PaperCurl';
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
-import { LANGUAGES, getLanguage, setLanguage, tr, useLanguage } from '../../i18n/language';
+import { LANGUAGES, setLanguage, tr, useLanguage } from '../../i18n/language';
 import { localizedStory } from '../../i18n/catalog';
 import { useReducedMotion } from '../story/useReducedMotion';
 import { useInterfacePreference } from '../../interfacePreferences';
@@ -15,6 +16,7 @@ import { getEpisodeNumber } from '../../story/episodes';
 import { isCompleted, recentStory, type ReaderProgress } from '../../progress/readerProgress';
 
 type StartScreenProps = {
+  readerInitData?:string;
   onStart(): void;
   onHomeStart?(): void;
   initialTab?: StartTab;
@@ -103,12 +105,6 @@ function Navigation({ tab, onTab }: { tab: StartTab; onTab(tab: StartTab): void 
   );
 }
 
-function countLabel(count: number, forms: [string, string, string]): string {
-  const last = count % 10, lastTwo = count % 100;
-  const form = getLanguage() !== "ru" ? (count === 1 ? forms[0] : forms[2]) : lastTwo >= 11 && lastTwo <= 14 ? forms[2] : last === 1 ? forms[0] : last >= 2 && last <= 4 ? forms[1] : forms[2];
-  return tr(`{0} ${form}`, count);
-}
-
 function season2Published(story:(typeof STORY_CATALOG)[number],lastOnlineS2E3Available:boolean,lastOnlineS2E4Available:boolean,lastOnlineS2E5Available:boolean):number {
  if(story.id==='white-noise')return WHITE_NOISE_S2_E2_ENABLED?2:WHITE_NOISE_S2_ENABLED?1:0;
  const count=story.additionalPublishedEpisodes??0;
@@ -118,18 +114,8 @@ function publishedCount(story: (typeof STORY_CATALOG)[number],whiteNoiseE3Availa
   return story.episodes.filter(episode => Boolean(episode.id)&&!(episode.id==='white-noise-s1-e3'&&!whiteNoiseE3Available)&&!(episode.id==='white-noise-s1-e4'&&(!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='white-noise-s1-e5'&&(!whiteNoiseE5Available||!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='white-noise-s1-e6'&&(!whiteNoiseE6Available||!whiteNoiseE5Available||!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='white-noise-s1-e7'&&(!whiteNoiseE7Available||!whiteNoiseE6Available||!whiteNoiseE5Available||!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='midnight-pulse-s1-e4'&&!pulseE4Available)&&!(episode.id==='midnight-pulse-s1-e5'&&(!pulseE5Available||!pulseE4Available))&&!(episode.id==='memory-for-two-s1-e4'&&!memoryE4Available)&&!(episode.id==='memory-for-two-s1-e5'&&(!memoryE5Available||!memoryE4Available))).length + season2Published(story,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available);
 }
 
-function episodeCount(count: number): string {
-  return countLabel(count, ['эпизод', 'эпизода', 'эпизодов']);
-}
-
-// These are published S2 illustrations, not additional catalog entries.
-const season2Covers: Record<string, string> = {
-  'white-noise': 'assets/white-noise/season-2/ep1/room-box-close.webp',
-  'last-online': 'assets/last-online/season-2/ep1/screening.webp',
-  'house-of-black-roses': 'assets/house-of-black-roses/season-2/ep1/ash-rose.webp',
-};
 export const bookOpenDuration = 580;
-export type OpeningBook = { storyId: string; season: 1 | 2; title: string; cover?: string };
+export type OpeningBook = { storyId: string; season: 1 | 2; title: string; cover?: string; resume?: boolean; chapter?:number };
 
 function BookCover({ title, season, cover }: { title: string; season: 1 | 2; cover?: string }) {
   return <span className="lumi-book__cover" aria-hidden="true">
@@ -220,6 +206,7 @@ function HomeWaterAtmosphere() {
 
 export function StartScreen({
   onStart,
+  readerInitData,
   onHomeStart = onStart,
   initialTab = 'home',
   onOpenStory,
@@ -337,62 +324,20 @@ export function StartScreen({
         </section>
       ) : null}
 
-      {tab !== 'home' ? (
+      {tab !== 'home' && tab !== 'stories' ? (
         <header className="lumi-start__panel-header">
           <button type="button" aria-label={tr("На главный экран")} onClick={() => changeTab('home')}>‹</button>
           <span>LUMI</span>
         </header>
       ) : null}
 
-      {tab === 'stories' ? (
-        <section className="lumi-start__panel lumi-stories-library" aria-label={tr("Истории")}>
-          <div className="lumi-library__heading">
-            <h1>{tr("Библиотека")}</h1>
-            <p>{countLabel(STORY_CATALOG.filter(story => story.available).length, ['история', 'истории', 'историй'])} · {episodeCount(STORY_CATALOG.filter(story => story.available).reduce((sum, story) => sum + publishedCount(story,whiteNoiseE3Available,whiteNoiseE4Available,whiteNoiseE5Available,whiteNoiseE6Available,whiteNoiseE7Available,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available,pulseE4Available,memoryE4Available,memoryE5Available,pulseE5Available), 0))}</p>
-          </div>
-          <div className="lumi-story-catalog">
-            {STORY_CATALOG.map(source => {
-              const story = localizedStory(source, language);
-              const checkpoint = storyProgress?.[story.id];
-              const reading = story.available && (Boolean(checkpoint) || (story.id === currentStoryId && hasProgress));
-              const readEpisodeId = checkpoint?.episodeId ?? currentEpisodeId;
-              const finished = checkpoint ? isCompleted(checkpoint) : currentEpisodeCompleted;
-              const count = story.episodes.filter(episode => Boolean(episode.id)&&!(episode.id==='white-noise-s1-e3'&&!whiteNoiseE3Available)&&!(episode.id==='white-noise-s1-e4'&&(!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='white-noise-s1-e5'&&(!whiteNoiseE5Available||!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='white-noise-s1-e6'&&(!whiteNoiseE6Available||!whiteNoiseE5Available||!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='white-noise-s1-e7'&&(!whiteNoiseE7Available||!whiteNoiseE6Available||!whiteNoiseE5Available||!whiteNoiseE4Available||!whiteNoiseE3Available))&&!(episode.id==='midnight-pulse-s1-e4'&&!pulseE4Available)&&!(episode.id==='midnight-pulse-s1-e5'&&(!pulseE5Available||!pulseE4Available))&&!(episode.id==='memory-for-two-s1-e4'&&!memoryE4Available)&&!(episode.id==='memory-for-two-s1-e5'&&(!memoryE5Available||!memoryE4Available))).length;
-              const s2Count = season2Published(story,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available);
-              const s2Available = story.available && s2Count > 0;
-              return (
-                <article className="lumi-bookshelf" key={story.id} data-shelf-id={story.id}>
-                  <header className="lumi-bookshelf__heading">
-                    <div><h2 aria-label={story.contentRating ? story.title : undefined} aria-describedby={story.contentRating ? `lumi-shelf-rating-${story.id}` : undefined}>{story.title} {story.contentRating && <span id={`lumi-shelf-rating-${story.id}`} className="lumi-content-rating" aria-label={`${tr("Возрастная категория")} ${story.contentRating}`}>{story.contentRating}</span>}</h2><p>{story.genre ?? story.seasonLabel}</p></div>
-                    <span>{episodeCount(publishedCount(story,whiteNoiseE3Available,whiteNoiseE4Available,whiteNoiseE5Available,whiteNoiseE6Available,whiteNoiseE7Available,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available,pulseE4Available,memoryE4Available,memoryE5Available,pulseE5Available))}</span>
-                  </header>
-                  <div className="lumi-bookshelf__books">
-                    <button className="lumi-story-card lumi-book"
-                      type="button" data-reading={reading} data-story-id={story.id} disabled={!story.available}
-                      aria-label={story.available ? tr("Открыть историю «{0}»", story.title) : tr("История «{0}» скоро", story.title)}
-                      onClick={() => openVolume({storyId: story.id, season: 1, title: story.title, cover: story.coverAsset})}>
-                      <BookCover title={story.title} season={1} cover={story.coverAsset} />
-                      <span className="lumi-book__title">{tr("Сезон 1")}</span>
-                      <span className="lumi-book__status">{story.available ? episodeCount(count) : tr("Скоро")}</span>
-                      {reading && <span className="lumi-book__progress">{episodeLabel(readEpisodeId)}{finished ? " "+tr("завершён") : ""}</span>}
-                      {story.available && <span className="lumi-book__action">{reading && !finished ? tr("Продолжить") : tr("Открыть")} <Icon name="arrow" /></span>}
-                    </button>
-                    <button className="lumi-book lumi-book--second"
-                      type="button" disabled={!s2Available} aria-label={`${story.title} · ${tr("Сезон 2")}`}
-                      onClick={() => openVolume({storyId: story.id, season: 2, title: story.title, cover: season2Covers[story.id]})}>
-                      <BookCover title={story.title} season={2} cover={s2Available ? season2Covers[story.id] : undefined} />
-                      <span className="lumi-book__title">{tr("Сезон 2")}</span>
-                      <span className="lumi-book__status">{s2Available ? episodeCount(s2Count) : tr("В разработке")}</span>
-                      {s2Available && <span className="lumi-book__progress">{tr("После завершения первого сезона")}</span>}
-                    </button>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </section>
-      ) : null}
-
+      {tab === 'stories' && <Library
+        next={story=>season2Published(story,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available)}
+        total={story=>publishedCount(story,whiteNoiseE3Available,whiteNoiseE4Available,whiteNoiseE5Available,whiteNoiseE6Available,whiteNoiseE7Available,lastOnlineS2E3Available,lastOnlineS2E4Available,lastOnlineS2E5Available,pulseE4Available,memoryE4Available,memoryE5Available,pulseE5Available)}
+        rows={storyProgress} init={readerInitData}
+        fallback={hasProgress?{id:currentStoryId,chapter:getEpisodeNumber(currentEpisodeId),done:currentEpisodeCompleted}:undefined}
+        open={openVolume} home={()=>changeTab('home')}/>}
+      
       {tab === 'profile' ? (
         <section className="lumi-start__panel" aria-label={tr("Профиль")}>
           <p className="lumi-eyebrow">{tr("Профиль")}</p>

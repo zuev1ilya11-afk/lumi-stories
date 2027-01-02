@@ -6,6 +6,7 @@ import './styles/tokens.css';
 import './styles/global.css';
 import './styles/story.css';
 import './styles/chat.css';
+import './styles/library.css';
 
 const root = document.getElementById('root');
 if (!root) throw new Error('Root element not found');

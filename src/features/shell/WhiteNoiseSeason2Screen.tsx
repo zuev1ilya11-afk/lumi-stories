@@ -1,3 +1,4 @@
+import {useResumeAfterVerification} from './libraryState';
 import {useEffect,useRef,useState} from 'react';
 import {SeasonHeader,EpisodeRow} from './SeasonLayout';
 import {whiteNoiseSeason2Request,type WnS2Snapshot,type WnS2Action} from '../../api/whiteNoiseSeason2';
@@ -16,7 +17,7 @@ const STORY='white-noise',SEASON='season-2',episode=parseEpisode(raw);
 const story:StoryRuntime={id:STORY,seasonId:SEASON,firstEpisode:episode,episodes:[episode],free:false};
 const ep2=parseEpisode(raw2);
 const story2:StoryRuntime={...story,firstEpisode:ep2,episodes:[ep2]};
-export function WhiteNoiseSeason2Screen({initData,onBack,onOpenLibrary,onInitialReady}:{initData:string;onBack():void;onOpenLibrary():void;onInitialReady?():void}){
+export function WhiteNoiseSeason2Screen({resumeChapter,initData,onBack,onOpenLibrary,onInitialReady}:{resumeChapter?:number;initData:string;onBack():void;onOpenLibrary():void;onInitialReady?():void}){
  const [snap,setSnap]=useState<WnS2Snapshot|null>(null),[error,setError]=useState(false),[uncertain,setUncertain]=useState(false),[busy,setBusy]=useState(false),[mode,setMode]=useState<'read'|'reread'|null>(null);
  const lock=useRef(false),mounted=useRef(true);
  const [nextSnap,setNextSnap]=useState<WnE2Snapshot|null>(null),[nextError,setNextError]=useState(false),[nextUncertain,setNextUncertain]=useState(false),[nextMode,setNextMode]=useState<'read'|'reread'|null>(null);
@@ -52,6 +53,10 @@ export function WhiteNoiseSeason2Screen({initData,onBack,onOpenLibrary,onInitial
  }
  function launchNext(){if(!nextAvailable)return;if(nextSnap?.status==='eligible')void executeNext({kind:'start'},true).catch(()=>undefined);else if(nextSnap?.status==='ready'){setMode(null);setNextMode('read');}}
  const exitNext=()=>setNextMode(null);
+ useResumeAfterVerification(resumeChapter,[snap,nextSnap],n=>{
+   if(n===1&&!uncertain)setMode('read');
+   if(n===2&&nextAvailable&&!nextUncertain)setNextMode('read');
+ },error||nextError||busy||!!mode||!!nextMode);
  const nextRetry=<aside className="lumi-save-error" role="alert">{tr('Не удалось сохранить.')}<button type="button" disabled={busy} onClick={()=>void executeNext()}>{tr('Повторить')}</button></aside>;
  if(nextMode==='reread'&&nextDone&&nextSnap?.status==='ready')return <RereadScreen story={story2} canonical={progressFromDto(nextSnap.current,ep2)} origin={progressFromDto(nextSnap.origin,ep2)} onExit={exitNext}/>;
  if(nextMode==='read'&&nextSnap?.status==='ready'&&predecessor){const p=progressFromDto(nextSnap.current,ep2);return <div data-reader-season={SEASON} data-reader-episode={ep2.id}><StoryScreen storyId={STORY} seasonId={SEASON} episode={ep2} sceneId={p.sceneId} state={p.storyState} disabled={busy||nextUncertain} onChoose={id=>executeNext({kind:'choose',choiceId:id,revision:nextSnap.revision})} onAdvance={()=>executeNext({kind:'advance',revision:nextSnap.revision})} onMenu={exitNext} onOpenLibrary={onOpenLibrary} season1Owned seasonSaleAvailable={false}/>{nextError&&nextRetry}</div>;}
@@ -80,10 +85,12 @@ export function WhiteNoiseSeason2Screen({initData,onBack,onOpenLibrary,onInitial
   return <div data-reader-season={SEASON} data-reader-episode={episode.id}><StoryScreen storyId={STORY} seasonId={SEASON} episode={episode} sceneId={p.sceneId} state={p.storyState} disabled={busy||uncertain} onChoose={id=>execute({kind:'choose',choiceId:id,revision:snap.revision})} onAdvance={()=>execute({kind:'advance',revision:snap.revision})} onMenu={exit} onOpenLibrary={onOpenLibrary} season1Owned seasonSaleAvailable={false} nextEpisode={nextAvailable?ep2:undefined} onNextEpisode={nextAvailable?async()=>{if(nextSnap?.status==='eligible')await executeNext({kind:'start'},true);else launchNext();}:undefined}/>{error&&retry}</div>
  }
  return <main className="lumi-season lumi-season2" data-story-id={STORY} data-season-id={SEASON}>
-  <SeasonHeader onBack={onBack}><span>{tr('Сезон 2')}</span></SeasonHeader>
+  <SeasonHeader onBack={onBack}>
+   <button type="button" className="lib-close" aria-label={tr("Библиотека")} onClick={onOpenLibrary}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M6 6 18 18M6 18 18 6"/></svg></button>
+  </SeasonHeader>
   <section className="lumi-season__hero">
    <nav className="lumi-season-tabs" aria-label={tr('Выбор сезона')}><button type="button" aria-pressed="false" onClick={onBack}>{tr('Сезон 1')}</button><button type="button" aria-pressed="true" disabled>{tr('Сезон 2')}</button></nav>
-   <div className="lumi-season__feature"><img className="lumi-season__cover" src={publicAsset(nextAvailable?'assets/white-noise/season-2/ep2/lab-entrance.webp':'assets/white-noise/season-2/ep1/room-box-close.webp')} alt=""/><div className="lumi-season__identity"><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h1 aria-label={tr('Белый шум')} aria-describedby="lumi-season-rating">{tr('Белый шум')} <span id="lumi-season-rating" className="lumi-content-rating" aria-label={tr('Возрастная категория')+' 18+'}>18+</span></h1><p className="lumi-season__genre">{nextAvailable?title2:title}</p></div></div>
+   <div className="lumi-season__feature"><img className="lumi-season__cover" src={publicAsset('assets/white-noise/season-2/ep1/am-nika-reflect.webp')} alt=""/><div className="lumi-season__identity"><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h1 aria-label={tr('Белый шум')} aria-describedby="lumi-season-rating">{tr('Белый шум')} <span id="lumi-season-rating" className="lumi-content-rating" aria-label={tr('Возрастная категория')+' 18+'}>18+</span></h1><p className="lumi-season__genre">{nextAvailable?title2:title}</p></div></div>
    <p className="lumi-season__description">{tr('История продолжается с проверенного финала первого сезона. Его прогресс и покупки не меняются.')}</p>
    {!snap&&!error&&<p role="status">{tr('Загружаем историю…')}</p>}{snap?.status==='blocked'&&<p role="status">{tr(snap.reason==='FINALE_REQUIRED'?'Сначала нужен подтверждённый завершённый финал первого сезона.':'Доступ к сезону не подтверждён')}</p>}
    {available&&<button className="lumi-primary lumi-season__play" type="button" disabled={busy||uncertain} onClick={nextAvailable?launchNext:launch}>{tr(nextAvailable?(nextDone?'Открыть финал':nextSnap?.status==='ready'?'Продолжить':'Начать'):done?'Открыть финал':snap?.status==='ready'?'Продолжить':'Начать')} →</button>}

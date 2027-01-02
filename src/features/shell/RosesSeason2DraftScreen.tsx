@@ -1,3 +1,4 @@
+import {useResumeAfterVerification} from './libraryState';
 import { EpisodeRow, SeasonHeader } from './SeasonLayout';
 import {useEffect,useRef,useState} from 'react';
 import {rosesSeason2Request,type RosesS2Action,type RosesS2Snapshot} from '../../api/rosesSeason2Draft';
@@ -35,7 +36,7 @@ const access=(v:RosesS2ContinuationSnapshot|null|undefined)=>v?.status==='ready'
 const paidOffer=(v:RosesS2ContinuationSnapshot|null,quote:ScopedPrice|null)=>v?.status==='blocked'&&v.reason==='SEASON_REQUIRED'&&quote?.season1Owned===false&&quote.seasonSaleAvailable===true&&quote.continuationAvailable===true&&Number.isSafeInteger(quote.priceStars)&&quote.priceStars>0;
 const runtime=(episode:Episode):StoryRuntime=>({id:STORY,seasonId:SEASON,firstEpisode:episode,episodes:[episode],free:true});
 /** Separate signed progress, immutable E1 finale, server-only continuation entitlement. */
-export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,third,fourth:fourthContent,fifth:fifthContent,onOpenLibrary,onInitialReady}:{initData:string;onBack():void;premiere:Episode;continuation:Episode;third?:Episode;fourth?:Episode;fifth?:Episode;onOpenLibrary():void;onInitialReady?():void}){
+export function RosesSeason2DraftScreen({resumeChapter,initData,onBack,premiere,continuation,third,fourth:fourthContent,fifth:fifthContent,onOpenLibrary,onInitialReady}:{resumeChapter?:number;initData:string;onBack():void;premiere:Episode;continuation:Episode;third?:Episode;fourth?:Episode;fifth?:Episode;onOpenLibrary():void;onInitialReady?():void}){
  const lang=useLanguage(),title=episodeTextVariant(premiere,lang).episode.title,continuationText=episodeTextVariant(continuation,lang).episode;
  // E4 is live; E5 remains absent until final approved content and scoped backend capability.
  const fourth=ROSES_E4_FRONTEND_READY?fourthContent:undefined;
@@ -171,6 +172,13 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
  async function launchThird(){if(!thirdAccessible||thirdUncertain)return;if(thirdSnapshot?.status==='eligible')await performThird({kind:'start'},true);else if(thirdSnapshot?.status==='ready')enter('episode3',thirdSnapshot);}
  async function launchFourth(){if(!fourthAccessible||fourthUncertain)return;if(fourthSnapshot?.status==='eligible')await performFourth({kind:'start'},true);else if(fourthSnapshot?.status==='ready')enter('episode4',fourthSnapshot);}
  async function launchFifth(){if(!fifthAccessible||fifthUncertain)return;if(fifthSnapshot?.status==='eligible')await performFifth({kind:'start'},true);else if(fifthSnapshot?.status==='ready')enter('episode5',fifthSnapshot);}
+ useResumeAfterVerification(resumeChapter,[first,second,thirdSnapshot,fourthSnapshot,fifthSnapshot],n=>{
+   if(n===1)launchFirst();
+   if(n===2&&secondAccessible)void launchSecond().catch(()=>undefined);
+   if(n===3&&thirdAccessible)void launchThird().catch(()=>undefined);
+   if(n===4&&fourthAccessible)void launchFourth().catch(()=>undefined);
+   if(n===5&&fifthAccessible)void launchFifth().catch(()=>undefined);
+ },firstError||secondError||thirdError||fourthError||fifthError||busy||!!mode);
  function exit(){setMode(null);}
  const saveError=(retry:()=>void)=><aside className="lumi-save-error" role="alert">{tr('Не удалось сохранить.')}<button type="button" onClick={retry}>{tr('Повторить')}</button></aside>;
  if(mode==='replay-premiere'&&finished)return <RereadScreen story={runtime(premiere)} canonical={progressFromDto(finished.current,premiere)} origin={progressFromDto(finished.origin,premiere)} onExit={exit}/>;
@@ -209,7 +217,9 @@ export function RosesSeason2DraftScreen({initData,onBack,premiere,continuation,t
  const fourthLabel=fourthCompleted?tr('Завершён'):fourthState==='current'?tr('Текущий эпизод'):fourthAccessible?tr('Доступно'):!thirdCompleted?tr('После Эпизода {0}',3):tr('Проверить доступ');
  const fifthLabel=fifthCompleted?tr('Завершён'):fifthState==='current'?tr('Текущий эпизод'):fifthAccessible?tr('Доступно'):!fourthCompleted?tr('После Эпизода {0}',4):tr('Проверить доступ');
  const firstAvailable=first?.status==='ready'||first?.status==='eligible',secondAvailable=secondAccessible||purchasable;
- return <main className="lumi-season lumi-season2" data-story-id={STORY} data-season-id={SEASON}><SeasonHeader onBack={onBack}><span>{tr('Сезон 2')}</span></SeasonHeader>
+ return <main className="lumi-season lumi-season2" data-story-id={STORY} data-season-id={SEASON}><SeasonHeader onBack={onBack}>
+   <button type="button" className="lib-close" aria-label={tr("Библиотека")} onClick={onOpenLibrary}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M6 6 18 18M6 18 18 6"/></svg></button>
+  </SeasonHeader>
  <section className="lumi-season__hero"><nav className="lumi-season-tabs" aria-label={tr('Выбор сезона')}><button type="button" aria-pressed="false" onClick={onBack}>{tr('Сезон 1')}</button><button type="button" aria-pressed="true" disabled>{tr('Сезон 2')}</button></nav>
  <div className="lumi-season__feature"><img className="lumi-season__cover" alt="" src={publicAsset('assets/house-of-black-roses/season-2/ep1/ash-rose.webp')}/><div className="lumi-season__identity"><p className="lumi-eyebrow">{tr('Сезон 2')}</p><h1 aria-label={rating?tr('Дом чёрных роз'):undefined} aria-describedby={rating?'lumi-roses-s2-rating':undefined}>{tr('Дом чёрных роз')} {rating&&<span id="lumi-roses-s2-rating" className="lumi-content-rating" aria-label={`${tr('Возрастная категория')} ${rating}`}>{rating}</span>}</h1><p className="lumi-season__genre">{thirdCompleted&&fourthText?fourthText.title:secondCompleted&&thirdText?thirdText.title:firstCompleted?continuationText.title:title}</p><p className="lumi-season__meta">{tr('Эпизод 1 — бесплатно')}</p></div></div><p className="lumi-season__description">{tr('История продолжается с проверенного финала первого сезона. Его прогресс и покупки не меняются.')}</p>
  {!first&&!firstError&&<p role="status">{tr('Загружаем историю…')}</p>}{first?.status==='blocked'&&<p role="status">{tr('Сначала нужен подтверждённый завершённый финал первого сезона.')}</p>}

@@ -14,6 +14,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   status: ProgressStatus;
   state: ProgressState | null;
   activeStoryId: string | null;
+  libraryAccount?:string;
   storyProgress?: ReaderProgress;
   season1Owned: boolean;
   season1PriceStars: number;
@@ -45,6 +46,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
   const [status, setStatus] = useState<ProgressStatus>('loading');
   const [state, setState] = useState<ProgressState | null>(null);
   const [loadedStoryId, setLoadedStoryId] = useState<string | null>(null);
+  const [libraryAccount,setLibraryAccount]=useState<string>();
   const [loadedIdentity, setLoadedIdentity] = useState<string | null>(null);
   const [storyProgress, setStoryProgress] = useState<ReaderProgress>();
   const story = getStoryRuntime(storyId ?? loadedStoryId ?? 'last-online');
@@ -172,7 +174,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
         setState(initial);
         setStoryProgress(updateSummary(summary, story.id, rawProgress));
         setLoadedStoryId(story.id);
-        setLoadedIdentity(initData);
+        setLibraryAccount(payload.playerId);setLoadedIdentity(initData);
         setStatus('ready');
       } catch {
         if (active) setStatus('error');
@@ -306,7 +308,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
       setState(initial);
       setStoryProgress(updateSummary(summary, story.id, rawProgress));
       setLoadedStoryId(story.id);
-      setLoadedIdentity(initData);
+      setLibraryAccount(payload.playerId);setLoadedIdentity(initData);
       setStatus('ready');
     } catch (error) {
       if (generation !== generationRef.current) return;
@@ -319,6 +321,7 @@ export function useProgress(initData: string, storyId: string | null = 'last-onl
     status,
     state: loadedIdentity === initData && loadedStoryId && (storyId === null || loadedStoryId === storyId) ? state : null,
     activeStoryId: loadedStoryId,
+    libraryAccount:loadedIdentity===initData?libraryAccount:undefined,
     storyProgress: loadedIdentity === initData ? storyProgress : undefined,
     season1Owned,
     adminAnalytics,

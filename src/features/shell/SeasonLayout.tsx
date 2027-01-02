@@ -1,3 +1,5 @@
+import {chapterArt} from './chapterArt';
+import {publicAsset} from '../../publicAsset';
 import type { ReactNode } from 'react';
 import { tr } from '../../i18n/language';
 
@@ -42,9 +44,10 @@ type EpisodeRowProps = {
 
 export function EpisodeRow({number, episodeId, releaseAt, title, state, label, actionLabel,
   locked, disabled, onOpen, onReplay}: EpisodeRowProps) {
+  const art=!locked&&episodeId?chapterArt[episodeId]:undefined;
   const row = <article
     className={`lumi-episode${locked ? ' lumi-episode--locked' : ''}`}
-    data-state={state} data-episode-id={episodeId} data-release-at={releaseAt}
+    data-art={art?'yes':undefined} data-state={state} data-episode-id={episodeId} data-release-at={releaseAt}
     role={onOpen ? 'button' : undefined} tabIndex={onOpen ? 0 : undefined}
     aria-disabled={onOpen ? disabled : undefined}
     aria-label={onOpen ? tr("Эпизод {0}: {1}. {2}", number, title, actionLabel ?? label) : undefined}
@@ -55,8 +58,9 @@ export function EpisodeRow({number, episodeId, releaseAt, title, state, label, a
       onOpen();
     }}
   >
-    <span className="lumi-episode__number">{String(number).padStart(2, '0')}</span>
-    <div><strong>{title}</strong><small>{label}</small></div>
+    {art ? <span className="lib-mini"><img alt="" loading="lazy" src={publicAsset(art)}/></span> :
+      <span className="lumi-episode__number">{String(number).padStart(2, '0')}</span>}
+    <div>{art&&<span className="lib-chapter">{tr("Глава {0}",number)}</span>}<strong>{title}</strong><small>{label}</small></div>
     <span className="lumi-episode__icon"><EpisodeIcon state={state} selectable={!!onOpen}/></span>
   </article>;
 

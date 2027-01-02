@@ -1,3 +1,4 @@
+import {useLastRead} from '../shell/libraryState';
 import {tr,useLanguage} from '../../i18n/language';
 import {episodeTextVariant} from '../../i18n/episodeVariants';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -77,6 +78,7 @@ function isContextHold(episode: Episode, scene: Scene) {
 }
 
 export function StoryScreen(props: Props) {
+  useLastRead(props.storyId,props.seasonId,props.episode.id,props.sceneId,props.replay);
   const audio=useReaderAudio();
   const scene = getScene(props.episode, props.sceneId);
   const language=useLanguage();

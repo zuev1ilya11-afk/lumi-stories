@@ -1,3 +1,4 @@
+import {LibraryContext,readLibrary} from './features/shell/libraryState';
 import { tr, useLanguage } from './i18n/language';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { trackEvent } from './analytics/events';
@@ -62,7 +63,8 @@ type StoryFrameProps = {
   episodeRewindPriceStars: number;
   initialScreen?: 'start' | 'season' | 'story' | 'season2';
   storyProgress?: ReaderProgress;
-  onOpenStory?(storyId: string, season?:2): void;
+  onOpenStory?(storyId: string, season?:2, book?:OpeningBook): void;
+  initialBook?:OpeningBook;
   onBeginBook?(book:OpeningBook,animate:boolean):void;
   onSeason2Ready?():void;
   onRewindComplete?(episodeId: string): Promise<void>;
@@ -79,6 +81,7 @@ type StoryFrameProps = {
 
 function StoryFrame(props: StoryFrameProps) {
   const [recapEpisodeId, setRecapEpisodeId] = useState<string>();
+  const [libraryResume,setLibraryResume]=useState(props.initialBook?.resume&&props.initialBook.season===2?props.initialBook.chapter:undefined);
   const [startTab, setStartTab] = useState<'home' | 'stories' | 'settings'>('home');
   const story = getStoryRuntime(props.storyId);
   const { sceneId, storyState } = props.progress;
@@ -144,7 +147,8 @@ function StoryFrame(props: StoryFrameProps) {
     else setScreen('season');
   }
 
-  function openStory(storyId: string, season?:2) {
+  function openStory(storyId: string, season?:2, book?:OpeningBook) {
+    if(book && props.onOpenStory){props.onOpenStory(storyId,season,book);return;}
     if (storyId === props.storyId) {
       // The selected second volume opens its existing signed season screen,
       // never resumes S1; that screen still requires server-attested eligibility.
@@ -172,11 +176,12 @@ function StoryFrame(props: StoryFrameProps) {
   if (screen === 'admin' && props.adminInitData) return <AdminAnalyticsScreen initData={props.adminInitData} onBack={()=>{setStartTab('settings');setScreen('start');}} />;
   if (screen === 'start') return <StartScreen
     initialTab={startTab}
+    readerInitData={props.readerInitData}
     onStart={() => directResume ? openSavedEpisode() : setScreen('season')}
     onHomeStart={openHomeStory}
     storyProgress={props.storyProgress}
     onOpenStory={openStory}
-    onOpenBook={props.onBeginBook?(book,animate)=>{props.onBeginBook?.(book,animate);openStory(book.storyId,book.season===2?2:undefined);}:undefined}
+    onOpenBook={props.onBeginBook?(book,animate)=>{props.onBeginBook?.(book,animate);openStory(book.storyId,book.season===2?2:undefined,book);}:undefined}
     userDisplayName={props.userDisplayName}
     onOpenAdmin={props.adminInitData ? ()=>setScreen('admin') : undefined}
     hasProgress={hasProgress}
@@ -199,9 +204,9 @@ function StoryFrame(props: StoryFrameProps) {
     lastOnlineS2E4Available={props.lastOnlineS2E4Available}
     lastOnlineS2E5Available={props.lastOnlineS2E5Available}
   />;
-  if(screen==='season2'&&props.storyId==='white-noise'&&WHITE_NOISE_S2_ENABLED&&props.readerInitData)return <WhiteNoiseSeason2Screen key={props.readerInitData} initData={props.readerInitData} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
-  if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} third={rosesThirdEpisode} fourth={rosesFourthEpisode} fifth={rosesFifthEpisode} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
-  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} episode3Available={props.lastOnlineS2E3Available} episode4Available={props.lastOnlineS2E4Available} episode5Available={props.lastOnlineS2E5Available} onInitialReady={props.onSeason2Ready} onBack={()=>setScreen('season')} onOpenLibrary={()=>{setStartTab('stories');setScreen('start');}}/>;
+  if(screen==='season2'&&props.storyId==='white-noise'&&WHITE_NOISE_S2_ENABLED&&props.readerInitData)return <WhiteNoiseSeason2Screen key={props.readerInitData} initData={props.readerInitData} resumeChapter={libraryResume} onInitialReady={props.onSeason2Ready} onBack={()=>{setLibraryResume(undefined);setScreen('season')}} onOpenLibrary={()=>{setLibraryResume(undefined);setStartTab('stories');setScreen('start');}}/>;
+  if(screen==='season2'&&props.storyId==='house-of-black-roses'&&props.readerInitData&&rosesPremiereEpisode)return <RosesSeason2DraftScreen key={props.readerInitData} initData={props.readerInitData} premiere={rosesPremiereEpisode} continuation={rosesContinuationEpisode} third={rosesThirdEpisode} fourth={rosesFourthEpisode} fifth={rosesFifthEpisode} resumeChapter={libraryResume} onInitialReady={props.onSeason2Ready} onBack={()=>{setLibraryResume(undefined);setScreen('season')}} onOpenLibrary={()=>{setLibraryResume(undefined);setStartTab('stories');setScreen('start');}}/>;
+  if(screen==='season2'&&props.storyId==='last-online'&&props.readerInitData)return <Season2Screen key={props.readerInitData} initData={props.readerInitData} episode3Available={props.lastOnlineS2E3Available} episode4Available={props.lastOnlineS2E4Available} episode5Available={props.lastOnlineS2E5Available} resumeChapter={libraryResume} onInitialReady={props.onSeason2Ready} onBack={()=>{setLibraryResume(undefined);setScreen('season')}} onOpenLibrary={()=>{setLibraryResume(undefined);setStartTab('stories');setScreen('start');}}/>;
   if (screen === 'season') return <SeasonScreen
     storyId={props.storyId}
     hasProgress={hasProgress}
@@ -279,6 +284,8 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
   const [initialScreen, setInitialScreen] = useState<'start' | 'season' | 'story' | 'season2'>(sharedStoryId ? 'season' : 'start');
   const progress = useProgress(context.initData, selectedStoryId);
   const storyId = progress.activeStoryId;
+  const [initialBook,setInitialBook]=useState<OpeningBook>();
+  const library=useMemo(()=>readLibrary(progress.libraryAccount),[progress.libraryAccount]);
   const [opening,setOpening]=useState<{book:OpeningBook;animate:boolean;elapsed:boolean;seasonReady:boolean;exiting:boolean}>();
   const openingBook=opening?.book;
   const beginBook=useCallback((book:OpeningBook,animate:boolean)=>{
@@ -309,10 +316,11 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     void trackEvent('app_opened');
   }, []);
 
-  function selectStory(nextStoryId: string, season?:2) {
+  function selectStory(nextStoryId: string, season?:2, book?:OpeningBook) {
+    setInitialBook(book);
     setStoryId(nextStoryId);
     const checkpoint = progress.storyProgress?.[nextStoryId];
-    setInitialScreen(season===2?(canOpenSeason2(nextStoryId)?'season2':'season'):checkpoint && !isCompleted(checkpoint) ? 'story' : 'season');
+    setInitialScreen(season===2?(canOpenSeason2(nextStoryId)?'season2':'season'):(!book||book.resume) && checkpoint && !isCompleted(checkpoint) ? 'story' : 'season');
     setSelectionRevision(revision => revision + 1);
   }
 
@@ -320,6 +328,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     key={`${storyId}:${selectionRevision}`}
     storyId={storyId}
     initialScreen={initialScreen}
+    initialBook={initialBook}
     progress={progress.state}
     storyProgress={progress.storyProgress}
     status={progress.status}
@@ -357,7 +366,7 @@ function ConnectedPrototype({ context }: { context: TelegramContext }) {
     onRetry={progress.retry}
     analytics
   />;
-  return <>{content}{opening&&<BookOpening book={opening.book} persistent animate={opening.animate} exiting={opening.exiting}/>}</>;
+  return <LibraryContext.Provider value={library}>{content}{opening&&<BookOpening book={opening.book} persistent animate={opening.animate} exiting={opening.exiting}/>}</LibraryContext.Provider>;
 }
 
 function LocalStoryPrototype({ storyId, initialScreen, onOpenStory }: { storyId: string; initialScreen: 'start' | 'season'; onOpenStory(storyId: string): void }) {

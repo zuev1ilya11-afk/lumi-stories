@@ -147,9 +147,9 @@ it('shows published episode counts, genres and only the active story progress in
   expect(pilot).toHaveTextContent('Сезон 1');
   expect(pilot).not.toHaveTextContent('5 эпизодов');
   expect(pilot).not.toHaveTextContent('Продолжить');
-  expect(library.querySelectorAll('img')).toHaveLength(7);
+  expect(library.querySelectorAll('img')).toHaveLength(5);
   expect(library.querySelectorAll('.lumi-bookshelf')).toHaveLength(5);
-  expect(library.querySelectorAll('.lumi-book--second:disabled')).toHaveLength(3);
+  expect(library.querySelectorAll('[data-season-two="0"]')).toHaveLength(3);
 });
 
 it('does not describe a completed pilot as an unfinished episode in the profile', () => {
@@ -195,10 +195,9 @@ it('performs one short book-opening animation, cancels navigation on tab change,
   try {
     const {container} = render(<StartScreen initialTab="stories" onStart={vi.fn()} onOpenStory={onOpenStory} />);
     const first = screen.getByRole('button', {name:'Открыть историю «Последний онлайн»'});
-    const second = screen.getByRole('button', {name:'Последний онлайн · Сезон 2'});
-    const planned = screen.getByRole('button', {name:'Память на двоих · Сезон 2'});
-    expect(planned).toBeDisabled();
-    fireEvent.click(planned);
+    const second = screen.getByRole('button', {name:'Открыть историю «Дом чёрных роз»'});
+    expect(screen.queryByRole('button',{name:'Память на двоих · Сезон 2'})).toBeNull();
+    expect(container.querySelector('[data-shelf-id=memory-for-two]')).toHaveAttribute('data-season-two','0');
     expect(onOpenStory).not.toHaveBeenCalled();
     fireEvent.click(first);
     expect(container.querySelector('.lumi-book-opening')).not.toBeNull();
@@ -211,18 +210,18 @@ it('performs one short book-opening animation, cancels navigation on tab change,
     act(()=>vi.advanceTimersByTime(600));
     expect(onOpenStory).toHaveBeenCalledTimes(1);
     fireEvent.click(screen.getByRole('button',{name:'Истории'}));
-    fireEvent.click(screen.getByRole('button',{name:'Дом чёрных роз · Сезон 2'}));
+    fireEvent.click(screen.getByRole('button',{name:'Открыть историю «Дом чёрных роз»'}));
     act(()=>vi.advanceTimersByTime(580));
-    expect(onOpenStory.mock.calls).toEqual([['last-online'],['house-of-black-roses',2]]);
+    expect(onOpenStory.mock.calls).toEqual([['last-online'],['house-of-black-roses']]);
   } finally {vi.useRealTimers();}
 });
 
 it('counts White Noise chapter three only after the explicit release capability',()=>{render(<StartScreen onStart={vi.fn()} whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 26 эпизодов');expect(screen.getByRole('button',{name:'Открыть историю «Белый шум»'})).toHaveTextContent('3 эпизода');});
 
-it('counts Last Online S2 chapter three only after the explicit E3 release capability',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 26 эпизодов');expect(screen.getByRole('button',{name:'Последний онлайн · Сезон 2'})).toHaveTextContent('3 эпизода');});
+it('counts Last Online S2 chapter three only after the explicit E3 release capability',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 26 эпизодов');expect(document.querySelector('[data-shelf-id=last-online]')).toHaveAttribute('data-season-two','3');});
 
-it('counts both independently released chapters without losing the previously published Roses finale',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 27 эпизодов');expect(screen.getByRole('button',{name:'Последний онлайн · Сезон 2'})).toHaveTextContent('3 эпизода');expect(screen.getByRole('button',{name:'Дом чёрных роз · Сезон 2'})).toHaveTextContent('5 эпизодов');});
+it('counts both independently released chapters without losing the previously published Roses finale',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available whiteNoiseE3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 27 эпизодов');expect(document.querySelector('[data-shelf-id=last-online]')).toHaveAttribute('data-season-two','3');expect(document.querySelector('[data-shelf-id=house-of-black-roses]')).toHaveAttribute('data-season-two','5');});
 
 it('counts Pulse E4 only with its signed release capability without changing earlier stories',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available whiteNoiseE3Available whiteNoiseE4Available pulseE4Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 29 эпизодов');expect(screen.getByRole('button',{name:'Открыть историю «Пульс полуночи»'})).toHaveTextContent('4 эпизода');});
-it('counts LO fourth only with both explicit S2E3 and S2E4 server capabilities',()=>{const {rerender}=render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('button',{name:'Последний онлайн · Сезон 2'})).toHaveTextContent('3 эпизода');rerender(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available lastOnlineS2E4Available/>);expect(screen.getByRole('button',{name:'Последний онлайн · Сезон 2'})).toHaveTextContent('4 эпизода');rerender(<StartScreen onStart={vi.fn()} lastOnlineS2E4Available/>);expect(screen.getByRole('button',{name:'Последний онлайн · Сезон 2'})).toHaveTextContent('2 эпизода');});
-it('counts both Pulse E4 and LO S2 E4 with all signed gates without changing earlier chapters',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available lastOnlineS2E4Available whiteNoiseE3Available whiteNoiseE4Available pulseE4Available/>);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 30 эпизодов');expect(screen.getByRole('button',{name:'Последний онлайн · Сезон 2'})).toHaveTextContent('4 эпизода');expect(screen.getByRole('button',{name:'Открыть историю «Пульс полуночи»'})).toHaveTextContent('4 эпизода');});
+it('counts LO fourth only with both explicit S2E3 and S2E4 server capabilities',()=>{const {rerender}=render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available />);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(document.querySelector('[data-shelf-id=last-online]')).toHaveAttribute('data-season-two','3');rerender(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available lastOnlineS2E4Available/>);expect(document.querySelector('[data-shelf-id=last-online]')).toHaveAttribute('data-season-two','4');rerender(<StartScreen onStart={vi.fn()} lastOnlineS2E4Available/>);expect(document.querySelector('[data-shelf-id=last-online]')).toHaveAttribute('data-season-two','2');});
+it('counts both Pulse E4 and LO S2 E4 with all signed gates without changing earlier chapters',()=>{render(<StartScreen onStart={vi.fn()} lastOnlineS2E3Available lastOnlineS2E4Available whiteNoiseE3Available whiteNoiseE4Available pulseE4Available/>);fireEvent.click(screen.getByRole('button',{name:'Истории'}));expect(screen.getByRole('region',{name:'Истории'})).toHaveTextContent('5 историй · 30 эпизодов');expect(document.querySelector('[data-shelf-id=last-online]')).toHaveAttribute('data-season-two','4');expect(screen.getByRole('button',{name:'Открыть историю «Пульс полуночи»'})).toHaveTextContent('4 эпизода');});
